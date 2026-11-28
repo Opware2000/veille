@@ -6,9 +6,90 @@
 <description>Veille quotidienne du subreddit r/ArtCraftAI — éditions rédigées pour Nicolas.</description>
 <language>fr-fr</language>
 <atom:link href="https://opware2000.github.io/veille/artcraft.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Sat, 28 Nov 2026 00:02:14 +0100</lastBuildDate>
+<lastBuildDate>Sun, 29 Nov 2026 00:01:58 +0100</lastBuildDate>
 <generator>Hermes Agent — veille_rss.py</generator>
 <ttl>15</ttl>
+<item>
+<title>Veille ArtCraft — dimanche 29 novembre 2026</title>
+<link>https://opware2000.github.io/veille/editions/artcraft/2026-11-29.html</link>
+<guid isPermaLink="false">artcraft-2026-11-29</guid>
+<pubDate>Sun, 29 Nov 2026 00:01:58 +0100</pubDate>
+<category>r/ArtCraftAI</category>
+<description><![CDATA[<h1>Veille ArtCraft — dimanche 29 novembre 2026</h1>
+<h2>En bref</h2>
+<ul>
+<li><strong>PhotoCraft v0.24.0-rc.2</strong> : deuxième candidat à la version stable publié pour tests (la RC1 était sortie le 24 novembre).</li>
+<li><strong>WordCraft v0.19.1</strong> et <strong>ArtCraft Launcher v0.20.3</strong> sortis ce weekend ; l'équipe confirme une refonte majeure de la base de code comme cause du ralentissement des mises à jour visibles.</li>
+<li><strong>PxC</strong> : nouveau plugin communautaire qui greffe des modèles de génération d'images IA sur PhotoCraft (MiniMax H3, Qwen Image 2.1 Edit, Flux 3 Klein…).</li>
+<li>Un faux positif Kaspersky sur le Launcher ArtCraft a créé une polémique dans la communauté.</li>
+</ul>
+<h2>Nouveautés et annonces</h2>
+<h3>PhotoCraft v0.24.0-rc.2 (deuxième candidat à la version stable)</h3>
+<p>La deuxième version candidate de PhotoCraft est disponible pour les tests. La RC1 avait été publiée le 24 novembre avec plusieurs améliorations de l'Agent IA et la possibilité de pointer EggLab vers une configuration OpenCode existante ou d'autres modèles Qwen-Image 2.1. Le processus de publication progresse étape par étape, signe que l'équipe stabilise avant un passage en version stable. L'auteur du fil est RickiDangerous sur r/ArtCraftAI.</p>
+<h3>WordCraft v0.19.1</h3>
+<p>La dernière version de WordCraft porte le numéro 0.19.1. Certains utilisateurs constatent que les icônes sont particulièrement petites sur certaines distributions Linux (Linux Mint notamment), un problème d'affichage signalé dès cette sortie. L'auteur du fil est zatarade sur r/ArtCraftAI.</p>
+<h3>ArtCraft Launcher v0.20.3</h3>
+<p>Le lanceur multiplateforme a reçu sa mise à jour 0.20.3 le 26 novembre. Cette version s'accompagne d'une alerte de sécurité intéressante : le lanceur détecté comme « Trojan » par Kaspersky a provoqué plus de 100 commentaires sur le subreddit, soulevant des questions légitimes de confiance. Il s'agit très probablement d'un faux positif lié au mécanisme de vérification automatique des mises à jour ou au signature de code, mais le incident montre la vulnérabilité des projets open source face aux détections antivirales abusives. L'auteur du fil est Verlaineux sur r/ArtCraftAI.</p>
+<h3>Ralentissement des publications : refonte de la base de code en cours</h3>
+<p>Plusieurs fils confirment que le ralentissement des mises à jour visibles n'est pas dû à un abandon, mais à un travail en coulisses. L'équipe effectue une harmonisation de la base de code pour produire une architecture plus maintenable — un changement majeur expliquant l'interruption provisoire des sorties d'applications. Les commits continuent d'affluer sur le dépôt principal, principalement axés sur la qualité de code, les CI/CD et les correctifs internes. Un utilisateur explique le contexte dans un fil qui a recueilli près de 450 votes et 34 commentaires.</p>
+<h3>Dōri v0.1.0-alpha.1 — DAW open source en Rust pour le motion design</h3>
+<p>Un développeur publie une première alpha d'un logiciel de création musicale (DAW) écrit entièrement en Rust, ciblant spécifiquement l'audio pour le motion design sous Linux et Windows. L'auteur mentionne qu'il pourrait servir d'alternative à Soundcraft pour les utilisateurs de Logic Pro. Le projet est encore à ses débuts mais la cible est clairement identifiée.</p>
+<h3>SVG Editor gratuit — éditeur en ligne</h3>
+<p>Un éditeur SVG en ligne gratuit vient de passer en production. Le projet n'est pas directement lié à ArtCraft mais s'inscrit dans la même mouvance d'outils de vectoriel open source destinés à compléter ou remplacer Illustrator. Le fil a recueilli 48 votes.</p>
+<h3>SketchCraft — mise à jour majeure après 10 versions</h3>
+<p>SketchCraft, l'outil de modélisation 3D paramétrique issu de la communauté, affiche désormais 10 versions entre sa précédente annonce et celle-ci. Les nouveautés incluent des plans de coupe, des vérifications d'impression 3D, de la texturation, ainsi que des fonctionnalités pièces et feuilles de dessin. Le fil a recueilli 151 votes, montrant l'intérêt soutenu pour cet outil.</p>
+<h3>PxC — Plugin PhotoCraft IA, compatible Windows et Linux</h3>
+<p>Un développeur a créé PxC, un plugin autonome pour PhotoCraft utilisant Claude (avec assistance humaine quasi nulle) pour ajouter des fonctions de génération d'images IA natives au logiciel. Les modèles supportés incluent MiniMax H3 Image, MOSS/KroMoss, Krea 2 Turbo, Qwen Image 2.1 Edit et Flux 3 Klein. Les fonctions couvrent texte-en-image, sélection de remplissage, édition de toile, agrandissement de toile, suppression de sélection et upscaling. Le dépôt est public sur GitHub.</p>
+<h3>CraftLook pour macOS — miniatures et aperçus Quick Look</h3>
+<p>CraftLook, développé indépendamment par un contributeur, offre à Finder des miniatures et aperçus complets pour tous les formats de projet ArtCraft (.figcraft, .designcraft, .vectorcraft, .tcraft, .pcraft, .solidcraft, .fcproj, .mcraft, .ecproj, .scraft, .psd, .svg). L'application intègre huit moteurs de rendu ArtCraft, signe et notarisé par Apple, mais son ZIP atteint environ 720 Mo et 1,6 Go une fois décompressé. Le filtre CraftAnything (qui permet de créer des plugins assistés par IA) a également été mentionné.</p>
+<h3>iPad — version non officielle des applications Craft</h3>
+<p>Un utilisateur a porté les applications Craft pour iPad et fourni des fichiers IPA prêts à l'installation. Le fil a recueilli 251 votes et 43 commentaires, montrant un fort intérêt pour l'écosystème mobile. Des demandes similaires pour Android persistent (demandes récurrentes d'une application native Android, notamment pour SolidCraft et MathCraft/MATCraft).</p>
+<h3>Applications Craft côte à côte dans un navigateur</h3>
+<p>Un utilisateur a réussi à faire fonctionner plusieurs applications ArtCraft côte à côte dans un seul onglet de navigateur, sans aucune installation locale. La démonstration fonctionne via des conteneurs Web et pourrait ouvrir la voie à un accès universel à toute la suite ArtCraft depuis n'importe quel appareil.</p>
+<h3>Stream Deck Plugin pour LightCraft</h3>
+<p>Un plugin Stream Deck open source pour LightCraft a vu le jour. Connecté au port local de contrôle de LightCraft (127.0.0.1:7980), il affiche en temps réel les valeurs des curseurs, synchronise les états des touches éclairées et propose des encodeurs pour les 120+ curseurs de développement, des cadrans de transformation/recadrage/culling, des touches pour les actions rapides (Auto Tone, N&amp;B, Copier/Coller/Synchroniser, AI Denoise, HDR…), des masques IA (SAM 3) et l'export de préréglages avec progression en direct. Fonctionne avec Stream Deck 6.5+ et OpenDeck.</p>
+<h2>Volume</h2>
+<p>Environ 80 posts publiés dans l'intervalle (du 25 au 28 novembre 2026), 16 retenus (annonces de nouveautés, nouveaux plugins/outils, incidents), le reste écarté (questions de support, suggestions non réalisées, discussions générales,spam).</p>
+<hr />
+<p><em>Source principale : r/ArtCraftAI (relayé via l'extension de navigation). Sources complémentaires : dépôts GitHub storytold/artcraft, craft-launcher et craft-libs.</em></p>]]></description>
+<content:encoded><![CDATA[<h1>Veille ArtCraft — dimanche 29 novembre 2026</h1>
+<h2>En bref</h2>
+<ul>
+<li><strong>PhotoCraft v0.24.0-rc.2</strong> : deuxième candidat à la version stable publié pour tests (la RC1 était sortie le 24 novembre).</li>
+<li><strong>WordCraft v0.19.1</strong> et <strong>ArtCraft Launcher v0.20.3</strong> sortis ce weekend ; l'équipe confirme une refonte majeure de la base de code comme cause du ralentissement des mises à jour visibles.</li>
+<li><strong>PxC</strong> : nouveau plugin communautaire qui greffe des modèles de génération d'images IA sur PhotoCraft (MiniMax H3, Qwen Image 2.1 Edit, Flux 3 Klein…).</li>
+<li>Un faux positif Kaspersky sur le Launcher ArtCraft a créé une polémique dans la communauté.</li>
+</ul>
+<h2>Nouveautés et annonces</h2>
+<h3>PhotoCraft v0.24.0-rc.2 (deuxième candidat à la version stable)</h3>
+<p>La deuxième version candidate de PhotoCraft est disponible pour les tests. La RC1 avait été publiée le 24 novembre avec plusieurs améliorations de l'Agent IA et la possibilité de pointer EggLab vers une configuration OpenCode existante ou d'autres modèles Qwen-Image 2.1. Le processus de publication progresse étape par étape, signe que l'équipe stabilise avant un passage en version stable. L'auteur du fil est RickiDangerous sur r/ArtCraftAI.</p>
+<h3>WordCraft v0.19.1</h3>
+<p>La dernière version de WordCraft porte le numéro 0.19.1. Certains utilisateurs constatent que les icônes sont particulièrement petites sur certaines distributions Linux (Linux Mint notamment), un problème d'affichage signalé dès cette sortie. L'auteur du fil est zatarade sur r/ArtCraftAI.</p>
+<h3>ArtCraft Launcher v0.20.3</h3>
+<p>Le lanceur multiplateforme a reçu sa mise à jour 0.20.3 le 26 novembre. Cette version s'accompagne d'une alerte de sécurité intéressante : le lanceur détecté comme « Trojan » par Kaspersky a provoqué plus de 100 commentaires sur le subreddit, soulevant des questions légitimes de confiance. Il s'agit très probablement d'un faux positif lié au mécanisme de vérification automatique des mises à jour ou au signature de code, mais le incident montre la vulnérabilité des projets open source face aux détections antivirales abusives. L'auteur du fil est Verlaineux sur r/ArtCraftAI.</p>
+<h3>Ralentissement des publications : refonte de la base de code en cours</h3>
+<p>Plusieurs fils confirment que le ralentissement des mises à jour visibles n'est pas dû à un abandon, mais à un travail en coulisses. L'équipe effectue une harmonisation de la base de code pour produire une architecture plus maintenable — un changement majeur expliquant l'interruption provisoire des sorties d'applications. Les commits continuent d'affluer sur le dépôt principal, principalement axés sur la qualité de code, les CI/CD et les correctifs internes. Un utilisateur explique le contexte dans un fil qui a recueilli près de 450 votes et 34 commentaires.</p>
+<h3>Dōri v0.1.0-alpha.1 — DAW open source en Rust pour le motion design</h3>
+<p>Un développeur publie une première alpha d'un logiciel de création musicale (DAW) écrit entièrement en Rust, ciblant spécifiquement l'audio pour le motion design sous Linux et Windows. L'auteur mentionne qu'il pourrait servir d'alternative à Soundcraft pour les utilisateurs de Logic Pro. Le projet est encore à ses débuts mais la cible est clairement identifiée.</p>
+<h3>SVG Editor gratuit — éditeur en ligne</h3>
+<p>Un éditeur SVG en ligne gratuit vient de passer en production. Le projet n'est pas directement lié à ArtCraft mais s'inscrit dans la même mouvance d'outils de vectoriel open source destinés à compléter ou remplacer Illustrator. Le fil a recueilli 48 votes.</p>
+<h3>SketchCraft — mise à jour majeure après 10 versions</h3>
+<p>SketchCraft, l'outil de modélisation 3D paramétrique issu de la communauté, affiche désormais 10 versions entre sa précédente annonce et celle-ci. Les nouveautés incluent des plans de coupe, des vérifications d'impression 3D, de la texturation, ainsi que des fonctionnalités pièces et feuilles de dessin. Le fil a recueilli 151 votes, montrant l'intérêt soutenu pour cet outil.</p>
+<h3>PxC — Plugin PhotoCraft IA, compatible Windows et Linux</h3>
+<p>Un développeur a créé PxC, un plugin autonome pour PhotoCraft utilisant Claude (avec assistance humaine quasi nulle) pour ajouter des fonctions de génération d'images IA natives au logiciel. Les modèles supportés incluent MiniMax H3 Image, MOSS/KroMoss, Krea 2 Turbo, Qwen Image 2.1 Edit et Flux 3 Klein. Les fonctions couvrent texte-en-image, sélection de remplissage, édition de toile, agrandissement de toile, suppression de sélection et upscaling. Le dépôt est public sur GitHub.</p>
+<h3>CraftLook pour macOS — miniatures et aperçus Quick Look</h3>
+<p>CraftLook, développé indépendamment par un contributeur, offre à Finder des miniatures et aperçus complets pour tous les formats de projet ArtCraft (.figcraft, .designcraft, .vectorcraft, .tcraft, .pcraft, .solidcraft, .fcproj, .mcraft, .ecproj, .scraft, .psd, .svg). L'application intègre huit moteurs de rendu ArtCraft, signe et notarisé par Apple, mais son ZIP atteint environ 720 Mo et 1,6 Go une fois décompressé. Le filtre CraftAnything (qui permet de créer des plugins assistés par IA) a également été mentionné.</p>
+<h3>iPad — version non officielle des applications Craft</h3>
+<p>Un utilisateur a porté les applications Craft pour iPad et fourni des fichiers IPA prêts à l'installation. Le fil a recueilli 251 votes et 43 commentaires, montrant un fort intérêt pour l'écosystème mobile. Des demandes similaires pour Android persistent (demandes récurrentes d'une application native Android, notamment pour SolidCraft et MathCraft/MATCraft).</p>
+<h3>Applications Craft côte à côte dans un navigateur</h3>
+<p>Un utilisateur a réussi à faire fonctionner plusieurs applications ArtCraft côte à côte dans un seul onglet de navigateur, sans aucune installation locale. La démonstration fonctionne via des conteneurs Web et pourrait ouvrir la voie à un accès universel à toute la suite ArtCraft depuis n'importe quel appareil.</p>
+<h3>Stream Deck Plugin pour LightCraft</h3>
+<p>Un plugin Stream Deck open source pour LightCraft a vu le jour. Connecté au port local de contrôle de LightCraft (127.0.0.1:7980), il affiche en temps réel les valeurs des curseurs, synchronise les états des touches éclairées et propose des encodeurs pour les 120+ curseurs de développement, des cadrans de transformation/recadrage/culling, des touches pour les actions rapides (Auto Tone, N&amp;B, Copier/Coller/Synchroniser, AI Denoise, HDR…), des masques IA (SAM 3) et l'export de préréglages avec progression en direct. Fonctionne avec Stream Deck 6.5+ et OpenDeck.</p>
+<h2>Volume</h2>
+<p>Environ 80 posts publiés dans l'intervalle (du 25 au 28 novembre 2026), 16 retenus (annonces de nouveautés, nouveaux plugins/outils, incidents), le reste écarté (questions de support, suggestions non réalisées, discussions générales,spam).</p>
+<hr />
+<p><em>Source principale : r/ArtCraftAI (relayé via l'extension de navigation). Sources complémentaires : dépôts GitHub storytold/artcraft, craft-launcher et craft-libs.</em></p>]]></content:encoded>
+</item>
 <item>
 <title>Veille ArtCraft — samedi 28 novembre 2026</title>
 <link>https://opware2000.github.io/veille/editions/artcraft/2026-11-28.html</link>
