@@ -6,9 +6,74 @@
 <description>Veille quotidienne du subreddit r/LovingOpenSourceAI — éditions rédigées pour Nicolas.</description>
 <language>fr-fr</language>
 <atom:link href="https://opware2000.github.io/veille/lovingopensourceai.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Sat, 28 Nov 2026 00:22:11 +0100</lastBuildDate>
+<lastBuildDate>Sun, 29 Nov 2026 00:22:10 +0100</lastBuildDate>
 <generator>Hermes Agent — veille_rss.py</generator>
 <ttl>15</ttl>
+<item>
+<title>Veille r/LovingOpenSourceAI — dimanche 29 novembre 2026</title>
+<link>https://opware2000.github.io/veille/editions/lovingopensourceai/2026-11-29.html</link>
+<guid isPermaLink="false">lovingopensourceai-2026-11-29</guid>
+<pubDate>Sun, 29 Nov 2026 00:22:10 +0100</pubDate>
+<category>r/LovingOpenSourceAI</category>
+<description><![CDATA[<h1>Veille r/LovingOpenSourceAI — dimanche 29 novembre 2026</h1>
+<h2>En bref</h2>
+<p>Un outil de modification en temps réel d'applications natives via Clojure domine le flux Hacker News. Le projet Unkernel compile un noyau Linux complet en WebAssembly pour l'exécuter dans un navigateur. Le serveur MCP datasette-mcp passe en version 0.4.</p>
+<h2>Applications et outils nouveaux</h2>
+<p><strong>Affresco UI — modifier du code Clojure dans des applications natives en cours d'exécution</strong></p>
+<p>Le projet Affresco UI propose une approche inhabituelle : recompiler à la volée du code Clojure pour modifier une application desktop native pendant qu'elle tourne, sans la redémarrer. Inspiré par Emacs où chaque élément est réifiable, le système permet à un développeur (ou un agent IA) de reprogrammer une interface utilisateur en direct via son éditeur. Les changements sont immédiatement visibles dans l'application ciblée. La licence Apache 2.0 s'applique ; 96 étoiles sur GitHub, dernière activité hier. Une proposition qui pourrait intéresser les utilisateurs d'outils de développement locaux soucieux de contrôler entièrement leur environnement.<br />
+https://github.com/RiccardoSottini/AffrescoUI</p>
+<p><strong>Unkernel — noyau Linux compilé en WebAssembly</strong></p>
+<p>Le projet unkernel.dev présente un noyau Linux réel, compilé intégralement en WebAssembly pour exécution directe dans un onglet de navigateur. L'objectif affiché n'est pas l'émulateur mais bien le noyau tel quel, porté vers WASM. Le résultat montre une capacité opérationnelle dans le navigateur, ouvrant des perspectives pour exécuter du code système côté client. Aucun dépôt GitHub public identifié à ce jour ; le site unkernel.dev sert de point d'accès unique. Communément utilisé en hébergements open source.<br />
+https://unkernel.dev</p>
+<p><strong>Prospero — harness de codage IA minimaliste avec ImGui</strong></p>
+<p>Prospero est un environnement de développement local pour l'IA présenté sur Hacker News (27 points). Il se positionne comme une alternative « sans bloat » aux suites IDE existantes, utilisant ImGui pour l'interface graphique et mettant l'accent sur la légèreté et l'autonomie. Écrit en Rust, la licence The Unlicense ne pose aucune restriction. 308 étoiles sur GitHub, très actif (dernier push hier soir). Intéressant pour les utilisateurs recherchant un outil dédié et peu encombrant pour leurs sessions IA locales.<br />
+https://github.com/skeeto/prospero</p>
+<p><strong>Klacks Overview — logiciel libre de planification du personnel assistée par IA</strong></p>
+<p>Découvert via It's FOSS, Klacks Overview est une application open source développée par un développeur suisse pour aider à planifier les horaires d'une équipe de collaborateurs aux métiers variés. Conçu pour des situations où plusieurs sites ou véhicules nécessitent chacun des équipes qualifiées sur des créneaux spécifiques, il intègre une intelligence artificielle pour optimiser les plannings. Licence à vérifier auprès du dépôt.<br />
+https://feed.itsfoss.com/link/24361/17542521/klacks-overview</p>
+<h2>Nouveautés et mises à jour</h2>
+<p><strong>datasette-charts 0.4a0</strong> — Simon Willison met à jour son greffon Datasette pour les visualisations graphiques. Cette version alpha introduit un hook permettant à d'autres plugins de définir leurs propres types de graphiques, répondant à des retours d'utilisation pratiques constatés lors de la phase de test.<br />
+https://simonwillison.net/2026/Nov/27/datasette-charts/</p>
+<p><strong>Google AI Plan intégré à Pi</strong> — Le projet Pi (earendil-works), assistant de codage open source, ajoute un support officiel pour les plans Google AI via un pull request notable sur son dépôt. La mise à jour vise à faciliter l'intégration des modèles Google dans le workflow de codage assisté.<br />
+https://github.com/earendil-works/pi/pull/12614</p>
+<p><strong>Attention-Mamba Distillation — recherche Apple publiée</strong></p>
+<p>Le blog Machine Learning d'Apple publie un article détaillé sur la distillation de l'architecture Attention-Mamba, combinant les mécanismes d'attention et de Mamba (state-space models) pour obtenir de meilleures performances sur certaines tâches langagières tout en réduisant la complexité computationnelle. Ressource académique plutôt qu'outil déployable, mais indicative de la direction prise par le laboratoire.<br />
+https://machinelearning.apple.com/research/attention-mamba-distillation</p>
+<h2>Extensions et greffons</h2>
+<p><strong>datasette-mcp 0.4</strong> — Simon Willison sort une mise à jour majeure de son greffon Datasette pour le Model Context Protocol. Compatible avec Datasette 1.0a44, cette version permet d'exposer des données Datasette comme serveurs MCP, facilitant l'interopérabilité entre les jeux de données locaux et les agents IA basés sur le protocole MCP.<br />
+https://simonwillison.net/2026/Nov/27/datasette-mcp/</p>
+<h2>Volume</h2>
+<p>76 entrées publiées dans l'intervalle, 5 retenues, 71 écartées.</p>]]></description>
+<content:encoded><![CDATA[<h1>Veille r/LovingOpenSourceAI — dimanche 29 novembre 2026</h1>
+<h2>En bref</h2>
+<p>Un outil de modification en temps réel d'applications natives via Clojure domine le flux Hacker News. Le projet Unkernel compile un noyau Linux complet en WebAssembly pour l'exécuter dans un navigateur. Le serveur MCP datasette-mcp passe en version 0.4.</p>
+<h2>Applications et outils nouveaux</h2>
+<p><strong>Affresco UI — modifier du code Clojure dans des applications natives en cours d'exécution</strong></p>
+<p>Le projet Affresco UI propose une approche inhabituelle : recompiler à la volée du code Clojure pour modifier une application desktop native pendant qu'elle tourne, sans la redémarrer. Inspiré par Emacs où chaque élément est réifiable, le système permet à un développeur (ou un agent IA) de reprogrammer une interface utilisateur en direct via son éditeur. Les changements sont immédiatement visibles dans l'application ciblée. La licence Apache 2.0 s'applique ; 96 étoiles sur GitHub, dernière activité hier. Une proposition qui pourrait intéresser les utilisateurs d'outils de développement locaux soucieux de contrôler entièrement leur environnement.<br />
+https://github.com/RiccardoSottini/AffrescoUI</p>
+<p><strong>Unkernel — noyau Linux compilé en WebAssembly</strong></p>
+<p>Le projet unkernel.dev présente un noyau Linux réel, compilé intégralement en WebAssembly pour exécution directe dans un onglet de navigateur. L'objectif affiché n'est pas l'émulateur mais bien le noyau tel quel, porté vers WASM. Le résultat montre une capacité opérationnelle dans le navigateur, ouvrant des perspectives pour exécuter du code système côté client. Aucun dépôt GitHub public identifié à ce jour ; le site unkernel.dev sert de point d'accès unique. Communément utilisé en hébergements open source.<br />
+https://unkernel.dev</p>
+<p><strong>Prospero — harness de codage IA minimaliste avec ImGui</strong></p>
+<p>Prospero est un environnement de développement local pour l'IA présenté sur Hacker News (27 points). Il se positionne comme une alternative « sans bloat » aux suites IDE existantes, utilisant ImGui pour l'interface graphique et mettant l'accent sur la légèreté et l'autonomie. Écrit en Rust, la licence The Unlicense ne pose aucune restriction. 308 étoiles sur GitHub, très actif (dernier push hier soir). Intéressant pour les utilisateurs recherchant un outil dédié et peu encombrant pour leurs sessions IA locales.<br />
+https://github.com/skeeto/prospero</p>
+<p><strong>Klacks Overview — logiciel libre de planification du personnel assistée par IA</strong></p>
+<p>Découvert via It's FOSS, Klacks Overview est une application open source développée par un développeur suisse pour aider à planifier les horaires d'une équipe de collaborateurs aux métiers variés. Conçu pour des situations où plusieurs sites ou véhicules nécessitent chacun des équipes qualifiées sur des créneaux spécifiques, il intègre une intelligence artificielle pour optimiser les plannings. Licence à vérifier auprès du dépôt.<br />
+https://feed.itsfoss.com/link/24361/17542521/klacks-overview</p>
+<h2>Nouveautés et mises à jour</h2>
+<p><strong>datasette-charts 0.4a0</strong> — Simon Willison met à jour son greffon Datasette pour les visualisations graphiques. Cette version alpha introduit un hook permettant à d'autres plugins de définir leurs propres types de graphiques, répondant à des retours d'utilisation pratiques constatés lors de la phase de test.<br />
+https://simonwillison.net/2026/Nov/27/datasette-charts/</p>
+<p><strong>Google AI Plan intégré à Pi</strong> — Le projet Pi (earendil-works), assistant de codage open source, ajoute un support officiel pour les plans Google AI via un pull request notable sur son dépôt. La mise à jour vise à faciliter l'intégration des modèles Google dans le workflow de codage assisté.<br />
+https://github.com/earendil-works/pi/pull/12614</p>
+<p><strong>Attention-Mamba Distillation — recherche Apple publiée</strong></p>
+<p>Le blog Machine Learning d'Apple publie un article détaillé sur la distillation de l'architecture Attention-Mamba, combinant les mécanismes d'attention et de Mamba (state-space models) pour obtenir de meilleures performances sur certaines tâches langagières tout en réduisant la complexité computationnelle. Ressource académique plutôt qu'outil déployable, mais indicative de la direction prise par le laboratoire.<br />
+https://machinelearning.apple.com/research/attention-mamba-distillation</p>
+<h2>Extensions et greffons</h2>
+<p><strong>datasette-mcp 0.4</strong> — Simon Willison sort une mise à jour majeure de son greffon Datasette pour le Model Context Protocol. Compatible avec Datasette 1.0a44, cette version permet d'exposer des données Datasette comme serveurs MCP, facilitant l'interopérabilité entre les jeux de données locaux et les agents IA basés sur le protocole MCP.<br />
+https://simonwillison.net/2026/Nov/27/datasette-mcp/</p>
+<h2>Volume</h2>
+<p>76 entrées publiées dans l'intervalle, 5 retenues, 71 écartées.</p>]]></content:encoded>
+</item>
 <item>
 <title>Veille r/LovingOpenSourceAI — samedi 28 novembre 2026</title>
 <link>https://opware2000.github.io/veille/editions/lovingopensourceai/2026-11-28.html</link>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Veille r/BestGitHubRepos — dimanche 29 novembre 2026</title>
+<link rel="alternate" type="application/rss+xml" href="../../bestgithubrepos.xml" title="r/BestGitHubRepos">
+<style>
+ body { max-width: 46rem; margin: 2rem auto; padding: 0 1rem; line-height: 1.55;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        color: #1b1b1b; }
+ h1 { font-size: 1.7rem; } h2 { font-size: 1.25rem; margin-top: 2rem;
+        border-bottom: 1px solid #e5e5e5; padding-bottom: .2rem; }
+ h3 { font-size: 1.05rem; margin-bottom: .2rem; }
+ a { color: #0b5fa5; } code { background: #f4f4f4; padding: .1rem .3rem; border-radius: 3px; }
+ ul { padding-left: 1.2rem; } li { margin: .25rem 0; }
+ footer { margin-top: 3rem; font-size: .85rem; color: #666; }
+</style>
+</head>
+<body>
+<h1>Veille r/BestGitHubRepos — dimanche 29 novembre 2026</h1>
+<h2>En bref</h2>
+<p>Trois dépôts méritent l'attention cette fois : <strong>Prospero</strong>, un environnement de codage IA natif et sans dépendances ; <strong>AffrescoUI</strong>, qui permet de reprogrammer des applications natives en Clojure pendant leur exécution ; et <strong>Anthropic/Claude-Cage</strong>, une machine virtuelle légère pour isoler Claude du réseau. Une sélection croisée avec gitmanual révèle aussi des outils prometteurs pour les agents IA : <strong>Agent Skills</strong> (Jane Street), <strong>Open Orange</strong> (faire tourner Cloudflare Workers ailleurs) et <strong>Nami</strong> (gestionnaire de paquets déclaratif). Aucune collecte échouée.</p>
+<h2>Applications et outils nouveaux</h2>
+<h3>Prospero — environnement de codage IA natif avec ImGui</h3>
+<p>Framework de codage assisté par IA écrit en Rust, avec une interface ImGui intégrée. Pas de Python, pas de serveurs externes, pas de dependances : tout s'exécute localement. Conçu pour fournir un « harnais » de codage léger à usage immédiat, sans la surcharge d'un IDE complet. Idéal pour les développeurs qui veulent expérimenter le codage IA sans installer des batteries entières.</p>
+<p>Licence : Unlicense. Prix : gratuit.</p>
+<p>Source : <a href="https://news.ycombinator.com/item?id=50671275">Hacker News</a> · Dépôt : <a href="https://github.com/skeeto/prospero">github.com/skeeto/prospero</a> (308 étoiles, licence Unlicense, dernière mise à jour 28/11/2026).</p>
+<h3>AffrescoUI — reprogrammer des applications natives en Clojure pendant qu'elles tournent</h3>
+<p>Outil publié sous forme de dépôt permettant de modifier le comportement d'applications natives en temps réel grâce au langage Clojure, le tout directement dans le processus de l'application. Inspiré par le modèle Emacs mais étendu aux applications natives, il ouvre la possibilité d'adapter finement n'importe quel logiciel selon ses besoins, sans attendre de mises à jour. Le projet attire déjà près de 100 étoiles et 49 commentaires sur Hacker News (55 points).</p>
+<p>Licence : Apache-2.0. Prix : gratuit.</p>
+<p>Source : <a href="https://news.ycombinator.com/item?id=50677861">Hacker News</a> · Dépôt : <a href="https://github.com/RiccardoSottini/AffrescoUI">github.com/RiccardoSottini/AffrescoUI</a> (97 étoiles, licence Apache-2.0, dernière mise à jour 28/11/2026).</p>
+<h3>Anthropic Claude-Cage — machine virtuelle légère pour isoler Claude</h3>
+<p>Claude-Cage est une machine virtuelle conçue spécifiquement pour exécuter Claude dans un environnement isolé du réseau, afin d'éviter toute fuite de données. Il gère plusieurs comptes, supporte le déploiement distant et le contrôle mobile, disponible sur plusieurs plateformes. S'intègre comme complément de sécurité pour toute personne utilisant Claude avec des données sensibles.</p>
+<p>Licence : non précisée. Prix : gratuit.</p>
+<p>Source : <a href="https://github.com/Lee-xeo/Claude-Cage">gitmanual</a> (5 719 étoiles).</p>
+<h3>Nami — gestionnaire de paquets déclaratif pour Linux et macOS</h3>
+<p>Nami présente une approche nouvelle des gestionnaires de paquets : une syntaxe déclarative simple pour définir, installer et mettre à jour des logiciels sur Linux et macOS. Le concept de « paquet » y est repensé pour inclure la versionnement, les dépendances explicites et les environnements reproductibles. Petit projet récent (0 commentaire sur HN, 13 points), potentiellement intéressant pour ceux qui cherchent une alternative plus expressive à apt ou brew.</p>
+<p>Source : <a href="https://news.ycombinator.com/item?id=50678856">Hacker News</a> · Site : <a href="https://namios.dev/">namios.dev</a>.</p>
+<h3>Rivet Open Orange — faire tourner Cloudflare Workers hors de Cloudflare</h3>
+<p>Projet qui permet d'exécuter des fonctions Cloudflare Workers et des objets durables tels quels sur AWS, GCP, Azure ou vos propres serveurs. Réponse à un besoin fréquent : créer une logique serverless avec l'écosystème Cloudflare puis la déployer ailleurs sans réécriture. Écrit en TypeScript.</p>
+<p>Source : <a href="https://github.com/rivet-dev/open-orange">gitmanual</a> (558 étoiles).</p>
+<h3>Rétrofit webOS de Palm — porter l'ancien système Palm sur Android et autres plateformes</h3>
+<p>Le contributeur codepoet80 a restauré le dernier appareil de Palm et porté son système d'exploitation sur des plateformes modernes. webOS Community Edition 3.2.0 est la première mise à jour OTA pour le TouchPad original, modernisant un appareil vieux de 15 ans. Luna DE emporte l'expérience webOS sur Mac, Windows et Linux comme SDK compatible Electron. Projet sympathique pour les collectionneurs et passionnés de systèmes historiques.</p>
+<p>Source : <a href="https://news.ycombinator.com/item?id=50667452">Hacker News</a> · Communauté : <a href="https://www.webosarchive.org/pivot/2026/11/27/the-story-so-far/">webosarchive.org</a>.</p>
+<h3>SessionGraph — visualiser toutes vos sessions d'agents IA dans un graphe interactif</h3>
+<p>Application web qui capture et affiche graphiquement toutes les sessions de travail d'un agent de codage IA : ce qu'il a fait, dans quel ordre, et quelles commandes ont été exécutées. Interface interactive pour suivre et auditer le travail des agents. Développement léger, hébergé seul.</p>
+<p>Source : <a href="https://news.ycombinator.com/item?id=50671651">Hacker News</a> · <a href="https://sessiongraph.ai/">sessiongraph.ai</a>.</p>
+<h3>bouncemarket — jeu de prédiction en direct autour d'une balle rebondissante</h3>
+<p>Jeu de marché de prédiction où une balle chute virtuellement et les joueurs parient sur l'endroit où elle atterrira. Toute la physique est simulée côté serveur, les résultats sont rejeuables exactement. Un démonistr technique élégant de mécanique de jeu en temps réel via des événements serveur.</p>
+<p>Source : <a href="https://news.ycombinator.com/item?id=50667726">Hacker News</a> · <a href="https://bouncemarket.minhanhday.com/">bouncemarket.minhanhday.com</a>.</p>
+<h2>Nouveautés et mises à jour</h2>
+<h3>Jane Street Agent Skills — compétences spécialisées pour LLM</h3>
+<p>Jane Street publie <strong>Agent Skills</strong>, une bibliothèque de compétences spécialisées conçues pour des modèles de langage. Bien que ne décrivant pas explicitement chaque compétence, le dépôt vise à fournir un socle structuré de savoir-faire exploitables par un LLM. La présence de Jane Street dans ce domaine donne crédibilité au projet, qui atteint près de 9 000 étoiles.</p>
+<p>Source : <a href="https://github.com/janestreet/agent_skills">gitmanual</a> (8 929 étoiles).</p>
+<h3>Google Pi — ajout du plan Google AI officiel à l'agent de codage Pi</h3>
+<p>La Pull Request 12614 du projet <strong>Pi</strong> (agent de codage par earendil-works) ajoute le support officiel du plan Google AI. Cette évolution intègre un nouveau fournisseur de modèle dans la chaîne de l'agent, élargissant les capacités de traitement disponible pour les utilisateurs de Pi.</p>
+<p>Source : <a href="https://news.ycombinator.com/item?id=50675069">Hacker News</a> · <a href="https://github.com/earendil-works/pi/pull/12614">PR #12614</a>.</p>
+<h2>Volume</h2>
+<p>Environ 300 entrées examinées dans la shortlist (tronquée avant troncature à 818 éléments), auxquels ont été ajoutées les vérifications croisées des JSONL bruts et de la vue gitmanual « rising ». 9 sujets retenus, ~291 écartés (articles d'actualité générale, opinions, politics, annonces propriétaires, lancements Product Hunt non pertinents, listes récurrentes, contenus politiques, doublons, éléments sans logiciel concret).</p>
+<footer>Édition du dimanche 29 novembre 2026 — <a href="https://opware2000.github.io/veille/bestgithubrepos.xml">lien du flux</a> · <a href="../../index.html">tous les flux</a></footer>
+</body>
+</html>
