@@ -6,9 +6,110 @@
 <description>Veille quotidienne du subreddit r/opensource — éditions rédigées pour Nicolas.</description>
 <language>fr-fr</language>
 <atom:link href="https://opware2000.github.io/veille/opensource.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Sat, 28 Nov 2026 01:02:55 +0100</lastBuildDate>
+<lastBuildDate>Sun, 29 Nov 2026 01:02:16 +0100</lastBuildDate>
 <generator>Hermes Agent — veille_rss.py</generator>
 <ttl>15</ttl>
+<item>
+<title>Veille r/opensource — dimanche 29 novembre 2026</title>
+<link>https://opware2000.github.io/veille/editions/opensource/2026-11-29.html</link>
+<guid isPermaLink="false">opensource-2026-11-29</guid>
+<pubDate>Sun, 29 Nov 2026 01:02:16 +0100</pubDate>
+<category>r/opensource</category>
+<description><![CDATA[<h1>Veille r/opensource — dimanche 29 novembre 2026</h1>
+<h2>Applications et outils nouveaux</h2>
+<h3>OpenBitFun : espace de travail multi-agents avec contrôle à distance</h3>
+<p>OpenBitFun est un espace de travail open source conçu autour des agents IA. Il offre quatre modes d'exécution (« harnesses ») que l'utilisateur peut combiner selon la tâche, et permet de superviser son agent depuis un téléphone grâce à une interface mobile intégrée — un compromis entre la puissance du workspace local et l'accès distant. Le projet compte plus de 4 600 étoiles sur GitHub et est sous licence MIT.</p>
+<p>https://github.com/openbitfun/openbitfun</p>
+<h3>Rivulet : lecteur RSS local-first pour Android</h3>
+<p>Rivulet est un lecteur de flux RSS open source dédié à Android, fonctionnant en mode « local-first » sans serveur central ni création de compte obligatoire. L'approche garantit que les abonnements restent stockés sur l'appareil de l'utilisateur, ce qui convient particulièrement aux lecteurs soucieux de leur indépendance numérique. Application gratuite publiée sous licence open source.</p>
+<p>https://mohamedwazeemjassir.github.io/Rivulet/</p>
+<h3>Atlas : terminal de recherche financière reproductible</h3>
+<p>Atlas est un terminal de recherche financière open source axé sur la reproductibilité des résultats. Il ingère les dépôts SEC, intègre des données financières point-in-time, applique des modèles de valorisation et de quantitatif, et génère des certifications de recherche vérifiables. Le terminal inclut un serveur MCP avec quatorze outils pour s'intégrer aux workflows existants. Sous licence Apache-2.0, le projet vient tout juste de publier sa première version publique.</p>
+<p>https://github.com/Satwik-P28/Atlas</p>
+<h3>Tuffcode : orchestrateur IA avec mémoire et conseil</h3>
+<p>Tuffcode est un harnais open source pour agents IA qui conserve l'historique des actions et propose une architecture en deux niveaux : un agent principal lance des sous-agents spécialisés qui reviennent au coordinateur pour décision. Contrairement à d'autres outils nécessitant de basculer entre plusieurs interfaces, Tuffcode centralise le contrôle dans un seul environnement fluide. Disponible sur GitHub.</p>
+<p>https://news.ycombinator.com/item?id=50680216</p>
+<h3>TurboTap : piloter un iPhone depuis son PC via Wi-Fi</h3>
+<p>TurboTap est une interface en ligne de commande open source permettant aux agents IA de contrôler un iPhone connecté au même réseau Wi-Fi. L'approche repose sur WebDriverAgent installé sur un appareil en mode développeur — l'iPhone sert alors de périphérique contrôlable par tout outil disposant d'un accès terminal. Idéal pour automatiser les tâches sur des applications sans API publique. Projet sous licence MIT, 90 étoiles.</p>
+<p>https://github.com/Maxteabag/turbotap</p>
+<h3>SolidCraft : CAO paramétrique écrite en Rust</h3>
+<p>SolidCraft propose une CAO paramétrique entièrement open source, développée en Rust. L'outil permet la modélisation précise de pièces mécaniques et d'assemblages, ciblant les ingénieurs et maker·ses ayant besoin d'un logiciel de modélisation libre sans compromis sur la rigueur géométrique. Gratuit, disponible sur https://solidcraft.io/.</p>
+<p>https://solidcraft.io/</p>
+<h3>TubeHaus : client YouTube auto-hébergé avec fallback SABR</h3>
+<p>TubeHaus est un client YouTube open source conçu pour l'affichage personnel ou familial, fonctionnant sans compte Google et sans publicité. Sa particularité réside dans le mécanisme de secours : lorsque les portes dérobées habituelles des clients tierces sont fermées, TubeHaus bascule automatiquement vers SABR (Self-Hosted Alternative YouTube), redistribuant le flux vidéo par les mêmes infrastructures utilisées par les services officiels. Sous licence AGPL-3.0, 689 étoiles.</p>
+<p>https://github.com/biolend83/tubehaus</p>
+<h3>MyGo : créer des applications de bureau en pur Go</h3>
+<p>MyGo est un framework open source visant à développer des applications de bureau entièrement en Go, sans recourir à cgo, à des runtimes lourds ou à une WebView opaque. Il propose deux voies : une interface native via un moteur de rendu personnalisé, ou un frontend web léger embarqué. Le projet, développé parEGOIST, cumule plus de 7 000 étoiles et relève sous licence MIT.</p>
+<p>https://github.com/egoist/mygo</p>
+<h3>Victory : génération d'images intermédiaires multi-GPU</h3>
+<p>Victory est un fork de résolution de conflits entre DLSS Frame Generation (cartes RTX 40/50) et FSR 3 (toutes autres cartes), offrant une solution universelle de génération d'images intermédiaires pour les jeux PC ne la proposant pas nativement. Utilisable avec tout jeu compatible D3D11/D3D12. Libre et gratuit, hébergé sur GitHub.</p>
+<p>https://github.com/trustno1-coder/victory-nvidia</p>
+<h2>Nouveautés et mises à jour</h2>
+<h3>Wine-Staging 11.23</h3>
+<p>La branche Staging de Wine publie sa version 11.23, comptant 272 correctifs sur la base officielle Wine 11.23 sortie la veille. Cette mouture inclut notamment un correctif Steam, améliorant la compatibilité avec leLauncher et certains jeux Epic Games Store. Publication bi-hebdomadaire habituelle.</p>
+<p>https://www.phoronix.com/news/Wine-Staging-11.23</p>
+<h3>FFmpeg : intégration oneVPL Super Resolution d'Intel</h3>
+<p>Intel a contribué en amont au projet FFmpeg un filtre vidéo exploitant oneVPL (oneAPI Video Processing Library) pour la super-résolution par IA sur les puces graphiques Intel modernes. Le filtre utilise les capacités NPU/GPU Intel pour remonter la résolution vidéo en temps réel. Fonctionnalité ouverte aux contributions.</p>
+<p>https://www.phoronix.com/news/FFmpeg-oneVPL-Super-Resolution</p>
+<h3>Armbian Hyprland : variante « Agentic Desktop » pour ARM</h3>
+<p>Armbian, distribution Linux dédiée aux cartes ARM single-board, lance une nouvelle variante préconfigurée avec Hyprland comme environnement de bureau. Intitulée « Agentic Desktop », elle s'appuie sur le compositeur Wayland Hyprland et se veut orientée assistance IA locale. La distribution reste libre et compatible avec une large gamme de matériels ARM (Orange Pi, Rockchip, Raspberry Pi).</p>
+<p>https://www.phoronix.com/news/Armbian-Agentic-Desktop</p>
+<h2>En bref</h2>
+<ul>
+<li><strong>Phoronix</strong> : Blender 5.3 publié ; GCC 17 termine son stade 1 de compilation ; GIMP 3.2.8 ; FreeDesktop.org refond son site.</li>
+<li><strong>Phoronix</strong> : Almalinux 10.3 ; Debian 13.8 ; Firefox 160 ; Cloud Hypervisor 55 ; FEX 26.11 ; DXVK 3.2.</li>
+<li><strong>Developpez.com</strong> : PHP 8.6 sorti ; PostgreSQL 19 disponible ; LXQt 2.5 ; Qt Creator 21.</li>
+</ul>
+<h2>Volume</h2>
+<p>39 éléments lus dans l'intervalle, 10 sujets retenus, 29 écartés.</p>]]></description>
+<content:encoded><![CDATA[<h1>Veille r/opensource — dimanche 29 novembre 2026</h1>
+<h2>Applications et outils nouveaux</h2>
+<h3>OpenBitFun : espace de travail multi-agents avec contrôle à distance</h3>
+<p>OpenBitFun est un espace de travail open source conçu autour des agents IA. Il offre quatre modes d'exécution (« harnesses ») que l'utilisateur peut combiner selon la tâche, et permet de superviser son agent depuis un téléphone grâce à une interface mobile intégrée — un compromis entre la puissance du workspace local et l'accès distant. Le projet compte plus de 4 600 étoiles sur GitHub et est sous licence MIT.</p>
+<p>https://github.com/openbitfun/openbitfun</p>
+<h3>Rivulet : lecteur RSS local-first pour Android</h3>
+<p>Rivulet est un lecteur de flux RSS open source dédié à Android, fonctionnant en mode « local-first » sans serveur central ni création de compte obligatoire. L'approche garantit que les abonnements restent stockés sur l'appareil de l'utilisateur, ce qui convient particulièrement aux lecteurs soucieux de leur indépendance numérique. Application gratuite publiée sous licence open source.</p>
+<p>https://mohamedwazeemjassir.github.io/Rivulet/</p>
+<h3>Atlas : terminal de recherche financière reproductible</h3>
+<p>Atlas est un terminal de recherche financière open source axé sur la reproductibilité des résultats. Il ingère les dépôts SEC, intègre des données financières point-in-time, applique des modèles de valorisation et de quantitatif, et génère des certifications de recherche vérifiables. Le terminal inclut un serveur MCP avec quatorze outils pour s'intégrer aux workflows existants. Sous licence Apache-2.0, le projet vient tout juste de publier sa première version publique.</p>
+<p>https://github.com/Satwik-P28/Atlas</p>
+<h3>Tuffcode : orchestrateur IA avec mémoire et conseil</h3>
+<p>Tuffcode est un harnais open source pour agents IA qui conserve l'historique des actions et propose une architecture en deux niveaux : un agent principal lance des sous-agents spécialisés qui reviennent au coordinateur pour décision. Contrairement à d'autres outils nécessitant de basculer entre plusieurs interfaces, Tuffcode centralise le contrôle dans un seul environnement fluide. Disponible sur GitHub.</p>
+<p>https://news.ycombinator.com/item?id=50680216</p>
+<h3>TurboTap : piloter un iPhone depuis son PC via Wi-Fi</h3>
+<p>TurboTap est une interface en ligne de commande open source permettant aux agents IA de contrôler un iPhone connecté au même réseau Wi-Fi. L'approche repose sur WebDriverAgent installé sur un appareil en mode développeur — l'iPhone sert alors de périphérique contrôlable par tout outil disposant d'un accès terminal. Idéal pour automatiser les tâches sur des applications sans API publique. Projet sous licence MIT, 90 étoiles.</p>
+<p>https://github.com/Maxteabag/turbotap</p>
+<h3>SolidCraft : CAO paramétrique écrite en Rust</h3>
+<p>SolidCraft propose une CAO paramétrique entièrement open source, développée en Rust. L'outil permet la modélisation précise de pièces mécaniques et d'assemblages, ciblant les ingénieurs et maker·ses ayant besoin d'un logiciel de modélisation libre sans compromis sur la rigueur géométrique. Gratuit, disponible sur https://solidcraft.io/.</p>
+<p>https://solidcraft.io/</p>
+<h3>TubeHaus : client YouTube auto-hébergé avec fallback SABR</h3>
+<p>TubeHaus est un client YouTube open source conçu pour l'affichage personnel ou familial, fonctionnant sans compte Google et sans publicité. Sa particularité réside dans le mécanisme de secours : lorsque les portes dérobées habituelles des clients tierces sont fermées, TubeHaus bascule automatiquement vers SABR (Self-Hosted Alternative YouTube), redistribuant le flux vidéo par les mêmes infrastructures utilisées par les services officiels. Sous licence AGPL-3.0, 689 étoiles.</p>
+<p>https://github.com/biolend83/tubehaus</p>
+<h3>MyGo : créer des applications de bureau en pur Go</h3>
+<p>MyGo est un framework open source visant à développer des applications de bureau entièrement en Go, sans recourir à cgo, à des runtimes lourds ou à une WebView opaque. Il propose deux voies : une interface native via un moteur de rendu personnalisé, ou un frontend web léger embarqué. Le projet, développé parEGOIST, cumule plus de 7 000 étoiles et relève sous licence MIT.</p>
+<p>https://github.com/egoist/mygo</p>
+<h3>Victory : génération d'images intermédiaires multi-GPU</h3>
+<p>Victory est un fork de résolution de conflits entre DLSS Frame Generation (cartes RTX 40/50) et FSR 3 (toutes autres cartes), offrant une solution universelle de génération d'images intermédiaires pour les jeux PC ne la proposant pas nativement. Utilisable avec tout jeu compatible D3D11/D3D12. Libre et gratuit, hébergé sur GitHub.</p>
+<p>https://github.com/trustno1-coder/victory-nvidia</p>
+<h2>Nouveautés et mises à jour</h2>
+<h3>Wine-Staging 11.23</h3>
+<p>La branche Staging de Wine publie sa version 11.23, comptant 272 correctifs sur la base officielle Wine 11.23 sortie la veille. Cette mouture inclut notamment un correctif Steam, améliorant la compatibilité avec leLauncher et certains jeux Epic Games Store. Publication bi-hebdomadaire habituelle.</p>
+<p>https://www.phoronix.com/news/Wine-Staging-11.23</p>
+<h3>FFmpeg : intégration oneVPL Super Resolution d'Intel</h3>
+<p>Intel a contribué en amont au projet FFmpeg un filtre vidéo exploitant oneVPL (oneAPI Video Processing Library) pour la super-résolution par IA sur les puces graphiques Intel modernes. Le filtre utilise les capacités NPU/GPU Intel pour remonter la résolution vidéo en temps réel. Fonctionnalité ouverte aux contributions.</p>
+<p>https://www.phoronix.com/news/FFmpeg-oneVPL-Super-Resolution</p>
+<h3>Armbian Hyprland : variante « Agentic Desktop » pour ARM</h3>
+<p>Armbian, distribution Linux dédiée aux cartes ARM single-board, lance une nouvelle variante préconfigurée avec Hyprland comme environnement de bureau. Intitulée « Agentic Desktop », elle s'appuie sur le compositeur Wayland Hyprland et se veut orientée assistance IA locale. La distribution reste libre et compatible avec une large gamme de matériels ARM (Orange Pi, Rockchip, Raspberry Pi).</p>
+<p>https://www.phoronix.com/news/Armbian-Agentic-Desktop</p>
+<h2>En bref</h2>
+<ul>
+<li><strong>Phoronix</strong> : Blender 5.3 publié ; GCC 17 termine son stade 1 de compilation ; GIMP 3.2.8 ; FreeDesktop.org refond son site.</li>
+<li><strong>Phoronix</strong> : Almalinux 10.3 ; Debian 13.8 ; Firefox 160 ; Cloud Hypervisor 55 ; FEX 26.11 ; DXVK 3.2.</li>
+<li><strong>Developpez.com</strong> : PHP 8.6 sorti ; PostgreSQL 19 disponible ; LXQt 2.5 ; Qt Creator 21.</li>
+</ul>
+<h2>Volume</h2>
+<p>39 éléments lus dans l'intervalle, 10 sujets retenus, 29 écartés.</p>]]></content:encoded>
+</item>
 <item>
 <title>Veille r/opensource — samedi 28 novembre 2026</title>
 <link>https://opware2000.github.io/veille/editions/opensource/2026-11-28.html</link>

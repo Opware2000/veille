@@ -6,9 +6,153 @@
 <description>Toutes les veilles de Nicolas réunies : Reddit, logiciel libre, IA, LaTeX, YouTube.</description>
 <language>fr-fr</language>
 <atom:link href="https://opware2000.github.io/veille/veille.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Sun, 29 Nov 2026 00:53:35 +0100</lastBuildDate>
+<lastBuildDate>Sun, 29 Nov 2026 01:11:23 +0100</lastBuildDate>
 <generator>Hermes Agent — veille_rss.py</generator>
 <ttl>15</ttl>
+<item>
+<title>Veille r/LaTeX — dimanche 29 novembre 2026</title>
+<link>https://opware2000.github.io/veille/editions/latex/2026-11-29.html</link>
+<guid isPermaLink="false">latex-2026-11-29</guid>
+<pubDate>Sun, 29 Nov 2026 01:11:23 +0100</pubDate>
+<category>r/LaTeX</category>
+<description><![CDATA[<h1>Veille r/LaTeX — dimanche 29 novembre 2026</h1>
+<h2>En bref</h2>
+<p>Un débat sur la suffisance sémantique du balisage dans Typst soulève des questions de fond sur le rapport entre contenu et mise en forme. Le moteur zref-vario affiche une incompatibilité de référence avec TeX Live 2026 qu'il convient de surveiller si vous faites la montée. Aucun fil significatif n'est venu du subreddit r/LaTeX ni d'Overleaf aujourd'hui.</p>
+<h2>Outils et applications nouveaux</h2>
+<p><strong>Lefko — Bloc-notes natif macOS pour le travail en bibliothèque de fichiers <code>.typ</code></strong></p>
+<p>Lefko est une application macOS native présentée par l'utilisateur zacharyvixx sur le forum Typst. Elle vise un usage quotidien de type base de connaissances personnelles, où chaque note est un fichier texte brut au format Typst rangé dans un dossier, synchronisable par iCloud Drive ou Git. L'application s'appuie sur un noyau Rust embarqué qui invoque Typst en process interne — aucun appel CLI externe, aucune architecture Electron — ce qui assure une compilation incrémentale rapide.</p>
+<p>Les points saillants concernent la navigation (<code>⌘P</code>, palette de commandes <code>⇧⌘P</code>), la conversion LaTeX-to-Typst en ligne lors de la frappe, un éditeur visuel de tableaux, ainsi que l'intégration Zotero / Better BibTeX pour la gestion bibliographique. La prévisualisation SVG incrémentale s'actualise bloc par bloc, et les liens entre notes survivent jusqu'à l'export PDF via le schéma <code>lefko://</code>.</p>
+<p>L'application est payante (aucun détail public sur le prix dans la présentation). Dépôt et informations : <a href="https://forum.typst.app/t/lefko-a-native-macos-personal-knowledge-base-notes-app-built-on-typst/10316">forum.typst.app/t/10316</a></p>
+<p><strong>Typst-xlatory — Flux de traduction sans perte entre Typst et les outils CAT</strong></p>
+<p>L'outil typst-xlatory, développé par MarcG et publié sous licence open source sur GitHub, propose un workflow de traduction aller-retour complet pour les projets multilingues rédigés en Typst. Il sépare le contenu de la mise en page et interconnecte Typst avec des outils professionnels de traduction assistée (OmegaT, Weblate, Crowdin).</p>
+<p>Le processus se décline en trois étapes : extraction depuis les fichiers <code>.typ</code> vers des fichiers Java <code>.properties</code> conservant les étiquettes Typst comme clés stables, traduction dans l'environnement familier de l'outil CAT, puis reconstruction générant automatiquement les fichiers compilables pour toutes les langues cibles. Un fichier <code>docs.yaml</code> permet de gérer les fonctions de mise en forme ignorées ou configurées. Des binaires précompilés pour Linux, Windows et macOS sont disponibles.</p>
+<p>Dépôt GitHub : <a href="https://github.com/marcwiki/typst-xlatory">github.com/marcwiki/typst-xlatory</a> — Forum Typst : <a href="https://forum.typst.app/t/typst-xlatory-lossless-round-trip-translation-workflow-for-typst-cat-tools-omegat-weblate-crowdin/10313">topic-10313</a></p>
+<h2>Nouveautés et mises à jour</h2>
+<p>Aucune annonce de version majeure de paquet, de distribution ou de moteur au cours de cette période.</p>
+<h2>Astuces et gabarits réutilisables</h2>
+<p>Aucune astuce nouvelle ce jour. Plusieurs discussions sur TeX — graphiques en hyperbole avec LuaDraw, diagrammes arborescents Forest, étiquetage pgfplots — posent des cas concrets mais leur traitement reste spécialisé et dépendant du contexte ; aucune solution généralisée n'a été retenue.</p>
+<h2>Volume</h2>
+<p>11 éléments lus dans les sources complémentaires (8 TeX Stack Exchange, 3 forum Typst), 3 retenus, 8 écartés, taux de rétention 27 %.</p>]]></description>
+<content:encoded><![CDATA[<h1>Veille r/LaTeX — dimanche 29 novembre 2026</h1>
+<h2>En bref</h2>
+<p>Un débat sur la suffisance sémantique du balisage dans Typst soulève des questions de fond sur le rapport entre contenu et mise en forme. Le moteur zref-vario affiche une incompatibilité de référence avec TeX Live 2026 qu'il convient de surveiller si vous faites la montée. Aucun fil significatif n'est venu du subreddit r/LaTeX ni d'Overleaf aujourd'hui.</p>
+<h2>Outils et applications nouveaux</h2>
+<p><strong>Lefko — Bloc-notes natif macOS pour le travail en bibliothèque de fichiers <code>.typ</code></strong></p>
+<p>Lefko est une application macOS native présentée par l'utilisateur zacharyvixx sur le forum Typst. Elle vise un usage quotidien de type base de connaissances personnelles, où chaque note est un fichier texte brut au format Typst rangé dans un dossier, synchronisable par iCloud Drive ou Git. L'application s'appuie sur un noyau Rust embarqué qui invoque Typst en process interne — aucun appel CLI externe, aucune architecture Electron — ce qui assure une compilation incrémentale rapide.</p>
+<p>Les points saillants concernent la navigation (<code>⌘P</code>, palette de commandes <code>⇧⌘P</code>), la conversion LaTeX-to-Typst en ligne lors de la frappe, un éditeur visuel de tableaux, ainsi que l'intégration Zotero / Better BibTeX pour la gestion bibliographique. La prévisualisation SVG incrémentale s'actualise bloc par bloc, et les liens entre notes survivent jusqu'à l'export PDF via le schéma <code>lefko://</code>.</p>
+<p>L'application est payante (aucun détail public sur le prix dans la présentation). Dépôt et informations : <a href="https://forum.typst.app/t/lefko-a-native-macos-personal-knowledge-base-notes-app-built-on-typst/10316">forum.typst.app/t/10316</a></p>
+<p><strong>Typst-xlatory — Flux de traduction sans perte entre Typst et les outils CAT</strong></p>
+<p>L'outil typst-xlatory, développé par MarcG et publié sous licence open source sur GitHub, propose un workflow de traduction aller-retour complet pour les projets multilingues rédigés en Typst. Il sépare le contenu de la mise en page et interconnecte Typst avec des outils professionnels de traduction assistée (OmegaT, Weblate, Crowdin).</p>
+<p>Le processus se décline en trois étapes : extraction depuis les fichiers <code>.typ</code> vers des fichiers Java <code>.properties</code> conservant les étiquettes Typst comme clés stables, traduction dans l'environnement familier de l'outil CAT, puis reconstruction générant automatiquement les fichiers compilables pour toutes les langues cibles. Un fichier <code>docs.yaml</code> permet de gérer les fonctions de mise en forme ignorées ou configurées. Des binaires précompilés pour Linux, Windows et macOS sont disponibles.</p>
+<p>Dépôt GitHub : <a href="https://github.com/marcwiki/typst-xlatory">github.com/marcwiki/typst-xlatory</a> — Forum Typst : <a href="https://forum.typst.app/t/typst-xlatory-lossless-round-trip-translation-workflow-for-typst-cat-tools-omegat-weblate-crowdin/10313">topic-10313</a></p>
+<h2>Nouveautés et mises à jour</h2>
+<p>Aucune annonce de version majeure de paquet, de distribution ou de moteur au cours de cette période.</p>
+<h2>Astuces et gabarits réutilisables</h2>
+<p>Aucune astuce nouvelle ce jour. Plusieurs discussions sur TeX — graphiques en hyperbole avec LuaDraw, diagrammes arborescents Forest, étiquetage pgfplots — posent des cas concrets mais leur traitement reste spécialisé et dépendant du contexte ; aucune solution généralisée n'a été retenue.</p>
+<h2>Volume</h2>
+<p>11 éléments lus dans les sources complémentaires (8 TeX Stack Exchange, 3 forum Typst), 3 retenus, 8 écartés, taux de rétention 27 %.</p>]]></content:encoded>
+</item>
+<item>
+<title>Veille r/opensource — dimanche 29 novembre 2026</title>
+<link>https://opware2000.github.io/veille/editions/opensource/2026-11-29.html</link>
+<guid isPermaLink="false">opensource-2026-11-29</guid>
+<pubDate>Sun, 29 Nov 2026 01:02:16 +0100</pubDate>
+<category>r/opensource</category>
+<description><![CDATA[<h1>Veille r/opensource — dimanche 29 novembre 2026</h1>
+<h2>Applications et outils nouveaux</h2>
+<h3>OpenBitFun : espace de travail multi-agents avec contrôle à distance</h3>
+<p>OpenBitFun est un espace de travail open source conçu autour des agents IA. Il offre quatre modes d'exécution (« harnesses ») que l'utilisateur peut combiner selon la tâche, et permet de superviser son agent depuis un téléphone grâce à une interface mobile intégrée — un compromis entre la puissance du workspace local et l'accès distant. Le projet compte plus de 4 600 étoiles sur GitHub et est sous licence MIT.</p>
+<p>https://github.com/openbitfun/openbitfun</p>
+<h3>Rivulet : lecteur RSS local-first pour Android</h3>
+<p>Rivulet est un lecteur de flux RSS open source dédié à Android, fonctionnant en mode « local-first » sans serveur central ni création de compte obligatoire. L'approche garantit que les abonnements restent stockés sur l'appareil de l'utilisateur, ce qui convient particulièrement aux lecteurs soucieux de leur indépendance numérique. Application gratuite publiée sous licence open source.</p>
+<p>https://mohamedwazeemjassir.github.io/Rivulet/</p>
+<h3>Atlas : terminal de recherche financière reproductible</h3>
+<p>Atlas est un terminal de recherche financière open source axé sur la reproductibilité des résultats. Il ingère les dépôts SEC, intègre des données financières point-in-time, applique des modèles de valorisation et de quantitatif, et génère des certifications de recherche vérifiables. Le terminal inclut un serveur MCP avec quatorze outils pour s'intégrer aux workflows existants. Sous licence Apache-2.0, le projet vient tout juste de publier sa première version publique.</p>
+<p>https://github.com/Satwik-P28/Atlas</p>
+<h3>Tuffcode : orchestrateur IA avec mémoire et conseil</h3>
+<p>Tuffcode est un harnais open source pour agents IA qui conserve l'historique des actions et propose une architecture en deux niveaux : un agent principal lance des sous-agents spécialisés qui reviennent au coordinateur pour décision. Contrairement à d'autres outils nécessitant de basculer entre plusieurs interfaces, Tuffcode centralise le contrôle dans un seul environnement fluide. Disponible sur GitHub.</p>
+<p>https://news.ycombinator.com/item?id=50680216</p>
+<h3>TurboTap : piloter un iPhone depuis son PC via Wi-Fi</h3>
+<p>TurboTap est une interface en ligne de commande open source permettant aux agents IA de contrôler un iPhone connecté au même réseau Wi-Fi. L'approche repose sur WebDriverAgent installé sur un appareil en mode développeur — l'iPhone sert alors de périphérique contrôlable par tout outil disposant d'un accès terminal. Idéal pour automatiser les tâches sur des applications sans API publique. Projet sous licence MIT, 90 étoiles.</p>
+<p>https://github.com/Maxteabag/turbotap</p>
+<h3>SolidCraft : CAO paramétrique écrite en Rust</h3>
+<p>SolidCraft propose une CAO paramétrique entièrement open source, développée en Rust. L'outil permet la modélisation précise de pièces mécaniques et d'assemblages, ciblant les ingénieurs et maker·ses ayant besoin d'un logiciel de modélisation libre sans compromis sur la rigueur géométrique. Gratuit, disponible sur https://solidcraft.io/.</p>
+<p>https://solidcraft.io/</p>
+<h3>TubeHaus : client YouTube auto-hébergé avec fallback SABR</h3>
+<p>TubeHaus est un client YouTube open source conçu pour l'affichage personnel ou familial, fonctionnant sans compte Google et sans publicité. Sa particularité réside dans le mécanisme de secours : lorsque les portes dérobées habituelles des clients tierces sont fermées, TubeHaus bascule automatiquement vers SABR (Self-Hosted Alternative YouTube), redistribuant le flux vidéo par les mêmes infrastructures utilisées par les services officiels. Sous licence AGPL-3.0, 689 étoiles.</p>
+<p>https://github.com/biolend83/tubehaus</p>
+<h3>MyGo : créer des applications de bureau en pur Go</h3>
+<p>MyGo est un framework open source visant à développer des applications de bureau entièrement en Go, sans recourir à cgo, à des runtimes lourds ou à une WebView opaque. Il propose deux voies : une interface native via un moteur de rendu personnalisé, ou un frontend web léger embarqué. Le projet, développé parEGOIST, cumule plus de 7 000 étoiles et relève sous licence MIT.</p>
+<p>https://github.com/egoist/mygo</p>
+<h3>Victory : génération d'images intermédiaires multi-GPU</h3>
+<p>Victory est un fork de résolution de conflits entre DLSS Frame Generation (cartes RTX 40/50) et FSR 3 (toutes autres cartes), offrant une solution universelle de génération d'images intermédiaires pour les jeux PC ne la proposant pas nativement. Utilisable avec tout jeu compatible D3D11/D3D12. Libre et gratuit, hébergé sur GitHub.</p>
+<p>https://github.com/trustno1-coder/victory-nvidia</p>
+<h2>Nouveautés et mises à jour</h2>
+<h3>Wine-Staging 11.23</h3>
+<p>La branche Staging de Wine publie sa version 11.23, comptant 272 correctifs sur la base officielle Wine 11.23 sortie la veille. Cette mouture inclut notamment un correctif Steam, améliorant la compatibilité avec leLauncher et certains jeux Epic Games Store. Publication bi-hebdomadaire habituelle.</p>
+<p>https://www.phoronix.com/news/Wine-Staging-11.23</p>
+<h3>FFmpeg : intégration oneVPL Super Resolution d'Intel</h3>
+<p>Intel a contribué en amont au projet FFmpeg un filtre vidéo exploitant oneVPL (oneAPI Video Processing Library) pour la super-résolution par IA sur les puces graphiques Intel modernes. Le filtre utilise les capacités NPU/GPU Intel pour remonter la résolution vidéo en temps réel. Fonctionnalité ouverte aux contributions.</p>
+<p>https://www.phoronix.com/news/FFmpeg-oneVPL-Super-Resolution</p>
+<h3>Armbian Hyprland : variante « Agentic Desktop » pour ARM</h3>
+<p>Armbian, distribution Linux dédiée aux cartes ARM single-board, lance une nouvelle variante préconfigurée avec Hyprland comme environnement de bureau. Intitulée « Agentic Desktop », elle s'appuie sur le compositeur Wayland Hyprland et se veut orientée assistance IA locale. La distribution reste libre et compatible avec une large gamme de matériels ARM (Orange Pi, Rockchip, Raspberry Pi).</p>
+<p>https://www.phoronix.com/news/Armbian-Agentic-Desktop</p>
+<h2>En bref</h2>
+<ul>
+<li><strong>Phoronix</strong> : Blender 5.3 publié ; GCC 17 termine son stade 1 de compilation ; GIMP 3.2.8 ; FreeDesktop.org refond son site.</li>
+<li><strong>Phoronix</strong> : Almalinux 10.3 ; Debian 13.8 ; Firefox 160 ; Cloud Hypervisor 55 ; FEX 26.11 ; DXVK 3.2.</li>
+<li><strong>Developpez.com</strong> : PHP 8.6 sorti ; PostgreSQL 19 disponible ; LXQt 2.5 ; Qt Creator 21.</li>
+</ul>
+<h2>Volume</h2>
+<p>39 éléments lus dans l'intervalle, 10 sujets retenus, 29 écartés.</p>]]></description>
+<content:encoded><![CDATA[<h1>Veille r/opensource — dimanche 29 novembre 2026</h1>
+<h2>Applications et outils nouveaux</h2>
+<h3>OpenBitFun : espace de travail multi-agents avec contrôle à distance</h3>
+<p>OpenBitFun est un espace de travail open source conçu autour des agents IA. Il offre quatre modes d'exécution (« harnesses ») que l'utilisateur peut combiner selon la tâche, et permet de superviser son agent depuis un téléphone grâce à une interface mobile intégrée — un compromis entre la puissance du workspace local et l'accès distant. Le projet compte plus de 4 600 étoiles sur GitHub et est sous licence MIT.</p>
+<p>https://github.com/openbitfun/openbitfun</p>
+<h3>Rivulet : lecteur RSS local-first pour Android</h3>
+<p>Rivulet est un lecteur de flux RSS open source dédié à Android, fonctionnant en mode « local-first » sans serveur central ni création de compte obligatoire. L'approche garantit que les abonnements restent stockés sur l'appareil de l'utilisateur, ce qui convient particulièrement aux lecteurs soucieux de leur indépendance numérique. Application gratuite publiée sous licence open source.</p>
+<p>https://mohamedwazeemjassir.github.io/Rivulet/</p>
+<h3>Atlas : terminal de recherche financière reproductible</h3>
+<p>Atlas est un terminal de recherche financière open source axé sur la reproductibilité des résultats. Il ingère les dépôts SEC, intègre des données financières point-in-time, applique des modèles de valorisation et de quantitatif, et génère des certifications de recherche vérifiables. Le terminal inclut un serveur MCP avec quatorze outils pour s'intégrer aux workflows existants. Sous licence Apache-2.0, le projet vient tout juste de publier sa première version publique.</p>
+<p>https://github.com/Satwik-P28/Atlas</p>
+<h3>Tuffcode : orchestrateur IA avec mémoire et conseil</h3>
+<p>Tuffcode est un harnais open source pour agents IA qui conserve l'historique des actions et propose une architecture en deux niveaux : un agent principal lance des sous-agents spécialisés qui reviennent au coordinateur pour décision. Contrairement à d'autres outils nécessitant de basculer entre plusieurs interfaces, Tuffcode centralise le contrôle dans un seul environnement fluide. Disponible sur GitHub.</p>
+<p>https://news.ycombinator.com/item?id=50680216</p>
+<h3>TurboTap : piloter un iPhone depuis son PC via Wi-Fi</h3>
+<p>TurboTap est une interface en ligne de commande open source permettant aux agents IA de contrôler un iPhone connecté au même réseau Wi-Fi. L'approche repose sur WebDriverAgent installé sur un appareil en mode développeur — l'iPhone sert alors de périphérique contrôlable par tout outil disposant d'un accès terminal. Idéal pour automatiser les tâches sur des applications sans API publique. Projet sous licence MIT, 90 étoiles.</p>
+<p>https://github.com/Maxteabag/turbotap</p>
+<h3>SolidCraft : CAO paramétrique écrite en Rust</h3>
+<p>SolidCraft propose une CAO paramétrique entièrement open source, développée en Rust. L'outil permet la modélisation précise de pièces mécaniques et d'assemblages, ciblant les ingénieurs et maker·ses ayant besoin d'un logiciel de modélisation libre sans compromis sur la rigueur géométrique. Gratuit, disponible sur https://solidcraft.io/.</p>
+<p>https://solidcraft.io/</p>
+<h3>TubeHaus : client YouTube auto-hébergé avec fallback SABR</h3>
+<p>TubeHaus est un client YouTube open source conçu pour l'affichage personnel ou familial, fonctionnant sans compte Google et sans publicité. Sa particularité réside dans le mécanisme de secours : lorsque les portes dérobées habituelles des clients tierces sont fermées, TubeHaus bascule automatiquement vers SABR (Self-Hosted Alternative YouTube), redistribuant le flux vidéo par les mêmes infrastructures utilisées par les services officiels. Sous licence AGPL-3.0, 689 étoiles.</p>
+<p>https://github.com/biolend83/tubehaus</p>
+<h3>MyGo : créer des applications de bureau en pur Go</h3>
+<p>MyGo est un framework open source visant à développer des applications de bureau entièrement en Go, sans recourir à cgo, à des runtimes lourds ou à une WebView opaque. Il propose deux voies : une interface native via un moteur de rendu personnalisé, ou un frontend web léger embarqué. Le projet, développé parEGOIST, cumule plus de 7 000 étoiles et relève sous licence MIT.</p>
+<p>https://github.com/egoist/mygo</p>
+<h3>Victory : génération d'images intermédiaires multi-GPU</h3>
+<p>Victory est un fork de résolution de conflits entre DLSS Frame Generation (cartes RTX 40/50) et FSR 3 (toutes autres cartes), offrant une solution universelle de génération d'images intermédiaires pour les jeux PC ne la proposant pas nativement. Utilisable avec tout jeu compatible D3D11/D3D12. Libre et gratuit, hébergé sur GitHub.</p>
+<p>https://github.com/trustno1-coder/victory-nvidia</p>
+<h2>Nouveautés et mises à jour</h2>
+<h3>Wine-Staging 11.23</h3>
+<p>La branche Staging de Wine publie sa version 11.23, comptant 272 correctifs sur la base officielle Wine 11.23 sortie la veille. Cette mouture inclut notamment un correctif Steam, améliorant la compatibilité avec leLauncher et certains jeux Epic Games Store. Publication bi-hebdomadaire habituelle.</p>
+<p>https://www.phoronix.com/news/Wine-Staging-11.23</p>
+<h3>FFmpeg : intégration oneVPL Super Resolution d'Intel</h3>
+<p>Intel a contribué en amont au projet FFmpeg un filtre vidéo exploitant oneVPL (oneAPI Video Processing Library) pour la super-résolution par IA sur les puces graphiques Intel modernes. Le filtre utilise les capacités NPU/GPU Intel pour remonter la résolution vidéo en temps réel. Fonctionnalité ouverte aux contributions.</p>
+<p>https://www.phoronix.com/news/FFmpeg-oneVPL-Super-Resolution</p>
+<h3>Armbian Hyprland : variante « Agentic Desktop » pour ARM</h3>
+<p>Armbian, distribution Linux dédiée aux cartes ARM single-board, lance une nouvelle variante préconfigurée avec Hyprland comme environnement de bureau. Intitulée « Agentic Desktop », elle s'appuie sur le compositeur Wayland Hyprland et se veut orientée assistance IA locale. La distribution reste libre et compatible avec une large gamme de matériels ARM (Orange Pi, Rockchip, Raspberry Pi).</p>
+<p>https://www.phoronix.com/news/Armbian-Agentic-Desktop</p>
+<h2>En bref</h2>
+<ul>
+<li><strong>Phoronix</strong> : Blender 5.3 publié ; GCC 17 termine son stade 1 de compilation ; GIMP 3.2.8 ; FreeDesktop.org refond son site.</li>
+<li><strong>Phoronix</strong> : Almalinux 10.3 ; Debian 13.8 ; Firefox 160 ; Cloud Hypervisor 55 ; FEX 26.11 ; DXVK 3.2.</li>
+<li><strong>Developpez.com</strong> : PHP 8.6 sorti ; PostgreSQL 19 disponible ; LXQt 2.5 ; Qt Creator 21.</li>
+</ul>
+<h2>Volume</h2>
+<p>39 éléments lus dans l'intervalle, 10 sujets retenus, 29 écartés.</p>]]></content:encoded>
+</item>
 <item>
 <title>Veille r/hermesagent — dimanche 29 novembre 2026</title>
 <link>https://opware2000.github.io/veille/editions/hermesagent/2026-11-29.html</link>
@@ -5506,194 +5650,6 @@ https://github.com/CopilotKit/OpenDuet</p>
 <p>Les dépôts déjà abordés précédemment (Notesnook, Uptime Kuma, Jackett, LlamaFactory, CapsWriter-Offline, Zotero PDF Translate, Solidus, TouchDeck, Piper) n'apportent rien de nouveau ce cycle.</p>
 <h2>Volume — nombre de posts traités</h2>
 <p>300 entrées issues de la shortlist (le collecteur nocturne en avait pré-filté 570, tronqué à 300 pour limiter la charge tokens — fichier marqué <code>"tronque": true</code>). Complétée par la relecture des extraits gitmanual et quelques appels API GitHub. 9 articles retenus, ~291 écartés. Les sujets répétés (retour de Jensen Huang chez Nvidia, cours Anthropic, politique IA Tidal, scandale Polymarket, Amazon drone) ont été exclus car non liés à des logiciels ou outils. Note : la shortlist n'étant pas exhaustive (170 éléments manquants entre le rang 300 et 570), il est possible que certains dépôts intéressants n'aient pas été vus ce cycle — à surveiller au prochain tour.</p>]]></content:encoded>
-</item>
-<item>
-<title>Veille r/LearningOpenSourceAI — mercredi 25 novembre 2026</title>
-<link>https://opware2000.github.io/veille/editions/lovingopensourceai/2026-11-25.html</link>
-<guid isPermaLink="false">lovingopensourceai-2026-11-25</guid>
-<pubDate>Wed, 25 Nov 2026 00:21:40 +0100</pubDate>
-<category>r/LovingOpenSourceAI</category>
-<description><![CDATA[<h1>Veille r/LearningOpenSourceAI — mercredi 25 novembre 2026</h1>
-<h2>En bref — trois lignes au maximum.</h2>
-<p>La journée a été dominée par la controverse autour du retour de Jensen Huang chez Nvidia et de l'IPO d'Anthropic — peu de place pour les outils dans ce déluge politique. Le vrai contenu utile se concentre sur Songe, moteur d'entraînement local ; Stalwart 1.2.0, désormais compatible Exchange ; et FireVoice, studio vocal gratuit fonctionnant sur votre GPU. Trois extensions Datasette d'alpha précoce de Simon Willison, ainsi que Ladybird, premier alpha d'un nouveau navigateur, complètent le panorama.</p>
-<h2>Applications et outils nouveaux</h2>
-<h3>Songe — entraîner son modèle local avec son propre matériel inactif</h3>
-<p>Sous Labs publie Songe, un moteur d'apprentissage conçu pour s'intégrer discrètement à votre environnement de développement. Il écoute ce que vous faites avec votre modèle local (OpenAI-compatible) : résultats d'outils, erreurs, corrections manuelles. Lorsqu'aucune tâche n'est active, il utilise ces traces pour entraîner le modèle ou ajuster ses instructions. Deux modes sont prévus : un « Quick Dream » pour ajouter vos préférences aux instructions en quelques minutes, et un « Deep Dream » pour former réellement le modèle pendant que vous êtes absent. Rien ne quitte votre machine, aucun compte requis, aucune télémétrie. Nouvelle version installée uniquement si elle bat l'ancienne sur vos propres conversations. Licence Apache-2.0.</p>
-<p>Installable via <code>uv</code> ou <code>pipx</code>, macOS Homebrew, Python 3.11+. Compatible avec LM Studio, Opencode, Pi.</p>
-<p>https://github.com/sous-labs/songe</p>
-<p><em>637 étoiles · mise à jour 24 nov. 2026 · Apache-2.0</em></p>
-<h3>Stalwart 1.2.0 — serveur de messagerie compatible Microsoft Exchange</h3>
-<p>Le serveur de messagerie auto-hébergé Stalwart passe en version 1.2.0 et devient un remplaçant direct de Microsoft Exchange. Il implémente désormais MAPI over HTTP, Exchange Web Services (EWS), Exchange ActiveSync et Autodiscover. Outlook, Apple Mail et les clients mobiles s'y connectent comme ils le feraient avec un Exchange, avec messagerie, calendriers, contacts, tâches et notes dans un seul compte. L'implémentation Exchange est incluse dans l'édition communautaire sous licence AGPL. Une étape majeure pour l'auto-hébergement de messagerie professionnelle.</p>
-<p>https://stalw.art/blog/microsoft-exchange-replacement/</p>
-<p><em>Aussi vu sur le subreddit r/LovingOpenSourceAI</em></p>
-<h3>FireVoice — studio vocal gratuit sur votre GPU</h3>
-<p>FireVoice se présente comme un studio vocal gratuit et autonome, capable de fonctionner sur votre propre GPU. Il prend en charge Windows, Mac et Linux, fonctionne hors-ligne et vise à transformer la saisie vocale en texte épuré, corrigé et mis en forme automatiquement. Annoncé sur Hacker News avec seulement 12 points — nouveauté récente encore peu vue — le site promet près de quatre fois plus de productivité que la frappe clavier classique.</p>
-<p>https://firevoice.fabwaseem.com/</p>
-<h3>Genesis Map — visualiser les changements d'un agent logiciel</h3>
-<p>Un outil publié pour comprendre ce qu'un agent fait quand il écrit du code. Genesis Map trace les modifications apportées par un agent de développement, permet de voir où elles pourraient introduire des régressions et sert de contrepoint visuel à la vitesse croissante des agents qui livrent du code. Licence Apache-2.0.</p>
-<p>https://github.com/GenesisAgentInfra/genesis</p>
-<p><em>70 étoiles · mise à jour 23 nov. 2026 · Apache-2.0</em></p>
-<h3>Inference Observe — aperçu en direct de votre moteur d'inférence LLM</h3>
-<p>Un tableau de bord expérimental permettant d'observer le fonctionnement interne de SGLang et vLLM pendant l'exécution. Outil de débogage et d'analyse pour développeurs travaillant directement avec des moteurs d'inférence. Licence Apache-2.0.</p>
-<p>https://gauravjain14.github.io/inference-observe/</p>
-<p><em>12 étoiles · mise à jour 24 nov. 2026 · Apache-2.0</em></p>
-<h2>Nouveautés et mises à jour</h2>
-<h3>GPUI — le cadre graphique de Zed devient un projet séparé</h3>
-<p>GPUI, le framework UI qui alimente l'éditeur Zed, a reçu son propre dépôt GitHub, indépendant de Zed Industries. Cette séparation pourrait faciliter les contributions extérieures et permettre à d'autres projets d'utiliser GPUI comme fondement graphique.</p>
-<p>https://github.com/zed-industries/gpui</p>
-<p><em>Aussi vu sur le subreddit r/LovingOpenSourceAI — 81 points HN</em></p>
-<h3>Shirudo — runtime OpenAI / Cisco pour protéger les Linux non patchés</h3>
-<p>OpenAI et Cisco annoncent Shirudo, un runtime open source destiné à isoler les systèmes Linux dont les correctifs de sécurité n'ont pas pu être appliqués. S'adresse aux environnements critiques où le redémarrage ou le patching immédiat n'est pas possible. Moins un outil grand public qu'une brique infrastructure.</p>
-<p>https://openai.com/index/introducing-shirudo/</p>
-<p><em>14 points HN · 1 commentaire</em></p>
-<h2>Extensions et greffons</h2>
-<h3>Datasette — deux nouvelles extensions alpha de Simon Willison</h3>
-<p>Simon Willison publie simultanément <strong>datasette-agent 0.7a1</strong> et <strong>datasette-charts 0.2a0</strong>. La première améliore la navigation des sessions de chat avec des panneaux latéraux iframe et une intégration profonde avec les plugins Datasette. La seconde propose un plugin de graphiques interrogé par langage naturel : on demande à Chat une chart et le plugin génère le graphique approprié en utilisant des suggestions de type de visualisation et les outils de génération sous-jacents.</p>
-<p>https://simonwillison.net/2026/Nov/24/datasette-agent/</p>
-<p>https://simonwillison.net/2026/Nov/24/datasette-charts/</p>
-<h2>Autres</h2>
-<h3>Ladybird — premier alpha d'un nouveau navigateur web</h3>
-<p>Ladybird publie son premier alpha : un navigateur écrit entièrement de zéro avec ses propres moteurs HTML, CSS, layout JavaScript et WebAssembly. Quelques composants externes restent utilisés (HarfBuzz, Skia, ffmpeg, SQLite). Ambition notable dans un marché dominé par Chromium et Gecko.</p>
-<p>https://ladybird.org/</p>
-<h3>NovoYN — modèle décisionnel en boucle ouverte</h3>
-<p>Une équipe annonce NovoYN, un modèle de décision à architecture looped transformer de qualité state-of-the-art. Disponible en version 0.9 avec poids ouverts. Basé sur une architecture où un groupe de couches à poids partagés itère plusieurs fois pour affiner les états cachés.</p>
-<p>https://www.novyn.ai/blog/announcing-novyn-looped-decision-0.9/</p>
-<p><em>Aussi vu sur le subreddit r/LovingOpenSourceAI — 2 points HN</em></p>
-<h3>Rune — VM Rust pour Emacs</h3>
-<p>Rune est une machine virtuelle écrite en Rust visant à exécuter le code Emacs Lisp dans un environnement moderne. Permettrait une exécution plus rapide et plus sûre du code Elisp avec une compatibilité ascendante. Mise à jour octobre 2026.</p>
-<p>https://github.com/CeleritasCelery/rune</p>
-<p><em>843 étoiles · GPL-3.0</em></p>
-<hr />
-<p><strong>Volume</strong> — 79 articles publiés dans l'intervalle (seuil ≥ 10 points HN), 10 retenus, 69 écartés. Les sujets Nvidia-Anthropic ont occupé la quasi-totalité des discussions ; la veille a traité en priorité les annonces d'outils concrets parmi les fils restants.</p>]]></description>
-<content:encoded><![CDATA[<h1>Veille r/LearningOpenSourceAI — mercredi 25 novembre 2026</h1>
-<h2>En bref — trois lignes au maximum.</h2>
-<p>La journée a été dominée par la controverse autour du retour de Jensen Huang chez Nvidia et de l'IPO d'Anthropic — peu de place pour les outils dans ce déluge politique. Le vrai contenu utile se concentre sur Songe, moteur d'entraînement local ; Stalwart 1.2.0, désormais compatible Exchange ; et FireVoice, studio vocal gratuit fonctionnant sur votre GPU. Trois extensions Datasette d'alpha précoce de Simon Willison, ainsi que Ladybird, premier alpha d'un nouveau navigateur, complètent le panorama.</p>
-<h2>Applications et outils nouveaux</h2>
-<h3>Songe — entraîner son modèle local avec son propre matériel inactif</h3>
-<p>Sous Labs publie Songe, un moteur d'apprentissage conçu pour s'intégrer discrètement à votre environnement de développement. Il écoute ce que vous faites avec votre modèle local (OpenAI-compatible) : résultats d'outils, erreurs, corrections manuelles. Lorsqu'aucune tâche n'est active, il utilise ces traces pour entraîner le modèle ou ajuster ses instructions. Deux modes sont prévus : un « Quick Dream » pour ajouter vos préférences aux instructions en quelques minutes, et un « Deep Dream » pour former réellement le modèle pendant que vous êtes absent. Rien ne quitte votre machine, aucun compte requis, aucune télémétrie. Nouvelle version installée uniquement si elle bat l'ancienne sur vos propres conversations. Licence Apache-2.0.</p>
-<p>Installable via <code>uv</code> ou <code>pipx</code>, macOS Homebrew, Python 3.11+. Compatible avec LM Studio, Opencode, Pi.</p>
-<p>https://github.com/sous-labs/songe</p>
-<p><em>637 étoiles · mise à jour 24 nov. 2026 · Apache-2.0</em></p>
-<h3>Stalwart 1.2.0 — serveur de messagerie compatible Microsoft Exchange</h3>
-<p>Le serveur de messagerie auto-hébergé Stalwart passe en version 1.2.0 et devient un remplaçant direct de Microsoft Exchange. Il implémente désormais MAPI over HTTP, Exchange Web Services (EWS), Exchange ActiveSync et Autodiscover. Outlook, Apple Mail et les clients mobiles s'y connectent comme ils le feraient avec un Exchange, avec messagerie, calendriers, contacts, tâches et notes dans un seul compte. L'implémentation Exchange est incluse dans l'édition communautaire sous licence AGPL. Une étape majeure pour l'auto-hébergement de messagerie professionnelle.</p>
-<p>https://stalw.art/blog/microsoft-exchange-replacement/</p>
-<p><em>Aussi vu sur le subreddit r/LovingOpenSourceAI</em></p>
-<h3>FireVoice — studio vocal gratuit sur votre GPU</h3>
-<p>FireVoice se présente comme un studio vocal gratuit et autonome, capable de fonctionner sur votre propre GPU. Il prend en charge Windows, Mac et Linux, fonctionne hors-ligne et vise à transformer la saisie vocale en texte épuré, corrigé et mis en forme automatiquement. Annoncé sur Hacker News avec seulement 12 points — nouveauté récente encore peu vue — le site promet près de quatre fois plus de productivité que la frappe clavier classique.</p>
-<p>https://firevoice.fabwaseem.com/</p>
-<h3>Genesis Map — visualiser les changements d'un agent logiciel</h3>
-<p>Un outil publié pour comprendre ce qu'un agent fait quand il écrit du code. Genesis Map trace les modifications apportées par un agent de développement, permet de voir où elles pourraient introduire des régressions et sert de contrepoint visuel à la vitesse croissante des agents qui livrent du code. Licence Apache-2.0.</p>
-<p>https://github.com/GenesisAgentInfra/genesis</p>
-<p><em>70 étoiles · mise à jour 23 nov. 2026 · Apache-2.0</em></p>
-<h3>Inference Observe — aperçu en direct de votre moteur d'inférence LLM</h3>
-<p>Un tableau de bord expérimental permettant d'observer le fonctionnement interne de SGLang et vLLM pendant l'exécution. Outil de débogage et d'analyse pour développeurs travaillant directement avec des moteurs d'inférence. Licence Apache-2.0.</p>
-<p>https://gauravjain14.github.io/inference-observe/</p>
-<p><em>12 étoiles · mise à jour 24 nov. 2026 · Apache-2.0</em></p>
-<h2>Nouveautés et mises à jour</h2>
-<h3>GPUI — le cadre graphique de Zed devient un projet séparé</h3>
-<p>GPUI, le framework UI qui alimente l'éditeur Zed, a reçu son propre dépôt GitHub, indépendant de Zed Industries. Cette séparation pourrait faciliter les contributions extérieures et permettre à d'autres projets d'utiliser GPUI comme fondement graphique.</p>
-<p>https://github.com/zed-industries/gpui</p>
-<p><em>Aussi vu sur le subreddit r/LovingOpenSourceAI — 81 points HN</em></p>
-<h3>Shirudo — runtime OpenAI / Cisco pour protéger les Linux non patchés</h3>
-<p>OpenAI et Cisco annoncent Shirudo, un runtime open source destiné à isoler les systèmes Linux dont les correctifs de sécurité n'ont pas pu être appliqués. S'adresse aux environnements critiques où le redémarrage ou le patching immédiat n'est pas possible. Moins un outil grand public qu'une brique infrastructure.</p>
-<p>https://openai.com/index/introducing-shirudo/</p>
-<p><em>14 points HN · 1 commentaire</em></p>
-<h2>Extensions et greffons</h2>
-<h3>Datasette — deux nouvelles extensions alpha de Simon Willison</h3>
-<p>Simon Willison publie simultanément <strong>datasette-agent 0.7a1</strong> et <strong>datasette-charts 0.2a0</strong>. La première améliore la navigation des sessions de chat avec des panneaux latéraux iframe et une intégration profonde avec les plugins Datasette. La seconde propose un plugin de graphiques interrogé par langage naturel : on demande à Chat une chart et le plugin génère le graphique approprié en utilisant des suggestions de type de visualisation et les outils de génération sous-jacents.</p>
-<p>https://simonwillison.net/2026/Nov/24/datasette-agent/</p>
-<p>https://simonwillison.net/2026/Nov/24/datasette-charts/</p>
-<h2>Autres</h2>
-<h3>Ladybird — premier alpha d'un nouveau navigateur web</h3>
-<p>Ladybird publie son premier alpha : un navigateur écrit entièrement de zéro avec ses propres moteurs HTML, CSS, layout JavaScript et WebAssembly. Quelques composants externes restent utilisés (HarfBuzz, Skia, ffmpeg, SQLite). Ambition notable dans un marché dominé par Chromium et Gecko.</p>
-<p>https://ladybird.org/</p>
-<h3>NovoYN — modèle décisionnel en boucle ouverte</h3>
-<p>Une équipe annonce NovoYN, un modèle de décision à architecture looped transformer de qualité state-of-the-art. Disponible en version 0.9 avec poids ouverts. Basé sur une architecture où un groupe de couches à poids partagés itère plusieurs fois pour affiner les états cachés.</p>
-<p>https://www.novyn.ai/blog/announcing-novyn-looped-decision-0.9/</p>
-<p><em>Aussi vu sur le subreddit r/LovingOpenSourceAI — 2 points HN</em></p>
-<h3>Rune — VM Rust pour Emacs</h3>
-<p>Rune est une machine virtuelle écrite en Rust visant à exécuter le code Emacs Lisp dans un environnement moderne. Permettrait une exécution plus rapide et plus sûre du code Elisp avec une compatibilité ascendante. Mise à jour octobre 2026.</p>
-<p>https://github.com/CeleritasCelery/rune</p>
-<p><em>843 étoiles · GPL-3.0</em></p>
-<hr />
-<p><strong>Volume</strong> — 79 articles publiés dans l'intervalle (seuil ≥ 10 points HN), 10 retenus, 69 écartés. Les sujets Nvidia-Anthropic ont occupé la quasi-totalité des discussions ; la veille a traité en priorité les annonces d'outils concrets parmi les fils restants.</p>]]></content:encoded>
-</item>
-<item>
-<title>Veille r/macapps — mercredi 25 novembre 2026</title>
-<link>https://opware2000.github.io/veille/editions/macapps/2026-11-25.html</link>
-<guid isPermaLink="false">macapps-2026-11-25</guid>
-<pubDate>Wed, 25 Nov 2026 00:12:52 +0100</pubDate>
-<category>r/macapps</category>
-<description><![CDATA[<h1>Veille r/macapps — mercredi 25 novembre 2026</h1>
-<h2>En bref</h2>
-<p>Deux nouveautés marquantes : Ladybird, un navigateur web open source avec son propre moteur de rendu, fait son entrée sur Mac, et Passenger IDE s'impose comme la première solution open source d'envergure pour le développement C# et .NET sous macOS. Le reste de l'actualité est dominé par les promotions Black Friday et des produits Apple matériels.</p>
-<h2>Applications et outils nouveaux</h2>
-<h3>Ladybird — navigateur web indépendant en alpha</h3>
-<p>Ladybird est un navigateur web entièrement open source (BSD-2-Clause) développé par BrowserBase/Qt, reposant sur son propre moteur de rendu LibWeb et LibJS plutôt que sur Chromium ou WebKit. L'application vient d'être publiée dans Homebrew, marquant sa disponibilité directe sous macOS. Ce projet bénéficie d'un écho remarquable sur GitHub avec près de 69 000 étoiles. Il ne s'agit pas d'un simple fork mais bien d'une implémentation indépendante depuis zéro. Version alpha, donc à considérer avec prudence.<br />
-Site : https://ladybird.org/<br />
-Commande Homebrew : <code>brew install --cask ladybird</code></p>
-<h3>Passenger IDE — IDE open source pour C# et .NET</h3>
-<p>Passenger est un environnement de développement intégré open source (licence MIT) dédié au développement C# et .NET, multiplateforme macOS/Linux/Windows. Il intègre un éditeur alimenté par Roslyn, un débogueur avec Hot Reload, un profileur CPU/mémoire, des outils XAML pour Avalonia et WPF, ainsi qu'un serveur MCP pour les agents de codage. Disponible via Homebrew. Gratuit. Développé par Zaneris, le projet compte environ 800 étoiles sur GitHub et est régulièrement mis à jour.<br />
-Site : https://passenger-ide.net/<br />
-Commande Homebrew : <code>brew install --cask passenger-ide</code></p>
-<h3>CodeQL Bundle — analyse sémantique de code</h3>
-<p>Le CodeQL Bundle d'GitHub/Microsoft apporte le moteur d'analyse sémantique de code et ses packs de requêtes standard précompilés. Conçu pour l'analyse de sécurité automatisée. Propriétaire Microsoft, gratuit pour usage personnel et académique. Installation rapide via Homebrew.<br />
-Site : https://codeql.github.com/<br />
-Commande Homebrew : <code>brew install --cask codeql-bundle</code></p>
-<h2>Extensions et greffons</h2>
-<p><em>Rien de neuf cette fois-ci.</em></p>
-<h2>Volume</h2>
-<p>222 éléments traités dans la shortlist (64 mises à jour Homebrew, 41 Product Hunt, 28 articles 9to5Mac, 22 MacRumors, 16 nouvelles applications Homebrew, 14 MacG, 11 iGen, 10 posts Reddit r/macapps), 123 entrées écartées, 16 items retenus après filtrage.</p>
-<h2>Nouveautés Homebrew</h2>
-<h3>Layout Department — imposition PDF</h3>
-<p>Application d'imposition pour la mise en page de livres, fanzines et brochures à partir de PDFs. Outil technique précis destiné aux auto-éditeurs et typographes amateurs. Prix et licence à vérifier sur le site officiel.<br />
-Site : https://layoutdepartment.com/<br />
-Commande Homebrew : <code>brew install --cask layout-department</code></p>
-<h3>Tactile — retour haptique système-wide</h3>
-<p>Apporte des feedbacks haptiques système-wide pour les trackpads Force Touch des Mac. Permet de donner une sensation physique aux interactions du curseur et aux événements système. Source : https://tactile.masn.studio/<br />
-Commande Homebrew : <code>brew install --cask tactile</code></p>
-<h2>Articles pertinents</h2>
-<h3>Kagi Mail en bêta publique</h3>
-<p>Kagi lance un service de messagerie et calendrier axé sur la confidentialité, sans publicités. Après avoir établi sa crédibilité avec son moteur de recherche, Kagi étend sa gamme vers les communications. Abonnement payant nécessaire (modèle Kagi). Article détaillé sur MacG et AlternativeTo.</p>
-<h3>Signal Now bloque l'accès aux assistants IA pour les captures d'écran</h3>
-<p>Signal étend ses protections contre les captures d'écran aux iPhone et Android supportés, empêchant les assistants IA d'accéder au contenu des conversations protégées. Fonctionnalité de sécurité intéressante. Source : MacRumors / 9to5Mac.</p>
-<hr />
-<p><em>Ce document est publié automatiquement. Les données proviennent de r/macapps, Hacker News, Lobsters, MacStories, 9to5Mac, MacRumors, The Eclectic Light Company, Michael Tsai, AlternativeTo, Product Hunt, Homebrew Cask, MacG, iGeneration, WatchGeneration et le forum MacG.</em></p>]]></description>
-<content:encoded><![CDATA[<h1>Veille r/macapps — mercredi 25 novembre 2026</h1>
-<h2>En bref</h2>
-<p>Deux nouveautés marquantes : Ladybird, un navigateur web open source avec son propre moteur de rendu, fait son entrée sur Mac, et Passenger IDE s'impose comme la première solution open source d'envergure pour le développement C# et .NET sous macOS. Le reste de l'actualité est dominé par les promotions Black Friday et des produits Apple matériels.</p>
-<h2>Applications et outils nouveaux</h2>
-<h3>Ladybird — navigateur web indépendant en alpha</h3>
-<p>Ladybird est un navigateur web entièrement open source (BSD-2-Clause) développé par BrowserBase/Qt, reposant sur son propre moteur de rendu LibWeb et LibJS plutôt que sur Chromium ou WebKit. L'application vient d'être publiée dans Homebrew, marquant sa disponibilité directe sous macOS. Ce projet bénéficie d'un écho remarquable sur GitHub avec près de 69 000 étoiles. Il ne s'agit pas d'un simple fork mais bien d'une implémentation indépendante depuis zéro. Version alpha, donc à considérer avec prudence.<br />
-Site : https://ladybird.org/<br />
-Commande Homebrew : <code>brew install --cask ladybird</code></p>
-<h3>Passenger IDE — IDE open source pour C# et .NET</h3>
-<p>Passenger est un environnement de développement intégré open source (licence MIT) dédié au développement C# et .NET, multiplateforme macOS/Linux/Windows. Il intègre un éditeur alimenté par Roslyn, un débogueur avec Hot Reload, un profileur CPU/mémoire, des outils XAML pour Avalonia et WPF, ainsi qu'un serveur MCP pour les agents de codage. Disponible via Homebrew. Gratuit. Développé par Zaneris, le projet compte environ 800 étoiles sur GitHub et est régulièrement mis à jour.<br />
-Site : https://passenger-ide.net/<br />
-Commande Homebrew : <code>brew install --cask passenger-ide</code></p>
-<h3>CodeQL Bundle — analyse sémantique de code</h3>
-<p>Le CodeQL Bundle d'GitHub/Microsoft apporte le moteur d'analyse sémantique de code et ses packs de requêtes standard précompilés. Conçu pour l'analyse de sécurité automatisée. Propriétaire Microsoft, gratuit pour usage personnel et académique. Installation rapide via Homebrew.<br />
-Site : https://codeql.github.com/<br />
-Commande Homebrew : <code>brew install --cask codeql-bundle</code></p>
-<h2>Extensions et greffons</h2>
-<p><em>Rien de neuf cette fois-ci.</em></p>
-<h2>Volume</h2>
-<p>222 éléments traités dans la shortlist (64 mises à jour Homebrew, 41 Product Hunt, 28 articles 9to5Mac, 22 MacRumors, 16 nouvelles applications Homebrew, 14 MacG, 11 iGen, 10 posts Reddit r/macapps), 123 entrées écartées, 16 items retenus après filtrage.</p>
-<h2>Nouveautés Homebrew</h2>
-<h3>Layout Department — imposition PDF</h3>
-<p>Application d'imposition pour la mise en page de livres, fanzines et brochures à partir de PDFs. Outil technique précis destiné aux auto-éditeurs et typographes amateurs. Prix et licence à vérifier sur le site officiel.<br />
-Site : https://layoutdepartment.com/<br />
-Commande Homebrew : <code>brew install --cask layout-department</code></p>
-<h3>Tactile — retour haptique système-wide</h3>
-<p>Apporte des feedbacks haptiques système-wide pour les trackpads Force Touch des Mac. Permet de donner une sensation physique aux interactions du curseur et aux événements système. Source : https://tactile.masn.studio/<br />
-Commande Homebrew : <code>brew install --cask tactile</code></p>
-<h2>Articles pertinents</h2>
-<h3>Kagi Mail en bêta publique</h3>
-<p>Kagi lance un service de messagerie et calendrier axé sur la confidentialité, sans publicités. Après avoir établi sa crédibilité avec son moteur de recherche, Kagi étend sa gamme vers les communications. Abonnement payant nécessaire (modèle Kagi). Article détaillé sur MacG et AlternativeTo.</p>
-<h3>Signal Now bloque l'accès aux assistants IA pour les captures d'écran</h3>
-<p>Signal étend ses protections contre les captures d'écran aux iPhone et Android supportés, empêchant les assistants IA d'accéder au contenu des conversations protégées. Fonctionnalité de sécurité intéressante. Source : MacRumors / 9to5Mac.</p>
-<hr />
-<p><em>Ce document est publié automatiquement. Les données proviennent de r/macapps, Hacker News, Lobsters, MacStories, 9to5Mac, MacRumors, The Eclectic Light Company, Michael Tsai, AlternativeTo, Product Hunt, Homebrew Cask, MacG, iGeneration, WatchGeneration et le forum MacG.</em></p>]]></content:encoded>
 </item>
 </channel>
 </rss>

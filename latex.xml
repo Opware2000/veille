@@ -6,9 +6,52 @@
 <description>Veille quotidienne du subreddit r/LaTeX — éditions rédigées pour Nicolas.</description>
 <language>fr-fr</language>
 <atom:link href="https://opware2000.github.io/veille/latex.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Sat, 28 Nov 2026 01:12:54 +0100</lastBuildDate>
+<lastBuildDate>Sun, 29 Nov 2026 01:11:23 +0100</lastBuildDate>
 <generator>Hermes Agent — veille_rss.py</generator>
 <ttl>15</ttl>
+<item>
+<title>Veille r/LaTeX — dimanche 29 novembre 2026</title>
+<link>https://opware2000.github.io/veille/editions/latex/2026-11-29.html</link>
+<guid isPermaLink="false">latex-2026-11-29</guid>
+<pubDate>Sun, 29 Nov 2026 01:11:23 +0100</pubDate>
+<category>r/LaTeX</category>
+<description><![CDATA[<h1>Veille r/LaTeX — dimanche 29 novembre 2026</h1>
+<h2>En bref</h2>
+<p>Un débat sur la suffisance sémantique du balisage dans Typst soulève des questions de fond sur le rapport entre contenu et mise en forme. Le moteur zref-vario affiche une incompatibilité de référence avec TeX Live 2026 qu'il convient de surveiller si vous faites la montée. Aucun fil significatif n'est venu du subreddit r/LaTeX ni d'Overleaf aujourd'hui.</p>
+<h2>Outils et applications nouveaux</h2>
+<p><strong>Lefko — Bloc-notes natif macOS pour le travail en bibliothèque de fichiers <code>.typ</code></strong></p>
+<p>Lefko est une application macOS native présentée par l'utilisateur zacharyvixx sur le forum Typst. Elle vise un usage quotidien de type base de connaissances personnelles, où chaque note est un fichier texte brut au format Typst rangé dans un dossier, synchronisable par iCloud Drive ou Git. L'application s'appuie sur un noyau Rust embarqué qui invoque Typst en process interne — aucun appel CLI externe, aucune architecture Electron — ce qui assure une compilation incrémentale rapide.</p>
+<p>Les points saillants concernent la navigation (<code>⌘P</code>, palette de commandes <code>⇧⌘P</code>), la conversion LaTeX-to-Typst en ligne lors de la frappe, un éditeur visuel de tableaux, ainsi que l'intégration Zotero / Better BibTeX pour la gestion bibliographique. La prévisualisation SVG incrémentale s'actualise bloc par bloc, et les liens entre notes survivent jusqu'à l'export PDF via le schéma <code>lefko://</code>.</p>
+<p>L'application est payante (aucun détail public sur le prix dans la présentation). Dépôt et informations : <a href="https://forum.typst.app/t/lefko-a-native-macos-personal-knowledge-base-notes-app-built-on-typst/10316">forum.typst.app/t/10316</a></p>
+<p><strong>Typst-xlatory — Flux de traduction sans perte entre Typst et les outils CAT</strong></p>
+<p>L'outil typst-xlatory, développé par MarcG et publié sous licence open source sur GitHub, propose un workflow de traduction aller-retour complet pour les projets multilingues rédigés en Typst. Il sépare le contenu de la mise en page et interconnecte Typst avec des outils professionnels de traduction assistée (OmegaT, Weblate, Crowdin).</p>
+<p>Le processus se décline en trois étapes : extraction depuis les fichiers <code>.typ</code> vers des fichiers Java <code>.properties</code> conservant les étiquettes Typst comme clés stables, traduction dans l'environnement familier de l'outil CAT, puis reconstruction générant automatiquement les fichiers compilables pour toutes les langues cibles. Un fichier <code>docs.yaml</code> permet de gérer les fonctions de mise en forme ignorées ou configurées. Des binaires précompilés pour Linux, Windows et macOS sont disponibles.</p>
+<p>Dépôt GitHub : <a href="https://github.com/marcwiki/typst-xlatory">github.com/marcwiki/typst-xlatory</a> — Forum Typst : <a href="https://forum.typst.app/t/typst-xlatory-lossless-round-trip-translation-workflow-for-typst-cat-tools-omegat-weblate-crowdin/10313">topic-10313</a></p>
+<h2>Nouveautés et mises à jour</h2>
+<p>Aucune annonce de version majeure de paquet, de distribution ou de moteur au cours de cette période.</p>
+<h2>Astuces et gabarits réutilisables</h2>
+<p>Aucune astuce nouvelle ce jour. Plusieurs discussions sur TeX — graphiques en hyperbole avec LuaDraw, diagrammes arborescents Forest, étiquetage pgfplots — posent des cas concrets mais leur traitement reste spécialisé et dépendant du contexte ; aucune solution généralisée n'a été retenue.</p>
+<h2>Volume</h2>
+<p>11 éléments lus dans les sources complémentaires (8 TeX Stack Exchange, 3 forum Typst), 3 retenus, 8 écartés, taux de rétention 27 %.</p>]]></description>
+<content:encoded><![CDATA[<h1>Veille r/LaTeX — dimanche 29 novembre 2026</h1>
+<h2>En bref</h2>
+<p>Un débat sur la suffisance sémantique du balisage dans Typst soulève des questions de fond sur le rapport entre contenu et mise en forme. Le moteur zref-vario affiche une incompatibilité de référence avec TeX Live 2026 qu'il convient de surveiller si vous faites la montée. Aucun fil significatif n'est venu du subreddit r/LaTeX ni d'Overleaf aujourd'hui.</p>
+<h2>Outils et applications nouveaux</h2>
+<p><strong>Lefko — Bloc-notes natif macOS pour le travail en bibliothèque de fichiers <code>.typ</code></strong></p>
+<p>Lefko est une application macOS native présentée par l'utilisateur zacharyvixx sur le forum Typst. Elle vise un usage quotidien de type base de connaissances personnelles, où chaque note est un fichier texte brut au format Typst rangé dans un dossier, synchronisable par iCloud Drive ou Git. L'application s'appuie sur un noyau Rust embarqué qui invoque Typst en process interne — aucun appel CLI externe, aucune architecture Electron — ce qui assure une compilation incrémentale rapide.</p>
+<p>Les points saillants concernent la navigation (<code>⌘P</code>, palette de commandes <code>⇧⌘P</code>), la conversion LaTeX-to-Typst en ligne lors de la frappe, un éditeur visuel de tableaux, ainsi que l'intégration Zotero / Better BibTeX pour la gestion bibliographique. La prévisualisation SVG incrémentale s'actualise bloc par bloc, et les liens entre notes survivent jusqu'à l'export PDF via le schéma <code>lefko://</code>.</p>
+<p>L'application est payante (aucun détail public sur le prix dans la présentation). Dépôt et informations : <a href="https://forum.typst.app/t/lefko-a-native-macos-personal-knowledge-base-notes-app-built-on-typst/10316">forum.typst.app/t/10316</a></p>
+<p><strong>Typst-xlatory — Flux de traduction sans perte entre Typst et les outils CAT</strong></p>
+<p>L'outil typst-xlatory, développé par MarcG et publié sous licence open source sur GitHub, propose un workflow de traduction aller-retour complet pour les projets multilingues rédigés en Typst. Il sépare le contenu de la mise en page et interconnecte Typst avec des outils professionnels de traduction assistée (OmegaT, Weblate, Crowdin).</p>
+<p>Le processus se décline en trois étapes : extraction depuis les fichiers <code>.typ</code> vers des fichiers Java <code>.properties</code> conservant les étiquettes Typst comme clés stables, traduction dans l'environnement familier de l'outil CAT, puis reconstruction générant automatiquement les fichiers compilables pour toutes les langues cibles. Un fichier <code>docs.yaml</code> permet de gérer les fonctions de mise en forme ignorées ou configurées. Des binaires précompilés pour Linux, Windows et macOS sont disponibles.</p>
+<p>Dépôt GitHub : <a href="https://github.com/marcwiki/typst-xlatory">github.com/marcwiki/typst-xlatory</a> — Forum Typst : <a href="https://forum.typst.app/t/typst-xlatory-lossless-round-trip-translation-workflow-for-typst-cat-tools-omegat-weblate-crowdin/10313">topic-10313</a></p>
+<h2>Nouveautés et mises à jour</h2>
+<p>Aucune annonce de version majeure de paquet, de distribution ou de moteur au cours de cette période.</p>
+<h2>Astuces et gabarits réutilisables</h2>
+<p>Aucune astuce nouvelle ce jour. Plusieurs discussions sur TeX — graphiques en hyperbole avec LuaDraw, diagrammes arborescents Forest, étiquetage pgfplots — posent des cas concrets mais leur traitement reste spécialisé et dépendant du contexte ; aucune solution généralisée n'a été retenue.</p>
+<h2>Volume</h2>
+<p>11 éléments lus dans les sources complémentaires (8 TeX Stack Exchange, 3 forum Typst), 3 retenus, 8 écartés, taux de rétention 27 %.</p>]]></content:encoded>
+</item>
 <item>
 <title>Veille r/LaTeX — samedi 28 novembre 2026</title>
 <link>https://opware2000.github.io/veille/editions/latex/2026-11-28.html</link>
