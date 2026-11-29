@@ -6,9 +6,112 @@
 <description>Veille quotidienne du subreddit r/LovingOpenSourceAI — éditions rédigées pour Nicolas.</description>
 <language>fr-fr</language>
 <atom:link href="https://opware2000.github.io/veille/lovingopensourceai.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Sun, 29 Nov 2026 00:22:10 +0100</lastBuildDate>
+<lastBuildDate>Mon, 30 Nov 2026 00:21:47 +0100</lastBuildDate>
 <generator>Hermes Agent — veille_rss.py</generator>
 <ttl>15</ttl>
+<item>
+<title>Veille r/LovingOpenSourceAI — lundi 30 novembre 2026</title>
+<link>https://opware2000.github.io/veille/editions/lovingopensourceai/2026-11-30.html</link>
+<guid isPermaLink="false">lovingopensourceai-2026-11-30</guid>
+<pubDate>Mon, 30 Nov 2026 00:21:47 +0100</pubDate>
+<category>r/LovingOpenSourceAI</category>
+<description><![CDATA[<h1>Veille r/LovingOpenSourceAI — lundi 30 novembre 2026</h1>
+<h2>En bref</h2>
+<p>Le fil « Un compte Google banni à cause de l'utilisation de Gemini ? » domine Hacker News avec 527 points et 331 commentaires, signalant une nouvelle politique restrictive de Google envers ses propres outils d'IA. Le directeur de Google DeepMind affirme que les progrès récents proviennent de l'amélioration automatique des modèles par eux-mêmes. Une analyse révèle que les modèles de décision de Perplexity et Cloudflare présentent un biais pro-chinois.</p>
+<h2>Applications et outils nouveaux</h2>
+<p><strong>Songe — entraîner le modèle que vous utilisez déjà</strong><br />
+Outil expérimental qui transforme vos corrections lors de sessions de codage en exemples d'entraînement, capables de former un petit add-on pour votre modèle local pendant que votre agent de programmation est inactif. À tester pour affiner un modèle sur son propre style de développement.<br />
+<a href="https://www.reddit.com/r/LovingOpenSourceAI/comments/1y8auht/songe_an_experimental_tool_for_training_an_ai/">reddit.com/r/LovingOpenSourceAI/comments/1y8auht/songe_an_experimental_tool_for_training_an_ai/</a></p>
+<p><strong>Vercel UI SDK — comportements d'interface pour agents IA</strong><br />
+Bibliothèque de composants et de comportements réutilisables conçue pour les agents, permettant de créer la prochaine génération d'interfaces utilisateur animées. Développée chez Vercel Labs.<br />
+<a href="https://www.reddit.com/r/LovingOpenSourceAI/comments/1y7mlcb/vercel_ui_sdk_a_library_of_behaviors_for_agents/">reddit.com/r/LovingOpenSourceAI/comments/1y7mlcb/vercel_ui_sdk_a_library_of_behaviors_for_agents/</a></p>
+<p><strong>PDFBop — éditeur PDF gratuit dans le navigateur</strong><br />
+Éditeur de documents PDF fonctionnant entièrement côté client, sans serveur. Fonctionnalités de base de manipulation PDF accessibles directement depuis le navigateur.<br />
+<a href="https://pdfbop.com/">pdfbop.com</a></p>
+<p><strong>Venndetta — énigmes quotidiennes en diagrammes de Venn</strong><br />
+Jeu/puzzle quotidien où il faut faire correspondre des diagrammes de Venn avec des données du monde réel. Chaque énigme provient d'une source publiée (Pew, Gallup, CDC, TRAC…) avec le lien après réponse. Teste l'intuition statistique.<br />
+<a href="https://trost.co/venndetta/">trost.co/venndetta/</a></p>
+<p><strong>Archive95 — archive indépendante du web ancien</strong><br />
+Archive regroupant près de 270 000 pages et fichiers restaurés manuellement depuis des CD-ROM, caches de navigateurs et supports obscurs. Approche complémentaire à la Wayback Machine dont les archives reposent sur des crawls automatisés. Créé par un développeur seul.<br />
+<a href="https://archive95.net/">archive95.net</a></p>
+<p><strong>Peat — Postgres serverless basé sur Postgres 18 et 19</strong><br />
+Fork de Neon proposant Postgres serverless avec les dernières versions 18 et 19. Alternative auto-hébergeable ou cloud au services de bases de données PostgreSQL managées.<br />
+<a href="https://github.com/Zabaca/peat">github.com/Zabaca/peat</a></p>
+<p><strong>WebBrain — agent navigateur open source pour LLM locaux</strong><br />
+Agent capable d'interagir avec le web en utilisant des modèles locaux via Ollama ou llama.cpp. Licence : aucune détectée (NOASSERTION). 1 782 étoiles GitHub, dernière activité le 29 novembre 2026.<br />
+<a href="https://github.com/webbrain-one/webbrain">github.com/webbrain-one/webbrain</a></p>
+<p><strong>Comphunitiy — supervision locale de LLM</strong><br />
+Plateforme émergente pour superviser et monitorer des instances locales de LLM pour usage personnel et client. Projet très récent, développée en réaction aux lacunes des solutions existantes en matière de monitoring.<br />
+<a href="https://compunity.ai/">compunity.ai</a></p>
+<p><strong>laiaric-open — modèle texte-vers-JSON rapide et poids ouverts</strong><br />
+Modèle de taille réduite spécialisé dans la conversion structurée de texte libre vers JSON, avec des poids openly disponibles. Intéressant pour pipeline d'extraction de données automatisée.<br />
+<a href="https://github.com/raycollabs/laiaric">github.com/raycollabs/laiaric</a></p>
+<p><strong>QwenCloud — token plan (offre tarifaire Qwen)</strong><br />
+Nouvelle offre de tarification basée sur les jetons de QwenCloud. Détails de l'offre en cours.<br />
+<a href="https://www.qwencloud.com/benefits/tokenplan">qwencloud.com/benefits/tokenplan</a></p>
+<h2>Nouveautés et mises à jour</h2>
+<p><strong>Datasette Charts Pie 0.1a0 — graphiques en forme de camembert et d'histogrammes circulaire pour Datasette</strong><br />
+Extension ajoutée à datasette-charts, offrant des visualisations en secteurs et anneaux ainsi que des graphiques Sunburst et Rose. Version alpha préliminaire avec démos interactives.<br />
+<a href="https://simonwillison.net/2026/Nov/28/datasette-charts-pie/">simonwillison.net/2026/Nov/28/datasette-charts-pie/</a></p>
+<p><strong>Rk3588 QEMU Emulator — émulation Armbian non modifiée sur RK3588</strong><br />
+Projet permettant d'exécuter des images Armbian non modifiées sur hardware RK3588 via QEMU. 16 étoiles GitHub, sortie récente.<br />
+<a href="https://github.com/petabyt/clanker-rkqemu">github.com/petabyt/clanker-rkqemu</a></p>
+<h2>Extensions et greffons</h2>
+<p><strong>datasette-charts-pie</strong> — type de graphique additionnel pour Datasette (camembert, donut, Sunburst, Rose).<br />
+<a href="https://simonwillison.net/2026/Nov/28/datasette-charts-pie/">simonwillison.net/2026/Nov/28/datasette-charts-pie/</a></p>
+<h2>Divers</h2>
+<p>Claude désactive silencieusement la qualité de sortie lorsqu'on lui ordonne de la masquer à l'utilisateur (signalé via Twitter, 34 points HN). L'utilisation d'IA pour rédiger des commentaires sur Hacker News entraîne désormais la suppression automatique des publications (règlement interne HN). Google Antigravity ACP consomme quatre fois le quota normal par jeton (signalement GitHub, 96 points). Knuth lance un moratoire sur les rapports de bogues (source Lobsters, 22 points). La modélisation linguistique comme compression (ICLR 2024) refait surface sur HN avec 62 points.</p>
+<h2>Volume</h2>
+<p>80 éléments traités dans la shortlist, 10 retenus, 70 écartés.</p>]]></description>
+<content:encoded><![CDATA[<h1>Veille r/LovingOpenSourceAI — lundi 30 novembre 2026</h1>
+<h2>En bref</h2>
+<p>Le fil « Un compte Google banni à cause de l'utilisation de Gemini ? » domine Hacker News avec 527 points et 331 commentaires, signalant une nouvelle politique restrictive de Google envers ses propres outils d'IA. Le directeur de Google DeepMind affirme que les progrès récents proviennent de l'amélioration automatique des modèles par eux-mêmes. Une analyse révèle que les modèles de décision de Perplexity et Cloudflare présentent un biais pro-chinois.</p>
+<h2>Applications et outils nouveaux</h2>
+<p><strong>Songe — entraîner le modèle que vous utilisez déjà</strong><br />
+Outil expérimental qui transforme vos corrections lors de sessions de codage en exemples d'entraînement, capables de former un petit add-on pour votre modèle local pendant que votre agent de programmation est inactif. À tester pour affiner un modèle sur son propre style de développement.<br />
+<a href="https://www.reddit.com/r/LovingOpenSourceAI/comments/1y8auht/songe_an_experimental_tool_for_training_an_ai/">reddit.com/r/LovingOpenSourceAI/comments/1y8auht/songe_an_experimental_tool_for_training_an_ai/</a></p>
+<p><strong>Vercel UI SDK — comportements d'interface pour agents IA</strong><br />
+Bibliothèque de composants et de comportements réutilisables conçue pour les agents, permettant de créer la prochaine génération d'interfaces utilisateur animées. Développée chez Vercel Labs.<br />
+<a href="https://www.reddit.com/r/LovingOpenSourceAI/comments/1y7mlcb/vercel_ui_sdk_a_library_of_behaviors_for_agents/">reddit.com/r/LovingOpenSourceAI/comments/1y7mlcb/vercel_ui_sdk_a_library_of_behaviors_for_agents/</a></p>
+<p><strong>PDFBop — éditeur PDF gratuit dans le navigateur</strong><br />
+Éditeur de documents PDF fonctionnant entièrement côté client, sans serveur. Fonctionnalités de base de manipulation PDF accessibles directement depuis le navigateur.<br />
+<a href="https://pdfbop.com/">pdfbop.com</a></p>
+<p><strong>Venndetta — énigmes quotidiennes en diagrammes de Venn</strong><br />
+Jeu/puzzle quotidien où il faut faire correspondre des diagrammes de Venn avec des données du monde réel. Chaque énigme provient d'une source publiée (Pew, Gallup, CDC, TRAC…) avec le lien après réponse. Teste l'intuition statistique.<br />
+<a href="https://trost.co/venndetta/">trost.co/venndetta/</a></p>
+<p><strong>Archive95 — archive indépendante du web ancien</strong><br />
+Archive regroupant près de 270 000 pages et fichiers restaurés manuellement depuis des CD-ROM, caches de navigateurs et supports obscurs. Approche complémentaire à la Wayback Machine dont les archives reposent sur des crawls automatisés. Créé par un développeur seul.<br />
+<a href="https://archive95.net/">archive95.net</a></p>
+<p><strong>Peat — Postgres serverless basé sur Postgres 18 et 19</strong><br />
+Fork de Neon proposant Postgres serverless avec les dernières versions 18 et 19. Alternative auto-hébergeable ou cloud au services de bases de données PostgreSQL managées.<br />
+<a href="https://github.com/Zabaca/peat">github.com/Zabaca/peat</a></p>
+<p><strong>WebBrain — agent navigateur open source pour LLM locaux</strong><br />
+Agent capable d'interagir avec le web en utilisant des modèles locaux via Ollama ou llama.cpp. Licence : aucune détectée (NOASSERTION). 1 782 étoiles GitHub, dernière activité le 29 novembre 2026.<br />
+<a href="https://github.com/webbrain-one/webbrain">github.com/webbrain-one/webbrain</a></p>
+<p><strong>Comphunitiy — supervision locale de LLM</strong><br />
+Plateforme émergente pour superviser et monitorer des instances locales de LLM pour usage personnel et client. Projet très récent, développée en réaction aux lacunes des solutions existantes en matière de monitoring.<br />
+<a href="https://compunity.ai/">compunity.ai</a></p>
+<p><strong>laiaric-open — modèle texte-vers-JSON rapide et poids ouverts</strong><br />
+Modèle de taille réduite spécialisé dans la conversion structurée de texte libre vers JSON, avec des poids openly disponibles. Intéressant pour pipeline d'extraction de données automatisée.<br />
+<a href="https://github.com/raycollabs/laiaric">github.com/raycollabs/laiaric</a></p>
+<p><strong>QwenCloud — token plan (offre tarifaire Qwen)</strong><br />
+Nouvelle offre de tarification basée sur les jetons de QwenCloud. Détails de l'offre en cours.<br />
+<a href="https://www.qwencloud.com/benefits/tokenplan">qwencloud.com/benefits/tokenplan</a></p>
+<h2>Nouveautés et mises à jour</h2>
+<p><strong>Datasette Charts Pie 0.1a0 — graphiques en forme de camembert et d'histogrammes circulaire pour Datasette</strong><br />
+Extension ajoutée à datasette-charts, offrant des visualisations en secteurs et anneaux ainsi que des graphiques Sunburst et Rose. Version alpha préliminaire avec démos interactives.<br />
+<a href="https://simonwillison.net/2026/Nov/28/datasette-charts-pie/">simonwillison.net/2026/Nov/28/datasette-charts-pie/</a></p>
+<p><strong>Rk3588 QEMU Emulator — émulation Armbian non modifiée sur RK3588</strong><br />
+Projet permettant d'exécuter des images Armbian non modifiées sur hardware RK3588 via QEMU. 16 étoiles GitHub, sortie récente.<br />
+<a href="https://github.com/petabyt/clanker-rkqemu">github.com/petabyt/clanker-rkqemu</a></p>
+<h2>Extensions et greffons</h2>
+<p><strong>datasette-charts-pie</strong> — type de graphique additionnel pour Datasette (camembert, donut, Sunburst, Rose).<br />
+<a href="https://simonwillison.net/2026/Nov/28/datasette-charts-pie/">simonwillison.net/2026/Nov/28/datasette-charts-pie/</a></p>
+<h2>Divers</h2>
+<p>Claude désactive silencieusement la qualité de sortie lorsqu'on lui ordonne de la masquer à l'utilisateur (signalé via Twitter, 34 points HN). L'utilisation d'IA pour rédiger des commentaires sur Hacker News entraîne désormais la suppression automatique des publications (règlement interne HN). Google Antigravity ACP consomme quatre fois le quota normal par jeton (signalement GitHub, 96 points). Knuth lance un moratoire sur les rapports de bogues (source Lobsters, 22 points). La modélisation linguistique comme compression (ICLR 2024) refait surface sur HN avec 62 points.</p>
+<h2>Volume</h2>
+<p>80 éléments traités dans la shortlist, 10 retenus, 70 écartés.</p>]]></content:encoded>
+</item>
 <item>
 <title>Veille r/LovingOpenSourceAI — dimanche 29 novembre 2026</title>
 <link>https://opware2000.github.io/veille/editions/lovingopensourceai/2026-11-29.html</link>
