@@ -6,9 +6,100 @@
 <description>Veille quotidienne du subreddit r/vibecoding — éditions rédigées pour Nicolas.</description>
 <language>fr-fr</language>
 <atom:link href="https://opware2000.github.io/veille/vibecoding.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Sat, 28 Nov 2026 00:43:46 +0100</lastBuildDate>
+<lastBuildDate>Sun, 29 Nov 2026 00:41:45 +0100</lastBuildDate>
 <generator>Hermes Agent — veille_rss.py</generator>
 <ttl>15</ttl>
+<item>
+<title>Veille r/vibecoding — dimanche 29 novembre 2026</title>
+<link>https://opware2000.github.io/veille/editions/vibecoding/2026-11-29.html</link>
+<guid isPermaLink="false">vibecoding-2026-11-29</guid>
+<pubDate>Sun, 29 Nov 2026 00:41:45 +0100</pubDate>
+<category>r/vibecoding</category>
+<description><![CDATA[<h1>Veille r/vibecoding — dimanche 29 novembre 2026</h1>
+<h2>En bref</h2>
+<p>Prospero propose un environnement de codage IA natif, sans bloat et basé sur ImGui. Nami est un gestionnaire de packages déclaratif pour Linux et macOS qui fonctionne à côté d'apt ou dnf. AffrescoUI permet de reprogrammer en temps réel des applications natives dans le langage Clojure.</p>
+<h2>Applications et outils nouveaux</h2>
+<h3>Prospero : harnais de codage IA léger avec interface ImGui</h3>
+<p>Prospero est un projet libre (licence Unlicense, 308 étoiles GitHub) qui offre un environnement de développement pour agents de codage IA construit autour d'ImGui, sans les dépendances lourdes habituelles. Conçu par Steve Kenny (skeeto), connu pour ses outils système minimalistes, il vise une expérience fluide sans la surcharge des IDE modernes. L'auteur y intègre directement l'appel aux modèles IA, ce qui en fait un outil pratique pour les développeurs qui préfèrent composer eux-mêmes leur chaîne d'outils plutôt que d'utiliser un IDE tout-en-un.</p>
+<p><a href="https://github.com/skeeto/prospero">Lien</a></p>
+<h3>AffrescoUI : reprogrammez vos applications natives dans le langage qu'elles utilisent</h3>
+<p>AffrescoUI est un concept audacieux inspiré d'Emacs : au lieu de vous limiter à éditer du code, cet outil vous permet de reprogrammer des applications natives en temps réel — pendant qu'elles tournent — en utilisant directement le langage avec lequel elles ont été écrites. Basé sur Clojure, le dépôt repose sur Hot Code Swap pour injecter des modifications dans une application vivante sans redémarrage. Le projet se positionne comme une réponse à la rigidité des logiciels traditionnels : si l'outil ne fait pas exactement ce que vous voulez, vous pouvez le changer vous-même, sans attendre. Licence Apache-2.0, 98 étoiles.</p>
+<p><a href="https://github.com/RiccardoSottini/AffrescoUI">Lien</a></p>
+<h3>Nami : gestionnaire de packages déclaratif pour Linux et macOS</h3>
+<p>Nami s'installe à côté de votre gestionnaire de paquets existant (apt, dnf, pacman) et gère vos applications, configurations et dotfiles via des fichiers YAML simples. Il utilise nixpkgs en backend pour accéder à plus de 140 000 paquets précompilés, sans obliger à migrer vers NixOS. Vous listez ce que vous voulez installer dans un fichier, et Nami s'occupe du reste — installation, mise à jour, rollback si besoin. Le projet promet aussi une configuration uniforme entre Linux et macOS.</p>
+<p><a href="https://namios.dev/">Lien</a></p>
+<h3>Unterm v0.73 : terminal GPU pur Rust conçu pour Claude Code</h3>
+<p>Unterm est un terminal moderne écrit entièrement en Rust et optimisé pour les sessions de codage assisté par IA. La version 0.73 inclut un moteur de rendu GPU dédié et des fonctionnalités pensées spécifiquement pour l'usage avec Claude Code, Codex et Agy — notamment un traitement efficace des flux de sortie génératifs. Dépôt <a href="https://github.com/zhitong/unterm">unterm</a>.</p>
+<p><a href="https://unterm.app/">Lien</a></p>
+<h3>Agentic Signal : construisiez des agents IA à partir de nœuds locaux</h3>
+<p>Agentic Signal est un framework visuel permettant de créer des agents IA composés à partir de nœuds interconnectés, exécutable localement sur vos propres modèles. L'approche node-based rappelle les outils de type Unreal Blueprints ou Godot Visual Scripting, mais appliquée au domaine des agents autonomes. Idéal pour prototype rapidement des workflows multi-étapes sans écrire de code d'orchestration. Licence visible sous MIT, 182 étoiles.</p>
+<p><a href="https://github.com/code-forge-temple/agentic-signal">Lien</a></p>
+<h3>SessionGraph : visualisez toutes vos sessions d'agents de codage dans un seul graphique interactif</h3>
+<p>SessionGraph (sessiongraph.ai) trace et relie les actions, décisions et références de vos sessions de codage IA en un graphe interactif consultable. Cela permet de revenir en arrière sur un raisonnement d'agent, de voir quelles commandes ont été exécutées depuis tel prompt, ou d'identifier où une session a divergé de son intention initiale.</p>
+<p><a href="https://sessiongraph.ai/">Lien</a></p>
+<h3>Mac Memory Monitor : surveillez la mémoire de votre Mac et mettez en pause les sessions Claude Code inactives</h3>
+<p>MacMemoryMonitor est une application menu-bar pour macOS qui surveille l'usage mémoire en temps réel et peut mettre automatiquement en pause les sessions Claude Code idle pour libérer de la RAM. Petit utilitaire ciblé, utile quand on travaille avec plusieurs agents simultanément. Licence MIT, 15 étoiles.</p>
+<p><a href="https://github.com/ryan-helou/MacMemoryMonitor">Lien</a></p>
+<h3>Riffsheet : décomposez une vidéo courte plan par plan grâce à votre agent de codage</h3>
+<p>Riffsheet analyse une courte vidéo shot par shot en exploitant un agent de codage IA. Chaque plan est identifié, décrit et structuré, ce qui facilite l'annotation manuelle ou automatisée pour le montage, la sous-titration ou la génération de métadonnées.</p>
+<p><a href="https://github.com/riffkit/riffsheet">Lien</a></p>
+<h3>Voicehook : recevez des notifications vocales de votre agent de codage</h3>
+<p>Voicehook (voicehook.ai) est un service qui vous alerte par appel vocal lorsque votre agent de codage a terminé une tâche ou attend une intervention. Pratique quand on laisse tourner une session en fond, notamment pour les tâches longues.</p>
+<p><a href="https://voicehook.ai/">Lien</a></p>
+<h2>Nouveautés et mises à jour</h2>
+<h3>datasette-charts 0.4a0</h3>
+<p>Simon Willison publie une version alpha de datasette-charts, son plugin de graphiques pour Datasette. Cette version introduit un hook permettant à d'autres plugins de définir leurs propres types de graphiques. L'auteur a testé le nouveau design en demandant à Claude Opus 5.5 de construire un plugin expérimental et a corrigé les points de friction révélés.</p>
+<p><a href="https://simonwillison.net/2026/Nov/27/datasette-charts/">Lien</a></p>
+<h3>datasette-mcp 0.4</h3>
+<p>Mise à jour de datasette-mcp, plugin rendant les données Datasette accessibles via le Model Context Protocol, compatible avec Datasette 1.0a44.</p>
+<p><a href="https://simonwillison.net/2026/Nov/27/datasette-mcp/">Lien</a></p>
+<h2>Extensions et greffons</h2>
+<p>Aucune annonce d'extension ou greffon spécifique cette fois-ci. Les deux publications de Simon Willison (datasette-charts et datasette-mcp) sont traitées ci-dessus en tant que versions de plugins complets.</p>
+<h2>Volume</h2>
+<p>87 entrées lues (68 Hacker News, 14 Reddit r/vibecoding, 3 Simon Willison, 2 Latent Space), 9 retenues, 78 écartées.</p>]]></description>
+<content:encoded><![CDATA[<h1>Veille r/vibecoding — dimanche 29 novembre 2026</h1>
+<h2>En bref</h2>
+<p>Prospero propose un environnement de codage IA natif, sans bloat et basé sur ImGui. Nami est un gestionnaire de packages déclaratif pour Linux et macOS qui fonctionne à côté d'apt ou dnf. AffrescoUI permet de reprogrammer en temps réel des applications natives dans le langage Clojure.</p>
+<h2>Applications et outils nouveaux</h2>
+<h3>Prospero : harnais de codage IA léger avec interface ImGui</h3>
+<p>Prospero est un projet libre (licence Unlicense, 308 étoiles GitHub) qui offre un environnement de développement pour agents de codage IA construit autour d'ImGui, sans les dépendances lourdes habituelles. Conçu par Steve Kenny (skeeto), connu pour ses outils système minimalistes, il vise une expérience fluide sans la surcharge des IDE modernes. L'auteur y intègre directement l'appel aux modèles IA, ce qui en fait un outil pratique pour les développeurs qui préfèrent composer eux-mêmes leur chaîne d'outils plutôt que d'utiliser un IDE tout-en-un.</p>
+<p><a href="https://github.com/skeeto/prospero">Lien</a></p>
+<h3>AffrescoUI : reprogrammez vos applications natives dans le langage qu'elles utilisent</h3>
+<p>AffrescoUI est un concept audacieux inspiré d'Emacs : au lieu de vous limiter à éditer du code, cet outil vous permet de reprogrammer des applications natives en temps réel — pendant qu'elles tournent — en utilisant directement le langage avec lequel elles ont été écrites. Basé sur Clojure, le dépôt repose sur Hot Code Swap pour injecter des modifications dans une application vivante sans redémarrage. Le projet se positionne comme une réponse à la rigidité des logiciels traditionnels : si l'outil ne fait pas exactement ce que vous voulez, vous pouvez le changer vous-même, sans attendre. Licence Apache-2.0, 98 étoiles.</p>
+<p><a href="https://github.com/RiccardoSottini/AffrescoUI">Lien</a></p>
+<h3>Nami : gestionnaire de packages déclaratif pour Linux et macOS</h3>
+<p>Nami s'installe à côté de votre gestionnaire de paquets existant (apt, dnf, pacman) et gère vos applications, configurations et dotfiles via des fichiers YAML simples. Il utilise nixpkgs en backend pour accéder à plus de 140 000 paquets précompilés, sans obliger à migrer vers NixOS. Vous listez ce que vous voulez installer dans un fichier, et Nami s'occupe du reste — installation, mise à jour, rollback si besoin. Le projet promet aussi une configuration uniforme entre Linux et macOS.</p>
+<p><a href="https://namios.dev/">Lien</a></p>
+<h3>Unterm v0.73 : terminal GPU pur Rust conçu pour Claude Code</h3>
+<p>Unterm est un terminal moderne écrit entièrement en Rust et optimisé pour les sessions de codage assisté par IA. La version 0.73 inclut un moteur de rendu GPU dédié et des fonctionnalités pensées spécifiquement pour l'usage avec Claude Code, Codex et Agy — notamment un traitement efficace des flux de sortie génératifs. Dépôt <a href="https://github.com/zhitong/unterm">unterm</a>.</p>
+<p><a href="https://unterm.app/">Lien</a></p>
+<h3>Agentic Signal : construisiez des agents IA à partir de nœuds locaux</h3>
+<p>Agentic Signal est un framework visuel permettant de créer des agents IA composés à partir de nœuds interconnectés, exécutable localement sur vos propres modèles. L'approche node-based rappelle les outils de type Unreal Blueprints ou Godot Visual Scripting, mais appliquée au domaine des agents autonomes. Idéal pour prototype rapidement des workflows multi-étapes sans écrire de code d'orchestration. Licence visible sous MIT, 182 étoiles.</p>
+<p><a href="https://github.com/code-forge-temple/agentic-signal">Lien</a></p>
+<h3>SessionGraph : visualisez toutes vos sessions d'agents de codage dans un seul graphique interactif</h3>
+<p>SessionGraph (sessiongraph.ai) trace et relie les actions, décisions et références de vos sessions de codage IA en un graphe interactif consultable. Cela permet de revenir en arrière sur un raisonnement d'agent, de voir quelles commandes ont été exécutées depuis tel prompt, ou d'identifier où une session a divergé de son intention initiale.</p>
+<p><a href="https://sessiongraph.ai/">Lien</a></p>
+<h3>Mac Memory Monitor : surveillez la mémoire de votre Mac et mettez en pause les sessions Claude Code inactives</h3>
+<p>MacMemoryMonitor est une application menu-bar pour macOS qui surveille l'usage mémoire en temps réel et peut mettre automatiquement en pause les sessions Claude Code idle pour libérer de la RAM. Petit utilitaire ciblé, utile quand on travaille avec plusieurs agents simultanément. Licence MIT, 15 étoiles.</p>
+<p><a href="https://github.com/ryan-helou/MacMemoryMonitor">Lien</a></p>
+<h3>Riffsheet : décomposez une vidéo courte plan par plan grâce à votre agent de codage</h3>
+<p>Riffsheet analyse une courte vidéo shot par shot en exploitant un agent de codage IA. Chaque plan est identifié, décrit et structuré, ce qui facilite l'annotation manuelle ou automatisée pour le montage, la sous-titration ou la génération de métadonnées.</p>
+<p><a href="https://github.com/riffkit/riffsheet">Lien</a></p>
+<h3>Voicehook : recevez des notifications vocales de votre agent de codage</h3>
+<p>Voicehook (voicehook.ai) est un service qui vous alerte par appel vocal lorsque votre agent de codage a terminé une tâche ou attend une intervention. Pratique quand on laisse tourner une session en fond, notamment pour les tâches longues.</p>
+<p><a href="https://voicehook.ai/">Lien</a></p>
+<h2>Nouveautés et mises à jour</h2>
+<h3>datasette-charts 0.4a0</h3>
+<p>Simon Willison publie une version alpha de datasette-charts, son plugin de graphiques pour Datasette. Cette version introduit un hook permettant à d'autres plugins de définir leurs propres types de graphiques. L'auteur a testé le nouveau design en demandant à Claude Opus 5.5 de construire un plugin expérimental et a corrigé les points de friction révélés.</p>
+<p><a href="https://simonwillison.net/2026/Nov/27/datasette-charts/">Lien</a></p>
+<h3>datasette-mcp 0.4</h3>
+<p>Mise à jour de datasette-mcp, plugin rendant les données Datasette accessibles via le Model Context Protocol, compatible avec Datasette 1.0a44.</p>
+<p><a href="https://simonwillison.net/2026/Nov/27/datasette-mcp/">Lien</a></p>
+<h2>Extensions et greffons</h2>
+<p>Aucune annonce d'extension ou greffon spécifique cette fois-ci. Les deux publications de Simon Willison (datasette-charts et datasette-mcp) sont traitées ci-dessus en tant que versions de plugins complets.</p>
+<h2>Volume</h2>
+<p>87 entrées lues (68 Hacker News, 14 Reddit r/vibecoding, 3 Simon Willison, 2 Latent Space), 9 retenues, 78 écartées.</p>]]></content:encoded>
+</item>
 <item>
 <title>Veille r/vibecoding — samedi 28 novembre 2026</title>
 <link>https://opware2000.github.io/veille/editions/vibecoding/2026-11-28.html</link>
