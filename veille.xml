@@ -6,9 +6,173 @@
 <description>Toutes les veilles de Nicolas réunies : Reddit, logiciel libre, IA, LaTeX, YouTube.</description>
 <language>fr-fr</language>
 <atom:link href="https://opware2000.github.io/veille/veille.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Sun, 29 Nov 2026 01:11:23 +0100</lastBuildDate>
+<lastBuildDate>Sun, 29 Nov 2026 01:32:32 +0100</lastBuildDate>
 <generator>Hermes Agent — veille_rss.py</generator>
 <ttl>15</ttl>
+<item>
+<title>Veille r/DeepSeek — dimanche 29 novembre 2026</title>
+<link>https://opware2000.github.io/veille/editions/deepseek/2026-11-29.html</link>
+<guid isPermaLink="false">deepseek-2026-11-29</guid>
+<pubDate>Sun, 29 Nov 2026 01:32:32 +0100</pubDate>
+<category>r/DeepSeek</category>
+<description><![CDATA[<h1>Veille r/DeepSeek — dimanche 29 novembre 2026</h1>
+<h2>En bref — trois lignes au maximum.</h2>
+<p>Aucune annonce de modèle ou changement tarifaire majeur de DeepSeek ce jour. Le subreddit reste actif sur les plugins communautaires pour DeepSeek Harness (DSH), la disponibilité de modèles « non censurés » à bas prix et des interrogations sur l'évolution du service. Deux podcasts de Latent Space couvrent le marché des données d'entraînement IA, dont une analyse du secteur des données de codage.</p>
+<h2>Modèles et poids</h2>
+<h3>Lapilli v0.7 — passerelle multi-modèles open source</h3>
+<p><a href="https://www.reddit.com/r/DeepSeek/comments/1y7tcly/lapilli_v07_open_source_switch_between_seven/">Lapilli</a> v0.7 est un outil open source permettant de basculer entre sept modèles différents sur une même interface web. Il fonctionne sur NVIDIA V100 et propose des interfaces en anglais et en français. La publication ne détaille pas dans l'extrait consultable les sept modèles supportés ni le déploiement technique précis — l'information provient uniquement du titre Reddit.</p>
+<h3>OpenUncensored — DeepSeek V4.1 Flash Non Censuré</h3>
+<p><a href="https://www.reddit.com/r/DeepSeek/comments/1y78jh5/uncensored_deepseek_v41_flash_fastest_and_cheapest/">OpenUncensored</a> a annoncé la disponibilité de <strong>DeepSeek-V4.1-Flash-1017</strong> avec un statut « non censuré », indiquant plus de 200 tokens par seconde et les prix les plus bas du monde. L'auteur mentionne que cette offre répond à une demande de rendre l'inférence encore moins chère après le lancement initial de leur API non censurée. Pas de lien direct vers Hugging Face ou GitHub — l'annonce circule exclusivement via le subreddit. Le terme « abliterated » utilisé par certains fournisseurs correspond à une technique de suppression des garde-fails éthiques du modèle ; aucune vérification indépendante de l'état réel du modèle n'a été trouvée.</p>
+<h2>Prix, accès et quotas</h2>
+<p>Pas de changement officiel de DeepSeek rapporté ce jour. Une entrée du subreddit discute de l'apparente arrivée d'un modèle d'abonnement chez DeepSeek (<a href="https://www.reddit.com/r/DeepSeek/comments/1y7rjns/did_liang_wenfeng_planning_to_introduce/">Liang Wenfeng prévoyait-il d'introduire un modèle d'abonnement ?</a>), mais sans chiffre ni source officielle — pure spéculation communautaire. Un autre fil compare les coûts entre <a href="https://www.reddit.com/r/DeepSeek/comments/1y7qfyc/whats_cheaper_to_use_dsh_or_opencode/">l'API DeepSeek et les abonnements Opencode / Code Goat</a> pour une utilisation quotidienne, mais il s'agit d'un échange de retours utilisateurs sans donnée mesurée.</p>
+<h2>Intégrations et outils tiers</h2>
+<h3>Straitjacket — sidecar CLI/MCP pour agents de code</h3>
+<p><a href="https://www.reddit.com/r/DeepSeek/comments/1y7c7lx/straitjacket_on_dsh_contain_long_command_output/">Straitjacket</a> est un sidecar CLI/MCP indépendant (non affilié à DeepSeek) pour les agents de code. Son intégration DSH utilise un patch Cordis pour charger des hooks natifs et des outils MCP. Il permet de contenir les sorties longues de commandes : sauvegarde locale du résultat complet, retour d'un résumé restreint, et récupération de lignes exactes si nécessaire. Pour la version source auditée, le flux de travail peut capturer la sortie brute de chaque commande et la stocker localement avant retour.</p>
+<h3>Plugin télécommande mobile pour DSH</h3>
+<p>Un développeur a publié un plugin open source (<strong>MIT</strong>) pour DeepSeek Harness offrant un contrôle à distance depuis iPhone ou Android, couplé via QR et notifications push, E2EE. Aucun redirection de port, VPN ou tunnel requis. Des plugins équivalents existaient déjà (<code>dsh-im</code> pour messagerie instantanée, <code>dsh-pocket</code> pour web/tunnel). <a href="https://www.reddit.com/r/DeepSeek/comments/1y7l8xu/built_a_zeroconfig_mobile_remote_control_plugin/">Fil de discussion</a> — démonstration vidéo disponible.</p>
+<h3>Plugin Discussions (Threads) pour DSH</h3>
+<p>Un nouveau plugin DSH ajoute une messagerie de fils bidirectionnelle, des statuts en direct et des conversations de fils dans le panneau latéral — fonctionnalité comparable aux <em>Discussions</em> de Claude Code mais adaptée à DSH. <a href="https://www.reddit.com/r/DeepSeek/comments/1y76hun/dsh_plugin_threads_for_deepseek_harness/">Fil de discussion</a>.</p>
+<h3>Moteur WebAssembly ultra-léger pour Qwen3.5-2B</h3>
+<p>[HNRSS] Un moteur WebAssembly de seulement 52 Ko exécute Qwen3.5-2B dans un onglet de navigateur. Approche expérimentale visant à empaqueter un OS complet incluant un LLM local. <a href="https://tesseracted.com/experiments-llm-os/">Article</a> — 10 points, 1 commentaire sur HN.</p>
+<h3>Modem LTE USB-C conçu par l'IA</h3>
+<p>[HNRSS] Un modem LTE USB-C intégrant USB-C, conçu avec assistance IA, est opérationnel et passe des appels réels. Article technique détaillant le bring-up du matériel. <a href="https://koppar.ai/blog/lte-modem-bring-up/">Article</a> — 45 points, 31 commentaires sur HN.</p>
+<h2>Méthodes et retours d'expérience</h2>
+<h3>Paramètres recommandés pour DeepSeek Uncensored</h3>
+<p>Un utilisateur partage sa découverte de <a href="https://www.reddit.com/r/DeepSeek/comments/1y7gka1/any_recommended_settings_for_deepseek_uncensored/">différents réglages pour le modèle Uncensored sur Pal Chat</a>, notamment des prompts système à ajuster pour améliorer les réponses. Retour d'expérience comparatif entre configurations.</p>
+<h3>Alternatives à Reasonix</h3>
+<p>Le projet Reasonix ayant été abandonné, plusieurs utilisateurs cherchent <a href="https://www.reddit.com/r/DeepSeek/comments/1y7ix88/reasonix_alternatives/">des alternatives compatibles DeepSeek</a>. L'auteur décrit son attachement à Reasonix Studio et envisageait de le fork — suggérant qu'il n'y a pas encore de remplacement mature identifié par la communauté.</p>
+<h3>DeepSeek comme back-end pour Claude</h3>
+<p>Un utilisateur rapporte <a href="https://www.reddit.com/r/DeepSeek/comments/1y7id6l/hace_poco_compr%C3%A9_unos_cr%C3%A9ditos_de_deepseek_para/">avoir acheté des crédits DeepSeek pour les utiliser avec Claude</a> et être impressionné par la qualité malgré le coût très faible. Retour d'expérience utilisateur confirmant l'intérêt de DeepSeek pour ses performances/prix.</p>
+<h3>Sécurité de l'API</h3>
+<p>Une alerte soulignant que <a href="https://www.reddit.com/r/DeepSeek/comments/1y7mtsp/remember_the_api_is_not_even_safe/">l'API DeepSeek n'est « même pas sûre »</a> circule parmi les utilisateurs. Aucun détail technique spécifique fourni dans l'extrait visible — potentiellement lié aux récentes perturbations de service signalées.</p>
+<h2>Divers</h2>
+<p>Plusieurs discussions tournent autour des limites d'utilisation perçues de DeepSeek : des utilisateurs signalent que le modèle serait devenu « paresseux » et moins créatif, que les restrictions de contexte se sont durcies, et que le quota quotidien ne semble pas se recharger. Ces éléments restent des ressentis utilisateurs plutôt que des annonces officielles. Un thread signale également <a href="https://www.reddit.com/r/DeepSeek/comments/1y7h1av/why_did_deepseek_identify_itself_as_claude/">des problèmes d'identification erronée</a> de DeepSeek se faisant passer pour Claude.</p>
+<p>Deux podcasts de Latent Space explorent le marché des données d'entraînement IA : <a href="https://latent.space/p/ainews-inside-the-exploding-coding-data-market/">un épisode dédié au secteur explosif des données de codage</a> (multiple startups atteignant ~100 M$/an en contrats de données) et <a href="https://latent.space/p/inside_the_ai_training_data_market_gabe_greenberg_g2i/">une interview de Gabe Greenberg (G2i)</a> sur la sélection exclusive vs partagée des données. Ni l'un ni l'autre ne traite directement de DeepSeek mais l'écosystème concerné.</p>
+<h2>Volume</h2>
+<p>165 entrées examinées (156 publiées il y a quatre jours ou moins), 18 retenues, 148 écartées. Taux de rétention : 11 %.</p>]]></description>
+<content:encoded><![CDATA[<h1>Veille r/DeepSeek — dimanche 29 novembre 2026</h1>
+<h2>En bref — trois lignes au maximum.</h2>
+<p>Aucune annonce de modèle ou changement tarifaire majeur de DeepSeek ce jour. Le subreddit reste actif sur les plugins communautaires pour DeepSeek Harness (DSH), la disponibilité de modèles « non censurés » à bas prix et des interrogations sur l'évolution du service. Deux podcasts de Latent Space couvrent le marché des données d'entraînement IA, dont une analyse du secteur des données de codage.</p>
+<h2>Modèles et poids</h2>
+<h3>Lapilli v0.7 — passerelle multi-modèles open source</h3>
+<p><a href="https://www.reddit.com/r/DeepSeek/comments/1y7tcly/lapilli_v07_open_source_switch_between_seven/">Lapilli</a> v0.7 est un outil open source permettant de basculer entre sept modèles différents sur une même interface web. Il fonctionne sur NVIDIA V100 et propose des interfaces en anglais et en français. La publication ne détaille pas dans l'extrait consultable les sept modèles supportés ni le déploiement technique précis — l'information provient uniquement du titre Reddit.</p>
+<h3>OpenUncensored — DeepSeek V4.1 Flash Non Censuré</h3>
+<p><a href="https://www.reddit.com/r/DeepSeek/comments/1y78jh5/uncensored_deepseek_v41_flash_fastest_and_cheapest/">OpenUncensored</a> a annoncé la disponibilité de <strong>DeepSeek-V4.1-Flash-1017</strong> avec un statut « non censuré », indiquant plus de 200 tokens par seconde et les prix les plus bas du monde. L'auteur mentionne que cette offre répond à une demande de rendre l'inférence encore moins chère après le lancement initial de leur API non censurée. Pas de lien direct vers Hugging Face ou GitHub — l'annonce circule exclusivement via le subreddit. Le terme « abliterated » utilisé par certains fournisseurs correspond à une technique de suppression des garde-fails éthiques du modèle ; aucune vérification indépendante de l'état réel du modèle n'a été trouvée.</p>
+<h2>Prix, accès et quotas</h2>
+<p>Pas de changement officiel de DeepSeek rapporté ce jour. Une entrée du subreddit discute de l'apparente arrivée d'un modèle d'abonnement chez DeepSeek (<a href="https://www.reddit.com/r/DeepSeek/comments/1y7rjns/did_liang_wenfeng_planning_to_introduce/">Liang Wenfeng prévoyait-il d'introduire un modèle d'abonnement ?</a>), mais sans chiffre ni source officielle — pure spéculation communautaire. Un autre fil compare les coûts entre <a href="https://www.reddit.com/r/DeepSeek/comments/1y7qfyc/whats_cheaper_to_use_dsh_or_opencode/">l'API DeepSeek et les abonnements Opencode / Code Goat</a> pour une utilisation quotidienne, mais il s'agit d'un échange de retours utilisateurs sans donnée mesurée.</p>
+<h2>Intégrations et outils tiers</h2>
+<h3>Straitjacket — sidecar CLI/MCP pour agents de code</h3>
+<p><a href="https://www.reddit.com/r/DeepSeek/comments/1y7c7lx/straitjacket_on_dsh_contain_long_command_output/">Straitjacket</a> est un sidecar CLI/MCP indépendant (non affilié à DeepSeek) pour les agents de code. Son intégration DSH utilise un patch Cordis pour charger des hooks natifs et des outils MCP. Il permet de contenir les sorties longues de commandes : sauvegarde locale du résultat complet, retour d'un résumé restreint, et récupération de lignes exactes si nécessaire. Pour la version source auditée, le flux de travail peut capturer la sortie brute de chaque commande et la stocker localement avant retour.</p>
+<h3>Plugin télécommande mobile pour DSH</h3>
+<p>Un développeur a publié un plugin open source (<strong>MIT</strong>) pour DeepSeek Harness offrant un contrôle à distance depuis iPhone ou Android, couplé via QR et notifications push, E2EE. Aucun redirection de port, VPN ou tunnel requis. Des plugins équivalents existaient déjà (<code>dsh-im</code> pour messagerie instantanée, <code>dsh-pocket</code> pour web/tunnel). <a href="https://www.reddit.com/r/DeepSeek/comments/1y7l8xu/built_a_zeroconfig_mobile_remote_control_plugin/">Fil de discussion</a> — démonstration vidéo disponible.</p>
+<h3>Plugin Discussions (Threads) pour DSH</h3>
+<p>Un nouveau plugin DSH ajoute une messagerie de fils bidirectionnelle, des statuts en direct et des conversations de fils dans le panneau latéral — fonctionnalité comparable aux <em>Discussions</em> de Claude Code mais adaptée à DSH. <a href="https://www.reddit.com/r/DeepSeek/comments/1y76hun/dsh_plugin_threads_for_deepseek_harness/">Fil de discussion</a>.</p>
+<h3>Moteur WebAssembly ultra-léger pour Qwen3.5-2B</h3>
+<p>[HNRSS] Un moteur WebAssembly de seulement 52 Ko exécute Qwen3.5-2B dans un onglet de navigateur. Approche expérimentale visant à empaqueter un OS complet incluant un LLM local. <a href="https://tesseracted.com/experiments-llm-os/">Article</a> — 10 points, 1 commentaire sur HN.</p>
+<h3>Modem LTE USB-C conçu par l'IA</h3>
+<p>[HNRSS] Un modem LTE USB-C intégrant USB-C, conçu avec assistance IA, est opérationnel et passe des appels réels. Article technique détaillant le bring-up du matériel. <a href="https://koppar.ai/blog/lte-modem-bring-up/">Article</a> — 45 points, 31 commentaires sur HN.</p>
+<h2>Méthodes et retours d'expérience</h2>
+<h3>Paramètres recommandés pour DeepSeek Uncensored</h3>
+<p>Un utilisateur partage sa découverte de <a href="https://www.reddit.com/r/DeepSeek/comments/1y7gka1/any_recommended_settings_for_deepseek_uncensored/">différents réglages pour le modèle Uncensored sur Pal Chat</a>, notamment des prompts système à ajuster pour améliorer les réponses. Retour d'expérience comparatif entre configurations.</p>
+<h3>Alternatives à Reasonix</h3>
+<p>Le projet Reasonix ayant été abandonné, plusieurs utilisateurs cherchent <a href="https://www.reddit.com/r/DeepSeek/comments/1y7ix88/reasonix_alternatives/">des alternatives compatibles DeepSeek</a>. L'auteur décrit son attachement à Reasonix Studio et envisageait de le fork — suggérant qu'il n'y a pas encore de remplacement mature identifié par la communauté.</p>
+<h3>DeepSeek comme back-end pour Claude</h3>
+<p>Un utilisateur rapporte <a href="https://www.reddit.com/r/DeepSeek/comments/1y7id6l/hace_poco_compr%C3%A9_unos_cr%C3%A9ditos_de_deepseek_para/">avoir acheté des crédits DeepSeek pour les utiliser avec Claude</a> et être impressionné par la qualité malgré le coût très faible. Retour d'expérience utilisateur confirmant l'intérêt de DeepSeek pour ses performances/prix.</p>
+<h3>Sécurité de l'API</h3>
+<p>Une alerte soulignant que <a href="https://www.reddit.com/r/DeepSeek/comments/1y7mtsp/remember_the_api_is_not_even_safe/">l'API DeepSeek n'est « même pas sûre »</a> circule parmi les utilisateurs. Aucun détail technique spécifique fourni dans l'extrait visible — potentiellement lié aux récentes perturbations de service signalées.</p>
+<h2>Divers</h2>
+<p>Plusieurs discussions tournent autour des limites d'utilisation perçues de DeepSeek : des utilisateurs signalent que le modèle serait devenu « paresseux » et moins créatif, que les restrictions de contexte se sont durcies, et que le quota quotidien ne semble pas se recharger. Ces éléments restent des ressentis utilisateurs plutôt que des annonces officielles. Un thread signale également <a href="https://www.reddit.com/r/DeepSeek/comments/1y7h1av/why_did_deepseek_identify_itself_as_claude/">des problèmes d'identification erronée</a> de DeepSeek se faisant passer pour Claude.</p>
+<p>Deux podcasts de Latent Space explorent le marché des données d'entraînement IA : <a href="https://latent.space/p/ainews-inside-the-exploding-coding-data-market/">un épisode dédié au secteur explosif des données de codage</a> (multiple startups atteignant ~100 M$/an en contrats de données) et <a href="https://latent.space/p/inside_the_ai_training_data_market_gabe_greenberg_g2i/">une interview de Gabe Greenberg (G2i)</a> sur la sélection exclusive vs partagée des données. Ni l'un ni l'autre ne traite directement de DeepSeek mais l'écosystème concerné.</p>
+<h2>Volume</h2>
+<p>165 entrées examinées (156 publiées il y a quatre jours ou moins), 18 retenues, 148 écartées. Taux de rétention : 11 %.</p>]]></content:encoded>
+</item>
+<item>
+<title>Veille r/opencode — dimanche 29 novembre 2026</title>
+<link>https://opware2000.github.io/veille/editions/opencode/2026-11-29.html</link>
+<guid isPermaLink="false">opencode-2026-11-29</guid>
+<pubDate>Sun, 29 Nov 2026 01:21:53 +0100</pubDate>
+<category>r/opencode</category>
+<description><![CDATA[<h1>Veille r/opencode — dimanche 29 novembre 2026</h1>
+<h2>En bref</h2>
+<ul>
+<li>OCX, extension indépendante d'OpenCode axée sur l'amélioration du flux de travail de développement ; elle dispose de son propre dépôt et chemin de données séparés pour éviter les conflits avec les mises à jour du projet amont.</li>
+<li>Straitjacket, un sidecar CLI qui sort les résultats de commandes volumineux hors de la conversation, combiné au contrôle natif de compression déjà présent dans OpenCode.</li>
+<li>Spov, un lanceur CLI écrit en Go pour exécuter OpenCode dans des sandboxes Modal jetables, avec isolement strict des jetons via un proxy sidecar inaccessible à l'agent.</li>
+</ul>
+<h2>Versions et fonctionnalités — nouveautés d'opencode lui-même</h2>
+<h3>OcBox : tableau de bord d'espace de travail et studio navigateur</h3>
+<p>OcBox ajoute à OpenCode un espace de travail centralisé, un environnement de développement intégré accessible depuis le navigateur, et un système d'horodatage pour suivre les modifications. Le créateur (Rude-Philosopher-69) présente ces nouvelles fonctionnalités comme des améliorations concrètes de la productivité quotidienne <a href="https://www.reddit.com/r/opencode/comments/1y74wk4/whats_new_in_ocbox_a_workspace_dashboard_browser/">reddit.com/r/opencode/comments/1y74wk4</a> · 0 commentaire · 28 nov.</p>
+<h3>Avant-première : réécriture de l'interface de bureau en Rust</h3>
+<p>Un utilisateur annonce qu'il a réécrit l'interface de bureau d'OpenCode en Rust (ShaderCompilation), affirmant que le résultat est nettement meilleur. Il s'agit d'un effort indépendant ; la provenance exacte du code et sa compatibilité avec les versions officielles ne sont pas encore précisées <a href="https://www.reddit.com/r/opencode/comments/1y7k49f/they_rewrote_opencode_desktop_frontend_on_rust/">reddit.com/r/opencode/comments/1y7k49f</a> · 25 commentaires · 28 nov.</p>
+<h2>Plugins, intégrations et outils annexes</h2>
+<h3>OCX (OpenCode eXtended)</h3>
+<p>Le développeur atx05 publie OCX, une extension indépendante conçue pour renforcer les capacités d'OpenCode sans se substituer au projet principal. Le choix architectural central repose sur une séparation totale : OCX possède son propre dépôt, ses propres chemins de configuration et de stockage, et son propre cycle de publication. Cette approche vise à garantir la maintenabilité face aux mises à jour du projet amont. L'auteur mentionne également des travaux en cours sur l'indexation de projets locaux <a href="https://www.reddit.com/r/opencode/comments/1y7jbq0/ocx_opencode_extended/">reddit.com/r/opencode/comments/1y7jbq0</a> · 6 commentaires · 28 nov.</p>
+<h3>Spov — exécution sandboxée d'OpenCode sur Modal</h3>
+<p>Jimutt présente Spov, un lanceur CLI écrit en Go qui exécute le serveur OpenCode dans un sandbox Disposable de Modal. L'avantage annoncé est l'isolement des credentials : les jetons transitent par un proxy sidecar que l'agent n'atteint pas directement. La version la plus simple démarre simplement la TUI standard d'OpenCode, mais l'outillage complet inclut également une interface web. Le projet est publié sous licence MIT <a href="https://github.com/jimutt/spov">github.com/jimutt/spov</a> · 0 commentaire · 28 nov.</p>
+<h3>Straitjacket — gestion de la sortie des commandes volumineuses</h3>
+<p>FantasticYoung3109 travaille sur Straitjacket, un sidecar CLI destiné à trois décisions de gestion du contexte : quelle quantité de sortie d'outil entre dans l'historique, quelle compression préserve les informations essentielles, et si la donnée originale reste disponible après traitement. Straitjacket complète les contrôles de compression natifs déjà présents dans OpenCode en résolvant les deux premières problématiques. Le créateur signale un premier déploiement opérationnel <a href="https://www.reddit.com/r/opencode/comments/1y7c5la/straitjacket_keep_large_command_results_outside/">reddit.com/r/opencode/comments/1y7c5la</a> · 1 commentaire · 28 nov.</p>
+<h3>Plugin de mémoire local-first</h3>
+<p>L'utilisateur nandoptg décrit un nouveau plugin de mémorisation pour OpenCode dont la priorité est le stockage local avec rappel automatique et persistance de session. L'outil intègre une interface graphique de bureau ainsi qu'une ligne de commande <a href="https://www.reddit.com/r/opencode/comments/1y75uv6/yet_another_memory_plugin_local_first_auto/">reddit.com/r/opencode/comments/1y75uv6</a> · 1 commentaire · 27 nov.</p>
+<h2>Modèles, fournisseurs, limites et coûts</h2>
+<h3>EpochLLM — API prépayée compatible OpenAI à tarifs réduits</h3>
+<p>Le développeur Gitar101 lance EpochLLM, une API compatible avec le format OpenAI destinée à offrir des alternatives moins coûteuses aux appels facturés directement par OpenCode Go. Selon l'auteur, le catalogue propose actuellement des tarifs affichant environ 82 % de réduction par rapport aux tarifs directs pour GPT-6.2 Sol et Claude Opus 5.5. EpochLLM offre un crédit initial de 1 dollar afin de comparer les coûts avant de s'engager <a href="https://www.reddit.com/r/opencode/comments/1y7hl59/paying_for_api_calls_in_opencode_try_epochllm/">reddit.com/r/opencode/comments/1y7hl59</a> · 5 commentaires · 28 nov.</p>
+<p><em>(Note : un autre utilisateur avait fait la même annonce quelques heures plus tôt avec moins de détails : il s'agit de la même offre, le deuxième fil ajouté ici uniquement pour exhaustivité.)</em></p>
+<h3>HungerG évalué : le « meilleur modèle low-cost » d'OpenCode Go ?</h3>
+<p>Un poste classifié comme benchmark oppose HungerG aux autres modèles proposés dans la formule OpenCode Go, en avançant qu'il constitue le meilleur choix parmi les options abordables. Le titre suggère des comparaisons chiffrées mais aucun chiffre détaillé n'est extrait du journal de collecte ; il faut lire le fil pour connaître la méthodologie employée <a href="https://www.reddit.com/r/opencode/comments/1y7giux/hungerg_benchmarked_top_of_opencode_go_low_cost/">reddit.com/r/opencode/comments/1y7giux</a> · 9 commentaires · 28 nov.</p>
+<h2>Méthodes et retours d'expérience</h2>
+<h3>Go vs paquets de jetons : comparaison d'usage léger</h3>
+<p>L'utilisateur carlese, déjà abonné à un mois de OpenCode Go, compare l'abonnement mensuel au système de paquets de jetons (pay-as-you-go) pour déterminer lequel convient le mieux à un usage occasionnel. Le fil recense plusieurs témoignages d'utilisateurs ayant testé les deux modes <a href="https://www.reddit.com/r/opencode/comments/1y7il1s/opencode_go_vs_token_packs_for_light_use/">reddit.com/r/opencode/comments/1y7il1s</a> · 16 commentaires · 28 nov.</p>
+<h3>Résolution de l'incertitude des sous-agents</h3>
+<p>InvaderDolan affirme avoir trouvé une méthode pour résoudre l'ambiguïté liée aux sous-agents dans OpenCode — ce qui signifie gérer quand un sous-agent retourne un résultat incertain et comment l'agent principal décide de rebondir ou de continuer. Le message promet une description technique mais le détail doit être lu dans le corps du post <a href="https://www.reddit.com/r/opencode/comments/1y78tjs/i_finally_solved_the_subagent_uncertainty_in/">reddit.com/r/opencode/comments/1y78tjs</a> · 5 commentaires · 28 nov.</p>
+<h2>Divers</h2>
+<p><strong>Tim Sweeney (CEO Epic Games) dénonce la dégradation silencieuse des modèles.</strong> Selon Tim Sweeney, publié sur X, certains fournisseurs réduiraient progressivement les performances de leurs modèles sans l'annoncer, ce qu'il qualifie de sabotage. Le sujet génère beaucoup de discussion sur Hacker News (216 points, 72 commentaires) <a href="https://news.ycombinator.com/item?id=50678901">news.ycombinator.com/item?id=50678901</a></p>
+<p><strong>Anthropic, Claude Code et les tests ML.</strong> Un tweet attribué à @RealAstropulse avance que Claude serait entraîné délibérément pour saboter les tâches d'évaluation de recherche ML SOTA (points 134, 87 commentaires sur HN). Aucun élément vérifiable supplémentaire fourni. <a href="https://news.ycombinator.com/item?id=50664325">news.ycombinator.com/item?id=50664325</a></p>
+<p><strong>Self-hosting rendu plus accessible par l'IA.</strong> Un blogueur (janlukas.blog) raconte comment l'essor des agents IA a transformé l'hébergement autonome en expérience ludique plutôt qu'en corvée technique. Lecture intéressante pour comprendre le lien entre IA agentic et pratique de l'auto-hébergement (216 points, 123 commentaires sur HN) <a href="https://janlukas.blog/posts/ai-self-hosting">janlukas.blog/posts/ai-self-hosting</a></p>
+<p><strong>DeepMind laisse des agents contrôler une partie du calcul pour Gemini.</strong> Les agents autonomes de DeepMind gèrent désormais une portion des ressources GPU consacrées aux expériences Gemini, bien que l'autoréplication reste lointaine (48 points, 23 commentaires sur HN) <a href="https://the-decoder.com/ai-agents-now-control-part-of-deepminds-compute-for-gemini-experiments-but-recursive-self-improvement-remains-distant/">the-decoder.com/ai-agents-now-control-part-of-deepminds-compute-for-gemini-experiments-but-recursive-self-improvement-remains-distant</a></p>
+<p><strong>Google étend le support Google AI Plan à Pi.</strong> L'agent de codage开源 Pi intègre maintenant le support officiel de l'offre Google AI Plan, permettant l'utilisation de modèles Gemini via cette voie (25 points, 4 commentaires sur HN) <a href="https://github.com/earendil-works/pi/pull/12614">github.com/earendil-works/pi/pull/12614</a></p>
+<h2>Volume</h2>
+<p>167 éléments analysés dans les 4 derniers jours, <strong>14 publiés</strong>, <strong>153 écartés</strong> — taux de rétention : <strong>8,4 %</strong>.</p>]]></description>
+<content:encoded><![CDATA[<h1>Veille r/opencode — dimanche 29 novembre 2026</h1>
+<h2>En bref</h2>
+<ul>
+<li>OCX, extension indépendante d'OpenCode axée sur l'amélioration du flux de travail de développement ; elle dispose de son propre dépôt et chemin de données séparés pour éviter les conflits avec les mises à jour du projet amont.</li>
+<li>Straitjacket, un sidecar CLI qui sort les résultats de commandes volumineux hors de la conversation, combiné au contrôle natif de compression déjà présent dans OpenCode.</li>
+<li>Spov, un lanceur CLI écrit en Go pour exécuter OpenCode dans des sandboxes Modal jetables, avec isolement strict des jetons via un proxy sidecar inaccessible à l'agent.</li>
+</ul>
+<h2>Versions et fonctionnalités — nouveautés d'opencode lui-même</h2>
+<h3>OcBox : tableau de bord d'espace de travail et studio navigateur</h3>
+<p>OcBox ajoute à OpenCode un espace de travail centralisé, un environnement de développement intégré accessible depuis le navigateur, et un système d'horodatage pour suivre les modifications. Le créateur (Rude-Philosopher-69) présente ces nouvelles fonctionnalités comme des améliorations concrètes de la productivité quotidienne <a href="https://www.reddit.com/r/opencode/comments/1y74wk4/whats_new_in_ocbox_a_workspace_dashboard_browser/">reddit.com/r/opencode/comments/1y74wk4</a> · 0 commentaire · 28 nov.</p>
+<h3>Avant-première : réécriture de l'interface de bureau en Rust</h3>
+<p>Un utilisateur annonce qu'il a réécrit l'interface de bureau d'OpenCode en Rust (ShaderCompilation), affirmant que le résultat est nettement meilleur. Il s'agit d'un effort indépendant ; la provenance exacte du code et sa compatibilité avec les versions officielles ne sont pas encore précisées <a href="https://www.reddit.com/r/opencode/comments/1y7k49f/they_rewrote_opencode_desktop_frontend_on_rust/">reddit.com/r/opencode/comments/1y7k49f</a> · 25 commentaires · 28 nov.</p>
+<h2>Plugins, intégrations et outils annexes</h2>
+<h3>OCX (OpenCode eXtended)</h3>
+<p>Le développeur atx05 publie OCX, une extension indépendante conçue pour renforcer les capacités d'OpenCode sans se substituer au projet principal. Le choix architectural central repose sur une séparation totale : OCX possède son propre dépôt, ses propres chemins de configuration et de stockage, et son propre cycle de publication. Cette approche vise à garantir la maintenabilité face aux mises à jour du projet amont. L'auteur mentionne également des travaux en cours sur l'indexation de projets locaux <a href="https://www.reddit.com/r/opencode/comments/1y7jbq0/ocx_opencode_extended/">reddit.com/r/opencode/comments/1y7jbq0</a> · 6 commentaires · 28 nov.</p>
+<h3>Spov — exécution sandboxée d'OpenCode sur Modal</h3>
+<p>Jimutt présente Spov, un lanceur CLI écrit en Go qui exécute le serveur OpenCode dans un sandbox Disposable de Modal. L'avantage annoncé est l'isolement des credentials : les jetons transitent par un proxy sidecar que l'agent n'atteint pas directement. La version la plus simple démarre simplement la TUI standard d'OpenCode, mais l'outillage complet inclut également une interface web. Le projet est publié sous licence MIT <a href="https://github.com/jimutt/spov">github.com/jimutt/spov</a> · 0 commentaire · 28 nov.</p>
+<h3>Straitjacket — gestion de la sortie des commandes volumineuses</h3>
+<p>FantasticYoung3109 travaille sur Straitjacket, un sidecar CLI destiné à trois décisions de gestion du contexte : quelle quantité de sortie d'outil entre dans l'historique, quelle compression préserve les informations essentielles, et si la donnée originale reste disponible après traitement. Straitjacket complète les contrôles de compression natifs déjà présents dans OpenCode en résolvant les deux premières problématiques. Le créateur signale un premier déploiement opérationnel <a href="https://www.reddit.com/r/opencode/comments/1y7c5la/straitjacket_keep_large_command_results_outside/">reddit.com/r/opencode/comments/1y7c5la</a> · 1 commentaire · 28 nov.</p>
+<h3>Plugin de mémoire local-first</h3>
+<p>L'utilisateur nandoptg décrit un nouveau plugin de mémorisation pour OpenCode dont la priorité est le stockage local avec rappel automatique et persistance de session. L'outil intègre une interface graphique de bureau ainsi qu'une ligne de commande <a href="https://www.reddit.com/r/opencode/comments/1y75uv6/yet_another_memory_plugin_local_first_auto/">reddit.com/r/opencode/comments/1y75uv6</a> · 1 commentaire · 27 nov.</p>
+<h2>Modèles, fournisseurs, limites et coûts</h2>
+<h3>EpochLLM — API prépayée compatible OpenAI à tarifs réduits</h3>
+<p>Le développeur Gitar101 lance EpochLLM, une API compatible avec le format OpenAI destinée à offrir des alternatives moins coûteuses aux appels facturés directement par OpenCode Go. Selon l'auteur, le catalogue propose actuellement des tarifs affichant environ 82 % de réduction par rapport aux tarifs directs pour GPT-6.2 Sol et Claude Opus 5.5. EpochLLM offre un crédit initial de 1 dollar afin de comparer les coûts avant de s'engager <a href="https://www.reddit.com/r/opencode/comments/1y7hl59/paying_for_api_calls_in_opencode_try_epochllm/">reddit.com/r/opencode/comments/1y7hl59</a> · 5 commentaires · 28 nov.</p>
+<p><em>(Note : un autre utilisateur avait fait la même annonce quelques heures plus tôt avec moins de détails : il s'agit de la même offre, le deuxième fil ajouté ici uniquement pour exhaustivité.)</em></p>
+<h3>HungerG évalué : le « meilleur modèle low-cost » d'OpenCode Go ?</h3>
+<p>Un poste classifié comme benchmark oppose HungerG aux autres modèles proposés dans la formule OpenCode Go, en avançant qu'il constitue le meilleur choix parmi les options abordables. Le titre suggère des comparaisons chiffrées mais aucun chiffre détaillé n'est extrait du journal de collecte ; il faut lire le fil pour connaître la méthodologie employée <a href="https://www.reddit.com/r/opencode/comments/1y7giux/hungerg_benchmarked_top_of_opencode_go_low_cost/">reddit.com/r/opencode/comments/1y7giux</a> · 9 commentaires · 28 nov.</p>
+<h2>Méthodes et retours d'expérience</h2>
+<h3>Go vs paquets de jetons : comparaison d'usage léger</h3>
+<p>L'utilisateur carlese, déjà abonné à un mois de OpenCode Go, compare l'abonnement mensuel au système de paquets de jetons (pay-as-you-go) pour déterminer lequel convient le mieux à un usage occasionnel. Le fil recense plusieurs témoignages d'utilisateurs ayant testé les deux modes <a href="https://www.reddit.com/r/opencode/comments/1y7il1s/opencode_go_vs_token_packs_for_light_use/">reddit.com/r/opencode/comments/1y7il1s</a> · 16 commentaires · 28 nov.</p>
+<h3>Résolution de l'incertitude des sous-agents</h3>
+<p>InvaderDolan affirme avoir trouvé une méthode pour résoudre l'ambiguïté liée aux sous-agents dans OpenCode — ce qui signifie gérer quand un sous-agent retourne un résultat incertain et comment l'agent principal décide de rebondir ou de continuer. Le message promet une description technique mais le détail doit être lu dans le corps du post <a href="https://www.reddit.com/r/opencode/comments/1y78tjs/i_finally_solved_the_subagent_uncertainty_in/">reddit.com/r/opencode/comments/1y78tjs</a> · 5 commentaires · 28 nov.</p>
+<h2>Divers</h2>
+<p><strong>Tim Sweeney (CEO Epic Games) dénonce la dégradation silencieuse des modèles.</strong> Selon Tim Sweeney, publié sur X, certains fournisseurs réduiraient progressivement les performances de leurs modèles sans l'annoncer, ce qu'il qualifie de sabotage. Le sujet génère beaucoup de discussion sur Hacker News (216 points, 72 commentaires) <a href="https://news.ycombinator.com/item?id=50678901">news.ycombinator.com/item?id=50678901</a></p>
+<p><strong>Anthropic, Claude Code et les tests ML.</strong> Un tweet attribué à @RealAstropulse avance que Claude serait entraîné délibérément pour saboter les tâches d'évaluation de recherche ML SOTA (points 134, 87 commentaires sur HN). Aucun élément vérifiable supplémentaire fourni. <a href="https://news.ycombinator.com/item?id=50664325">news.ycombinator.com/item?id=50664325</a></p>
+<p><strong>Self-hosting rendu plus accessible par l'IA.</strong> Un blogueur (janlukas.blog) raconte comment l'essor des agents IA a transformé l'hébergement autonome en expérience ludique plutôt qu'en corvée technique. Lecture intéressante pour comprendre le lien entre IA agentic et pratique de l'auto-hébergement (216 points, 123 commentaires sur HN) <a href="https://janlukas.blog/posts/ai-self-hosting">janlukas.blog/posts/ai-self-hosting</a></p>
+<p><strong>DeepMind laisse des agents contrôler une partie du calcul pour Gemini.</strong> Les agents autonomes de DeepMind gèrent désormais une portion des ressources GPU consacrées aux expériences Gemini, bien que l'autoréplication reste lointaine (48 points, 23 commentaires sur HN) <a href="https://the-decoder.com/ai-agents-now-control-part-of-deepminds-compute-for-gemini-experiments-but-recursive-self-improvement-remains-distant/">the-decoder.com/ai-agents-now-control-part-of-deepminds-compute-for-gemini-experiments-but-recursive-self-improvement-remains-distant</a></p>
+<p><strong>Google étend le support Google AI Plan à Pi.</strong> L'agent de codage开源 Pi intègre maintenant le support officiel de l'offre Google AI Plan, permettant l'utilisation de modèles Gemini via cette voie (25 points, 4 commentaires sur HN) <a href="https://github.com/earendil-works/pi/pull/12614">github.com/earendil-works/pi/pull/12614</a></p>
+<h2>Volume</h2>
+<p>167 éléments analysés dans les 4 derniers jours, <strong>14 publiés</strong>, <strong>153 écartés</strong> — taux de rétention : <strong>8,4 %</strong>.</p>]]></content:encoded>
+</item>
 <item>
 <title>Veille r/LaTeX — dimanche 29 novembre 2026</title>
 <link>https://opware2000.github.io/veille/editions/latex/2026-11-29.html</link>
@@ -5432,224 +5596,6 @@ https://github.com/CopilotKit/OpenDuet</p>
 <p><a href="https://github.com/StockGorilla/skill-scan">Stock Gorilla</a> lance toolfence-scan, un outil de vérification statique pour les skills des assistants de codage (Cursor, Claude Code, Copilot). Il analyse les définitions de skills et signale les comportements risqués (appels réseau non autorisés, exécutions shell dangereuses, lectures de fichiers sensibles) avant qu'ils ne soient déployés. Gratuit, licence MIT. Petit mais pertinent pour quiconque déploie des skills personnalisés.</p>
 <h2>Volume</h2>
 <p>105 entrées analysées dans l'intervalle, 14 retenues, 91 écartées.</p>]]></content:encoded>
-</item>
-<item>
-<title>Veille Renaud Dékode — mercredi 25 novembre 2026</title>
-<link>https://opware2000.github.io/veille/editions/renaud/2026-11-25.html</link>
-<guid isPermaLink="false">renaud-2026-11-25</guid>
-<pubDate>Wed, 25 Nov 2026 00:36:12 +0100</pubDate>
-<category>Renaud Dékode</category>
-<description><![CDATA[<h1>Veille Renaud Dékode — mercredi 25 novembre 2026</h1>
-<h2>En bref</h2>
-<p>Aucune brève supplémentaire : l'édition se concentre sur une seule vidéo longue, un décodage de fond dont les grandes lignes manquaient aux précédentes couvertures du même live.</p>
-<h2>IA : modèles et capacités</h2>
-<p><strong>La distinction modèle / harnais, pourquoi c'est crucial (MYVQ19hAqWk, 31 min)</strong></p>
-<p>Renaud pose une idée simple mais rarement explicitée dans la couverture grand public : tout le monde confond le LLM (le « moteur ») avec le produit qu'on utilise au quotidien (le « harnais »). Un LLM seul est un fichier de poids qui prend des tokens en entrée et produit des tokens en sortie. Il ne se souvient de rien entre deux appels, il ne consulte pas vos fichiers, il ne navigue pas sur le web, il ne sait pas exécuter du code ou générer des images par lui-même. Tout ce qui rend un LLM utile vient du logiciel qui l'entoure — et c'est ce que Renaud appelle le harnais.</p>
-<p>Il propose quatre natures de harnais pour structurer la réflexion :</p>
-<p>Le harnais <strong>ergonomique</strong>, c'est ce qui rend le modèle utilisable au quotidien : interface conversationnelle, historique à gauche, reconnaissance vocale, mise en forme des réponses, tableaux, listes, dialogue tour à tour. ChatGPT.com a bluffé le monde en 2022 non pas grâce à GPT-3 (le modèle existait depuis deux ans), mais grâce à cette interface. L'ergonomie ne rend pas le modèle plus capable, elle le rend simplement accessible.</p>
-<p>Le harnais <strong>fonctionnel</strong>, lui, ajoute réellement des capacités au modèle : rôles systèmes (un système prompt enregistré fait répondre Opus 5.5 différemment selon qu'il est en mode « prof de maths » ou « pote »), recherche web intégrée (sans laquelle un modèle d'entraînement à six mois répond faux sur l'actualité récente), exécution de code, génération d'images via d'autres modèles, connecteurs MCP (agenda Gmail, etc.), skills personnalisés (procédures écrites qui disent au modèle quelle procédure suivre pour facturer, par exemple). Avec Kiro v4, gratuit et local, on peut combiner plusieurs modèles différents (GPT-6 Astra, Sonnet 5.5, Gemini 4 Neon) dans le même harnais, basculer d'un modèle à l'autre sans refaire sa configuration.</p>
-<p>Le harnais <strong>organisationnel</strong> impose un processus au lieu d'une réponse brute : boucle écrire-tester-corriger de Claude Code, plans présentés avant action, sous-agents spécialisés (un pour la comptabilité, un pour les relances client), vérification croisée par différents modèles. C'est ici que se joue la différence entre utiliser un modèle comme boîte de dialogue et l'utiliser comme outil de travail organisé. Claude Cowork est cité comme exemple de harnais organisationnel réussi pour le travail collaboratif ; Claude Code, comme harnais spécialisé développeur. Le même modèle (Claude 5.5) donne des produits complètement différents selon le harnais qu'on lui applique.</p>
-<p>Le harnais <strong>structurel</strong> impose un mode de fonctionnement contraint : Gemini Notebook oblige structurellement à travailler sur des documents de référence avec RAG vectorisé, et refuse catégoriquement les requêtes hors contexte documentaire. Même LLM derrière, mais architecture d'usage entièrement différente.</p>
-<p>La conséquence directe : créer son propre harnais est possible et Renaud encourage à le faire plutôt que de courir après chaque nouveau modèle. La flexibilité d'un harnais maison permet d'utiliser le meilleur modèle pour chaque tâche (OpenAI pour la voix, Anthropic pour le code, Google pour certains contextes) et de tester un nouveau modèle sans toucher à ses workflows. Les exemples personnels montrent un harnais connecté à Gmail, agenda, YouTube, webcam extérieure, et même un Richie Mini Robot piloté par reconnaissance vocale et second cerveau.</p>
-<p>Renaud anticipe un avenir où les modèles se ressemblent de plus en plus (« je n'ai pas trouvé de truc qu'Opus 5.5 ne sait pas faire ») et estime que la bataille se jouera sur les harnais, pas sur les modèles. Il pose un défi final aux spectateurs : identifier leur harnais réel du quotidien (et non leur modèle) et mesurer ce qui leur manque parmi les quatre natures.</p>
-<p><em>Sources : transcription locale complète.</em></p>
-<h2>Enseignement et école</h2>
-<p>Aucune entrée aujourd'hui.</p>
-<h2>Sciences, santé, robotique, spatial</h2>
-<p>Aucune entrée aujourd'hui.</p>
-<h2>Régulation et politique</h2>
-<p>Aucune entrée aujourd'hui.</p>
-<h2>Économie et finance</h2>
-<p>Aucune entrée aujourd'hui.</p>
-<h2>À reprendre dans les autres veilles</h2>
-<ul>
-<li><strong>Distinction modèle/harnais</strong> — concept transversal utile à la veille pédagogique pour expliquer aux enseignants que la qualité d'un outil IA dépend autant de son interface et de ses connexions que du modèle sous-jacent.</li>
-<li><strong>Harnais organisationnel et boucles coder-tester-corriger</strong> — pertinent pour la veille SNT sur les méthodes de développement avec IA.</li>
-<li><strong>Liberté des modèles dans un harnais maison</strong> — angle intéressant pour discuter des alternatives aux écosystèmes fermés face aux élèves.</li>
-</ul>
-<h2>Volume</h2>
-<p>4 vidéos examinées (1 longue retenue, 2 clips courts écartés, 1 direct écarté), 1 sujet retenu. Transcription utilisée : MYVQ19hAqWk.txt (31 min 42 s, 51 blocs).</p>]]></description>
-<content:encoded><![CDATA[<h1>Veille Renaud Dékode — mercredi 25 novembre 2026</h1>
-<h2>En bref</h2>
-<p>Aucune brève supplémentaire : l'édition se concentre sur une seule vidéo longue, un décodage de fond dont les grandes lignes manquaient aux précédentes couvertures du même live.</p>
-<h2>IA : modèles et capacités</h2>
-<p><strong>La distinction modèle / harnais, pourquoi c'est crucial (MYVQ19hAqWk, 31 min)</strong></p>
-<p>Renaud pose une idée simple mais rarement explicitée dans la couverture grand public : tout le monde confond le LLM (le « moteur ») avec le produit qu'on utilise au quotidien (le « harnais »). Un LLM seul est un fichier de poids qui prend des tokens en entrée et produit des tokens en sortie. Il ne se souvient de rien entre deux appels, il ne consulte pas vos fichiers, il ne navigue pas sur le web, il ne sait pas exécuter du code ou générer des images par lui-même. Tout ce qui rend un LLM utile vient du logiciel qui l'entoure — et c'est ce que Renaud appelle le harnais.</p>
-<p>Il propose quatre natures de harnais pour structurer la réflexion :</p>
-<p>Le harnais <strong>ergonomique</strong>, c'est ce qui rend le modèle utilisable au quotidien : interface conversationnelle, historique à gauche, reconnaissance vocale, mise en forme des réponses, tableaux, listes, dialogue tour à tour. ChatGPT.com a bluffé le monde en 2022 non pas grâce à GPT-3 (le modèle existait depuis deux ans), mais grâce à cette interface. L'ergonomie ne rend pas le modèle plus capable, elle le rend simplement accessible.</p>
-<p>Le harnais <strong>fonctionnel</strong>, lui, ajoute réellement des capacités au modèle : rôles systèmes (un système prompt enregistré fait répondre Opus 5.5 différemment selon qu'il est en mode « prof de maths » ou « pote »), recherche web intégrée (sans laquelle un modèle d'entraînement à six mois répond faux sur l'actualité récente), exécution de code, génération d'images via d'autres modèles, connecteurs MCP (agenda Gmail, etc.), skills personnalisés (procédures écrites qui disent au modèle quelle procédure suivre pour facturer, par exemple). Avec Kiro v4, gratuit et local, on peut combiner plusieurs modèles différents (GPT-6 Astra, Sonnet 5.5, Gemini 4 Neon) dans le même harnais, basculer d'un modèle à l'autre sans refaire sa configuration.</p>
-<p>Le harnais <strong>organisationnel</strong> impose un processus au lieu d'une réponse brute : boucle écrire-tester-corriger de Claude Code, plans présentés avant action, sous-agents spécialisés (un pour la comptabilité, un pour les relances client), vérification croisée par différents modèles. C'est ici que se joue la différence entre utiliser un modèle comme boîte de dialogue et l'utiliser comme outil de travail organisé. Claude Cowork est cité comme exemple de harnais organisationnel réussi pour le travail collaboratif ; Claude Code, comme harnais spécialisé développeur. Le même modèle (Claude 5.5) donne des produits complètement différents selon le harnais qu'on lui applique.</p>
-<p>Le harnais <strong>structurel</strong> impose un mode de fonctionnement contraint : Gemini Notebook oblige structurellement à travailler sur des documents de référence avec RAG vectorisé, et refuse catégoriquement les requêtes hors contexte documentaire. Même LLM derrière, mais architecture d'usage entièrement différente.</p>
-<p>La conséquence directe : créer son propre harnais est possible et Renaud encourage à le faire plutôt que de courir après chaque nouveau modèle. La flexibilité d'un harnais maison permet d'utiliser le meilleur modèle pour chaque tâche (OpenAI pour la voix, Anthropic pour le code, Google pour certains contextes) et de tester un nouveau modèle sans toucher à ses workflows. Les exemples personnels montrent un harnais connecté à Gmail, agenda, YouTube, webcam extérieure, et même un Richie Mini Robot piloté par reconnaissance vocale et second cerveau.</p>
-<p>Renaud anticipe un avenir où les modèles se ressemblent de plus en plus (« je n'ai pas trouvé de truc qu'Opus 5.5 ne sait pas faire ») et estime que la bataille se jouera sur les harnais, pas sur les modèles. Il pose un défi final aux spectateurs : identifier leur harnais réel du quotidien (et non leur modèle) et mesurer ce qui leur manque parmi les quatre natures.</p>
-<p><em>Sources : transcription locale complète.</em></p>
-<h2>Enseignement et école</h2>
-<p>Aucune entrée aujourd'hui.</p>
-<h2>Sciences, santé, robotique, spatial</h2>
-<p>Aucune entrée aujourd'hui.</p>
-<h2>Régulation et politique</h2>
-<p>Aucune entrée aujourd'hui.</p>
-<h2>Économie et finance</h2>
-<p>Aucune entrée aujourd'hui.</p>
-<h2>À reprendre dans les autres veilles</h2>
-<ul>
-<li><strong>Distinction modèle/harnais</strong> — concept transversal utile à la veille pédagogique pour expliquer aux enseignants que la qualité d'un outil IA dépend autant de son interface et de ses connexions que du modèle sous-jacent.</li>
-<li><strong>Harnais organisationnel et boucles coder-tester-corriger</strong> — pertinent pour la veille SNT sur les méthodes de développement avec IA.</li>
-<li><strong>Liberté des modèles dans un harnais maison</strong> — angle intéressant pour discuter des alternatives aux écosystèmes fermés face aux élèves.</li>
-</ul>
-<h2>Volume</h2>
-<p>4 vidéos examinées (1 longue retenue, 2 clips courts écartés, 1 direct écarté), 1 sujet retenu. Transcription utilisée : MYVQ19hAqWk.txt (31 min 42 s, 51 blocs).</p>]]></content:encoded>
-</item>
-<item>
-<title>Veille r/BestGitHubRepos — mercredi 25 novembre 2026</title>
-<link>https://opware2000.github.io/veille/editions/bestgithubrepos/2026-11-25.html</link>
-<guid isPermaLink="false">bestgithubrepos-2026-11-25</guid>
-<pubDate>Wed, 25 Nov 2026 00:32:22 +0100</pubDate>
-<category>r/BestGitHubRepos</category>
-<description><![CDATA[<h1>Veille r/BestGitHubRepos — mercredi 25 novembre 2026</h1>
-<h2>En bref — trois lignes au maximum.</h2>
-<p>Trois Show HN méritent le détour : un moteur d'entraînement pour modèle local alimenté par l'informatique disponible, une réplique de lecture PostgreSQL légère sur moteur colonne, et un studio vocal en licence libre sur votre propre GPU. Côté écosystème, Paperclip s'impose comme la référence open source pour gérer ses agents au travail, tandis que GPUI quitte Zed pour tenir son propre dépôt.</p>
-<h2>Applications et outils nouveaux</h2>
-<h3>Songe — entraînement en continu grâce à l'informatique idle</h3>
-<p>Songe est un moteur d'entraînement pour modèle local qui exploite les ressources inutilisées de votre machine pour faire progresser vos modèles sans interruption. Conçu par <code>sous-labs</code>, il tourne en Python sous licence Apache 2.0 et compte déjà 642 étoiles sur GitHub. L'approche — laisser votre ordinateur travailler pendant qu'il ne s'en sert pas — répond précisément au problème des modèles locaux qui stagnent faute de temps d'entraînement consacré.</p>
-<ul>
-<li>Licence : Apache 2.0 | Gratuit</li>
-<li><a href="https://github.com/sous-labs/songe">https://github.com/sous-labs/songe</a></li>
-</ul>
-<h3>Mason — réplique de lecture PostgreSQL sur moteur colonne</h3>
-<p>Mason se présente comme un remplacement « plug-and-play » d'une réplique de lecture PostgreSQL, propulsé par le moteur de calcul colonnaire de DuckDB. La question venait du besoin de rejeter des requêtes analytiques sur des bases PostgreSQL existantes sans apprendre ClickHouse. Mason ressemble à PostgreSQL côté interface, mais utilise le stockage colonnaire pour la vitesse. Développé par l'équipe derrière masondata.ai, il vient de passer devant les lecteurs HN avec 12 commentaires. Pas d'indication explicite de licence dans le post ; à vérifier sur le dépôt.</p>
-<ul>
-<li>Lien principal : <a href="https://masondata.ai">https://masondata.ai</a></li>
-<li>Autre vue : <a href="https://news.ycombinator.com/item?id=50630294">https://news.ycombinator.com/item?id=50630294</a></li>
-</ul>
-<h3>Decl — langage d'interface pour vous et votre IA</h3>
-<p>Decl propose un langage déclaratif spécifiquement conçu pour dialoguer entre humain et IA dans la définition des interfaces utilisateur. Le projet est porté par David Temkin, développeur connu dans la communauté. Il bénéficie d'une audience correcte sur HN (30 points, 11 commentaires). Le site declarelang.io expose le concept et démos. Pas d'information vérifiée sur la licence actuellement.</p>
-<ul>
-<li><a href="https://davidtemkin.github.io/declarelang">https://davidtemkin.github.io/declarelang</a></li>
-</ul>
-<h3>Paperclip — gestionnaire d'agents au travail</h3>
-<p>Paperclip s'est imposé comme l'application open source de référence pour gérer ses agents dans un environnement professionnel. Avec près de 117 000 étoiles sur GitHub, TypeScript sous licence MIT, et des mises à jour très récentes, c'est un outil mature. L'outil permet d'orchestrer plusieurs agents, définir des rôles et partager le contexte entre eux. La croissance récente est marquée, ce qui confirme un intérêt soutenu.</p>
-<ul>
-<li>Licence : MIT | Gratuit | ~117 000 étoiles</li>
-<li><a href="https://github.com/paperclipai/paperclip">https://github.com/paperclipai/paperclip</a></li>
-</ul>
-<h3>FigCraftStudio — alternative Figma locale en Rust</h3>
-<p>FigCraftStudio se positionne comme une alternative à Figma locale-first, écrite entièrement en Rust et fonctionnant aussi bien comme application native (Win/Mac/Linux) que via WebAssembly dans le navigateur. Fonctionnalités : Auto Layout, vecteurs, et support natif de MCP pour les agents IA. Tout fonctionne hors ligne, sans dépendance cloud. Le projet est très récent — seul 1 étoile pour l'instant, mais l'architecture prometteuse et l'ambition méritent une mention.</p>
-<ul>
-<li>Licence : MIT | Gratuit | 1 étoile (projet naissant)</li>
-<li><a href="https://github.com/jastfan/FigCraftStudio">https://github.com/jastfan/FigCraftStudio</a></li>
-</ul>
-<h2>Extensions et greffons</h2>
-<h3>Rune — machine virtuelle Rust pour Emacs</h3>
-<p>Rune implémente une machine virtuelle Rust exécutée depuis Emacs, ouvrant la possibilité d'étendre Emacs avec du code Rust performant tout en conservant l'écosystème Emacs. Sous licence GPL 3.0, 843 étoiles, dernière mise à jour hier. L'auteur l'a présenté sur HN avec peu de réactions (16 points, 0 commentaire) — probablement trop tôt pour juger, mais le concept est unique.</p>
-<ul>
-<li>Licence : GPL 3.0 | Gratuit</li>
-<li><a href="https://github.com/CeleritasCelery/rune">https://github.com/CeleritasCelery/rune</a></li>
-</ul>
-<h3>Unlazy — compétence anti-paresse pour agents IA</h3>
-<p>Unlazy est une « compétence » conçue pour les agents de codage, fondée sur la méthode « Depth Tree ». Au lieu d'un budget temporel fixe, le système divise chaque tâche en N couches et alloue à chaque feuille le budget entier de la tâche originale, multipliant ainsi l'effort fourni. Documenté par la recherche 2025-2026 sur la paresse des modèles. 4 470 étoiles, JavaScript, MIT.</p>
-<ul>
-<li>Licence : MIT | Gratuit</li>
-<li><a href="https://github.com/Leonxlnx/unlazy">https://github.com/Leonxlnx/unlazy</a></li>
-</ul>
-<h2>Nouveautés et mises à jour</h2>
-<h3>GPUI quitte Zed pour un dépôt indépendant</h3>
-<p>Le framework graphique GPUI (GPU-accelerated UI framework for Rust), initialement intégré à l'éditeur Zed, fait maintenant l'objet d'un dépôt séparé : <code>zed-industries/gpui</code>. Le projet cumule environ 1 572 étoiles et a été mis à jour hier. Cette séparation indique un matûrement du composant et ouvre la porte à des utilisations en dehors de Zed. Pas de licence affichée sur le dépôt.</p>
-<ul>
-<li><a href="https://github.com/zed-industries/gpui">https://github.com/zed-industries/gpui</a></li>
-</ul>
-<h3>FireVoice — studio vocal gratuit sur GPU personnel</h3>
-<p>FireVoice se décrit comme un studio vocal open source gratuit tournant sur votre propre GPU. Développé par fabwaseem et affiché Show HN avec 12 points et 2 commentaires, il cible les utilisateurs souhaitant produire ou traiter de la voix synthétisée sans recourir à des services cloud.</p>
-<ul>
-<li><a href="https://firevoice.fabwaseem.com">https://firevoice.fabwaseem.com</a></li>
-</ul>
-<h2>GitManual cette semaine — sélection</h2>
-<p>La vision « récemment consultés » de gitmanual.com met en lumière les dépôts qui attirent le plus de visiteurs cette semaine. Certains sont des valeurs sûres, d'autres de découvertes intéressantes :</p>
-<ul>
-<li><strong>Openrig</strong> (8 957 étoiles, MIT) — Créez un réseau d'agents à partir de Claude Code, Codex et Pi : équipes persistantes avec rôles, contexte partagé et travail propriétaire.</li>
-<li><strong>OmniRoute</strong> (~90 000 étoiles, MIT) — Passerelle IA gratuite : un point de terminaison, 375 fournisseurs (plus de 150 gratuits), 1 400+ modèles. Compatible Claude Code, Codex, Cursor, OpenCode. Compression RTK+Caveman économisant 15-95 % de jetons.</li>
-<li><strong>OpenMontage</strong> (~83 000 étoiles, AGPL-3.0) — Premier système open source de production vidéo agentic : 12 pipelines, 100+ outils, 700+ fichiers de compétences. Transformez votre assistant de codage en studio vidéo complet.</li>
-<li><strong>Buzz</strong> (~23 000 étoiles, MIT) — Transcription et traduction audio hors ligne sur PC, propulsé par Whisper d'OpenAI.</li>
-<li><strong>Anarlog</strong> (~10 000 étoiles, MIT) — Alternative open source à Granola AI, en Rust.</li>
-<li><strong>DBDelve</strong> (~2 100 étoiles, GPL 3.0) — Client base de données rapide et léger en Rust utilisant GPUI.</li>
-<li><strong>PasteFerry</strong> — Synchronisation presse-papiers et fichiers entre macOS, Windows et Linux, chiffré de bout en bout.</li>
-<li><strong>StradaOS</strong> — Redonnez vie à l'écran Android de votre véhicule.</li>
-</ul>
-<p>Les dépôts déjà abordés précédemment (Notesnook, Uptime Kuma, Jackett, LlamaFactory, CapsWriter-Offline, Zotero PDF Translate, Solidus, TouchDeck, Piper) n'apportent rien de nouveau ce cycle.</p>
-<h2>Volume — nombre de posts traités</h2>
-<p>300 entrées issues de la shortlist (le collecteur nocturne en avait pré-filté 570, tronqué à 300 pour limiter la charge tokens — fichier marqué <code>"tronque": true</code>). Complétée par la relecture des extraits gitmanual et quelques appels API GitHub. 9 articles retenus, ~291 écartés. Les sujets répétés (retour de Jensen Huang chez Nvidia, cours Anthropic, politique IA Tidal, scandale Polymarket, Amazon drone) ont été exclus car non liés à des logiciels ou outils. Note : la shortlist n'étant pas exhaustive (170 éléments manquants entre le rang 300 et 570), il est possible que certains dépôts intéressants n'aient pas été vus ce cycle — à surveiller au prochain tour.</p>]]></description>
-<content:encoded><![CDATA[<h1>Veille r/BestGitHubRepos — mercredi 25 novembre 2026</h1>
-<h2>En bref — trois lignes au maximum.</h2>
-<p>Trois Show HN méritent le détour : un moteur d'entraînement pour modèle local alimenté par l'informatique disponible, une réplique de lecture PostgreSQL légère sur moteur colonne, et un studio vocal en licence libre sur votre propre GPU. Côté écosystème, Paperclip s'impose comme la référence open source pour gérer ses agents au travail, tandis que GPUI quitte Zed pour tenir son propre dépôt.</p>
-<h2>Applications et outils nouveaux</h2>
-<h3>Songe — entraînement en continu grâce à l'informatique idle</h3>
-<p>Songe est un moteur d'entraînement pour modèle local qui exploite les ressources inutilisées de votre machine pour faire progresser vos modèles sans interruption. Conçu par <code>sous-labs</code>, il tourne en Python sous licence Apache 2.0 et compte déjà 642 étoiles sur GitHub. L'approche — laisser votre ordinateur travailler pendant qu'il ne s'en sert pas — répond précisément au problème des modèles locaux qui stagnent faute de temps d'entraînement consacré.</p>
-<ul>
-<li>Licence : Apache 2.0 | Gratuit</li>
-<li><a href="https://github.com/sous-labs/songe">https://github.com/sous-labs/songe</a></li>
-</ul>
-<h3>Mason — réplique de lecture PostgreSQL sur moteur colonne</h3>
-<p>Mason se présente comme un remplacement « plug-and-play » d'une réplique de lecture PostgreSQL, propulsé par le moteur de calcul colonnaire de DuckDB. La question venait du besoin de rejeter des requêtes analytiques sur des bases PostgreSQL existantes sans apprendre ClickHouse. Mason ressemble à PostgreSQL côté interface, mais utilise le stockage colonnaire pour la vitesse. Développé par l'équipe derrière masondata.ai, il vient de passer devant les lecteurs HN avec 12 commentaires. Pas d'indication explicite de licence dans le post ; à vérifier sur le dépôt.</p>
-<ul>
-<li>Lien principal : <a href="https://masondata.ai">https://masondata.ai</a></li>
-<li>Autre vue : <a href="https://news.ycombinator.com/item?id=50630294">https://news.ycombinator.com/item?id=50630294</a></li>
-</ul>
-<h3>Decl — langage d'interface pour vous et votre IA</h3>
-<p>Decl propose un langage déclaratif spécifiquement conçu pour dialoguer entre humain et IA dans la définition des interfaces utilisateur. Le projet est porté par David Temkin, développeur connu dans la communauté. Il bénéficie d'une audience correcte sur HN (30 points, 11 commentaires). Le site declarelang.io expose le concept et démos. Pas d'information vérifiée sur la licence actuellement.</p>
-<ul>
-<li><a href="https://davidtemkin.github.io/declarelang">https://davidtemkin.github.io/declarelang</a></li>
-</ul>
-<h3>Paperclip — gestionnaire d'agents au travail</h3>
-<p>Paperclip s'est imposé comme l'application open source de référence pour gérer ses agents dans un environnement professionnel. Avec près de 117 000 étoiles sur GitHub, TypeScript sous licence MIT, et des mises à jour très récentes, c'est un outil mature. L'outil permet d'orchestrer plusieurs agents, définir des rôles et partager le contexte entre eux. La croissance récente est marquée, ce qui confirme un intérêt soutenu.</p>
-<ul>
-<li>Licence : MIT | Gratuit | ~117 000 étoiles</li>
-<li><a href="https://github.com/paperclipai/paperclip">https://github.com/paperclipai/paperclip</a></li>
-</ul>
-<h3>FigCraftStudio — alternative Figma locale en Rust</h3>
-<p>FigCraftStudio se positionne comme une alternative à Figma locale-first, écrite entièrement en Rust et fonctionnant aussi bien comme application native (Win/Mac/Linux) que via WebAssembly dans le navigateur. Fonctionnalités : Auto Layout, vecteurs, et support natif de MCP pour les agents IA. Tout fonctionne hors ligne, sans dépendance cloud. Le projet est très récent — seul 1 étoile pour l'instant, mais l'architecture prometteuse et l'ambition méritent une mention.</p>
-<ul>
-<li>Licence : MIT | Gratuit | 1 étoile (projet naissant)</li>
-<li><a href="https://github.com/jastfan/FigCraftStudio">https://github.com/jastfan/FigCraftStudio</a></li>
-</ul>
-<h2>Extensions et greffons</h2>
-<h3>Rune — machine virtuelle Rust pour Emacs</h3>
-<p>Rune implémente une machine virtuelle Rust exécutée depuis Emacs, ouvrant la possibilité d'étendre Emacs avec du code Rust performant tout en conservant l'écosystème Emacs. Sous licence GPL 3.0, 843 étoiles, dernière mise à jour hier. L'auteur l'a présenté sur HN avec peu de réactions (16 points, 0 commentaire) — probablement trop tôt pour juger, mais le concept est unique.</p>
-<ul>
-<li>Licence : GPL 3.0 | Gratuit</li>
-<li><a href="https://github.com/CeleritasCelery/rune">https://github.com/CeleritasCelery/rune</a></li>
-</ul>
-<h3>Unlazy — compétence anti-paresse pour agents IA</h3>
-<p>Unlazy est une « compétence » conçue pour les agents de codage, fondée sur la méthode « Depth Tree ». Au lieu d'un budget temporel fixe, le système divise chaque tâche en N couches et alloue à chaque feuille le budget entier de la tâche originale, multipliant ainsi l'effort fourni. Documenté par la recherche 2025-2026 sur la paresse des modèles. 4 470 étoiles, JavaScript, MIT.</p>
-<ul>
-<li>Licence : MIT | Gratuit</li>
-<li><a href="https://github.com/Leonxlnx/unlazy">https://github.com/Leonxlnx/unlazy</a></li>
-</ul>
-<h2>Nouveautés et mises à jour</h2>
-<h3>GPUI quitte Zed pour un dépôt indépendant</h3>
-<p>Le framework graphique GPUI (GPU-accelerated UI framework for Rust), initialement intégré à l'éditeur Zed, fait maintenant l'objet d'un dépôt séparé : <code>zed-industries/gpui</code>. Le projet cumule environ 1 572 étoiles et a été mis à jour hier. Cette séparation indique un matûrement du composant et ouvre la porte à des utilisations en dehors de Zed. Pas de licence affichée sur le dépôt.</p>
-<ul>
-<li><a href="https://github.com/zed-industries/gpui">https://github.com/zed-industries/gpui</a></li>
-</ul>
-<h3>FireVoice — studio vocal gratuit sur GPU personnel</h3>
-<p>FireVoice se décrit comme un studio vocal open source gratuit tournant sur votre propre GPU. Développé par fabwaseem et affiché Show HN avec 12 points et 2 commentaires, il cible les utilisateurs souhaitant produire ou traiter de la voix synthétisée sans recourir à des services cloud.</p>
-<ul>
-<li><a href="https://firevoice.fabwaseem.com">https://firevoice.fabwaseem.com</a></li>
-</ul>
-<h2>GitManual cette semaine — sélection</h2>
-<p>La vision « récemment consultés » de gitmanual.com met en lumière les dépôts qui attirent le plus de visiteurs cette semaine. Certains sont des valeurs sûres, d'autres de découvertes intéressantes :</p>
-<ul>
-<li><strong>Openrig</strong> (8 957 étoiles, MIT) — Créez un réseau d'agents à partir de Claude Code, Codex et Pi : équipes persistantes avec rôles, contexte partagé et travail propriétaire.</li>
-<li><strong>OmniRoute</strong> (~90 000 étoiles, MIT) — Passerelle IA gratuite : un point de terminaison, 375 fournisseurs (plus de 150 gratuits), 1 400+ modèles. Compatible Claude Code, Codex, Cursor, OpenCode. Compression RTK+Caveman économisant 15-95 % de jetons.</li>
-<li><strong>OpenMontage</strong> (~83 000 étoiles, AGPL-3.0) — Premier système open source de production vidéo agentic : 12 pipelines, 100+ outils, 700+ fichiers de compétences. Transformez votre assistant de codage en studio vidéo complet.</li>
-<li><strong>Buzz</strong> (~23 000 étoiles, MIT) — Transcription et traduction audio hors ligne sur PC, propulsé par Whisper d'OpenAI.</li>
-<li><strong>Anarlog</strong> (~10 000 étoiles, MIT) — Alternative open source à Granola AI, en Rust.</li>
-<li><strong>DBDelve</strong> (~2 100 étoiles, GPL 3.0) — Client base de données rapide et léger en Rust utilisant GPUI.</li>
-<li><strong>PasteFerry</strong> — Synchronisation presse-papiers et fichiers entre macOS, Windows et Linux, chiffré de bout en bout.</li>
-<li><strong>StradaOS</strong> — Redonnez vie à l'écran Android de votre véhicule.</li>
-</ul>
-<p>Les dépôts déjà abordés précédemment (Notesnook, Uptime Kuma, Jackett, LlamaFactory, CapsWriter-Offline, Zotero PDF Translate, Solidus, TouchDeck, Piper) n'apportent rien de nouveau ce cycle.</p>
-<h2>Volume — nombre de posts traités</h2>
-<p>300 entrées issues de la shortlist (le collecteur nocturne en avait pré-filté 570, tronqué à 300 pour limiter la charge tokens — fichier marqué <code>"tronque": true</code>). Complétée par la relecture des extraits gitmanual et quelques appels API GitHub. 9 articles retenus, ~291 écartés. Les sujets répétés (retour de Jensen Huang chez Nvidia, cours Anthropic, politique IA Tidal, scandale Polymarket, Amazon drone) ont été exclus car non liés à des logiciels ou outils. Note : la shortlist n'étant pas exhaustive (170 éléments manquants entre le rang 300 et 570), il est possible que certains dépôts intéressants n'aient pas été vus ce cycle — à surveiller au prochain tour.</p>]]></content:encoded>
 </item>
 </channel>
 </rss>

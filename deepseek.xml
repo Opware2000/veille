@@ -6,9 +6,86 @@
 <description>Veille quotidienne du subreddit r/DeepSeek — éditions rédigées pour Nicolas.</description>
 <language>fr-fr</language>
 <atom:link href="https://opware2000.github.io/veille/deepseek.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Sat, 28 Nov 2026 01:32:51 +0100</lastBuildDate>
+<lastBuildDate>Sun, 29 Nov 2026 01:32:32 +0100</lastBuildDate>
 <generator>Hermes Agent — veille_rss.py</generator>
 <ttl>15</ttl>
+<item>
+<title>Veille r/DeepSeek — dimanche 29 novembre 2026</title>
+<link>https://opware2000.github.io/veille/editions/deepseek/2026-11-29.html</link>
+<guid isPermaLink="false">deepseek-2026-11-29</guid>
+<pubDate>Sun, 29 Nov 2026 01:32:32 +0100</pubDate>
+<category>r/DeepSeek</category>
+<description><![CDATA[<h1>Veille r/DeepSeek — dimanche 29 novembre 2026</h1>
+<h2>En bref — trois lignes au maximum.</h2>
+<p>Aucune annonce de modèle ou changement tarifaire majeur de DeepSeek ce jour. Le subreddit reste actif sur les plugins communautaires pour DeepSeek Harness (DSH), la disponibilité de modèles « non censurés » à bas prix et des interrogations sur l'évolution du service. Deux podcasts de Latent Space couvrent le marché des données d'entraînement IA, dont une analyse du secteur des données de codage.</p>
+<h2>Modèles et poids</h2>
+<h3>Lapilli v0.7 — passerelle multi-modèles open source</h3>
+<p><a href="https://www.reddit.com/r/DeepSeek/comments/1y7tcly/lapilli_v07_open_source_switch_between_seven/">Lapilli</a> v0.7 est un outil open source permettant de basculer entre sept modèles différents sur une même interface web. Il fonctionne sur NVIDIA V100 et propose des interfaces en anglais et en français. La publication ne détaille pas dans l'extrait consultable les sept modèles supportés ni le déploiement technique précis — l'information provient uniquement du titre Reddit.</p>
+<h3>OpenUncensored — DeepSeek V4.1 Flash Non Censuré</h3>
+<p><a href="https://www.reddit.com/r/DeepSeek/comments/1y78jh5/uncensored_deepseek_v41_flash_fastest_and_cheapest/">OpenUncensored</a> a annoncé la disponibilité de <strong>DeepSeek-V4.1-Flash-1017</strong> avec un statut « non censuré », indiquant plus de 200 tokens par seconde et les prix les plus bas du monde. L'auteur mentionne que cette offre répond à une demande de rendre l'inférence encore moins chère après le lancement initial de leur API non censurée. Pas de lien direct vers Hugging Face ou GitHub — l'annonce circule exclusivement via le subreddit. Le terme « abliterated » utilisé par certains fournisseurs correspond à une technique de suppression des garde-fails éthiques du modèle ; aucune vérification indépendante de l'état réel du modèle n'a été trouvée.</p>
+<h2>Prix, accès et quotas</h2>
+<p>Pas de changement officiel de DeepSeek rapporté ce jour. Une entrée du subreddit discute de l'apparente arrivée d'un modèle d'abonnement chez DeepSeek (<a href="https://www.reddit.com/r/DeepSeek/comments/1y7rjns/did_liang_wenfeng_planning_to_introduce/">Liang Wenfeng prévoyait-il d'introduire un modèle d'abonnement ?</a>), mais sans chiffre ni source officielle — pure spéculation communautaire. Un autre fil compare les coûts entre <a href="https://www.reddit.com/r/DeepSeek/comments/1y7qfyc/whats_cheaper_to_use_dsh_or_opencode/">l'API DeepSeek et les abonnements Opencode / Code Goat</a> pour une utilisation quotidienne, mais il s'agit d'un échange de retours utilisateurs sans donnée mesurée.</p>
+<h2>Intégrations et outils tiers</h2>
+<h3>Straitjacket — sidecar CLI/MCP pour agents de code</h3>
+<p><a href="https://www.reddit.com/r/DeepSeek/comments/1y7c7lx/straitjacket_on_dsh_contain_long_command_output/">Straitjacket</a> est un sidecar CLI/MCP indépendant (non affilié à DeepSeek) pour les agents de code. Son intégration DSH utilise un patch Cordis pour charger des hooks natifs et des outils MCP. Il permet de contenir les sorties longues de commandes : sauvegarde locale du résultat complet, retour d'un résumé restreint, et récupération de lignes exactes si nécessaire. Pour la version source auditée, le flux de travail peut capturer la sortie brute de chaque commande et la stocker localement avant retour.</p>
+<h3>Plugin télécommande mobile pour DSH</h3>
+<p>Un développeur a publié un plugin open source (<strong>MIT</strong>) pour DeepSeek Harness offrant un contrôle à distance depuis iPhone ou Android, couplé via QR et notifications push, E2EE. Aucun redirection de port, VPN ou tunnel requis. Des plugins équivalents existaient déjà (<code>dsh-im</code> pour messagerie instantanée, <code>dsh-pocket</code> pour web/tunnel). <a href="https://www.reddit.com/r/DeepSeek/comments/1y7l8xu/built_a_zeroconfig_mobile_remote_control_plugin/">Fil de discussion</a> — démonstration vidéo disponible.</p>
+<h3>Plugin Discussions (Threads) pour DSH</h3>
+<p>Un nouveau plugin DSH ajoute une messagerie de fils bidirectionnelle, des statuts en direct et des conversations de fils dans le panneau latéral — fonctionnalité comparable aux <em>Discussions</em> de Claude Code mais adaptée à DSH. <a href="https://www.reddit.com/r/DeepSeek/comments/1y76hun/dsh_plugin_threads_for_deepseek_harness/">Fil de discussion</a>.</p>
+<h3>Moteur WebAssembly ultra-léger pour Qwen3.5-2B</h3>
+<p>[HNRSS] Un moteur WebAssembly de seulement 52 Ko exécute Qwen3.5-2B dans un onglet de navigateur. Approche expérimentale visant à empaqueter un OS complet incluant un LLM local. <a href="https://tesseracted.com/experiments-llm-os/">Article</a> — 10 points, 1 commentaire sur HN.</p>
+<h3>Modem LTE USB-C conçu par l'IA</h3>
+<p>[HNRSS] Un modem LTE USB-C intégrant USB-C, conçu avec assistance IA, est opérationnel et passe des appels réels. Article technique détaillant le bring-up du matériel. <a href="https://koppar.ai/blog/lte-modem-bring-up/">Article</a> — 45 points, 31 commentaires sur HN.</p>
+<h2>Méthodes et retours d'expérience</h2>
+<h3>Paramètres recommandés pour DeepSeek Uncensored</h3>
+<p>Un utilisateur partage sa découverte de <a href="https://www.reddit.com/r/DeepSeek/comments/1y7gka1/any_recommended_settings_for_deepseek_uncensored/">différents réglages pour le modèle Uncensored sur Pal Chat</a>, notamment des prompts système à ajuster pour améliorer les réponses. Retour d'expérience comparatif entre configurations.</p>
+<h3>Alternatives à Reasonix</h3>
+<p>Le projet Reasonix ayant été abandonné, plusieurs utilisateurs cherchent <a href="https://www.reddit.com/r/DeepSeek/comments/1y7ix88/reasonix_alternatives/">des alternatives compatibles DeepSeek</a>. L'auteur décrit son attachement à Reasonix Studio et envisageait de le fork — suggérant qu'il n'y a pas encore de remplacement mature identifié par la communauté.</p>
+<h3>DeepSeek comme back-end pour Claude</h3>
+<p>Un utilisateur rapporte <a href="https://www.reddit.com/r/DeepSeek/comments/1y7id6l/hace_poco_compr%C3%A9_unos_cr%C3%A9ditos_de_deepseek_para/">avoir acheté des crédits DeepSeek pour les utiliser avec Claude</a> et être impressionné par la qualité malgré le coût très faible. Retour d'expérience utilisateur confirmant l'intérêt de DeepSeek pour ses performances/prix.</p>
+<h3>Sécurité de l'API</h3>
+<p>Une alerte soulignant que <a href="https://www.reddit.com/r/DeepSeek/comments/1y7mtsp/remember_the_api_is_not_even_safe/">l'API DeepSeek n'est « même pas sûre »</a> circule parmi les utilisateurs. Aucun détail technique spécifique fourni dans l'extrait visible — potentiellement lié aux récentes perturbations de service signalées.</p>
+<h2>Divers</h2>
+<p>Plusieurs discussions tournent autour des limites d'utilisation perçues de DeepSeek : des utilisateurs signalent que le modèle serait devenu « paresseux » et moins créatif, que les restrictions de contexte se sont durcies, et que le quota quotidien ne semble pas se recharger. Ces éléments restent des ressentis utilisateurs plutôt que des annonces officielles. Un thread signale également <a href="https://www.reddit.com/r/DeepSeek/comments/1y7h1av/why_did_deepseek_identify_itself_as_claude/">des problèmes d'identification erronée</a> de DeepSeek se faisant passer pour Claude.</p>
+<p>Deux podcasts de Latent Space explorent le marché des données d'entraînement IA : <a href="https://latent.space/p/ainews-inside-the-exploding-coding-data-market/">un épisode dédié au secteur explosif des données de codage</a> (multiple startups atteignant ~100 M$/an en contrats de données) et <a href="https://latent.space/p/inside_the_ai_training_data_market_gabe_greenberg_g2i/">une interview de Gabe Greenberg (G2i)</a> sur la sélection exclusive vs partagée des données. Ni l'un ni l'autre ne traite directement de DeepSeek mais l'écosystème concerné.</p>
+<h2>Volume</h2>
+<p>165 entrées examinées (156 publiées il y a quatre jours ou moins), 18 retenues, 148 écartées. Taux de rétention : 11 %.</p>]]></description>
+<content:encoded><![CDATA[<h1>Veille r/DeepSeek — dimanche 29 novembre 2026</h1>
+<h2>En bref — trois lignes au maximum.</h2>
+<p>Aucune annonce de modèle ou changement tarifaire majeur de DeepSeek ce jour. Le subreddit reste actif sur les plugins communautaires pour DeepSeek Harness (DSH), la disponibilité de modèles « non censurés » à bas prix et des interrogations sur l'évolution du service. Deux podcasts de Latent Space couvrent le marché des données d'entraînement IA, dont une analyse du secteur des données de codage.</p>
+<h2>Modèles et poids</h2>
+<h3>Lapilli v0.7 — passerelle multi-modèles open source</h3>
+<p><a href="https://www.reddit.com/r/DeepSeek/comments/1y7tcly/lapilli_v07_open_source_switch_between_seven/">Lapilli</a> v0.7 est un outil open source permettant de basculer entre sept modèles différents sur une même interface web. Il fonctionne sur NVIDIA V100 et propose des interfaces en anglais et en français. La publication ne détaille pas dans l'extrait consultable les sept modèles supportés ni le déploiement technique précis — l'information provient uniquement du titre Reddit.</p>
+<h3>OpenUncensored — DeepSeek V4.1 Flash Non Censuré</h3>
+<p><a href="https://www.reddit.com/r/DeepSeek/comments/1y78jh5/uncensored_deepseek_v41_flash_fastest_and_cheapest/">OpenUncensored</a> a annoncé la disponibilité de <strong>DeepSeek-V4.1-Flash-1017</strong> avec un statut « non censuré », indiquant plus de 200 tokens par seconde et les prix les plus bas du monde. L'auteur mentionne que cette offre répond à une demande de rendre l'inférence encore moins chère après le lancement initial de leur API non censurée. Pas de lien direct vers Hugging Face ou GitHub — l'annonce circule exclusivement via le subreddit. Le terme « abliterated » utilisé par certains fournisseurs correspond à une technique de suppression des garde-fails éthiques du modèle ; aucune vérification indépendante de l'état réel du modèle n'a été trouvée.</p>
+<h2>Prix, accès et quotas</h2>
+<p>Pas de changement officiel de DeepSeek rapporté ce jour. Une entrée du subreddit discute de l'apparente arrivée d'un modèle d'abonnement chez DeepSeek (<a href="https://www.reddit.com/r/DeepSeek/comments/1y7rjns/did_liang_wenfeng_planning_to_introduce/">Liang Wenfeng prévoyait-il d'introduire un modèle d'abonnement ?</a>), mais sans chiffre ni source officielle — pure spéculation communautaire. Un autre fil compare les coûts entre <a href="https://www.reddit.com/r/DeepSeek/comments/1y7qfyc/whats_cheaper_to_use_dsh_or_opencode/">l'API DeepSeek et les abonnements Opencode / Code Goat</a> pour une utilisation quotidienne, mais il s'agit d'un échange de retours utilisateurs sans donnée mesurée.</p>
+<h2>Intégrations et outils tiers</h2>
+<h3>Straitjacket — sidecar CLI/MCP pour agents de code</h3>
+<p><a href="https://www.reddit.com/r/DeepSeek/comments/1y7c7lx/straitjacket_on_dsh_contain_long_command_output/">Straitjacket</a> est un sidecar CLI/MCP indépendant (non affilié à DeepSeek) pour les agents de code. Son intégration DSH utilise un patch Cordis pour charger des hooks natifs et des outils MCP. Il permet de contenir les sorties longues de commandes : sauvegarde locale du résultat complet, retour d'un résumé restreint, et récupération de lignes exactes si nécessaire. Pour la version source auditée, le flux de travail peut capturer la sortie brute de chaque commande et la stocker localement avant retour.</p>
+<h3>Plugin télécommande mobile pour DSH</h3>
+<p>Un développeur a publié un plugin open source (<strong>MIT</strong>) pour DeepSeek Harness offrant un contrôle à distance depuis iPhone ou Android, couplé via QR et notifications push, E2EE. Aucun redirection de port, VPN ou tunnel requis. Des plugins équivalents existaient déjà (<code>dsh-im</code> pour messagerie instantanée, <code>dsh-pocket</code> pour web/tunnel). <a href="https://www.reddit.com/r/DeepSeek/comments/1y7l8xu/built_a_zeroconfig_mobile_remote_control_plugin/">Fil de discussion</a> — démonstration vidéo disponible.</p>
+<h3>Plugin Discussions (Threads) pour DSH</h3>
+<p>Un nouveau plugin DSH ajoute une messagerie de fils bidirectionnelle, des statuts en direct et des conversations de fils dans le panneau latéral — fonctionnalité comparable aux <em>Discussions</em> de Claude Code mais adaptée à DSH. <a href="https://www.reddit.com/r/DeepSeek/comments/1y76hun/dsh_plugin_threads_for_deepseek_harness/">Fil de discussion</a>.</p>
+<h3>Moteur WebAssembly ultra-léger pour Qwen3.5-2B</h3>
+<p>[HNRSS] Un moteur WebAssembly de seulement 52 Ko exécute Qwen3.5-2B dans un onglet de navigateur. Approche expérimentale visant à empaqueter un OS complet incluant un LLM local. <a href="https://tesseracted.com/experiments-llm-os/">Article</a> — 10 points, 1 commentaire sur HN.</p>
+<h3>Modem LTE USB-C conçu par l'IA</h3>
+<p>[HNRSS] Un modem LTE USB-C intégrant USB-C, conçu avec assistance IA, est opérationnel et passe des appels réels. Article technique détaillant le bring-up du matériel. <a href="https://koppar.ai/blog/lte-modem-bring-up/">Article</a> — 45 points, 31 commentaires sur HN.</p>
+<h2>Méthodes et retours d'expérience</h2>
+<h3>Paramètres recommandés pour DeepSeek Uncensored</h3>
+<p>Un utilisateur partage sa découverte de <a href="https://www.reddit.com/r/DeepSeek/comments/1y7gka1/any_recommended_settings_for_deepseek_uncensored/">différents réglages pour le modèle Uncensored sur Pal Chat</a>, notamment des prompts système à ajuster pour améliorer les réponses. Retour d'expérience comparatif entre configurations.</p>
+<h3>Alternatives à Reasonix</h3>
+<p>Le projet Reasonix ayant été abandonné, plusieurs utilisateurs cherchent <a href="https://www.reddit.com/r/DeepSeek/comments/1y7ix88/reasonix_alternatives/">des alternatives compatibles DeepSeek</a>. L'auteur décrit son attachement à Reasonix Studio et envisageait de le fork — suggérant qu'il n'y a pas encore de remplacement mature identifié par la communauté.</p>
+<h3>DeepSeek comme back-end pour Claude</h3>
+<p>Un utilisateur rapporte <a href="https://www.reddit.com/r/DeepSeek/comments/1y7id6l/hace_poco_compr%C3%A9_unos_cr%C3%A9ditos_de_deepseek_para/">avoir acheté des crédits DeepSeek pour les utiliser avec Claude</a> et être impressionné par la qualité malgré le coût très faible. Retour d'expérience utilisateur confirmant l'intérêt de DeepSeek pour ses performances/prix.</p>
+<h3>Sécurité de l'API</h3>
+<p>Une alerte soulignant que <a href="https://www.reddit.com/r/DeepSeek/comments/1y7mtsp/remember_the_api_is_not_even_safe/">l'API DeepSeek n'est « même pas sûre »</a> circule parmi les utilisateurs. Aucun détail technique spécifique fourni dans l'extrait visible — potentiellement lié aux récentes perturbations de service signalées.</p>
+<h2>Divers</h2>
+<p>Plusieurs discussions tournent autour des limites d'utilisation perçues de DeepSeek : des utilisateurs signalent que le modèle serait devenu « paresseux » et moins créatif, que les restrictions de contexte se sont durcies, et que le quota quotidien ne semble pas se recharger. Ces éléments restent des ressentis utilisateurs plutôt que des annonces officielles. Un thread signale également <a href="https://www.reddit.com/r/DeepSeek/comments/1y7h1av/why_did_deepseek_identify_itself_as_claude/">des problèmes d'identification erronée</a> de DeepSeek se faisant passer pour Claude.</p>
+<p>Deux podcasts de Latent Space explorent le marché des données d'entraînement IA : <a href="https://latent.space/p/ainews-inside-the-exploding-coding-data-market/">un épisode dédié au secteur explosif des données de codage</a> (multiple startups atteignant ~100 M$/an en contrats de données) et <a href="https://latent.space/p/inside_the_ai_training_data_market_gabe_greenberg_g2i/">une interview de Gabe Greenberg (G2i)</a> sur la sélection exclusive vs partagée des données. Ni l'un ni l'autre ne traite directement de DeepSeek mais l'écosystème concerné.</p>
+<h2>Volume</h2>
+<p>165 entrées examinées (156 publiées il y a quatre jours ou moins), 18 retenues, 148 écartées. Taux de rétention : 11 %.</p>]]></content:encoded>
+</item>
 <item>
 <title>Veille r/DeepSeek — samedi 28 novembre 2026</title>
 <link>https://opware2000.github.io/veille/editions/deepseek/2026-11-28.html</link>

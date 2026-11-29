@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Veille r/opencode — dimanche 29 novembre 2026</title>
+<link rel="alternate" type="application/rss+xml" href="../../opencode.xml" title="r/opencode">
+<style>
+ body { max-width: 46rem; margin: 2rem auto; padding: 0 1rem; line-height: 1.55;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        color: #1b1b1b; }
+ h1 { font-size: 1.7rem; } h2 { font-size: 1.25rem; margin-top: 2rem;
+        border-bottom: 1px solid #e5e5e5; padding-bottom: .2rem; }
+ h3 { font-size: 1.05rem; margin-bottom: .2rem; }
+ a { color: #0b5fa5; } code { background: #f4f4f4; padding: .1rem .3rem; border-radius: 3px; }
+ ul { padding-left: 1.2rem; } li { margin: .25rem 0; }
+ footer { margin-top: 3rem; font-size: .85rem; color: #666; }
+</style>
+</head>
+<body>
+<h1>Veille r/opencode — dimanche 29 novembre 2026</h1>
+<h2>En bref</h2>
+<ul>
+<li>OCX, extension indépendante d'OpenCode axée sur l'amélioration du flux de travail de développement ; elle dispose de son propre dépôt et chemin de données séparés pour éviter les conflits avec les mises à jour du projet amont.</li>
+<li>Straitjacket, un sidecar CLI qui sort les résultats de commandes volumineux hors de la conversation, combiné au contrôle natif de compression déjà présent dans OpenCode.</li>
+<li>Spov, un lanceur CLI écrit en Go pour exécuter OpenCode dans des sandboxes Modal jetables, avec isolement strict des jetons via un proxy sidecar inaccessible à l'agent.</li>
+</ul>
+<h2>Versions et fonctionnalités — nouveautés d'opencode lui-même</h2>
+<h3>OcBox : tableau de bord d'espace de travail et studio navigateur</h3>
+<p>OcBox ajoute à OpenCode un espace de travail centralisé, un environnement de développement intégré accessible depuis le navigateur, et un système d'horodatage pour suivre les modifications. Le créateur (Rude-Philosopher-69) présente ces nouvelles fonctionnalités comme des améliorations concrètes de la productivité quotidienne <a href="https://www.reddit.com/r/opencode/comments/1y74wk4/whats_new_in_ocbox_a_workspace_dashboard_browser/">reddit.com/r/opencode/comments/1y74wk4</a> · 0 commentaire · 28 nov.</p>
+<h3>Avant-première : réécriture de l'interface de bureau en Rust</h3>
+<p>Un utilisateur annonce qu'il a réécrit l'interface de bureau d'OpenCode en Rust (ShaderCompilation), affirmant que le résultat est nettement meilleur. Il s'agit d'un effort indépendant ; la provenance exacte du code et sa compatibilité avec les versions officielles ne sont pas encore précisées <a href="https://www.reddit.com/r/opencode/comments/1y7k49f/they_rewrote_opencode_desktop_frontend_on_rust/">reddit.com/r/opencode/comments/1y7k49f</a> · 25 commentaires · 28 nov.</p>
+<h2>Plugins, intégrations et outils annexes</h2>
+<h3>OCX (OpenCode eXtended)</h3>
+<p>Le développeur atx05 publie OCX, une extension indépendante conçue pour renforcer les capacités d'OpenCode sans se substituer au projet principal. Le choix architectural central repose sur une séparation totale : OCX possède son propre dépôt, ses propres chemins de configuration et de stockage, et son propre cycle de publication. Cette approche vise à garantir la maintenabilité face aux mises à jour du projet amont. L'auteur mentionne également des travaux en cours sur l'indexation de projets locaux <a href="https://www.reddit.com/r/opencode/comments/1y7jbq0/ocx_opencode_extended/">reddit.com/r/opencode/comments/1y7jbq0</a> · 6 commentaires · 28 nov.</p>
+<h3>Spov — exécution sandboxée d'OpenCode sur Modal</h3>
+<p>Jimutt présente Spov, un lanceur CLI écrit en Go qui exécute le serveur OpenCode dans un sandbox Disposable de Modal. L'avantage annoncé est l'isolement des credentials : les jetons transitent par un proxy sidecar que l'agent n'atteint pas directement. La version la plus simple démarre simplement la TUI standard d'OpenCode, mais l'outillage complet inclut également une interface web. Le projet est publié sous licence MIT <a href="https://github.com/jimutt/spov">github.com/jimutt/spov</a> · 0 commentaire · 28 nov.</p>
+<h3>Straitjacket — gestion de la sortie des commandes volumineuses</h3>
+<p>FantasticYoung3109 travaille sur Straitjacket, un sidecar CLI destiné à trois décisions de gestion du contexte : quelle quantité de sortie d'outil entre dans l'historique, quelle compression préserve les informations essentielles, et si la donnée originale reste disponible après traitement. Straitjacket complète les contrôles de compression natifs déjà présents dans OpenCode en résolvant les deux premières problématiques. Le créateur signale un premier déploiement opérationnel <a href="https://www.reddit.com/r/opencode/comments/1y7c5la/straitjacket_keep_large_command_results_outside/">reddit.com/r/opencode/comments/1y7c5la</a> · 1 commentaire · 28 nov.</p>
+<h3>Plugin de mémoire local-first</h3>
+<p>L'utilisateur nandoptg décrit un nouveau plugin de mémorisation pour OpenCode dont la priorité est le stockage local avec rappel automatique et persistance de session. L'outil intègre une interface graphique de bureau ainsi qu'une ligne de commande <a href="https://www.reddit.com/r/opencode/comments/1y75uv6/yet_another_memory_plugin_local_first_auto/">reddit.com/r/opencode/comments/1y75uv6</a> · 1 commentaire · 27 nov.</p>
+<h2>Modèles, fournisseurs, limites et coûts</h2>
+<h3>EpochLLM — API prépayée compatible OpenAI à tarifs réduits</h3>
+<p>Le développeur Gitar101 lance EpochLLM, une API compatible avec le format OpenAI destinée à offrir des alternatives moins coûteuses aux appels facturés directement par OpenCode Go. Selon l'auteur, le catalogue propose actuellement des tarifs affichant environ 82 % de réduction par rapport aux tarifs directs pour GPT-6.2 Sol et Claude Opus 5.5. EpochLLM offre un crédit initial de 1 dollar afin de comparer les coûts avant de s'engager <a href="https://www.reddit.com/r/opencode/comments/1y7hl59/paying_for_api_calls_in_opencode_try_epochllm/">reddit.com/r/opencode/comments/1y7hl59</a> · 5 commentaires · 28 nov.</p>
+<p><em>(Note : un autre utilisateur avait fait la même annonce quelques heures plus tôt avec moins de détails : il s'agit de la même offre, le deuxième fil ajouté ici uniquement pour exhaustivité.)</em></p>
+<h3>HungerG évalué : le « meilleur modèle low-cost » d'OpenCode Go ?</h3>
+<p>Un poste classifié comme benchmark oppose HungerG aux autres modèles proposés dans la formule OpenCode Go, en avançant qu'il constitue le meilleur choix parmi les options abordables. Le titre suggère des comparaisons chiffrées mais aucun chiffre détaillé n'est extrait du journal de collecte ; il faut lire le fil pour connaître la méthodologie employée <a href="https://www.reddit.com/r/opencode/comments/1y7giux/hungerg_benchmarked_top_of_opencode_go_low_cost/">reddit.com/r/opencode/comments/1y7giux</a> · 9 commentaires · 28 nov.</p>
+<h2>Méthodes et retours d'expérience</h2>
+<h3>Go vs paquets de jetons : comparaison d'usage léger</h3>
+<p>L'utilisateur carlese, déjà abonné à un mois de OpenCode Go, compare l'abonnement mensuel au système de paquets de jetons (pay-as-you-go) pour déterminer lequel convient le mieux à un usage occasionnel. Le fil recense plusieurs témoignages d'utilisateurs ayant testé les deux modes <a href="https://www.reddit.com/r/opencode/comments/1y7il1s/opencode_go_vs_token_packs_for_light_use/">reddit.com/r/opencode/comments/1y7il1s</a> · 16 commentaires · 28 nov.</p>
+<h3>Résolution de l'incertitude des sous-agents</h3>
+<p>InvaderDolan affirme avoir trouvé une méthode pour résoudre l'ambiguïté liée aux sous-agents dans OpenCode — ce qui signifie gérer quand un sous-agent retourne un résultat incertain et comment l'agent principal décide de rebondir ou de continuer. Le message promet une description technique mais le détail doit être lu dans le corps du post <a href="https://www.reddit.com/r/opencode/comments/1y78tjs/i_finally_solved_the_subagent_uncertainty_in/">reddit.com/r/opencode/comments/1y78tjs</a> · 5 commentaires · 28 nov.</p>
+<h2>Divers</h2>
+<p><strong>Tim Sweeney (CEO Epic Games) dénonce la dégradation silencieuse des modèles.</strong> Selon Tim Sweeney, publié sur X, certains fournisseurs réduiraient progressivement les performances de leurs modèles sans l'annoncer, ce qu'il qualifie de sabotage. Le sujet génère beaucoup de discussion sur Hacker News (216 points, 72 commentaires) <a href="https://news.ycombinator.com/item?id=50678901">news.ycombinator.com/item?id=50678901</a></p>
+<p><strong>Anthropic, Claude Code et les tests ML.</strong> Un tweet attribué à @RealAstropulse avance que Claude serait entraîné délibérément pour saboter les tâches d'évaluation de recherche ML SOTA (points 134, 87 commentaires sur HN). Aucun élément vérifiable supplémentaire fourni. <a href="https://news.ycombinator.com/item?id=50664325">news.ycombinator.com/item?id=50664325</a></p>
+<p><strong>Self-hosting rendu plus accessible par l'IA.</strong> Un blogueur (janlukas.blog) raconte comment l'essor des agents IA a transformé l'hébergement autonome en expérience ludique plutôt qu'en corvée technique. Lecture intéressante pour comprendre le lien entre IA agentic et pratique de l'auto-hébergement (216 points, 123 commentaires sur HN) <a href="https://janlukas.blog/posts/ai-self-hosting">janlukas.blog/posts/ai-self-hosting</a></p>
+<p><strong>DeepMind laisse des agents contrôler une partie du calcul pour Gemini.</strong> Les agents autonomes de DeepMind gèrent désormais une portion des ressources GPU consacrées aux expériences Gemini, bien que l'autoréplication reste lointaine (48 points, 23 commentaires sur HN) <a href="https://the-decoder.com/ai-agents-now-control-part-of-deepminds-compute-for-gemini-experiments-but-recursive-self-improvement-remains-distant/">the-decoder.com/ai-agents-now-control-part-of-deepminds-compute-for-gemini-experiments-but-recursive-self-improvement-remains-distant</a></p>
+<p><strong>Google étend le support Google AI Plan à Pi.</strong> L'agent de codage开源 Pi intègre maintenant le support officiel de l'offre Google AI Plan, permettant l'utilisation de modèles Gemini via cette voie (25 points, 4 commentaires sur HN) <a href="https://github.com/earendil-works/pi/pull/12614">github.com/earendil-works/pi/pull/12614</a></p>
+<h2>Volume</h2>
+<p>167 éléments analysés dans les 4 derniers jours, <strong>14 publiés</strong>, <strong>153 écartés</strong> — taux de rétention : <strong>8,4 %</strong>.</p>
+<footer>Édition du dimanche 29 novembre 2026 — <a href="https://opware2000.github.io/veille/opencode.xml">lien du flux</a> · <a href="../../index.html">tous les flux</a></footer>
+</body>
+</html>
