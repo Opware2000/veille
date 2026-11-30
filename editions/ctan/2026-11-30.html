@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Veille CTAN — lundi 30 novembre 2026</title>
+<link rel="alternate" type="application/rss+xml" href="../../ctan.xml" title="CTAN">
+<style>
+ body { max-width: 46rem; margin: 2rem auto; padding: 0 1rem; line-height: 1.55;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        color: #1b1b1b; }
+ h1 { font-size: 1.7rem; } h2 { font-size: 1.25rem; margin-top: 2rem;
+        border-bottom: 1px solid #e5e5e5; padding-bottom: .2rem; }
+ h3 { font-size: 1.05rem; margin-bottom: .2rem; }
+ a { color: #0b5fa5; } code { background: #f4f4f4; padding: .1rem .3rem; border-radius: 3px; }
+ ul { padding-left: 1.2rem; } li { margin: .25rem 0; }
+ footer { margin-top: 3rem; font-size: .85rem; color: #666; }
+</style>
+</head>
+<body>
+<h1>Veille CTAN — lundi 30 novembre 2026</h1>
+<h2>En bref</h2>
+<p>L'édition d'aujourd'hui comporte six annonces nouvelles sur le sujet <code>ctan-ann</code>, dont deux nouveautés liées à la mise en forme de code source et trois mises à jour de paquets étroitement associés au cœur LaTeX. Aucun incident de collecte n'a été signalé par le collecteur.</p>
+<h2>Nouveaux paquets pertinents</h2>
+<p><strong>CodeHighlight</strong> (version 1.0, 27 novembre 2026). Alceu Frigeri soumet ce paquet qui propose des moyens flexibles pour typer du texte brut (verbatim) avec coloration syntaxique, s'inspirant des approches de <code>listings</code> et <code>fancyvrb</code>. Il permet de définir comment mettre en évidence le contenu dans un environnement verbatim, avec une liste préconfigurée de langages courants. Licence : lppl1.3c / agpl3.</p>
+<p><strong>CodeVerbatim</strong> (version 1.0, 27 novembre 2026). Compagnon de CodeHighlight, il offre un environnement flexible pour capturer du texte brut et construire des commandes abrégées personnalisées (raccourcis). Ensemble, les deux paquets fournissent une alternative moderne à <code>listings</code> pour intégrer du code illustré dans des documents pédagogiques. Licence : lppl1.3c / agpl3. <a href="https://ctan.org/pkg/codeverbatim">https://ctan.org/pkg/codeverbatim</a></p>
+<h2>Autres mises à jour notables</h2>
+<p><strong>tcbnestbreak</strong> 0,3 (29 novembre 2026) — Extension de <code>tcolorbox</code> permettant d'imbriquer des boîtes cassables jusqu'à trois niveaux de profondeur, résolution d'un cas limite où la dernière chose contenue dans une boîte parente perdait son encadrement. Utile si vos documents utilisent des tcolorbox imbriquées avec pagination. <a href="https://www.ctan.org/pkg/tcbnestbreak">CTAN</a></p>
+<p><strong>crossrefware</strong> 2026-11-27 — Mise à jour vers le schéma 5.5.0 de Crossref, migration vers <code>data.crossref.org</code>, et passage en symlinks des scripts <code>bibdoiadd</code>, <code>bibmradd</code>, <code>bibzbladd</code>. Ce bundle de scripts manipule les métadonnées bibliographiques (DOI, ZBL, MR) ; l'impact direct sur nBook3 reste à confirmer car biblatex n'est pas cité comme dépendance explicite. <a href="https://www.ctan.org/pkg/crossrefware">CTAN</a></p>
+<p><strong>BabelBidi</strong> 1.3.0 (27 novembre 2026) — Amélioration de l'intégration avec <code>minted</code> sous XeLaTeX et LuaLaTeX : support du soulignement non latin des commandes LaTeX dans les blocs de code via l'option <code>mintedunicode</code>, récupération correcte des propriétés directionnelles après les environnements minted. Corrections supplémentaires : notes de marge directionnelles multiparagraphes avec XeTeX, prise en charge du sens droit-gauche dans les tables tabulary, compatibilité améliorée des notes de pied de page avec hyperref. Bien que ce paquet ne figure pas directement dans votre liste, il complète babel (qui vous est familier) et concerne minted (un autre de vos paquets). <a href="https://www.ctan.org/pkg/babelbidi">CTAN</a></p>
+<h2>Volume</h2>
+<p>8 annonces publiées dans l'intervalle depuis la dernière édition (collectée le 25 novembre), 5 retenues (dont 0 concernant vos paquets explicitement, mais 3 mises à jour de paquets connexes largement utilisés), 3 écartées (paquet de démonstration ludique non transposable en classe — tikzpizza, extraction d'environnements vers image sans lien direct avec nBook3 — LTXimg, outil d'automatisation générique de gestion de paquets TeX Live — texlive-pkgassist).</p>
+<p><em>Note : 2 annonces supplémentaires étaient présentes dans le journal mais absentes de la shortlist nocturne (<code>tikzpizza</code>, <code>tcbnestbreak</code>) ; elles ont été traitées ci-dessus.</em></p>
+<footer>Édition du lundi 30 novembre 2026 — <a href="https://opware2000.github.io/veille/ctan.xml">lien du flux</a> · <a href="../../index.html">tous les flux</a></footer>
+</body>
+</html>

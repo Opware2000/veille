@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Veille Clément Mondary — lundi 30 novembre 2026</title>
+<link rel="alternate" type="application/rss+xml" href="../../mondary.xml" title="Clément Mondary">
+<style>
+ body { max-width: 46rem; margin: 2rem auto; padding: 0 1rem; line-height: 1.55;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        color: #1b1b1b; }
+ h1 { font-size: 1.7rem; } h2 { font-size: 1.25rem; margin-top: 2rem;
+        border-bottom: 1px solid #e5e5e5; padding-bottom: .2rem; }
+ h3 { font-size: 1.05rem; margin-bottom: .2rem; }
+ a { color: #0b5fa5; } code { background: #f4f4f4; padding: .1rem .3rem; border-radius: 3px; }
+ ul { padding-left: 1.2rem; } li { margin: .25rem 0; }
+ footer { margin-top: 3rem; font-size: .85rem; color: #666; }
+</style>
+</head>
+<body>
+<h1>Veille Clément Mondary — lundi 30 novembre 2026</h1>
+<h2>En bref</h2>
+<p>Quatre billets publiés sur le blog de Clément Mondary ce jour. Deux ont été écartés : STREAM GOAT est un lecteur multimédia orienté streaming de films, séries et télévision, OPENCODE FONT une police expérimentale décorative limitée à six caractères. Les deux outils retenus concernent la gestion d'agents de code et la navigation automatisée pour les scripts et agents.</p>
+<h2>Intelligence artificielle, agents et modèles locaux</h2>
+<h3>Quarters — gestionnaire d'agents de code</h3>
+<p>Quarters (<a href="https://github.com/amithgc/quarters">github.com/amithgc/quarters</a>) est une application macOS sous licence MIT, gratuite. Elle centralise plusieurs projets et agents de codage — Claude Code, Codex, Gemini CLI, OpenCode, Aider et sept autres — dans une seule fenêtre. Chaque agent tourne dans son propre dossier, avec l'historique git, les serveurs associés et les statistiques de session visibles au même endroit. L'intérêt principal est la file de prompts : on enchaîne « ajoute les tests » puis « corrige le lint », et chaque message part dans l'ordre sans écraser une question en cours. Un système de checkpoints photographie les fichiers non ignorés par git avant chaque prompt envoyé ; les cinquante derniers sont conservés localement, ce qui rend le retour arrière trivial. Un serveur web intégré permet d'accéder aux sessions live depuis n'importe quel navigateur ou appareil — iPad, téléphone — tandis qu'une fonctionnalité d'automatisation lance plusieurs terminaux simultanément. Attention : l'application native est macOS uniquement, le serveur web complémentaire n'étant pas détaillé quant à ses prérequis ou sa configuration. Source : <a href="https://mondary.design/2026/11/quarters-agents-code-projets/">mondary.design</a></p>
+<h3>Obscura — navigateur headless léger pour les agents</h3>
+<p>Obscura (<a href="https://www.obscura.sh/">obscura.sh</a>) est un moteur de navigateur headless open source écrit en Rust, conçu pour offrir à chaque agent ou script de scraping sa propre session isolée. Il parle le Chrome DevTools Protocol : Playwright et Puppeteer continuent de fonctionner sans réécriture, en connectant leurs scripts via <code>connectOverCDP</code> ou <code>browserWSEndpoint</code>. Le projet annonce moins de cinquante millisecondes de démarrage contre les deux secondes typiques de Chrome, trente mégaoctets de mémoire par instance contre plus de deux cents, et aucun cookie ni session héritée entre les exécutions. Une commande unique (<code>obscura fetch</code>) récupère et convertit en Markdown, un mode <code>scrape</code> répartit les URLs sur des processus workers avec concurrence réglable, et un mode stealth applique une empreinte aléatoire tout en bloquant plus de trois mille domaines de trackers. Il existe en binaire natif pour Linux x86_64 et ARM64, macOS Intel et Apple Silicon, Windows x86_64, ainsi qu'en image Docker distroless de soixante-sept mégaoctets. Le site décrit deux voies : auto-hébergement via Docker ou cloud managé proposé par l'équipe. La licence exacte et le dépôt GitHub n'ont pu être localisés, contrairement à l'affirmation « open source » — à vérifier. Pour des tests visuels au pixel près ou de la lecture média, Chromium reste nécessaire ; pour du scraping et des agents, l'échange est très favorable. Source : <a href="https://mondary.design/2026/11/obscura-un-navigateur-headless-pour-les-agents-sans-chromium/">mondary.design</a></p>
+<h2>Volume</h2>
+<p>Quatre billets publiés dans l'intervalle, deux retenus, deux écartés (streaming de films/séries et police décorative expérimentale).</p>
+<footer>Édition du lundi 30 novembre 2026 — <a href="https://opware2000.github.io/veille/mondary.xml">lien du flux</a> · <a href="../../index.html">tous les flux</a></footer>
+</body>
+</html>
