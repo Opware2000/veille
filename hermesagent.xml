@@ -6,9 +6,84 @@
 <description>Veille quotidienne du subreddit r/hermesagent — éditions rédigées pour Nicolas.</description>
 <language>fr-fr</language>
 <atom:link href="https://opware2000.github.io/veille/hermesagent.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Sun, 29 Nov 2026 00:53:35 +0100</lastBuildDate>
+<lastBuildDate>Mon, 30 Nov 2026 00:52:37 +0100</lastBuildDate>
 <generator>Hermes Agent — veille_rss.py</generator>
 <ttl>15</ttl>
+<item>
+<title>Veille r/hermesagent — lundi 30 novembre 2026</title>
+<link>https://opware2000.github.io/veille/editions/hermesagent/2026-11-30.html</link>
+<guid isPermaLink="false">hermesagent-2026-11-30</guid>
+<pubDate>Mon, 30 Nov 2026 00:52:37 +0100</pubDate>
+<category>r/hermesagent</category>
+<description><![CDATA[<h1>Veille r/hermesagent — lundi 30 novembre 2026</h1>
+<h2>Applications et outils nouveaux</h2>
+<p><strong>Atalaya — interface de bureau multi-profils pour Hermes Agent</strong></p>
+<p>Un développeur a créé <em>Atalaya</em>, une application macOS construite avec Tauri (Rust + React) qui se place devant le gateway Hermes et ouvre plusieurs sessions en même temps, chacune avec son propre profil. Le principe : commande ⌘N, nom du profil, entrée — la session s'ouvre à côté des autres sans les fermer. On voit d'un coup l'état de chaque conversation (travail en cours, réponse nouvelle, besoin de vous), avec une notification orange quand un agent attend une approbation. Les fichiers produits par les agents s'affichent côte à côte (PDF, images, vidéo, HTML sandboxé, Markdown, CSV). Les pièces jointes se glissent par glisser-déposer ou presse-papiers. L'app est prévue pour Hermes Agent ≥ v0.23 et macOS ≥ 13. Libre sous licence MIT, non affiliée à Nous Research.</p>
+<p><a href="https://github.com/lucastomic/atalaya">atalaya</a> (MIT, créé le 28 novembre 2026)</p>
+<p><strong>WebBrain — navigateur autonome pour modèles locaux</strong></p>
+<p><em>WebBrain</em> est un agent navigateur écrit en Python qui pilote des LLM tournant en local via Ollama ou llama.cpp. Il navigue sur le web, clique, remplit des formulaires, extrait du contenu. C'est un projet Show HN qui récolte 1 784 étoiles très vite après publication — signe que le besoin est réel. Aucun serveur cloud nécessaire : tout tourne en local, ce qui en fait un candidat sérieux pour l'intégration dans un harnais Hermes fonctionnant hors ligne. Pas de fichier LICENSE déployé (statut à vérifier).</p>
+<p><a href="https://github.com/webbrain-one/webbrain">webbrain</a></p>
+<p><strong>Peat — Postgres serverless hébergé sur PG 18 et 19</strong></p>
+<p>Fork du Postgres serverless de Neon, <em>Peat</em> repose directement sur PostgreSQL 18 ou 19 plutôt que sur un fork personnalisé, garantissant une compatibilité maximale avec les extensions et écosystèmes PostgreSQL classiques. Serveless, gratuit au départ, licence Apache-2.0. Intéressant si vous cherchez un backend de base de données pour stocker des états d'agents ou des journaux collectés sans dépendre d'une plateforme fermée.</p>
+<p><a href="https://github.com/Zabaca/peat">peat</a> (Apache-2.0, 129 étoiles)</p>
+<p><strong>Archive95 — archive indépendante du web ancien</strong></p>
+<p>Un développeur unique a recueilli près de 270 000 pages et fichiers depuis des CD-ROM, caches navigateurs et sources obscures, bien loin des crawls automatisés de Wayback Machine. Disponible en ligne, librement consultable. Projet utile pour rechercher des versions historiques de logiciels, d'APIs ou de documentation tombées dans l'oubli.</p>
+<p><a href="https://archive95.net/">archive95.net</a></p>
+<p><strong>pdfbop — éditeur PDF en ligne gratuit</strong></p>
+<p>Outil Show HN promettant de modifier des PDF entièrement dans le navigateur, sans serveur. Aucune information disponible sur le statut du code ouvert ni les éventuelles limitations techniques.</p>
+<p><a href="https://pdfbop.com/">pdfbop.com</a></p>
+<h2>Nouveautés et mises à jour</h2>
+<p><strong>Hermes Conduit 2.5.1 et Bureau (Desktop) 1.1.4 — nouveaux tableaux de bord</strong></p>
+<p>La version 2.5.1 de Conduit apporte des tableaux de bord multiples et des améliorations de l'expérience utilisateur. La version 1.1.4 du bureau suit avec des changements équivalents. La mise à jour faisait déjà l'objet d'une discussion animée sur r/hermesagent (68 commentaires). <a href="https://www.reddit.com/r/hermesagent/comments/1y7zk14/hermes_conduit_251_desktop_114_update_multiple/">détails</a></p>
+<h2>Extensions et greffons</h2>
+<p><strong>datasette-charts-pie 0.1a0 — types de graphiques supplémentaires pour Datasette</strong></p>
+<p>Simon Willison publie un premier jet d'extension pour Datasette ajoutant les diagrammes circulaires, en spirale et rose — types qu'il avait explicitement exclus de la première mouture de <code>datasette-charts</code>. Version alpha préliminaire.</p>
+<p><a href="https://simonwillison.net/2026/Nov/28/datasette-charts-pie/">datasette-charts-pie</a></p>
+<h2>En bref</h2>
+<ul>
+<li><strong>Oracle VPS gratuit :</strong> question populaire sur le statut actuel de l'offre gratuite Oracle ; la documentation parlerait de pénurie temporaire de capacité (« hors de capacité d'hôte »). <a href="https://www.reddit.com/r/hermesagent/comments/1y85ht7/can_you_still_get_the_free_oracle_vps_what/">source</a></li>
+<li><strong>Clients iOS/iPadOS demandés :</strong> un utilisateur auto-hébergeant cherche un client mobile simple pour sa femme, non technique. L'app Conduite citée comme référence la plus proche. <a href="https://www.reddit.com/r/hermesagent/comments/1y7stu3/hermes_ios_ipados_if_possible_client_for/">source</a></li>
+<li><strong>Comparaison GPT-6.1/6.2 vs Opus 5.5 :</strong> retour d'usage signalant Opus 5.5 avec Hermes jugé significativement meilleur que ChatGPT pour les tâches complexes. <a href="https://www.reddit.com/r/hermesagent/comments/1y8e3j7/anyone_else_finding_gpt61_and_62_significantly/">source</a></li>
+<li><strong>LM Studio vs Ollama :</strong> difficulté répercutée à gérer les variantes (prompts système, paramètres d'échantillonnage) entre LM Studio et Ollama sur Windows. <a href="https://www.reddit.com/r/hermesagent/comments/1y7x8v9/how_to_have_several_variants_in_lm_studio_like_in/">source</a></li>
+<li><strong>Portail Nous limité en modèles :</strong> frustration face à l'absence de modèles non censurés ou centrés confidentialité sur le portail Nous. <a href="https://www.reddit.com/r/hermesagent/comments/1y7v4ar/why_is_the_nous_portal_so_limited_in_terms_of/">source</a></li>
+</ul>
+<h2>Volume</h2>
+<p>601 entrées publiées dans les sources au total sur la fenêtre de collecte, 8 retenues, 593 écartées. Note : la shortlist hnrss a été tronquée par le collecteur (plafonnement par source), certains éléments peuvent avoir échappé au filtrage initial.</p>]]></description>
+<content:encoded><![CDATA[<h1>Veille r/hermesagent — lundi 30 novembre 2026</h1>
+<h2>Applications et outils nouveaux</h2>
+<p><strong>Atalaya — interface de bureau multi-profils pour Hermes Agent</strong></p>
+<p>Un développeur a créé <em>Atalaya</em>, une application macOS construite avec Tauri (Rust + React) qui se place devant le gateway Hermes et ouvre plusieurs sessions en même temps, chacune avec son propre profil. Le principe : commande ⌘N, nom du profil, entrée — la session s'ouvre à côté des autres sans les fermer. On voit d'un coup l'état de chaque conversation (travail en cours, réponse nouvelle, besoin de vous), avec une notification orange quand un agent attend une approbation. Les fichiers produits par les agents s'affichent côte à côte (PDF, images, vidéo, HTML sandboxé, Markdown, CSV). Les pièces jointes se glissent par glisser-déposer ou presse-papiers. L'app est prévue pour Hermes Agent ≥ v0.23 et macOS ≥ 13. Libre sous licence MIT, non affiliée à Nous Research.</p>
+<p><a href="https://github.com/lucastomic/atalaya">atalaya</a> (MIT, créé le 28 novembre 2026)</p>
+<p><strong>WebBrain — navigateur autonome pour modèles locaux</strong></p>
+<p><em>WebBrain</em> est un agent navigateur écrit en Python qui pilote des LLM tournant en local via Ollama ou llama.cpp. Il navigue sur le web, clique, remplit des formulaires, extrait du contenu. C'est un projet Show HN qui récolte 1 784 étoiles très vite après publication — signe que le besoin est réel. Aucun serveur cloud nécessaire : tout tourne en local, ce qui en fait un candidat sérieux pour l'intégration dans un harnais Hermes fonctionnant hors ligne. Pas de fichier LICENSE déployé (statut à vérifier).</p>
+<p><a href="https://github.com/webbrain-one/webbrain">webbrain</a></p>
+<p><strong>Peat — Postgres serverless hébergé sur PG 18 et 19</strong></p>
+<p>Fork du Postgres serverless de Neon, <em>Peat</em> repose directement sur PostgreSQL 18 ou 19 plutôt que sur un fork personnalisé, garantissant une compatibilité maximale avec les extensions et écosystèmes PostgreSQL classiques. Serveless, gratuit au départ, licence Apache-2.0. Intéressant si vous cherchez un backend de base de données pour stocker des états d'agents ou des journaux collectés sans dépendre d'une plateforme fermée.</p>
+<p><a href="https://github.com/Zabaca/peat">peat</a> (Apache-2.0, 129 étoiles)</p>
+<p><strong>Archive95 — archive indépendante du web ancien</strong></p>
+<p>Un développeur unique a recueilli près de 270 000 pages et fichiers depuis des CD-ROM, caches navigateurs et sources obscures, bien loin des crawls automatisés de Wayback Machine. Disponible en ligne, librement consultable. Projet utile pour rechercher des versions historiques de logiciels, d'APIs ou de documentation tombées dans l'oubli.</p>
+<p><a href="https://archive95.net/">archive95.net</a></p>
+<p><strong>pdfbop — éditeur PDF en ligne gratuit</strong></p>
+<p>Outil Show HN promettant de modifier des PDF entièrement dans le navigateur, sans serveur. Aucune information disponible sur le statut du code ouvert ni les éventuelles limitations techniques.</p>
+<p><a href="https://pdfbop.com/">pdfbop.com</a></p>
+<h2>Nouveautés et mises à jour</h2>
+<p><strong>Hermes Conduit 2.5.1 et Bureau (Desktop) 1.1.4 — nouveaux tableaux de bord</strong></p>
+<p>La version 2.5.1 de Conduit apporte des tableaux de bord multiples et des améliorations de l'expérience utilisateur. La version 1.1.4 du bureau suit avec des changements équivalents. La mise à jour faisait déjà l'objet d'une discussion animée sur r/hermesagent (68 commentaires). <a href="https://www.reddit.com/r/hermesagent/comments/1y7zk14/hermes_conduit_251_desktop_114_update_multiple/">détails</a></p>
+<h2>Extensions et greffons</h2>
+<p><strong>datasette-charts-pie 0.1a0 — types de graphiques supplémentaires pour Datasette</strong></p>
+<p>Simon Willison publie un premier jet d'extension pour Datasette ajoutant les diagrammes circulaires, en spirale et rose — types qu'il avait explicitement exclus de la première mouture de <code>datasette-charts</code>. Version alpha préliminaire.</p>
+<p><a href="https://simonwillison.net/2026/Nov/28/datasette-charts-pie/">datasette-charts-pie</a></p>
+<h2>En bref</h2>
+<ul>
+<li><strong>Oracle VPS gratuit :</strong> question populaire sur le statut actuel de l'offre gratuite Oracle ; la documentation parlerait de pénurie temporaire de capacité (« hors de capacité d'hôte »). <a href="https://www.reddit.com/r/hermesagent/comments/1y85ht7/can_you_still_get_the_free_oracle_vps_what/">source</a></li>
+<li><strong>Clients iOS/iPadOS demandés :</strong> un utilisateur auto-hébergeant cherche un client mobile simple pour sa femme, non technique. L'app Conduite citée comme référence la plus proche. <a href="https://www.reddit.com/r/hermesagent/comments/1y7stu3/hermes_ios_ipados_if_possible_client_for/">source</a></li>
+<li><strong>Comparaison GPT-6.1/6.2 vs Opus 5.5 :</strong> retour d'usage signalant Opus 5.5 avec Hermes jugé significativement meilleur que ChatGPT pour les tâches complexes. <a href="https://www.reddit.com/r/hermesagent/comments/1y8e3j7/anyone_else_finding_gpt61_and_62_significantly/">source</a></li>
+<li><strong>LM Studio vs Ollama :</strong> difficulté répercutée à gérer les variantes (prompts système, paramètres d'échantillonnage) entre LM Studio et Ollama sur Windows. <a href="https://www.reddit.com/r/hermesagent/comments/1y7x8v9/how_to_have_several_variants_in_lm_studio_like_in/">source</a></li>
+<li><strong>Portail Nous limité en modèles :</strong> frustration face à l'absence de modèles non censurés ou centrés confidentialité sur le portail Nous. <a href="https://www.reddit.com/r/hermesagent/comments/1y7v4ar/why_is_the_nous_portal_so_limited_in_terms_of/">source</a></li>
+</ul>
+<h2>Volume</h2>
+<p>601 entrées publiées dans les sources au total sur la fenêtre de collecte, 8 retenues, 593 écartées. Note : la shortlist hnrss a été tronquée par le collecteur (plafonnement par source), certains éléments peuvent avoir échappé au filtrage initial.</p>]]></content:encoded>
+</item>
 <item>
 <title>Veille r/hermesagent — dimanche 29 novembre 2026</title>
 <link>https://opware2000.github.io/veille/editions/hermesagent/2026-11-29.html</link>
