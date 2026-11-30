@@ -6,9 +6,110 @@
 <description>Veille hebdomadaire — applications et logiciel libre — éditions rédigées pour Nicolas.</description>
 <language>fr-fr</language>
 <atom:link href="https://opware2000.github.io/veille/avonture.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Mon, 23 Nov 2026 05:18:37 +0100</lastBuildDate>
+<lastBuildDate>Mon, 30 Nov 2026 05:15:20 +0100</lastBuildDate>
 <generator>Hermes Agent — veille_rss.py</generator>
 <ttl>15</ttl>
+<item>
+<title>Veille applications et logiciel libre — semaine du lundi 24 novembre au dimanche 30 novembre 2026</title>
+<link>https://opware2000.github.io/veille/editions/avonture/2026-11-30.html</link>
+<guid isPermaLink="false">avonture-2026-11-30</guid>
+<pubDate>Mon, 30 Nov 2026 05:15:20 +0100</pubDate>
+<category>applications et logiciel libre</category>
+<description><![CDATA[<h1>Veille applications et logiciel libre — semaine du lundi 24 novembre au dimanche 30 novembre 2026</h1>
+<h2>En bref</h2>
+<ul>
+<li>Dégooglisons Internet refait son site de fond en comble pour faciliter le premier pas loin des GAFAM.</li>
+<li>Framaspeak est un nouveau service gratuit de transcription audio vers texte, hébergé sur les serveurs de Framasoft.</li>
+<li>Mozilla lance un navigateur privé appelé Sway ; Firefox conserve sa part de marché mondiale sous les 3 %.</li>
+</ul>
+<h2>Outils recommandés cette semaine</h2>
+<h3>act — lancer ses workflows GitHub Actions localement</h3>
+<p><code>act</code> lit vos fichiers <code>.github/workflows/</code> et exécute les jobs dans des conteneurs Docker locaux, avant même le push. Résultat : une réponse en quelques secondes au lieu d'attendre GitHub, pratique pour tester une correction ou vérifier qu'un workflow passe sans polluer l'historique de commits. Gratuit, open-source (MIT), disponible pour Linux, macOS et Windows. L'article de Christophe Avonture explique comment s'en servir avec un premier flux Prettier + ESLint dans un conteneur jetable.</p>
+<p><em>Article</em> : <a href="https://www.avonture.be/blog/act-github-actions-locally">act: Run Your GitHub Actions Locally Before You Push</a> · <em>Projet</em> : <a href="https://github.com/nektos/act">nektos/act</a></p>
+<h3>direnv — variables d'environnement par projet, automatiquement</h3>
+<p>Plutôt que de taper <code>source .env</code> à chaque session, <code>direnv</code> intercepte le <code>cd</code> et charge automatiquement un fichier <code>.envrc</code> en entrant dans un répertoire, puis nettoie tout en sortant. Chaque projet garde ses propres variables sans pollution globale, aucune saisie manuelle nécessaire, aucun risque de laisser traîner des secrets d'un projet à l'autre. Gratuit, open-source (Apache 2.0), compatible tous shells (bash, zsh, fish…). Article de Christophe Avonture.</p>
+<p><em>Article</em> : <a href="https://www.avonture.be/blog/direnv">direnv — Stop Typing <code>source .env</code>, Let Your Shell Do It</a> · <em>Projet</em> : <a href="https://github.com/direnv/direnv">direnv/direnv</a></p>
+<h3>n8n — automatisation locale pilotée par événements</h3>
+<p>Outil d'automatisation auto-hébergeable qui déclenche des workflows à partir d'événements externes (webhook, planning RSS, cron). Il connecte API web, bases de données, fichiers et messagerie via un éditeur visuel, majoritairement sans écrire de code. La série d'articles de Christophe Avonture montre comment l'installer en Docker et construire son premier workflow : surveiller la dernière exécution CI d'un dépôt, à intervalle régulier. Licence équitable (sourcede code disponible, utilisation commerciale possible sous conditions), disponible en version cloud ou en self-hosted.</p>
+<p><em>Article</em> : <a href="https://www.avonture.be/blog/n8n-latest-ci-check">n8n: Check Your Latest CI Run Without Writing Code</a> · <em>Projet</em> : <a href="https://n8n.io">n8n.io</a></p>
+<h2>Intelligence artificielle locale</h2>
+<h3>Votre agent IA ne devrait pas pouvoir faire planter votre PC</h3>
+<p>Codex CLI, Claude Code et autres agents IA de code peuvent saturer RAM et CPU jusqu'à geler le système. Un retour d'expérience sous Linux montre comment limiter efficacement leur consommation via systemd et les cgroups v2, y compris les processus enfants et les serveurs MCP. Solution native, indépendante du modèle, sans Docker ni token supplémentaire.</p>
+<p><em><a href="https://www.journalduhacker.net/s/b6wtfs">Source</a></em></p>
+<h3>LocalAI et llama.cpp matures</h3>
+<p>La revue hebdomadaire <em>Local AI Weekly #11</em> marque un tournant : llama.cpp atteint sa version 1.0, et LocalAI publie une mise à jour conçue pour des tâches professionnelles réelles plutôt que pour des démos. Le paysage de l'IA locale se professionnalise rapidement, avec des outils qui se rapprochent de logiciels dignes d'un déploiement sérieux.</p>
+<p><em><a href="https://itsfoss.com/news/local-ai-weekly-11-local-ai-grows-up">Source</a></em></p>
+<h3>Warty, le lanceur IA de Canonical pour Ubuntu</h3>
+<p>Canonical détaille sa vision d'une interface de bureau propulsée par l'IA sur Ubuntu : le lanceur Warty fonctionne hors ligne avec des modèles locaux et s'intègre au reste de l'écosystème Ubuntu (Myna pour la synthèse vocale, etc.). Canonical privilégie les modèles open-weight tournant sur le matériel utilisateur aux services cloud.</p>
+<p><em><a href="https://itsfoss.com/news/meet-warty-the-ai-launcher-canonical-is-building-for-ubuntu">Source</a></em></p>
+<h2>Méthodes et bonnes pratiques</h2>
+<h3>Domotique : choisir protocole et hébergement dès le départ</h3>
+<p>Un article du Journal du Hacker retrace les deux choix qui engagent pour longtemps : quel langage parlent les objets, et où tournent les automatisations. Deux prises identiques montrent parfaitement la différence : l'une mourra quand le fabricant fermera ses serveurs, l'autre survivra parce qu'elle tourne en local. La conclusion va dans le sens de l'auto-hébergement et de protocoles ouverts.</p>
+<p><em><a href="https://www.journalduhacker.net/s/glyvcp">Source</a></em></p>
+<h3>Devenir dépendant des smartphones et comment limiter la casse</h3>
+<p>L'article fait le point entre nomophobie et « smombies » pour expliquer pourquoi on peut devenir accro à son téléphone, et propose des pistes concrètes. Sujet transversal pertinent pour enseigner la citoyenneté numérique.</p>
+<p><em><a href="https://www.journalduhacker.net/s/2ylrqk">Source</a></em></p>
+<h3>Flux essentiels de la semaine (Journal du hacker, semaine #47)</h3>
+<p>Le blog du Journal du hacker publie chaque lundi une sélection de liens francophone. Cette semaine #47, six entrées méritent un détour :</p>
+<ul>
+<li><strong>Face au web artificialisé, Framasoft veut Réensauvager Internet</strong> : initiative pour contrer l'impact de l'IA générative sur le contenu créatif et journalistique indépendant.</li>
+<li><strong>Chaque Euro : rendre les finances publiques vérifiables avec DuckDB</strong> : analyse de données budgétaires publiques en ligne de commande, tutoriel concret et réutilisable.</li>
+<li><strong>PostgreSQL Anonymizer 3.3 : mise à jour de sécurité majeure</strong> : correctif critique pour anonymiser les bases de données sensibles.</li>
+<li><strong>PHP2Shell : ce qui s'est passé dans PHP à l'automne 2026 et ce qu'il reste à faire</strong> : retour sur des développements internes au projet PHP, à suivre si vous maintenez du code PHP.</li>
+<li><strong>NGINX2Root – Si on m'avait dit qu'on repasserait en HTTP/1.1 en 2026…</strong> : analyse technique d'un retour en arrière dans le protocolage Web, instructif sur les limites du HTTP/2 et HTTP/3.</li>
+</ul>
+<hr />
+<p><em>Toutes les adresses sont complètes et cliquables.</em></p>
+<h2>Volume</h2>
+<p>102 articles lus, 8 retenus, 94 écartés (actualités techniques bas niveau, distributions et noyau Linux pur, offres commerciales Black Friday, actualité des réseaux sociaux, événements sans livrable immédiat, articles purement informatifs).</p>]]></description>
+<content:encoded><![CDATA[<h1>Veille applications et logiciel libre — semaine du lundi 24 novembre au dimanche 30 novembre 2026</h1>
+<h2>En bref</h2>
+<ul>
+<li>Dégooglisons Internet refait son site de fond en comble pour faciliter le premier pas loin des GAFAM.</li>
+<li>Framaspeak est un nouveau service gratuit de transcription audio vers texte, hébergé sur les serveurs de Framasoft.</li>
+<li>Mozilla lance un navigateur privé appelé Sway ; Firefox conserve sa part de marché mondiale sous les 3 %.</li>
+</ul>
+<h2>Outils recommandés cette semaine</h2>
+<h3>act — lancer ses workflows GitHub Actions localement</h3>
+<p><code>act</code> lit vos fichiers <code>.github/workflows/</code> et exécute les jobs dans des conteneurs Docker locaux, avant même le push. Résultat : une réponse en quelques secondes au lieu d'attendre GitHub, pratique pour tester une correction ou vérifier qu'un workflow passe sans polluer l'historique de commits. Gratuit, open-source (MIT), disponible pour Linux, macOS et Windows. L'article de Christophe Avonture explique comment s'en servir avec un premier flux Prettier + ESLint dans un conteneur jetable.</p>
+<p><em>Article</em> : <a href="https://www.avonture.be/blog/act-github-actions-locally">act: Run Your GitHub Actions Locally Before You Push</a> · <em>Projet</em> : <a href="https://github.com/nektos/act">nektos/act</a></p>
+<h3>direnv — variables d'environnement par projet, automatiquement</h3>
+<p>Plutôt que de taper <code>source .env</code> à chaque session, <code>direnv</code> intercepte le <code>cd</code> et charge automatiquement un fichier <code>.envrc</code> en entrant dans un répertoire, puis nettoie tout en sortant. Chaque projet garde ses propres variables sans pollution globale, aucune saisie manuelle nécessaire, aucun risque de laisser traîner des secrets d'un projet à l'autre. Gratuit, open-source (Apache 2.0), compatible tous shells (bash, zsh, fish…). Article de Christophe Avonture.</p>
+<p><em>Article</em> : <a href="https://www.avonture.be/blog/direnv">direnv — Stop Typing <code>source .env</code>, Let Your Shell Do It</a> · <em>Projet</em> : <a href="https://github.com/direnv/direnv">direnv/direnv</a></p>
+<h3>n8n — automatisation locale pilotée par événements</h3>
+<p>Outil d'automatisation auto-hébergeable qui déclenche des workflows à partir d'événements externes (webhook, planning RSS, cron). Il connecte API web, bases de données, fichiers et messagerie via un éditeur visuel, majoritairement sans écrire de code. La série d'articles de Christophe Avonture montre comment l'installer en Docker et construire son premier workflow : surveiller la dernière exécution CI d'un dépôt, à intervalle régulier. Licence équitable (sourcede code disponible, utilisation commerciale possible sous conditions), disponible en version cloud ou en self-hosted.</p>
+<p><em>Article</em> : <a href="https://www.avonture.be/blog/n8n-latest-ci-check">n8n: Check Your Latest CI Run Without Writing Code</a> · <em>Projet</em> : <a href="https://n8n.io">n8n.io</a></p>
+<h2>Intelligence artificielle locale</h2>
+<h3>Votre agent IA ne devrait pas pouvoir faire planter votre PC</h3>
+<p>Codex CLI, Claude Code et autres agents IA de code peuvent saturer RAM et CPU jusqu'à geler le système. Un retour d'expérience sous Linux montre comment limiter efficacement leur consommation via systemd et les cgroups v2, y compris les processus enfants et les serveurs MCP. Solution native, indépendante du modèle, sans Docker ni token supplémentaire.</p>
+<p><em><a href="https://www.journalduhacker.net/s/b6wtfs">Source</a></em></p>
+<h3>LocalAI et llama.cpp matures</h3>
+<p>La revue hebdomadaire <em>Local AI Weekly #11</em> marque un tournant : llama.cpp atteint sa version 1.0, et LocalAI publie une mise à jour conçue pour des tâches professionnelles réelles plutôt que pour des démos. Le paysage de l'IA locale se professionnalise rapidement, avec des outils qui se rapprochent de logiciels dignes d'un déploiement sérieux.</p>
+<p><em><a href="https://itsfoss.com/news/local-ai-weekly-11-local-ai-grows-up">Source</a></em></p>
+<h3>Warty, le lanceur IA de Canonical pour Ubuntu</h3>
+<p>Canonical détaille sa vision d'une interface de bureau propulsée par l'IA sur Ubuntu : le lanceur Warty fonctionne hors ligne avec des modèles locaux et s'intègre au reste de l'écosystème Ubuntu (Myna pour la synthèse vocale, etc.). Canonical privilégie les modèles open-weight tournant sur le matériel utilisateur aux services cloud.</p>
+<p><em><a href="https://itsfoss.com/news/meet-warty-the-ai-launcher-canonical-is-building-for-ubuntu">Source</a></em></p>
+<h2>Méthodes et bonnes pratiques</h2>
+<h3>Domotique : choisir protocole et hébergement dès le départ</h3>
+<p>Un article du Journal du Hacker retrace les deux choix qui engagent pour longtemps : quel langage parlent les objets, et où tournent les automatisations. Deux prises identiques montrent parfaitement la différence : l'une mourra quand le fabricant fermera ses serveurs, l'autre survivra parce qu'elle tourne en local. La conclusion va dans le sens de l'auto-hébergement et de protocoles ouverts.</p>
+<p><em><a href="https://www.journalduhacker.net/s/glyvcp">Source</a></em></p>
+<h3>Devenir dépendant des smartphones et comment limiter la casse</h3>
+<p>L'article fait le point entre nomophobie et « smombies » pour expliquer pourquoi on peut devenir accro à son téléphone, et propose des pistes concrètes. Sujet transversal pertinent pour enseigner la citoyenneté numérique.</p>
+<p><em><a href="https://www.journalduhacker.net/s/2ylrqk">Source</a></em></p>
+<h3>Flux essentiels de la semaine (Journal du hacker, semaine #47)</h3>
+<p>Le blog du Journal du hacker publie chaque lundi une sélection de liens francophone. Cette semaine #47, six entrées méritent un détour :</p>
+<ul>
+<li><strong>Face au web artificialisé, Framasoft veut Réensauvager Internet</strong> : initiative pour contrer l'impact de l'IA générative sur le contenu créatif et journalistique indépendant.</li>
+<li><strong>Chaque Euro : rendre les finances publiques vérifiables avec DuckDB</strong> : analyse de données budgétaires publiques en ligne de commande, tutoriel concret et réutilisable.</li>
+<li><strong>PostgreSQL Anonymizer 3.3 : mise à jour de sécurité majeure</strong> : correctif critique pour anonymiser les bases de données sensibles.</li>
+<li><strong>PHP2Shell : ce qui s'est passé dans PHP à l'automne 2026 et ce qu'il reste à faire</strong> : retour sur des développements internes au projet PHP, à suivre si vous maintenez du code PHP.</li>
+<li><strong>NGINX2Root – Si on m'avait dit qu'on repasserait en HTTP/1.1 en 2026…</strong> : analyse technique d'un retour en arrière dans le protocolage Web, instructif sur les limites du HTTP/2 et HTTP/3.</li>
+</ul>
+<hr />
+<p><em>Toutes les adresses sont complètes et cliquables.</em></p>
+<h2>Volume</h2>
+<p>102 articles lus, 8 retenus, 94 écartés (actualités techniques bas niveau, distributions et noyau Linux pur, offres commerciales Black Friday, actualité des réseaux sociaux, événements sans livrable immédiat, articles purement informatifs).</p>]]></content:encoded>
+</item>
 <item>
 <title>Veille applications et logiciel libre — semaine du lundi 16 novembre au dimanche 22 novembre 2026</title>
 <link>https://opware2000.github.io/veille/editions/avonture/2026-11-23.html</link>
