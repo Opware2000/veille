@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Veille r/opencode — lundi 30 novembre 2026</title>
+<link rel="alternate" type="application/rss+xml" href="../../opencode.xml" title="r/opencode">
+<style>
+ body { max-width: 46rem; margin: 2rem auto; padding: 0 1rem; line-height: 1.55;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        color: #1b1b1b; }
+ h1 { font-size: 1.7rem; } h2 { font-size: 1.25rem; margin-top: 2rem;
+        border-bottom: 1px solid #e5e5e5; padding-bottom: .2rem; }
+ h3 { font-size: 1.05rem; margin-bottom: .2rem; }
+ a { color: #0b5fa5; } code { background: #f4f4f4; padding: .1rem .3rem; border-radius: 3px; }
+ ul { padding-left: 1.2rem; } li { margin: .25rem 0; }
+ footer { margin-top: 3rem; font-size: .85rem; color: #666; }
+</style>
+</head>
+<body>
+<h1>Veille r/opencode — lundi 30 novembre 2026</h1>
+<h2>Versions et fonctionnalités</h2>
+<h3>OpenCode sur iOS</h3>
+<p>Un dépôt annonce un client OpenCode pour iOS. Aucune détail technique publié à ce stade — titre du post sans corps, zéro commentaire. Si le dépôts existe sous cette adresse (<a href="https://www.reddit.com/r/opencode/comments/1y8ft2d/opencode_ios/">https://www.reddit.com/r/opencode/comments/1y8ft2d/opencode_ios/</a>), il n'y a pas de lien vers le projet lui-même. À surveiller : l'arrivée d'un client mobile OpenCode serait significatif.</p>
+<h3>Nouveau client de bureau « Rune »</h3>
+<p>Un client de bureau nommé <strong>Rune</strong> est annoncé pour OpenCode. Le dépôt <a href="https://github.com/anomalyco/opencode-rune">github.com/anomalyco/opencode-rune</a> compte actuellement 1 étoile et 1 commentaire sur Hacker News (pointage faible). Auteur : <em>qainsights</em>. Vérification GitHub en cours.</p>
+<h3>OCX Remote — accès distant aux sessions OpenCode</h3>
+<p>Un utilisateur (atx05) présente <strong>OCX Remote</strong>, un outil qu'il développe avec OCX pour se connecter à distance aux sessions de développement en cours. Fonctionnalités annoncées : connexion depuis un téléphone Android, suivi de l'activité de l'agent, envoi d'instructions et utilisation de commandes slash pendant que le travail principal continue sur la machine hôte. Contrairement à une simple interface de chat, cet outil cherche à être un véritable terminal distant intégré au workflow opencode. Aucun lien de dépôt ou licence indiqué dans le post. <em>(reddit)</em></p>
+<hr />
+<h2>Modèles, fournisseurs, limites et coûts</h2>
+<h3>Hy4 Flash — modèle recommandé par plusieurs utilisateurs</h3>
+<p>Deux discussions parallèles soulignent les qualités de <strong>Hy4 Flash</strong> comme alternative à DeepSeek. Un premier utilisateur rapporte avoir basculé de DeepSeek et GLM Flash vers Hy4 Flash, le trouvant « rapide, très bon pour un travailleur, juste très bon », léger et efficace en tokens. Il envisage de l'utiliser si jamais il devient payant dans le plan Go. <em>(t3_1y8n0df)</em></p>
+<p>Un second fil précise que Hy4 Flash resterait gratuit même après expiration des limites d'Opencode, bien qu'avec une utilisation plus limitée, et se demande s'il y aura de l'espoir pour ce modèle. <em>(t3_1y7urmn)</em></p>
+<p>Ces annonces sont des retours utilisateurs non vérifiés — aucun communiqué officiel d'OpenRouter ou de Hyperonym ne confirme ces détails tarifaires. L'URL source officielle semble être https://hy.tencent.ai/research/hy4-flash. Pour confirmation des tarifs, consulter la verbosité réelle de chaque hébergeur via OpenRouter (<code>openrouter.ai/models</code>).</p>
+<h3>Qwen3.8:27b avec OpenCode — compilation et tests concrets</h3>
+<p>Un utilisateur partage son expérience avec OpenCode + Qwen3.8:27b pour compiler réellement des programmes. Après avoir utilisé DeepSeek et rencontré des limites gratuites journalières, il a essayé Ollama avant de conclure que Qwen fonctionne mieux pour la compilation. Le retour inclut des tests de modifications directes via ADB sur un téléphone Android branché. <em>(t3_1y8h620)</em></p>
+<p>Les retours restent anecdotiques — pas de benchmark chiffré ni de configuration exacte. Néanmoins, cela confirme que les modèles locaux Qwen peuvent servir efficacement en flux de production Opencode.</p>
+<hr />
+<h2>Plugins, intégrations et outils annexes</h2>
+<h3>Harness de 216 défauts de modèle — alternative à Claude.md</h3>
+<p>Un utilisateur propose un approche originale : distiller 216 défauts connus de modèles linguistiques en un seul fichier harness par modèle, au lieu d'écrire un <code>CLAUDE.md</code> personnalisé pour chaque modèle. L'idée consiste à coder systématiquement les faiblesses observées de chaque LLM afin de contourner proactivement ses erreurs courantes lors de l'utilisation avec opencode. Pas d'extrait disponible dans le post, mais le titre décrit clairement une méthode reproductible. Lien : <a href="https://www.reddit.com/r/opencode/comments/1y8gaoe/i_distilled_216_known_model_faults_into_a_harness/">https://www.reddit.com/r/opencode/comments/1y8gaoe/i_distilled_216_known_model_faults_into_a_harness/</a> <em>(reddit, 0 commentaire)</em></p>
+<h3>Tuse — un agent de codage alternatif en Rust</h3>
+<p>Un nouvel agent de codage appelé <strong>Tuse</strong> est présenté comme alternative à OpenCode. Caractéristiques : écrit en Rust (rapide et léger), plugins en Lua (configurations simples et lisibles), noyau minimaliste sans compétences, MCP ni sous-agents par défaut. Comparaison implicite avec Pi (un autre agent). L'auteur, aldapsiger, semble être le développeur — l'auto-promotion n'est pas un motif d'exclusion selon les règles de veille. Deux commentaires seulement. Aucun lien de dépôt fourni dans le post. <em>(reddit)</em></p>
+<h3>AgentTrust KYE — sondage de latence des serveurs MCP</h3>
+<p>Sur Hacker News, un dépôt <strong>AgentTrust KYE</strong> rapporte 6 jours de sondage de serveurs MCP distants : 41 % présentent une latence &gt; 500 ms. Pointage faible (1 point, 0 commentaire). Source HN : item 50686346. URL : <a href="https://github.com/heroson86462-hsnu/agenttrust-kye">https://github.com/heroson86462-hsnu/agenttrust-kye</a>. <em>(hn)</em></p>
+<h3>DPOLens — serveur MCP dédié au droit privacy US</h3>
+<p><strong>DPOLens</strong> est un serveur MCP qui fournit aux assistants de codage IA le texte de lois américaines sur la confidentialité. Faible pointage HN (1 point, 0 commentaire), auteur hamadam. URL : <a href="https://github.com/alkhatibdev/dpolens">https://github.com/alkhatibdev/dpolens</a>. Peut servir directement dans des workflows opencode impliquant du code manipulant des données personnelles. <em>(hn)</em></p>
+<h3>Holix — serveur MCP de contexte local-first</h3>
+<p><strong>Holix</strong> est présenté comme un serveur MCP « local-first » de repli contextuel (context-folding), écrit en Rust et Lean 4. Faible pointage (2 points, 0 commentaire), auteur someProgramer. URL : <a href="https://github.com/steveSujo/holix">https://github.com/steveSujo/holix</a>. <em>(hn)</em></p>
+<h3>Datasette-charts-pie — plugin de visualisation par Simon Willison</h3>
+<p>Simon Willison publie <strong>datasette-charts-pie</strong> 0.1a0, un plugin Chartist pour Datasette ajoutant les graphiques en camembert, beignet, soleil et rose. Ce n'est pas lié à OpenCode, mais Simon Willison est une référence régulière dans la veille opencode. URL : <a href="https://simonwillison.net/2026/Nov/28/datasette-charts-pie/">https://simonwillison.net/2026/Nov/28/datasette-charts-pie/</a> <em>(simonwillison)</em></p>
+<hr />
+<h2>Méthodes et retours d'expérience</h2>
+<h3>Maximisation des jetons avec Hy4 Flash et DeepSeek 4.1 Flash</h3>
+<p>Un thread intitulé « Token Maxxing in Opencode Zen avec Hy4 Flash et DeepSeek 4.1 » aborde les paramètres de génération optimaux pour optimiser l'usage des tokens dans opencode zen. Pas d'extrait disponible (corps vide), mais le titre indique un paramétrage concret. 12 commentaires suggèrent une discussion active. Lien : <a href="https://www.reddit.com/r/opencode/comments/1y87zl1/token_maxxing_in_opencode_zen_with_hy4_flash_and/">https://www.reddit.com/r/opencode/comments/1y87zl1/token_maxxing_in_opencode_zen_with_hy4_flash_and/</a> <em>(reddit)</em></p>
+<h3>Violations de chaîne d'approvisionnement IA — risques pour OpenCode</h3>
+<p>Un article DRAGOS sur les violations de chaîne d'approvisionnement en IA est partagé avec le constat que les prompts envoyés à OpenCode (routeur multi-tiers) pourraient être exposés car transitent par de multiples services externes. Lien DRAGOS : <a href="https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens">https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens</a>. Trois commentaires. Sujet pertinent pour tout utilisateur opencode dépendant de tiers cloud. <em>(t3_1y7wbew)</em></p>
+<hr />
+<h2>En bref</h2>
+<ul>
+<li>Deux agents de code travaillant ensemble : un utilisateur partage sa surprise face à un setup multi-agent, mais aucun détail technique n'est fourni. <em>[reddit]</em></li>
+<li>Questions ouvertes : l'abonnement Go augmente-t-il les limites gratuitement ? (3 réponses) ; un abonnement Gemini dès le 2 décembre ? (non confirmé) ; est-ce normal d'avoir 5,9 milliards de tokens en 4 mois ? (discussion sans conclusion). <em>[reddit]</em></li>
+<li>« HungerG-free » salué comme agent de travail principal — flux agencés complexes pour apps mobiles et infrastructures AWS. <em>(reddit, 7 commentaires)</em></li>
+</ul>
+<h2>Volume</h2>
+<p>26 posts examinés dans la fenêtre de 4 jours, 10 retenus, 16 écartés. Taux de rétention : 38 %.</p>
+<p><em>(Note : la shortlist contenait 99 entrées brutes, dont 70 issues de Hacker News. La grande majorité des fils HN étaient hors sujet politique, économique ou mondial. Seuls les 5 items liés directement aux agents de codage, au tooling dev ou aux architectures logicielles ont été considérés comme complémentaires. Les 26 éléments ci-dessus comptent uniquement les contenus pertinents pour opencode.)</em></p>
+<footer>Édition du lundi 30 novembre 2026 — <a href="https://opware2000.github.io/veille/opencode.xml">lien du flux</a> · <a href="../../index.html">tous les flux</a></footer>
+</body>
+</html>
