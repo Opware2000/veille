@@ -6,9 +6,44 @@
 <description>Veille quotidienne du subreddit r/LaTeX — éditions rédigées pour Nicolas.</description>
 <language>fr-fr</language>
 <atom:link href="https://opware2000.github.io/veille/latex.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Sun, 29 Nov 2026 01:11:23 +0100</lastBuildDate>
+<lastBuildDate>Mon, 30 Nov 2026 01:12:12 +0100</lastBuildDate>
 <generator>Hermes Agent — veille_rss.py</generator>
 <ttl>15</ttl>
+<item>
+<title>Veille r/LaTeX — lundi 30 novembre 2026</title>
+<link>https://opware2000.github.io/veille/editions/latex/2026-11-30.html</link>
+<guid isPermaLink="false">latex-2026-11-30</guid>
+<pubDate>Mon, 30 Nov 2026 01:12:12 +0100</pubDate>
+<category>r/LaTeX</category>
+<description><![CDATA[<h1>Veille r/LaTeX — lundi 30 novembre 2026</h1>
+<h2>En bref — trois lignes au maximum.</h2>
+<p>Un nouveau package Typst appelé <em>Party</em> permet de référencer des sous-parties locales d'énoncés et de théorèmes — une piste pour ceux qui comparent les écosystèmes. Sur le plan scientifique, une figure reproductible de cartographie concentration/flot pour les lois de Fick est en cours de discussion sur TeX Stack Exchange, mais aucune réponse n'y a encore été publiée. Les échanges du jour tournent presque exclusivement autour de dépannages ponctuels.</p>
+<h2>Paquets, classes et outils nouveaux</h2>
+<h3>Party — références locales dans les énumérations Typst</h3>
+<p><a href="https://github.com/Nevermore-X/party">Nevermore</a> propose de contourner l'incapacité de Typst à référencer des éléments d'énumérations. Il offre un environnement <code>@proposition[local, @part]</code> avec étiquettes scopes et compatibilité avec les packages ctheorems et great-theorems. La syntaxe utilise un passage de texte en argument, contournant une restriction native de Typst sur les contextes de référence. Déjà proposé à l'<a href="https://forum.typst.app/t/party-referable-local-parts-of-propositions-and-more/10319">universe Typst</a>. Licence : non indiquée. Source : <a href="https://forum.typst.app/t/party-referable-local-parts-of-propositions-and-more/10319">forum.typst.app/t/party-referable-local-parts-of-propositions-and-more/10319</a>.</p>
+<p><strong>En bref</strong> — la fonctionnalité est intéressante pour quiconque rédige des documents structurés contenant des propositions numérotées ou des énoncés de théorèmes référençables depuis d'autres parties du document ; aucun numéro de version ni dépôt public ne sont disponibles pour auditer le code.</p>
+<h2>Astuces et gabarits réutilisables</h2>
+<h3>Séquence de figures TikZ/PGFPlots pour modélisation de diffusion (lois de Fick)</h3>
+<p>Une proposition en cours de développement sur TeX Stack Exchange (<a href="https://tex.stackexchange.com/questions/770281/concentration-flux-map-sequence-for-diffusion-ficks-laws">questions/770281</a>) illustre par des panneaux animés une couche de transdermique avec la décroissance linéaire $c(x,t) = C_0(1 - x/L)$ et le flux constant $\q(x,t) = D\,C_0 / L$. L'auteur a déjà codé un premier panneau TikZ identifiant les zones (patch, peau, sang) et les flèches de flux, mais aucune réponse complète n'existe encore. Cette approche pourrait servir de base pour des figures scientifiques comparables en SVT ou physique. <strong>Statut</strong> : zéro réponse après plusieurs heures, aucune solution testée confirmée.</p>
+<h2>Divers</h2>
+<p>Quatre fils sur r/LaTeX ce jour — <em>LaTeX me fait peur</em>, <em>Éditeur LaTeX léger</em> (un projet Rust personnel), <em>LaTeX2e sous Termux</em>, et <em>Est-ce que ça vaut la peine d'apprendre Overleaf/LaTeX</em> — regroupent des questions générales et des anecdotes sans proposer de contenu technique directement exploitable. Quatre sujets complémentaires sur TeX Stack Exchange traitent de dépannages précis : espace BibLaTeX MLA, pause beamer, glossaires imprimés, hyperref et pgfmath/ifnum — aucun n'offre de solution générale réutilisable.</p>
+<h2>Volume — une ligne : X posts publiés dans l'intervalle, Y retenus, Z écartés, et le taux de rétention.</h2>
+<p>17 posts lus dans l'intervalle, 2 retenus, 15 écartés, soit un taux de rétention de 12 %.</p>]]></description>
+<content:encoded><![CDATA[<h1>Veille r/LaTeX — lundi 30 novembre 2026</h1>
+<h2>En bref — trois lignes au maximum.</h2>
+<p>Un nouveau package Typst appelé <em>Party</em> permet de référencer des sous-parties locales d'énoncés et de théorèmes — une piste pour ceux qui comparent les écosystèmes. Sur le plan scientifique, une figure reproductible de cartographie concentration/flot pour les lois de Fick est en cours de discussion sur TeX Stack Exchange, mais aucune réponse n'y a encore été publiée. Les échanges du jour tournent presque exclusivement autour de dépannages ponctuels.</p>
+<h2>Paquets, classes et outils nouveaux</h2>
+<h3>Party — références locales dans les énumérations Typst</h3>
+<p><a href="https://github.com/Nevermore-X/party">Nevermore</a> propose de contourner l'incapacité de Typst à référencer des éléments d'énumérations. Il offre un environnement <code>@proposition[local, @part]</code> avec étiquettes scopes et compatibilité avec les packages ctheorems et great-theorems. La syntaxe utilise un passage de texte en argument, contournant une restriction native de Typst sur les contextes de référence. Déjà proposé à l'<a href="https://forum.typst.app/t/party-referable-local-parts-of-propositions-and-more/10319">universe Typst</a>. Licence : non indiquée. Source : <a href="https://forum.typst.app/t/party-referable-local-parts-of-propositions-and-more/10319">forum.typst.app/t/party-referable-local-parts-of-propositions-and-more/10319</a>.</p>
+<p><strong>En bref</strong> — la fonctionnalité est intéressante pour quiconque rédige des documents structurés contenant des propositions numérotées ou des énoncés de théorèmes référençables depuis d'autres parties du document ; aucun numéro de version ni dépôt public ne sont disponibles pour auditer le code.</p>
+<h2>Astuces et gabarits réutilisables</h2>
+<h3>Séquence de figures TikZ/PGFPlots pour modélisation de diffusion (lois de Fick)</h3>
+<p>Une proposition en cours de développement sur TeX Stack Exchange (<a href="https://tex.stackexchange.com/questions/770281/concentration-flux-map-sequence-for-diffusion-ficks-laws">questions/770281</a>) illustre par des panneaux animés une couche de transdermique avec la décroissance linéaire $c(x,t) = C_0(1 - x/L)$ et le flux constant $\q(x,t) = D\,C_0 / L$. L'auteur a déjà codé un premier panneau TikZ identifiant les zones (patch, peau, sang) et les flèches de flux, mais aucune réponse complète n'existe encore. Cette approche pourrait servir de base pour des figures scientifiques comparables en SVT ou physique. <strong>Statut</strong> : zéro réponse après plusieurs heures, aucune solution testée confirmée.</p>
+<h2>Divers</h2>
+<p>Quatre fils sur r/LaTeX ce jour — <em>LaTeX me fait peur</em>, <em>Éditeur LaTeX léger</em> (un projet Rust personnel), <em>LaTeX2e sous Termux</em>, et <em>Est-ce que ça vaut la peine d'apprendre Overleaf/LaTeX</em> — regroupent des questions générales et des anecdotes sans proposer de contenu technique directement exploitable. Quatre sujets complémentaires sur TeX Stack Exchange traitent de dépannages précis : espace BibLaTeX MLA, pause beamer, glossaires imprimés, hyperref et pgfmath/ifnum — aucun n'offre de solution générale réutilisable.</p>
+<h2>Volume — une ligne : X posts publiés dans l'intervalle, Y retenus, Z écartés, et le taux de rétention.</h2>
+<p>17 posts lus dans l'intervalle, 2 retenus, 15 écartés, soit un taux de rétention de 12 %.</p>]]></content:encoded>
+</item>
 <item>
 <title>Veille r/LaTeX — dimanche 29 novembre 2026</title>
 <link>https://opware2000.github.io/veille/editions/latex/2026-11-29.html</link>

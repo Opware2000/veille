@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Veille r/LaTeX — lundi 30 novembre 2026</title>
+<link rel="alternate" type="application/rss+xml" href="../../latex.xml" title="r/LaTeX">
+<style>
+ body { max-width: 46rem; margin: 2rem auto; padding: 0 1rem; line-height: 1.55;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        color: #1b1b1b; }
+ h1 { font-size: 1.7rem; } h2 { font-size: 1.25rem; margin-top: 2rem;
+        border-bottom: 1px solid #e5e5e5; padding-bottom: .2rem; }
+ h3 { font-size: 1.05rem; margin-bottom: .2rem; }
+ a { color: #0b5fa5; } code { background: #f4f4f4; padding: .1rem .3rem; border-radius: 3px; }
+ ul { padding-left: 1.2rem; } li { margin: .25rem 0; }
+ footer { margin-top: 3rem; font-size: .85rem; color: #666; }
+</style>
+</head>
+<body>
+<h1>Veille r/LaTeX — lundi 30 novembre 2026</h1>
+<h2>En bref — trois lignes au maximum.</h2>
+<p>Un nouveau package Typst appelé <em>Party</em> permet de référencer des sous-parties locales d'énoncés et de théorèmes — une piste pour ceux qui comparent les écosystèmes. Sur le plan scientifique, une figure reproductible de cartographie concentration/flot pour les lois de Fick est en cours de discussion sur TeX Stack Exchange, mais aucune réponse n'y a encore été publiée. Les échanges du jour tournent presque exclusivement autour de dépannages ponctuels.</p>
+<h2>Paquets, classes et outils nouveaux</h2>
+<h3>Party — références locales dans les énumérations Typst</h3>
+<p><a href="https://github.com/Nevermore-X/party">Nevermore</a> propose de contourner l'incapacité de Typst à référencer des éléments d'énumérations. Il offre un environnement <code>@proposition[local, @part]</code> avec étiquettes scopes et compatibilité avec les packages ctheorems et great-theorems. La syntaxe utilise un passage de texte en argument, contournant une restriction native de Typst sur les contextes de référence. Déjà proposé à l'<a href="https://forum.typst.app/t/party-referable-local-parts-of-propositions-and-more/10319">universe Typst</a>. Licence : non indiquée. Source : <a href="https://forum.typst.app/t/party-referable-local-parts-of-propositions-and-more/10319">forum.typst.app/t/party-referable-local-parts-of-propositions-and-more/10319</a>.</p>
+<p><strong>En bref</strong> — la fonctionnalité est intéressante pour quiconque rédige des documents structurés contenant des propositions numérotées ou des énoncés de théorèmes référençables depuis d'autres parties du document ; aucun numéro de version ni dépôt public ne sont disponibles pour auditer le code.</p>
+<h2>Astuces et gabarits réutilisables</h2>
+<h3>Séquence de figures TikZ/PGFPlots pour modélisation de diffusion (lois de Fick)</h3>
+<p>Une proposition en cours de développement sur TeX Stack Exchange (<a href="https://tex.stackexchange.com/questions/770281/concentration-flux-map-sequence-for-diffusion-ficks-laws">questions/770281</a>) illustre par des panneaux animés une couche de transdermique avec la décroissance linéaire $c(x,t) = C_0(1 - x/L)$ et le flux constant $\q(x,t) = D\,C_0 / L$. L'auteur a déjà codé un premier panneau TikZ identifiant les zones (patch, peau, sang) et les flèches de flux, mais aucune réponse complète n'existe encore. Cette approche pourrait servir de base pour des figures scientifiques comparables en SVT ou physique. <strong>Statut</strong> : zéro réponse après plusieurs heures, aucune solution testée confirmée.</p>
+<h2>Divers</h2>
+<p>Quatre fils sur r/LaTeX ce jour — <em>LaTeX me fait peur</em>, <em>Éditeur LaTeX léger</em> (un projet Rust personnel), <em>LaTeX2e sous Termux</em>, et <em>Est-ce que ça vaut la peine d'apprendre Overleaf/LaTeX</em> — regroupent des questions générales et des anecdotes sans proposer de contenu technique directement exploitable. Quatre sujets complémentaires sur TeX Stack Exchange traitent de dépannages précis : espace BibLaTeX MLA, pause beamer, glossaires imprimés, hyperref et pgfmath/ifnum — aucun n'offre de solution générale réutilisable.</p>
+<h2>Volume — une ligne : X posts publiés dans l'intervalle, Y retenus, Z écartés, et le taux de rétention.</h2>
+<p>17 posts lus dans l'intervalle, 2 retenus, 15 écartés, soit un taux de rétention de 12 %.</p>
+<footer>Édition du lundi 30 novembre 2026 — <a href="https://opware2000.github.io/veille/latex.xml">lien du flux</a> · <a href="../../index.html">tous les flux</a></footer>
+</body>
+</html>

@@ -6,9 +6,129 @@
 <description>Toutes les veilles de Nicolas réunies : Reddit, logiciel libre, IA, LaTeX, YouTube.</description>
 <language>fr-fr</language>
 <atom:link href="https://opware2000.github.io/veille/veille.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Mon, 30 Nov 2026 00:52:37 +0100</lastBuildDate>
+<lastBuildDate>Mon, 30 Nov 2026 01:12:12 +0100</lastBuildDate>
 <generator>Hermes Agent — veille_rss.py</generator>
 <ttl>15</ttl>
+<item>
+<title>Veille r/LaTeX — lundi 30 novembre 2026</title>
+<link>https://opware2000.github.io/veille/editions/latex/2026-11-30.html</link>
+<guid isPermaLink="false">latex-2026-11-30</guid>
+<pubDate>Mon, 30 Nov 2026 01:12:12 +0100</pubDate>
+<category>r/LaTeX</category>
+<description><![CDATA[<h1>Veille r/LaTeX — lundi 30 novembre 2026</h1>
+<h2>En bref — trois lignes au maximum.</h2>
+<p>Un nouveau package Typst appelé <em>Party</em> permet de référencer des sous-parties locales d'énoncés et de théorèmes — une piste pour ceux qui comparent les écosystèmes. Sur le plan scientifique, une figure reproductible de cartographie concentration/flot pour les lois de Fick est en cours de discussion sur TeX Stack Exchange, mais aucune réponse n'y a encore été publiée. Les échanges du jour tournent presque exclusivement autour de dépannages ponctuels.</p>
+<h2>Paquets, classes et outils nouveaux</h2>
+<h3>Party — références locales dans les énumérations Typst</h3>
+<p><a href="https://github.com/Nevermore-X/party">Nevermore</a> propose de contourner l'incapacité de Typst à référencer des éléments d'énumérations. Il offre un environnement <code>@proposition[local, @part]</code> avec étiquettes scopes et compatibilité avec les packages ctheorems et great-theorems. La syntaxe utilise un passage de texte en argument, contournant une restriction native de Typst sur les contextes de référence. Déjà proposé à l'<a href="https://forum.typst.app/t/party-referable-local-parts-of-propositions-and-more/10319">universe Typst</a>. Licence : non indiquée. Source : <a href="https://forum.typst.app/t/party-referable-local-parts-of-propositions-and-more/10319">forum.typst.app/t/party-referable-local-parts-of-propositions-and-more/10319</a>.</p>
+<p><strong>En bref</strong> — la fonctionnalité est intéressante pour quiconque rédige des documents structurés contenant des propositions numérotées ou des énoncés de théorèmes référençables depuis d'autres parties du document ; aucun numéro de version ni dépôt public ne sont disponibles pour auditer le code.</p>
+<h2>Astuces et gabarits réutilisables</h2>
+<h3>Séquence de figures TikZ/PGFPlots pour modélisation de diffusion (lois de Fick)</h3>
+<p>Une proposition en cours de développement sur TeX Stack Exchange (<a href="https://tex.stackexchange.com/questions/770281/concentration-flux-map-sequence-for-diffusion-ficks-laws">questions/770281</a>) illustre par des panneaux animés une couche de transdermique avec la décroissance linéaire $c(x,t) = C_0(1 - x/L)$ et le flux constant $\q(x,t) = D\,C_0 / L$. L'auteur a déjà codé un premier panneau TikZ identifiant les zones (patch, peau, sang) et les flèches de flux, mais aucune réponse complète n'existe encore. Cette approche pourrait servir de base pour des figures scientifiques comparables en SVT ou physique. <strong>Statut</strong> : zéro réponse après plusieurs heures, aucune solution testée confirmée.</p>
+<h2>Divers</h2>
+<p>Quatre fils sur r/LaTeX ce jour — <em>LaTeX me fait peur</em>, <em>Éditeur LaTeX léger</em> (un projet Rust personnel), <em>LaTeX2e sous Termux</em>, et <em>Est-ce que ça vaut la peine d'apprendre Overleaf/LaTeX</em> — regroupent des questions générales et des anecdotes sans proposer de contenu technique directement exploitable. Quatre sujets complémentaires sur TeX Stack Exchange traitent de dépannages précis : espace BibLaTeX MLA, pause beamer, glossaires imprimés, hyperref et pgfmath/ifnum — aucun n'offre de solution générale réutilisable.</p>
+<h2>Volume — une ligne : X posts publiés dans l'intervalle, Y retenus, Z écartés, et le taux de rétention.</h2>
+<p>17 posts lus dans l'intervalle, 2 retenus, 15 écartés, soit un taux de rétention de 12 %.</p>]]></description>
+<content:encoded><![CDATA[<h1>Veille r/LaTeX — lundi 30 novembre 2026</h1>
+<h2>En bref — trois lignes au maximum.</h2>
+<p>Un nouveau package Typst appelé <em>Party</em> permet de référencer des sous-parties locales d'énoncés et de théorèmes — une piste pour ceux qui comparent les écosystèmes. Sur le plan scientifique, une figure reproductible de cartographie concentration/flot pour les lois de Fick est en cours de discussion sur TeX Stack Exchange, mais aucune réponse n'y a encore été publiée. Les échanges du jour tournent presque exclusivement autour de dépannages ponctuels.</p>
+<h2>Paquets, classes et outils nouveaux</h2>
+<h3>Party — références locales dans les énumérations Typst</h3>
+<p><a href="https://github.com/Nevermore-X/party">Nevermore</a> propose de contourner l'incapacité de Typst à référencer des éléments d'énumérations. Il offre un environnement <code>@proposition[local, @part]</code> avec étiquettes scopes et compatibilité avec les packages ctheorems et great-theorems. La syntaxe utilise un passage de texte en argument, contournant une restriction native de Typst sur les contextes de référence. Déjà proposé à l'<a href="https://forum.typst.app/t/party-referable-local-parts-of-propositions-and-more/10319">universe Typst</a>. Licence : non indiquée. Source : <a href="https://forum.typst.app/t/party-referable-local-parts-of-propositions-and-more/10319">forum.typst.app/t/party-referable-local-parts-of-propositions-and-more/10319</a>.</p>
+<p><strong>En bref</strong> — la fonctionnalité est intéressante pour quiconque rédige des documents structurés contenant des propositions numérotées ou des énoncés de théorèmes référençables depuis d'autres parties du document ; aucun numéro de version ni dépôt public ne sont disponibles pour auditer le code.</p>
+<h2>Astuces et gabarits réutilisables</h2>
+<h3>Séquence de figures TikZ/PGFPlots pour modélisation de diffusion (lois de Fick)</h3>
+<p>Une proposition en cours de développement sur TeX Stack Exchange (<a href="https://tex.stackexchange.com/questions/770281/concentration-flux-map-sequence-for-diffusion-ficks-laws">questions/770281</a>) illustre par des panneaux animés une couche de transdermique avec la décroissance linéaire $c(x,t) = C_0(1 - x/L)$ et le flux constant $\q(x,t) = D\,C_0 / L$. L'auteur a déjà codé un premier panneau TikZ identifiant les zones (patch, peau, sang) et les flèches de flux, mais aucune réponse complète n'existe encore. Cette approche pourrait servir de base pour des figures scientifiques comparables en SVT ou physique. <strong>Statut</strong> : zéro réponse après plusieurs heures, aucune solution testée confirmée.</p>
+<h2>Divers</h2>
+<p>Quatre fils sur r/LaTeX ce jour — <em>LaTeX me fait peur</em>, <em>Éditeur LaTeX léger</em> (un projet Rust personnel), <em>LaTeX2e sous Termux</em>, et <em>Est-ce que ça vaut la peine d'apprendre Overleaf/LaTeX</em> — regroupent des questions générales et des anecdotes sans proposer de contenu technique directement exploitable. Quatre sujets complémentaires sur TeX Stack Exchange traitent de dépannages précis : espace BibLaTeX MLA, pause beamer, glossaires imprimés, hyperref et pgfmath/ifnum — aucun n'offre de solution générale réutilisable.</p>
+<h2>Volume — une ligne : X posts publiés dans l'intervalle, Y retenus, Z écartés, et le taux de rétention.</h2>
+<p>17 posts lus dans l'intervalle, 2 retenus, 15 écartés, soit un taux de rétention de 12 %.</p>]]></content:encoded>
+</item>
+<item>
+<title>Veille r/opensource — lundi 30 novembre 2026</title>
+<link>https://opware2000.github.io/veille/editions/opensource/2026-11-30.html</link>
+<guid isPermaLink="false">opensource-2026-11-30</guid>
+<pubDate>Mon, 30 Nov 2026 01:03:11 +0100</pubDate>
+<category>r/opensource</category>
+<description><![CDATA[<h1>Veille r/opensource — lundi 30 novembre 2026</h1>
+<h2>En bref</h2>
+<p>digiKam 9.2 ajoute la recherche par langage naturel pour les photos ; ZenSMU propose un monitoring Rust des AMD Ryzen ; Firefox offre désormais un VPN gratuit en accès illimité jusqu'en janvier 2027.</p>
+<h2>Applications et outils nouveaux</h2>
+<p><strong>OnlinePGP — boîte à outils PGP côté client</strong><br />
+L'auteur publie sous licence MIT le code source de OnlinePGP, une suite d'outils PGP entièrement fonctionnelle dans le navigateur — génération de paires de clés, chiffrement, déchiffrement, gestion de certificats — sans aucun serveur intermédiaire. L'outil cumule déjà près de 10 000 visites mensuelles sur Google depuis trois ans. <a href="https://www.reddit.com/r/opensource/comments/1y884ve/i_open_sourced_onlinepgp_a_clientside_pgp_toolkit/">Source Reddit</a></p>
+<p><strong>ZenSMU — monitoring et overclocking Ryzen (Linux)</strong><br />
+Interface CLI/TUI et GUI en Rust dédiée au monitoring et à l'overclocking des processeurs AMD Ryzen, comblant le manque de remplaçant officiel à AMD Ryzen Master sous Linux. Utilitaires système et réglages CPU en un seul outil open source. Source : <a href="https://www.phoronix.com/news/ZenSMU-Linux-TUI-GUI">Phoronix</a></p>
+<p><strong>FFmpeg — filtre oneVPL de super-résolution IA</strong><br />
+Intel a contribué au dépôt upstream FFmpeg un nouveau filtre vidéo exploitant le oneVPL IA pour la super-résolution, permettant l'upscale vidéo accéléré par le GPU sur les cartes Intel modernes. Fonctionnalité intégrée directement dans la bibliothèque FFmpeg. Source : <a href="https://www.phoronix.com/news/FFmpeg-oneVPL-Super-Resolution">Phoronix</a></p>
+<p><strong>ReFS-FUSE — lecteur Linux pour le système de fichiers Resilient de Microsoft</strong><br />
+Nouveau pilote FUSE pour Linux, développé par rétroconception assistée par Claude Code, offrant un accès en lecture seule au système de fichiers ReFS de Microsoft (nécessaire depuis Windows Server 2012). Pas encore en écriture mais comble un vide depuis plus de quatorze ans. Source : <a href="https://www.phoronix.com/news/New-ReFS-FUSE-Driver-2026">Phoronix</a></p>
+<p><strong>Kwi — nouveau terminal graphique pour KDE Plasma</strong><br />
+KDE lance un nouveau terminal, Kwi (prononcé « kwee »), qui ne remplace pas Konsole mais s'appuie sur la librairie Ghostty pour un rendu graphique GPU natif, conçu spécifiquement pour KDE Plasma. Version 0.1.0 sortie début novembre. Source : <a href="https://feed.itsfoss.com/link/24361/17540145/kwi-terminal">It's FOSS</a></p>
+<p><strong>Quoth — dictée vocale IA locale pour Linux</strong><br />
+Application exclusive Linux qui reconnaît automatiquement le matériel disponible (CPU, GPU, NPU) et choisit le modèle Whisper adéquat. La prise en main est immédiate : touche unique, transcription en temps réel où se trouve le curseur. Open source. Source : <a href="https://feed.itsfoss.com/link/24361/17541371/quoth-review">It's FOSS</a></p>
+<p><strong>Klacks — planification d'équipes avec assistant IA</strong><br />
+Logiciel open source pour la planification du personnel en décalage (soins à domicile, hôpitaux, restauration mobile), auto-hébergeable, avec assistant IA intégré pour faciliter la création et l'ajustement des plannings selon les qualifications et repos légaux. Développé en Suisse. Source : <a href="https://feed.itsfoss.com/link/24361/17542521/klacks-overview">It's FOSS</a></p>
+<p><strong>KosmicKrisp — remplacement de MoltenVK pour Vulkan sous macOS</strong><br />
+Solution Vulkan sur Mac proposée comme alternative pratique à MoltenVK, gagnant en popularité auprès de la communauté macOS. Permet aux applications Vulkan de fonctionner sur matériel Apple sans passer par Metal. Source : <a href="https://www.phoronix.com/news/KosmicKrisp-NOW-The-Go-To-Solution-For-Vulkan-On-Macs-In-Place-Of-MoltenVK">Phoronix</a></p>
+<p><strong>Brut 0.5 — Bash réécrit intégralement en Rust</strong><br />
+Le projet Brut passe à sa version 0.5 avec 96 % des tests de compatibilité上游 passing. Shell Bash compatible écrit en Rust, promettant performances et sécurité accrues tout en conservant la syntaxe familière. Source : <a href="https://www.phoronix.com/news/Brush-0.5-Passing-96-Of-Upstream-Test-Suite-For-Bash-Shell-Written-In-Rust">Phoronix</a></p>
+<h2>Nouveautés et mises à jour</h2>
+<p><strong>digiKam 9.2</strong> — Le gestionnaire photo KDE/Qt sort une mise à jour majeure ajoutant la recherche par langage naturel sur les photographies. Amélioration continue du logiciel de retouche et catalogage photo le plus abouti sous Linux. Source : <a href="https://www.phoronix.com/news/digiKam-9.2-Released">Phoronix</a></p>
+<p><strong>AMD GAIA 0.27</strong> — Nouvelle version du projet « Generative AI is Awesome », visant à construire des agents IA sur PC (Windows, Linux, macOS) avec gaiacpp, un langage alternatif léger à Python. Source : <a href="https://www.phoronix.com/news/AMD-GAIA-0.27">Phoronix</a></p>
+<p><strong>DXVK 3.2</strong> — Mise à jour du traducteur Direct3D vers Vulkan pour Linux, apportant le support du present timing pour des performances de jeu améliorées. Source : <a href="https://www.phoronix.com/news/DXVK-3.2-Released-With-Present-Timing-Support">Phoronix</a></p>
+<p><strong>Mozilla Firefox — VPN intégré gratuit</strong><br />
+Firefox propose désormais un VPN intégré avec volume de données illimité gratuitement jusqu'en janvier 2027, supprimant la limite mensuelle de 50 Go précédemment en place. Protection de navigation illimitée pour tous les utilisateurs de Firefox sur toutes plateformes. Source : <a href="https://web.developpez.com/actu/388989/Firefox-propose-un-VPN-integre-avec-un-volume-de-donnees-illimite-et-gratuit-jusqu-en-janvier-2027-et-supprime-la-limite-mensuelle-de-50-Go-afin-de-permettre-une-protection-illimitee-lors-de-la-navigation/">Developpez.com</a></p>
+<p><strong>Wine 11.23</strong> — Prochaine version bi-hebdomadaire de Wine, ajoutant le support de l'ARM64 sous macOS et l'AVX dans l'émulation 32 bits sur ARM64. Prépare le terrain pour la candidate 12.0. Source : <a href="https://www.phoronix.com/news/Wine-11.23-Released">Phoronix</a></p>
+<p><strong>Linux Mint 27 bêta</strong> — Bêta annoncée pour la prochaine version stable (prévue noël), intégrant de nouvelles applications et un support Wayland complet. Source : <a href="https://www.phoronix.com/news/Linux-Mint-27-Beta">Phoronix</a></p>
+<h2>Divers</h2>
+<p><strong>RenkuOS</strong> — Fork du système Haiku assisté par IA travaillant sur le support Vulkan. Projet expérimental né en septembre, visant à étendre l'hardware compatible au-delà du jeu initial de Haiku. Source : <a href="https://www.phoronix.com/news/RenkuOS-AI-Haiku-Vulkan">Phoronix</a></p>
+<p><strong>Velka — joueur Twitch ultra-léger (Rust)</strong><br />
+Joueur de streaming Twitch minimaliste codé en Rust, sans dépendance navigateur. Support multi-flux (jusqu'à 4 simultanément), mini-player persistant, chat complet (7TV/BTTV/FFZ), thèmes et 25 langues. Licence GPL-3.0. Source : <a href="https://www.reddit.com/r/opensource/comments/1y76yo5/meet_velka_an_ultralightweight_twitch_player/">Reddit</a></p>
+<p><strong>GGUF-Radar + interface Windows</strong> — Interface graphique Windows autour de l'outil d'analyse de malwares cachés dans les modèles GGUF, avec mode sombre/clair, historique de scans sauvegardé. Application fichier-exe unique. Base MIT (outil original Root0ne). Source : <a href="https://www.reddit.com/r/opensource/comments/1y7uklj/ggufradar_windows_ui_singlefile_exe_scan_gguf/">Reddit</a></p>
+<p><strong>WebBrain — agent navigateur local</strong> [HN · 9 points, 7 commentaires] — Agent de navigation web alimenté par des LLM locaux (Ollama, llama.cpp), stars GitHub : 1 784. Source : <a href="https://github.com/webbrain-one/webbrain">GitHub</a></p>
+<p><strong>Friday — alternative Devin locale</strong> [HN · 2 points] — Outil de codage autonome fonctionnant sur le laptop, licence MIT. Source : <a href="https://github.com/splashxmoon/friday-code">GitHub</a></p>
+<h2>Volume</h2>
+<p>79 articles publiés dans l'intervalle (27 nov.—30 nov.), 16 retenus, 63 écartés.</p>]]></description>
+<content:encoded><![CDATA[<h1>Veille r/opensource — lundi 30 novembre 2026</h1>
+<h2>En bref</h2>
+<p>digiKam 9.2 ajoute la recherche par langage naturel pour les photos ; ZenSMU propose un monitoring Rust des AMD Ryzen ; Firefox offre désormais un VPN gratuit en accès illimité jusqu'en janvier 2027.</p>
+<h2>Applications et outils nouveaux</h2>
+<p><strong>OnlinePGP — boîte à outils PGP côté client</strong><br />
+L'auteur publie sous licence MIT le code source de OnlinePGP, une suite d'outils PGP entièrement fonctionnelle dans le navigateur — génération de paires de clés, chiffrement, déchiffrement, gestion de certificats — sans aucun serveur intermédiaire. L'outil cumule déjà près de 10 000 visites mensuelles sur Google depuis trois ans. <a href="https://www.reddit.com/r/opensource/comments/1y884ve/i_open_sourced_onlinepgp_a_clientside_pgp_toolkit/">Source Reddit</a></p>
+<p><strong>ZenSMU — monitoring et overclocking Ryzen (Linux)</strong><br />
+Interface CLI/TUI et GUI en Rust dédiée au monitoring et à l'overclocking des processeurs AMD Ryzen, comblant le manque de remplaçant officiel à AMD Ryzen Master sous Linux. Utilitaires système et réglages CPU en un seul outil open source. Source : <a href="https://www.phoronix.com/news/ZenSMU-Linux-TUI-GUI">Phoronix</a></p>
+<p><strong>FFmpeg — filtre oneVPL de super-résolution IA</strong><br />
+Intel a contribué au dépôt upstream FFmpeg un nouveau filtre vidéo exploitant le oneVPL IA pour la super-résolution, permettant l'upscale vidéo accéléré par le GPU sur les cartes Intel modernes. Fonctionnalité intégrée directement dans la bibliothèque FFmpeg. Source : <a href="https://www.phoronix.com/news/FFmpeg-oneVPL-Super-Resolution">Phoronix</a></p>
+<p><strong>ReFS-FUSE — lecteur Linux pour le système de fichiers Resilient de Microsoft</strong><br />
+Nouveau pilote FUSE pour Linux, développé par rétroconception assistée par Claude Code, offrant un accès en lecture seule au système de fichiers ReFS de Microsoft (nécessaire depuis Windows Server 2012). Pas encore en écriture mais comble un vide depuis plus de quatorze ans. Source : <a href="https://www.phoronix.com/news/New-ReFS-FUSE-Driver-2026">Phoronix</a></p>
+<p><strong>Kwi — nouveau terminal graphique pour KDE Plasma</strong><br />
+KDE lance un nouveau terminal, Kwi (prononcé « kwee »), qui ne remplace pas Konsole mais s'appuie sur la librairie Ghostty pour un rendu graphique GPU natif, conçu spécifiquement pour KDE Plasma. Version 0.1.0 sortie début novembre. Source : <a href="https://feed.itsfoss.com/link/24361/17540145/kwi-terminal">It's FOSS</a></p>
+<p><strong>Quoth — dictée vocale IA locale pour Linux</strong><br />
+Application exclusive Linux qui reconnaît automatiquement le matériel disponible (CPU, GPU, NPU) et choisit le modèle Whisper adéquat. La prise en main est immédiate : touche unique, transcription en temps réel où se trouve le curseur. Open source. Source : <a href="https://feed.itsfoss.com/link/24361/17541371/quoth-review">It's FOSS</a></p>
+<p><strong>Klacks — planification d'équipes avec assistant IA</strong><br />
+Logiciel open source pour la planification du personnel en décalage (soins à domicile, hôpitaux, restauration mobile), auto-hébergeable, avec assistant IA intégré pour faciliter la création et l'ajustement des plannings selon les qualifications et repos légaux. Développé en Suisse. Source : <a href="https://feed.itsfoss.com/link/24361/17542521/klacks-overview">It's FOSS</a></p>
+<p><strong>KosmicKrisp — remplacement de MoltenVK pour Vulkan sous macOS</strong><br />
+Solution Vulkan sur Mac proposée comme alternative pratique à MoltenVK, gagnant en popularité auprès de la communauté macOS. Permet aux applications Vulkan de fonctionner sur matériel Apple sans passer par Metal. Source : <a href="https://www.phoronix.com/news/KosmicKrisp-NOW-The-Go-To-Solution-For-Vulkan-On-Macs-In-Place-Of-MoltenVK">Phoronix</a></p>
+<p><strong>Brut 0.5 — Bash réécrit intégralement en Rust</strong><br />
+Le projet Brut passe à sa version 0.5 avec 96 % des tests de compatibilité上游 passing. Shell Bash compatible écrit en Rust, promettant performances et sécurité accrues tout en conservant la syntaxe familière. Source : <a href="https://www.phoronix.com/news/Brush-0.5-Passing-96-Of-Upstream-Test-Suite-For-Bash-Shell-Written-In-Rust">Phoronix</a></p>
+<h2>Nouveautés et mises à jour</h2>
+<p><strong>digiKam 9.2</strong> — Le gestionnaire photo KDE/Qt sort une mise à jour majeure ajoutant la recherche par langage naturel sur les photographies. Amélioration continue du logiciel de retouche et catalogage photo le plus abouti sous Linux. Source : <a href="https://www.phoronix.com/news/digiKam-9.2-Released">Phoronix</a></p>
+<p><strong>AMD GAIA 0.27</strong> — Nouvelle version du projet « Generative AI is Awesome », visant à construire des agents IA sur PC (Windows, Linux, macOS) avec gaiacpp, un langage alternatif léger à Python. Source : <a href="https://www.phoronix.com/news/AMD-GAIA-0.27">Phoronix</a></p>
+<p><strong>DXVK 3.2</strong> — Mise à jour du traducteur Direct3D vers Vulkan pour Linux, apportant le support du present timing pour des performances de jeu améliorées. Source : <a href="https://www.phoronix.com/news/DXVK-3.2-Released-With-Present-Timing-Support">Phoronix</a></p>
+<p><strong>Mozilla Firefox — VPN intégré gratuit</strong><br />
+Firefox propose désormais un VPN intégré avec volume de données illimité gratuitement jusqu'en janvier 2027, supprimant la limite mensuelle de 50 Go précédemment en place. Protection de navigation illimitée pour tous les utilisateurs de Firefox sur toutes plateformes. Source : <a href="https://web.developpez.com/actu/388989/Firefox-propose-un-VPN-integre-avec-un-volume-de-donnees-illimite-et-gratuit-jusqu-en-janvier-2027-et-supprime-la-limite-mensuelle-de-50-Go-afin-de-permettre-une-protection-illimitee-lors-de-la-navigation/">Developpez.com</a></p>
+<p><strong>Wine 11.23</strong> — Prochaine version bi-hebdomadaire de Wine, ajoutant le support de l'ARM64 sous macOS et l'AVX dans l'émulation 32 bits sur ARM64. Prépare le terrain pour la candidate 12.0. Source : <a href="https://www.phoronix.com/news/Wine-11.23-Released">Phoronix</a></p>
+<p><strong>Linux Mint 27 bêta</strong> — Bêta annoncée pour la prochaine version stable (prévue noël), intégrant de nouvelles applications et un support Wayland complet. Source : <a href="https://www.phoronix.com/news/Linux-Mint-27-Beta">Phoronix</a></p>
+<h2>Divers</h2>
+<p><strong>RenkuOS</strong> — Fork du système Haiku assisté par IA travaillant sur le support Vulkan. Projet expérimental né en septembre, visant à étendre l'hardware compatible au-delà du jeu initial de Haiku. Source : <a href="https://www.phoronix.com/news/RenkuOS-AI-Haiku-Vulkan">Phoronix</a></p>
+<p><strong>Velka — joueur Twitch ultra-léger (Rust)</strong><br />
+Joueur de streaming Twitch minimaliste codé en Rust, sans dépendance navigateur. Support multi-flux (jusqu'à 4 simultanément), mini-player persistant, chat complet (7TV/BTTV/FFZ), thèmes et 25 langues. Licence GPL-3.0. Source : <a href="https://www.reddit.com/r/opensource/comments/1y76yo5/meet_velka_an_ultralightweight_twitch_player/">Reddit</a></p>
+<p><strong>GGUF-Radar + interface Windows</strong> — Interface graphique Windows autour de l'outil d'analyse de malwares cachés dans les modèles GGUF, avec mode sombre/clair, historique de scans sauvegardé. Application fichier-exe unique. Base MIT (outil original Root0ne). Source : <a href="https://www.reddit.com/r/opensource/comments/1y7uklj/ggufradar_windows_ui_singlefile_exe_scan_gguf/">Reddit</a></p>
+<p><strong>WebBrain — agent navigateur local</strong> [HN · 9 points, 7 commentaires] — Agent de navigation web alimenté par des LLM locaux (Ollama, llama.cpp), stars GitHub : 1 784. Source : <a href="https://github.com/webbrain-one/webbrain">GitHub</a></p>
+<p><strong>Friday — alternative Devin locale</strong> [HN · 2 points] — Outil de codage autonome fonctionnant sur le laptop, licence MIT. Source : <a href="https://github.com/splashxmoon/friday-code">GitHub</a></p>
+<h2>Volume</h2>
+<p>79 articles publiés dans l'intervalle (27 nov.—30 nov.), 16 retenus, 63 écartés.</p>]]></content:encoded>
+</item>
 <item>
 <title>Veille r/hermesagent — lundi 30 novembre 2026</title>
 <link>https://opware2000.github.io/veille/editions/hermesagent/2026-11-30.html</link>
@@ -5430,118 +5550,6 @@ Le fournisseur IT fédéral allemand ITZBund remplace Jira par OpenProject dans 
 Zapier rend gratuitement accessibles ses outils MCP (Model Context Protocol) pendant un mois. À noter mais probablement une promotion limitée plutôt qu'un produit définitif. Source : <a href="https://zapier.com/mcp">Hacker News</a>.</p>
 <h2>Volume</h2>
 <p>300 éléments dans la shortlist nocturne (tronquée à partir de 668), auxquels ont été ajoutés quelques éléments des JSONL bruts manquants de la shortlist. Au total, ~85 éléments pertinents identifiés dont ~40 retenus après filtrage.</p>]]></content:encoded>
-</item>
-<item>
-<title>Veille r/LovingOpenSourceAI — jeudi 26 novembre 2026</title>
-<link>https://opware2000.github.io/veille/editions/lovingopensourceai/2026-11-26.html</link>
-<guid isPermaLink="false">lovingopensourceai-2026-11-26</guid>
-<pubDate>Thu, 26 Nov 2026 00:23:20 +0100</pubDate>
-<category>r/LovingOpenSourceAI</category>
-<description><![CDATA[<h1>Veille r/LovingOpenSourceAI — jeudi 26 novembre 2026</h1>
-<h2>En bref</h2>
-<p>Un lot d'outils nouveaux et de mises à jour marque cette édition. Nvidia libère NVKE, son moteur Kubernetes pour les charges de travail IA sur matériel NVIDIA. DeepSeek open-sonne DeepInfer, le serveur de production avec un mode déterministe. Google publie des papiers Cogentic sur la factorisation. Et deux outils se distinguent : Karakeep pour le signet auto-hébergé enrichi par l'IA, Handy pour la saisie vocale locale dans n'importe quelle application bureau.</p>
-<h2>Applications et outils nouveaux</h2>
-<p><strong>Karakeep — marque-pages auto-hébergés enrichis par l'IA</strong></p>
-<p>Application de signets complète que vous hébergez vous-même. Elle sauvegarde liens, notes et images, applique un étiquetage automatique fondé sur l'IA (classification des thèmes sans intervention manuelle) et propose une recherche en texte intégral sur tous vos signets stockés. Le principe est simple : plus besoin de classer manuellement des dizaines de favoris ; l'IA s'en charge et tout est consultable via un moteur de recherche interne. Conçu pour les amateurs d'auto-hébergement qui veulent garder le contrôle sur leurs données de navigation.<br />
-https://www.reddit.com/r/LovingOpenSourceAI/comments/1y5bspl/</p>
-<p><strong>Handy — transcription vocale au curseur sur bureau</strong></p>
-<p>Application de bureau qui transforme ce que vous dites en texte directement dans le champ où se trouve votre curseur. Vous lancez un raccourci clavier, vous parlez, et Handy colle la transcription là où elle est nécessaire — dans un éditeur, un formulaire web, ou un client mail. Le modèle vocal fonctionne en local sur votre machine (pas d'appel cloud requis). L'intérêt est l'intégration transparente : aucun plug-in spécifique, aucune configuration préalable autre que l'installation du logiciel. Utile quand on veut dicter rapidement sans avoir à basculer entre une application de dictée et le document cible.<br />
-https://www.reddit.com/r/LovingOpenSourceAI/comments/1y55l0y/</p>
-<p><strong>nvke — Nvidia Kubernetes Engine pour charges IA</strong></p>
-<p>Projet open-source sous licence Apache-2.0 offrant environ 1 255 étoiles sur GitHub (dernière mise à jour hier). Il fournit un ensemble d'outils pour orchestrer et gérer des charges de travail d'intelligence artificielle sur Kubernetes avec du matériel NVIDIA. L'idée est de simplifier le déploiement de modèles IA dans un cluster Kubernetes en exploitant les capacités GPU de manière automatisée. Pour toute infrastructure qui doit déployer des modèles IA récurrents, cela réduit la complexité opérationnelle.<br />
-https://github.com/dsx-ai-factory/nvke</p>
-<h2>Nouveautés et mises à jour</h2>
-<p><strong>Inkling 2 Mini — optimisation d'inférence sur matériel grand public</strong></p>
-<p>Thinking Machines a publié un billet technique sur l'optimisation de l'inférence d'Inkling 2 Mini sur une seule RTX PRO 6000. Le post détaille les stratégies de hill-climbing appliquées au pipeline d'inférence pour maximiser le débit sur du matériel consommateur. Pas une nouvelle version, mais un niveau de performance supplémentaire accessible aux particuliers disposant de GPUs NVIDIA de gamme professionnelle. Un résultat qui montre que le coût d'exécution des modèles locaux peut être réduit significativement avec un tuning approprié.<br />
-https://huggingface.co/blog/inkling-2-mini-inference-hillclimb</p>
-<p><strong>Google Cogentic — papers sur la factorisation entière et les logarithmes discrets</strong></p>
-<p>Google Research publie une série de papiers Cogentic accessibles en open access. Les travaux portent sur la factorisation entière et les logarithmes discrets — des problèmes mathématiques fondamentaux avec des implications directes en cryptographie. Bien que ces résultats soient principalement académiques, leur disponibilité publique rend accessible à la communauté open source une avancée majeure qui restait confinée auparavant aux rapports internes de Google.<br />
-https://news.ycombinator.com/item?id=50642086</p>
-<p><strong>DeepSeek — DeepInfer engine open-source avec mode déterministe</strong></p>
-<p>L'équipe de DeepSeek a rendu open-source (Apache-2.0) DeepInfer, le serveur d'inférence qui fait tourner ses services en production. La fonctionnalité marquante est un mode « batch-invariant » : quel que soit le lot de requêtes partagées au même instant, le modèle produit les mêmes réponses. Ce mode permet aussi d'activer un échantillonnage entièrement reproductible (seed fixe + désactivation du speedup par tokens de draft). L'engine tourne sur B200-class Blackwell et Huawei Ascend 950. Note : les indicateurs déterministes sont actuellement restreints au matériel NVIDIA, les GPU grand public ne supportent pas le compute capability requis.<br />
-https://s.conao3.com/blog/2026/e4f733</p>
-<h2>Extensions et greffons</h2>
-<p><strong>OpenDuet — agent proactif open-source</strong></p>
-<p>Agent open-source qui accomplit des tâches tout en gardant l'utilisateur informé. Chaque agent dispose de son propre environnement de travail. Disponible sur le web, mobile, Slack et Microsoft Teams. Le projet vise à combiner l'automatisation proactive avec la transparence utilisateur — pas juste un bot qui agit seul, mais un assistant qui communique ce qu'il fait.<br />
-https://github.com/CopilotKit/OpenDuet</p>
-<h2>Volume</h2>
-<p>63 publications nouvelles détectées dans les sources de cette veille, dont 7 retenus après filtrage, 56 écartés.</p>]]></description>
-<content:encoded><![CDATA[<h1>Veille r/LovingOpenSourceAI — jeudi 26 novembre 2026</h1>
-<h2>En bref</h2>
-<p>Un lot d'outils nouveaux et de mises à jour marque cette édition. Nvidia libère NVKE, son moteur Kubernetes pour les charges de travail IA sur matériel NVIDIA. DeepSeek open-sonne DeepInfer, le serveur de production avec un mode déterministe. Google publie des papiers Cogentic sur la factorisation. Et deux outils se distinguent : Karakeep pour le signet auto-hébergé enrichi par l'IA, Handy pour la saisie vocale locale dans n'importe quelle application bureau.</p>
-<h2>Applications et outils nouveaux</h2>
-<p><strong>Karakeep — marque-pages auto-hébergés enrichis par l'IA</strong></p>
-<p>Application de signets complète que vous hébergez vous-même. Elle sauvegarde liens, notes et images, applique un étiquetage automatique fondé sur l'IA (classification des thèmes sans intervention manuelle) et propose une recherche en texte intégral sur tous vos signets stockés. Le principe est simple : plus besoin de classer manuellement des dizaines de favoris ; l'IA s'en charge et tout est consultable via un moteur de recherche interne. Conçu pour les amateurs d'auto-hébergement qui veulent garder le contrôle sur leurs données de navigation.<br />
-https://www.reddit.com/r/LovingOpenSourceAI/comments/1y5bspl/</p>
-<p><strong>Handy — transcription vocale au curseur sur bureau</strong></p>
-<p>Application de bureau qui transforme ce que vous dites en texte directement dans le champ où se trouve votre curseur. Vous lancez un raccourci clavier, vous parlez, et Handy colle la transcription là où elle est nécessaire — dans un éditeur, un formulaire web, ou un client mail. Le modèle vocal fonctionne en local sur votre machine (pas d'appel cloud requis). L'intérêt est l'intégration transparente : aucun plug-in spécifique, aucune configuration préalable autre que l'installation du logiciel. Utile quand on veut dicter rapidement sans avoir à basculer entre une application de dictée et le document cible.<br />
-https://www.reddit.com/r/LovingOpenSourceAI/comments/1y55l0y/</p>
-<p><strong>nvke — Nvidia Kubernetes Engine pour charges IA</strong></p>
-<p>Projet open-source sous licence Apache-2.0 offrant environ 1 255 étoiles sur GitHub (dernière mise à jour hier). Il fournit un ensemble d'outils pour orchestrer et gérer des charges de travail d'intelligence artificielle sur Kubernetes avec du matériel NVIDIA. L'idée est de simplifier le déploiement de modèles IA dans un cluster Kubernetes en exploitant les capacités GPU de manière automatisée. Pour toute infrastructure qui doit déployer des modèles IA récurrents, cela réduit la complexité opérationnelle.<br />
-https://github.com/dsx-ai-factory/nvke</p>
-<h2>Nouveautés et mises à jour</h2>
-<p><strong>Inkling 2 Mini — optimisation d'inférence sur matériel grand public</strong></p>
-<p>Thinking Machines a publié un billet technique sur l'optimisation de l'inférence d'Inkling 2 Mini sur une seule RTX PRO 6000. Le post détaille les stratégies de hill-climbing appliquées au pipeline d'inférence pour maximiser le débit sur du matériel consommateur. Pas une nouvelle version, mais un niveau de performance supplémentaire accessible aux particuliers disposant de GPUs NVIDIA de gamme professionnelle. Un résultat qui montre que le coût d'exécution des modèles locaux peut être réduit significativement avec un tuning approprié.<br />
-https://huggingface.co/blog/inkling-2-mini-inference-hillclimb</p>
-<p><strong>Google Cogentic — papers sur la factorisation entière et les logarithmes discrets</strong></p>
-<p>Google Research publie une série de papiers Cogentic accessibles en open access. Les travaux portent sur la factorisation entière et les logarithmes discrets — des problèmes mathématiques fondamentaux avec des implications directes en cryptographie. Bien que ces résultats soient principalement académiques, leur disponibilité publique rend accessible à la communauté open source une avancée majeure qui restait confinée auparavant aux rapports internes de Google.<br />
-https://news.ycombinator.com/item?id=50642086</p>
-<p><strong>DeepSeek — DeepInfer engine open-source avec mode déterministe</strong></p>
-<p>L'équipe de DeepSeek a rendu open-source (Apache-2.0) DeepInfer, le serveur d'inférence qui fait tourner ses services en production. La fonctionnalité marquante est un mode « batch-invariant » : quel que soit le lot de requêtes partagées au même instant, le modèle produit les mêmes réponses. Ce mode permet aussi d'activer un échantillonnage entièrement reproductible (seed fixe + désactivation du speedup par tokens de draft). L'engine tourne sur B200-class Blackwell et Huawei Ascend 950. Note : les indicateurs déterministes sont actuellement restreints au matériel NVIDIA, les GPU grand public ne supportent pas le compute capability requis.<br />
-https://s.conao3.com/blog/2026/e4f733</p>
-<h2>Extensions et greffons</h2>
-<p><strong>OpenDuet — agent proactif open-source</strong></p>
-<p>Agent open-source qui accomplit des tâches tout en gardant l'utilisateur informé. Chaque agent dispose de son propre environnement de travail. Disponible sur le web, mobile, Slack et Microsoft Teams. Le projet vise à combiner l'automatisation proactive avec la transparence utilisateur — pas juste un bot qui agit seul, mais un assistant qui communique ce qu'il fait.<br />
-https://github.com/CopilotKit/OpenDuet</p>
-<h2>Volume</h2>
-<p>63 publications nouvelles détectées dans les sources de cette veille, dont 7 retenus après filtrage, 56 écartés.</p>]]></content:encoded>
-</item>
-<item>
-<title>Veille r/macapps — jeudi 26 novembre 2026</title>
-<link>https://opware2000.github.io/veille/editions/macapps/2026-11-26.html</link>
-<guid isPermaLink="false">macapps-2026-11-26</guid>
-<pubDate>Thu, 26 Nov 2026 00:12:24 +0100</pubDate>
-<category>r/macapps</category>
-<description><![CDATA[<h1>Veille r/macapps — jeudi 26 novembre 2026</h1>
-<h2>En bref — trois lignes au maximum.</h2>
-<p>Ladybird, navigateur web indépendant construit à partir de zéro, publie sa première version alpha téléchargeable pour macOS et Linux. Apple développe en interne l'application « Harbor » qui transforme plusieurs Mac reliés en cluster unique d'inférence IA locale — projet sous la marque Claris, en aperçu privé. Claude for Mac propose désormais d'installer les artefacts créés avec l'IA comme de véritables applications de bureau natives, avec propre icône, fenêtres séparées et contrôles de permission.</p>
-<h2>Applications et outils nouveaux</h2>
-<p><strong>Ladybird — navigateur web en version alpha</strong></p>
-<p>L'équipe SerenityOS a publié la première version alpha publique de Ladybird, un navigateur web dont le moteur de rendu est entièrement construit à partir de zéro plutôt que dérivé de Blink ou WebKit. Le code, écrit en Rust et C++, est sous licence BSD 2-Clause. Le dépôt compte près de 69 000 étoiles et reçoit des commits quotidiens. Des binaires macOS et Linux sont disponibles au téléchargement. La fonctionnalité phare est son indépendance : ni Chromium, ni Firefox ne servent de socle, ce qui en fait le seul grand navigateur à n'emprunter le chemin de personne. <a href="https://github.com/LadybirdBrowser/ladybird">LadybirdBrowser/ladybird · GitHub</a></p>
-<p><strong>Harbor — serveur d'inférence IA locale avec clustering Thunderbolt 5</strong></p>
-<p>Le leaker Aaron Perris a mis au jour dans les fichiers d'Apple une nouvelle application appelée Harbor, actuellement en aperçu privé sous la marque Claris. Harbor transforme le Mac en serveur d'inférence IA privée : les modèles ouverts s'exécutent en local sur puce Apple Silicon, aucune donnée ne quitte le matériel. La fonctionnalité majeure est le clustering — deux Mac ou plus reliés en Thunderbolt 5 voient leur mémoire unifiée mutualisée en une seule ressource d'inférence, permettant de faire tourner des modèles dépassant la capacité d'une machine isolée ou de servir davantage de requêtes simultanées. Aucun ligne de commande n'est requise : détection automatique des appareils, téléchargement et chargement des modèles depuis l'interface graphique. Une publication publique semble prévue dans les semaines à venir. <a href="https://www.macstories.net/linked/apple-has-new-mac-app-coming-to-make-running-local-ai-models-easy/">MacStories / 9to5Mac</a></p>
-<p><strong>Claude « Install as app » — artefacts Claude deviennent applications de bureau natives</strong></p>
-<p>Anthropic a introduit dans Claude for Mac et Windows une fonctionnalité baptisée « Install as app ». À partir de n'importe quel artefact créé avec Claude, on peut l'installer comme une application de bureau à part entière : elle obtient sa propre icône, s'ouvre dans sa propre fenêtre externe à l'interface Claude, peut envoyer des notifications, ajouter des entrées au menu bar, et bénéficie des connecteurs Claude. L'utilisateur choisit le niveau d'accès aux fonctions du système. Les applications ainsi créées peuvent être partagées. Fonctionnalité en bêta, uniquement disponible dans Claude for Mac et Windows. <a href="https://9to5mac.com/2026/11/24/anthropic-just-gave-claude-users-a-new-way-to-make-mac-apps/">9to5Mac</a></p>
-<p><strong>Inky — inférence Inkling 2 Mini sur Apple Silicon</strong></p>
-<p>Projet Rust (<code>GPL-3.0</code>, 8 étoiles GitHub, dernier commit 25 nov.) portant l'inférence du modèle Thinking Machines Inkling 2 Mini sur les puces Apple. Disponible aussi via Homebrew : <code>brew install --cask ink</code>. <a href="https://github.com/robotgamedevelopers/inky">robotgamedevelopers/inky · GitHub</a></p>
-<p><strong>Grokmind — connexion Grok Bot aux vaults Obsidian</strong></p>
-<p>Le bot Grok se connecte désormais aux vaults Obsidian pour gérer notes et fichiers. Extension utile pour les flux de travail basés sur Obsidian combinés à l'IA. <a href="https://www.producthunt.com/products/grok-bot">Product Hunt</a></p>
-<h2>Extensions et greffons</h2>
-<p>Cette rubrique est vide pour cette édition.</p>
-<h2>Volume</h2>
-<p>230 entrées examinées dans la shortlist, 7 retenus, 223 écartés.</p>
-<hr />
-<p><em>Sources consultées : r/macapps posts.jsonl, HN via macapps journal, Feed alternatives, Setapp newsletter, 9to5Mac, MacStories, Homebrew nouveauté, MacG, iGeneration, forum MacG. Fichier shortlist <code>cache/veille/shortlist/macapps.json</code> (230 entrées, non tronqué).</em></p>]]></description>
-<content:encoded><![CDATA[<h1>Veille r/macapps — jeudi 26 novembre 2026</h1>
-<h2>En bref — trois lignes au maximum.</h2>
-<p>Ladybird, navigateur web indépendant construit à partir de zéro, publie sa première version alpha téléchargeable pour macOS et Linux. Apple développe en interne l'application « Harbor » qui transforme plusieurs Mac reliés en cluster unique d'inférence IA locale — projet sous la marque Claris, en aperçu privé. Claude for Mac propose désormais d'installer les artefacts créés avec l'IA comme de véritables applications de bureau natives, avec propre icône, fenêtres séparées et contrôles de permission.</p>
-<h2>Applications et outils nouveaux</h2>
-<p><strong>Ladybird — navigateur web en version alpha</strong></p>
-<p>L'équipe SerenityOS a publié la première version alpha publique de Ladybird, un navigateur web dont le moteur de rendu est entièrement construit à partir de zéro plutôt que dérivé de Blink ou WebKit. Le code, écrit en Rust et C++, est sous licence BSD 2-Clause. Le dépôt compte près de 69 000 étoiles et reçoit des commits quotidiens. Des binaires macOS et Linux sont disponibles au téléchargement. La fonctionnalité phare est son indépendance : ni Chromium, ni Firefox ne servent de socle, ce qui en fait le seul grand navigateur à n'emprunter le chemin de personne. <a href="https://github.com/LadybirdBrowser/ladybird">LadybirdBrowser/ladybird · GitHub</a></p>
-<p><strong>Harbor — serveur d'inférence IA locale avec clustering Thunderbolt 5</strong></p>
-<p>Le leaker Aaron Perris a mis au jour dans les fichiers d'Apple une nouvelle application appelée Harbor, actuellement en aperçu privé sous la marque Claris. Harbor transforme le Mac en serveur d'inférence IA privée : les modèles ouverts s'exécutent en local sur puce Apple Silicon, aucune donnée ne quitte le matériel. La fonctionnalité majeure est le clustering — deux Mac ou plus reliés en Thunderbolt 5 voient leur mémoire unifiée mutualisée en une seule ressource d'inférence, permettant de faire tourner des modèles dépassant la capacité d'une machine isolée ou de servir davantage de requêtes simultanées. Aucun ligne de commande n'est requise : détection automatique des appareils, téléchargement et chargement des modèles depuis l'interface graphique. Une publication publique semble prévue dans les semaines à venir. <a href="https://www.macstories.net/linked/apple-has-new-mac-app-coming-to-make-running-local-ai-models-easy/">MacStories / 9to5Mac</a></p>
-<p><strong>Claude « Install as app » — artefacts Claude deviennent applications de bureau natives</strong></p>
-<p>Anthropic a introduit dans Claude for Mac et Windows une fonctionnalité baptisée « Install as app ». À partir de n'importe quel artefact créé avec Claude, on peut l'installer comme une application de bureau à part entière : elle obtient sa propre icône, s'ouvre dans sa propre fenêtre externe à l'interface Claude, peut envoyer des notifications, ajouter des entrées au menu bar, et bénéficie des connecteurs Claude. L'utilisateur choisit le niveau d'accès aux fonctions du système. Les applications ainsi créées peuvent être partagées. Fonctionnalité en bêta, uniquement disponible dans Claude for Mac et Windows. <a href="https://9to5mac.com/2026/11/24/anthropic-just-gave-claude-users-a-new-way-to-make-mac-apps/">9to5Mac</a></p>
-<p><strong>Inky — inférence Inkling 2 Mini sur Apple Silicon</strong></p>
-<p>Projet Rust (<code>GPL-3.0</code>, 8 étoiles GitHub, dernier commit 25 nov.) portant l'inférence du modèle Thinking Machines Inkling 2 Mini sur les puces Apple. Disponible aussi via Homebrew : <code>brew install --cask ink</code>. <a href="https://github.com/robotgamedevelopers/inky">robotgamedevelopers/inky · GitHub</a></p>
-<p><strong>Grokmind — connexion Grok Bot aux vaults Obsidian</strong></p>
-<p>Le bot Grok se connecte désormais aux vaults Obsidian pour gérer notes et fichiers. Extension utile pour les flux de travail basés sur Obsidian combinés à l'IA. <a href="https://www.producthunt.com/products/grok-bot">Product Hunt</a></p>
-<h2>Extensions et greffons</h2>
-<p>Cette rubrique est vide pour cette édition.</p>
-<h2>Volume</h2>
-<p>230 entrées examinées dans la shortlist, 7 retenus, 223 écartés.</p>
-<hr />
-<p><em>Sources consultées : r/macapps posts.jsonl, HN via macapps journal, Feed alternatives, Setapp newsletter, 9to5Mac, MacStories, Homebrew nouveauté, MacG, iGeneration, forum MacG. Fichier shortlist <code>cache/veille/shortlist/macapps.json</code> (230 entrées, non tronqué).</em></p>]]></content:encoded>
 </item>
 </channel>
 </rss>

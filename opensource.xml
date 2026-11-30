@@ -6,9 +6,94 @@
 <description>Veille quotidienne du subreddit r/opensource — éditions rédigées pour Nicolas.</description>
 <language>fr-fr</language>
 <atom:link href="https://opware2000.github.io/veille/opensource.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Sun, 29 Nov 2026 01:02:16 +0100</lastBuildDate>
+<lastBuildDate>Mon, 30 Nov 2026 01:03:11 +0100</lastBuildDate>
 <generator>Hermes Agent — veille_rss.py</generator>
 <ttl>15</ttl>
+<item>
+<title>Veille r/opensource — lundi 30 novembre 2026</title>
+<link>https://opware2000.github.io/veille/editions/opensource/2026-11-30.html</link>
+<guid isPermaLink="false">opensource-2026-11-30</guid>
+<pubDate>Mon, 30 Nov 2026 01:03:11 +0100</pubDate>
+<category>r/opensource</category>
+<description><![CDATA[<h1>Veille r/opensource — lundi 30 novembre 2026</h1>
+<h2>En bref</h2>
+<p>digiKam 9.2 ajoute la recherche par langage naturel pour les photos ; ZenSMU propose un monitoring Rust des AMD Ryzen ; Firefox offre désormais un VPN gratuit en accès illimité jusqu'en janvier 2027.</p>
+<h2>Applications et outils nouveaux</h2>
+<p><strong>OnlinePGP — boîte à outils PGP côté client</strong><br />
+L'auteur publie sous licence MIT le code source de OnlinePGP, une suite d'outils PGP entièrement fonctionnelle dans le navigateur — génération de paires de clés, chiffrement, déchiffrement, gestion de certificats — sans aucun serveur intermédiaire. L'outil cumule déjà près de 10 000 visites mensuelles sur Google depuis trois ans. <a href="https://www.reddit.com/r/opensource/comments/1y884ve/i_open_sourced_onlinepgp_a_clientside_pgp_toolkit/">Source Reddit</a></p>
+<p><strong>ZenSMU — monitoring et overclocking Ryzen (Linux)</strong><br />
+Interface CLI/TUI et GUI en Rust dédiée au monitoring et à l'overclocking des processeurs AMD Ryzen, comblant le manque de remplaçant officiel à AMD Ryzen Master sous Linux. Utilitaires système et réglages CPU en un seul outil open source. Source : <a href="https://www.phoronix.com/news/ZenSMU-Linux-TUI-GUI">Phoronix</a></p>
+<p><strong>FFmpeg — filtre oneVPL de super-résolution IA</strong><br />
+Intel a contribué au dépôt upstream FFmpeg un nouveau filtre vidéo exploitant le oneVPL IA pour la super-résolution, permettant l'upscale vidéo accéléré par le GPU sur les cartes Intel modernes. Fonctionnalité intégrée directement dans la bibliothèque FFmpeg. Source : <a href="https://www.phoronix.com/news/FFmpeg-oneVPL-Super-Resolution">Phoronix</a></p>
+<p><strong>ReFS-FUSE — lecteur Linux pour le système de fichiers Resilient de Microsoft</strong><br />
+Nouveau pilote FUSE pour Linux, développé par rétroconception assistée par Claude Code, offrant un accès en lecture seule au système de fichiers ReFS de Microsoft (nécessaire depuis Windows Server 2012). Pas encore en écriture mais comble un vide depuis plus de quatorze ans. Source : <a href="https://www.phoronix.com/news/New-ReFS-FUSE-Driver-2026">Phoronix</a></p>
+<p><strong>Kwi — nouveau terminal graphique pour KDE Plasma</strong><br />
+KDE lance un nouveau terminal, Kwi (prononcé « kwee »), qui ne remplace pas Konsole mais s'appuie sur la librairie Ghostty pour un rendu graphique GPU natif, conçu spécifiquement pour KDE Plasma. Version 0.1.0 sortie début novembre. Source : <a href="https://feed.itsfoss.com/link/24361/17540145/kwi-terminal">It's FOSS</a></p>
+<p><strong>Quoth — dictée vocale IA locale pour Linux</strong><br />
+Application exclusive Linux qui reconnaît automatiquement le matériel disponible (CPU, GPU, NPU) et choisit le modèle Whisper adéquat. La prise en main est immédiate : touche unique, transcription en temps réel où se trouve le curseur. Open source. Source : <a href="https://feed.itsfoss.com/link/24361/17541371/quoth-review">It's FOSS</a></p>
+<p><strong>Klacks — planification d'équipes avec assistant IA</strong><br />
+Logiciel open source pour la planification du personnel en décalage (soins à domicile, hôpitaux, restauration mobile), auto-hébergeable, avec assistant IA intégré pour faciliter la création et l'ajustement des plannings selon les qualifications et repos légaux. Développé en Suisse. Source : <a href="https://feed.itsfoss.com/link/24361/17542521/klacks-overview">It's FOSS</a></p>
+<p><strong>KosmicKrisp — remplacement de MoltenVK pour Vulkan sous macOS</strong><br />
+Solution Vulkan sur Mac proposée comme alternative pratique à MoltenVK, gagnant en popularité auprès de la communauté macOS. Permet aux applications Vulkan de fonctionner sur matériel Apple sans passer par Metal. Source : <a href="https://www.phoronix.com/news/KosmicKrisp-NOW-The-Go-To-Solution-For-Vulkan-On-Macs-In-Place-Of-MoltenVK">Phoronix</a></p>
+<p><strong>Brut 0.5 — Bash réécrit intégralement en Rust</strong><br />
+Le projet Brut passe à sa version 0.5 avec 96 % des tests de compatibilité上游 passing. Shell Bash compatible écrit en Rust, promettant performances et sécurité accrues tout en conservant la syntaxe familière. Source : <a href="https://www.phoronix.com/news/Brush-0.5-Passing-96-Of-Upstream-Test-Suite-For-Bash-Shell-Written-In-Rust">Phoronix</a></p>
+<h2>Nouveautés et mises à jour</h2>
+<p><strong>digiKam 9.2</strong> — Le gestionnaire photo KDE/Qt sort une mise à jour majeure ajoutant la recherche par langage naturel sur les photographies. Amélioration continue du logiciel de retouche et catalogage photo le plus abouti sous Linux. Source : <a href="https://www.phoronix.com/news/digiKam-9.2-Released">Phoronix</a></p>
+<p><strong>AMD GAIA 0.27</strong> — Nouvelle version du projet « Generative AI is Awesome », visant à construire des agents IA sur PC (Windows, Linux, macOS) avec gaiacpp, un langage alternatif léger à Python. Source : <a href="https://www.phoronix.com/news/AMD-GAIA-0.27">Phoronix</a></p>
+<p><strong>DXVK 3.2</strong> — Mise à jour du traducteur Direct3D vers Vulkan pour Linux, apportant le support du present timing pour des performances de jeu améliorées. Source : <a href="https://www.phoronix.com/news/DXVK-3.2-Released-With-Present-Timing-Support">Phoronix</a></p>
+<p><strong>Mozilla Firefox — VPN intégré gratuit</strong><br />
+Firefox propose désormais un VPN intégré avec volume de données illimité gratuitement jusqu'en janvier 2027, supprimant la limite mensuelle de 50 Go précédemment en place. Protection de navigation illimitée pour tous les utilisateurs de Firefox sur toutes plateformes. Source : <a href="https://web.developpez.com/actu/388989/Firefox-propose-un-VPN-integre-avec-un-volume-de-donnees-illimite-et-gratuit-jusqu-en-janvier-2027-et-supprime-la-limite-mensuelle-de-50-Go-afin-de-permettre-une-protection-illimitee-lors-de-la-navigation/">Developpez.com</a></p>
+<p><strong>Wine 11.23</strong> — Prochaine version bi-hebdomadaire de Wine, ajoutant le support de l'ARM64 sous macOS et l'AVX dans l'émulation 32 bits sur ARM64. Prépare le terrain pour la candidate 12.0. Source : <a href="https://www.phoronix.com/news/Wine-11.23-Released">Phoronix</a></p>
+<p><strong>Linux Mint 27 bêta</strong> — Bêta annoncée pour la prochaine version stable (prévue noël), intégrant de nouvelles applications et un support Wayland complet. Source : <a href="https://www.phoronix.com/news/Linux-Mint-27-Beta">Phoronix</a></p>
+<h2>Divers</h2>
+<p><strong>RenkuOS</strong> — Fork du système Haiku assisté par IA travaillant sur le support Vulkan. Projet expérimental né en septembre, visant à étendre l'hardware compatible au-delà du jeu initial de Haiku. Source : <a href="https://www.phoronix.com/news/RenkuOS-AI-Haiku-Vulkan">Phoronix</a></p>
+<p><strong>Velka — joueur Twitch ultra-léger (Rust)</strong><br />
+Joueur de streaming Twitch minimaliste codé en Rust, sans dépendance navigateur. Support multi-flux (jusqu'à 4 simultanément), mini-player persistant, chat complet (7TV/BTTV/FFZ), thèmes et 25 langues. Licence GPL-3.0. Source : <a href="https://www.reddit.com/r/opensource/comments/1y76yo5/meet_velka_an_ultralightweight_twitch_player/">Reddit</a></p>
+<p><strong>GGUF-Radar + interface Windows</strong> — Interface graphique Windows autour de l'outil d'analyse de malwares cachés dans les modèles GGUF, avec mode sombre/clair, historique de scans sauvegardé. Application fichier-exe unique. Base MIT (outil original Root0ne). Source : <a href="https://www.reddit.com/r/opensource/comments/1y7uklj/ggufradar_windows_ui_singlefile_exe_scan_gguf/">Reddit</a></p>
+<p><strong>WebBrain — agent navigateur local</strong> [HN · 9 points, 7 commentaires] — Agent de navigation web alimenté par des LLM locaux (Ollama, llama.cpp), stars GitHub : 1 784. Source : <a href="https://github.com/webbrain-one/webbrain">GitHub</a></p>
+<p><strong>Friday — alternative Devin locale</strong> [HN · 2 points] — Outil de codage autonome fonctionnant sur le laptop, licence MIT. Source : <a href="https://github.com/splashxmoon/friday-code">GitHub</a></p>
+<h2>Volume</h2>
+<p>79 articles publiés dans l'intervalle (27 nov.—30 nov.), 16 retenus, 63 écartés.</p>]]></description>
+<content:encoded><![CDATA[<h1>Veille r/opensource — lundi 30 novembre 2026</h1>
+<h2>En bref</h2>
+<p>digiKam 9.2 ajoute la recherche par langage naturel pour les photos ; ZenSMU propose un monitoring Rust des AMD Ryzen ; Firefox offre désormais un VPN gratuit en accès illimité jusqu'en janvier 2027.</p>
+<h2>Applications et outils nouveaux</h2>
+<p><strong>OnlinePGP — boîte à outils PGP côté client</strong><br />
+L'auteur publie sous licence MIT le code source de OnlinePGP, une suite d'outils PGP entièrement fonctionnelle dans le navigateur — génération de paires de clés, chiffrement, déchiffrement, gestion de certificats — sans aucun serveur intermédiaire. L'outil cumule déjà près de 10 000 visites mensuelles sur Google depuis trois ans. <a href="https://www.reddit.com/r/opensource/comments/1y884ve/i_open_sourced_onlinepgp_a_clientside_pgp_toolkit/">Source Reddit</a></p>
+<p><strong>ZenSMU — monitoring et overclocking Ryzen (Linux)</strong><br />
+Interface CLI/TUI et GUI en Rust dédiée au monitoring et à l'overclocking des processeurs AMD Ryzen, comblant le manque de remplaçant officiel à AMD Ryzen Master sous Linux. Utilitaires système et réglages CPU en un seul outil open source. Source : <a href="https://www.phoronix.com/news/ZenSMU-Linux-TUI-GUI">Phoronix</a></p>
+<p><strong>FFmpeg — filtre oneVPL de super-résolution IA</strong><br />
+Intel a contribué au dépôt upstream FFmpeg un nouveau filtre vidéo exploitant le oneVPL IA pour la super-résolution, permettant l'upscale vidéo accéléré par le GPU sur les cartes Intel modernes. Fonctionnalité intégrée directement dans la bibliothèque FFmpeg. Source : <a href="https://www.phoronix.com/news/FFmpeg-oneVPL-Super-Resolution">Phoronix</a></p>
+<p><strong>ReFS-FUSE — lecteur Linux pour le système de fichiers Resilient de Microsoft</strong><br />
+Nouveau pilote FUSE pour Linux, développé par rétroconception assistée par Claude Code, offrant un accès en lecture seule au système de fichiers ReFS de Microsoft (nécessaire depuis Windows Server 2012). Pas encore en écriture mais comble un vide depuis plus de quatorze ans. Source : <a href="https://www.phoronix.com/news/New-ReFS-FUSE-Driver-2026">Phoronix</a></p>
+<p><strong>Kwi — nouveau terminal graphique pour KDE Plasma</strong><br />
+KDE lance un nouveau terminal, Kwi (prononcé « kwee »), qui ne remplace pas Konsole mais s'appuie sur la librairie Ghostty pour un rendu graphique GPU natif, conçu spécifiquement pour KDE Plasma. Version 0.1.0 sortie début novembre. Source : <a href="https://feed.itsfoss.com/link/24361/17540145/kwi-terminal">It's FOSS</a></p>
+<p><strong>Quoth — dictée vocale IA locale pour Linux</strong><br />
+Application exclusive Linux qui reconnaît automatiquement le matériel disponible (CPU, GPU, NPU) et choisit le modèle Whisper adéquat. La prise en main est immédiate : touche unique, transcription en temps réel où se trouve le curseur. Open source. Source : <a href="https://feed.itsfoss.com/link/24361/17541371/quoth-review">It's FOSS</a></p>
+<p><strong>Klacks — planification d'équipes avec assistant IA</strong><br />
+Logiciel open source pour la planification du personnel en décalage (soins à domicile, hôpitaux, restauration mobile), auto-hébergeable, avec assistant IA intégré pour faciliter la création et l'ajustement des plannings selon les qualifications et repos légaux. Développé en Suisse. Source : <a href="https://feed.itsfoss.com/link/24361/17542521/klacks-overview">It's FOSS</a></p>
+<p><strong>KosmicKrisp — remplacement de MoltenVK pour Vulkan sous macOS</strong><br />
+Solution Vulkan sur Mac proposée comme alternative pratique à MoltenVK, gagnant en popularité auprès de la communauté macOS. Permet aux applications Vulkan de fonctionner sur matériel Apple sans passer par Metal. Source : <a href="https://www.phoronix.com/news/KosmicKrisp-NOW-The-Go-To-Solution-For-Vulkan-On-Macs-In-Place-Of-MoltenVK">Phoronix</a></p>
+<p><strong>Brut 0.5 — Bash réécrit intégralement en Rust</strong><br />
+Le projet Brut passe à sa version 0.5 avec 96 % des tests de compatibilité上游 passing. Shell Bash compatible écrit en Rust, promettant performances et sécurité accrues tout en conservant la syntaxe familière. Source : <a href="https://www.phoronix.com/news/Brush-0.5-Passing-96-Of-Upstream-Test-Suite-For-Bash-Shell-Written-In-Rust">Phoronix</a></p>
+<h2>Nouveautés et mises à jour</h2>
+<p><strong>digiKam 9.2</strong> — Le gestionnaire photo KDE/Qt sort une mise à jour majeure ajoutant la recherche par langage naturel sur les photographies. Amélioration continue du logiciel de retouche et catalogage photo le plus abouti sous Linux. Source : <a href="https://www.phoronix.com/news/digiKam-9.2-Released">Phoronix</a></p>
+<p><strong>AMD GAIA 0.27</strong> — Nouvelle version du projet « Generative AI is Awesome », visant à construire des agents IA sur PC (Windows, Linux, macOS) avec gaiacpp, un langage alternatif léger à Python. Source : <a href="https://www.phoronix.com/news/AMD-GAIA-0.27">Phoronix</a></p>
+<p><strong>DXVK 3.2</strong> — Mise à jour du traducteur Direct3D vers Vulkan pour Linux, apportant le support du present timing pour des performances de jeu améliorées. Source : <a href="https://www.phoronix.com/news/DXVK-3.2-Released-With-Present-Timing-Support">Phoronix</a></p>
+<p><strong>Mozilla Firefox — VPN intégré gratuit</strong><br />
+Firefox propose désormais un VPN intégré avec volume de données illimité gratuitement jusqu'en janvier 2027, supprimant la limite mensuelle de 50 Go précédemment en place. Protection de navigation illimitée pour tous les utilisateurs de Firefox sur toutes plateformes. Source : <a href="https://web.developpez.com/actu/388989/Firefox-propose-un-VPN-integre-avec-un-volume-de-donnees-illimite-et-gratuit-jusqu-en-janvier-2027-et-supprime-la-limite-mensuelle-de-50-Go-afin-de-permettre-une-protection-illimitee-lors-de-la-navigation/">Developpez.com</a></p>
+<p><strong>Wine 11.23</strong> — Prochaine version bi-hebdomadaire de Wine, ajoutant le support de l'ARM64 sous macOS et l'AVX dans l'émulation 32 bits sur ARM64. Prépare le terrain pour la candidate 12.0. Source : <a href="https://www.phoronix.com/news/Wine-11.23-Released">Phoronix</a></p>
+<p><strong>Linux Mint 27 bêta</strong> — Bêta annoncée pour la prochaine version stable (prévue noël), intégrant de nouvelles applications et un support Wayland complet. Source : <a href="https://www.phoronix.com/news/Linux-Mint-27-Beta">Phoronix</a></p>
+<h2>Divers</h2>
+<p><strong>RenkuOS</strong> — Fork du système Haiku assisté par IA travaillant sur le support Vulkan. Projet expérimental né en septembre, visant à étendre l'hardware compatible au-delà du jeu initial de Haiku. Source : <a href="https://www.phoronix.com/news/RenkuOS-AI-Haiku-Vulkan">Phoronix</a></p>
+<p><strong>Velka — joueur Twitch ultra-léger (Rust)</strong><br />
+Joueur de streaming Twitch minimaliste codé en Rust, sans dépendance navigateur. Support multi-flux (jusqu'à 4 simultanément), mini-player persistant, chat complet (7TV/BTTV/FFZ), thèmes et 25 langues. Licence GPL-3.0. Source : <a href="https://www.reddit.com/r/opensource/comments/1y76yo5/meet_velka_an_ultralightweight_twitch_player/">Reddit</a></p>
+<p><strong>GGUF-Radar + interface Windows</strong> — Interface graphique Windows autour de l'outil d'analyse de malwares cachés dans les modèles GGUF, avec mode sombre/clair, historique de scans sauvegardé. Application fichier-exe unique. Base MIT (outil original Root0ne). Source : <a href="https://www.reddit.com/r/opensource/comments/1y7uklj/ggufradar_windows_ui_singlefile_exe_scan_gguf/">Reddit</a></p>
+<p><strong>WebBrain — agent navigateur local</strong> [HN · 9 points, 7 commentaires] — Agent de navigation web alimenté par des LLM locaux (Ollama, llama.cpp), stars GitHub : 1 784. Source : <a href="https://github.com/webbrain-one/webbrain">GitHub</a></p>
+<p><strong>Friday — alternative Devin locale</strong> [HN · 2 points] — Outil de codage autonome fonctionnant sur le laptop, licence MIT. Source : <a href="https://github.com/splashxmoon/friday-code">GitHub</a></p>
+<h2>Volume</h2>
+<p>79 articles publiés dans l'intervalle (27 nov.—30 nov.), 16 retenus, 63 écartés.</p>]]></content:encoded>
+</item>
 <item>
 <title>Veille r/opensource — dimanche 29 novembre 2026</title>
 <link>https://opware2000.github.io/veille/editions/opensource/2026-11-29.html</link>
