@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Veille r/opensource — mardi 01 décembre 2026</title>
+<title>r/opensource — mardi 1 décembre 2026</title>
 <link rel="alternate" type="application/rss+xml" href="../../opensource.xml" title="r/opensource">
 <style>
  body { max-width: 46rem; margin: 2rem auto; padding: 0 1rem; line-height: 1.55;
@@ -18,75 +18,108 @@
 </style>
 </head>
 <body>
-<h1>Veille r/opensource — mardi 01 décembre 2026</h1>
-<h2>En bref — trois lignes au maximum.</h2>
-<p>Le fil s'ouvre autour d'une annonce majeure : un pilote Linux pour GPU Nvidia écrit entièrement en Rust, par des tiers sans accès au code propriétaire. Les discussions Hacker News sont vives (centaines de points). Le reste de l'édition montre une forte activité dans les outils d'agents IA, les émulateurs de console et les utilitaires de productivité.</p>
-<h2>Applications et outils nouveaux</h2>
-<p><strong>NvDriver — Pilote Linux open-source pour GPU Nvidia, écrit en Rust</strong><br />
-Un pilote Linux pour les cartes graphiques Nvidia développé en chambre blanche (<em>clean-room</em>) depuis rien, sans utiliser le code propriétaires de Nvidia ni les pilotes自由 existants. Écrit intégralement en Rust pour le noyau Linux, il vise à fournir un pilote fonctionnel et indépendant. L'annonce suscite une attention énorme sur Hacker News (plus de cent points, près de cent commentaires), alimentée par le contexte actuel entourant Nvidia. La page du dépôt existe mais n'a pu être interrogée par l'API GitHub (limites d'appels).<br />
-<a href="https://github.com/QuixiAI/nvdriver">https://github.com/QuixiAI/nvdriver</a></p>
-<p><strong>Eglantine — Émulateur Nintendo Switch 2 expérimental</strong><br />
-Projet C++ visant à émuler la Nintendo Switch 2, fondé sur les travaux d'EdeN, Yuzu et Sudachi. Disponible pour Windows, Linux et macOS. Plus de six mille étoiles en quelques jours, signe d'un intérêt massif mais aussi d'un projet très récent. Licence GPL-3.0.<br />
-Dépôt : <a href="https://github.com/eglantine-community/eglantine">github.com/eglantine-community/eglantine</a> · ~6 300 étoiles · Licence GPL-3.0</p>
-<p><strong>ApkStart — Lanceur d'applications Android natif sur Windows</strong><br />
-Permet d'ouvrir un fichier APK en double-cliquant dessus, comme un programme Windows classique : fenêtre indépendante, icône dans le bureau, sans émulateur lourd ni launcher dédié. Utilise un runtime QEMU intégré. Développé initialement en chinois mais adapté à un usage international. Licence MIT, plus de dix mille étoiles.<br />
-Dépôt : <a href="https://github.com/routinemiku/apkstart">github.com/routinemiku/apkstart</a> · ~10 653 étoiles · Licence MIT</p>
-<p><strong>FileBrowser Quantum — Gestionnaire de fichiers auto-hébergé avec authentification entreprise</strong><br />
-Fork amélioré du projet FileBrowser, ajoute le support de l'OIDC et LDAP pour l'intégration en environnement d'entreprise, ainsi qu'une recherche en temps réel. Interface web, multi-plateforme. Licence Apache-2.0, presque neuf mille étoiles.<br />
-Dépôt : <a href="https://github.com/gtsteffaniak/filebrowser">github.com/gtsteffaniak/filebrowser</a> · ~9 374 étoiles · Licence Apache-2.0</p>
-<p><strong>Mailflare — Messagerie, calendrier, prise de rendez-vous et stockage auto-hébergés</strong><br />
-Suite complète pour professionnels et équipes : messagerie électronique, calendrier partagé, lien de prise de rendez-vous public et partage de fichiers. Déploiement possible sur Cloudflare ou Docker. Licence AGPL-3.0, plus de huit mille étoiles.<br />
-Dépôt : <a href="https://github.com/hieunc229/mailflare">github.com/hieunc229/mailflare</a> · ~8 150 étoiles · Licence AGPL-3.0</p>
-<p><strong>Lunella Translator — Traduction vocale en temps réel</strong><br />
-Application de traduction orale live, disponible sur le web (backend Go) et iOS. Résout le problème des langues étrangères lors de conférences ou de conversations directes : traduit l'audio en temps réel plutôt que de se limiter à la transcription texte. Open-source.</p>
-<p><strong>Sophon Realtime — Modèle vocal ouvert à double échange sensible à l'intonation</strong><br />
-Modèle de voix full-duplex (écoute pendant qu'il parle) capable de percevoir le ton de la conversation — sarcasme, hésitation — et de répondre avec un registre correspondant. Propulsé par Adventist AI. Dépot : <a href="https://github.com/adventists-ai/sophon-realtime">github.com/adventists-ai/sophon-realtime</a></p>
-<p><strong>ZeroShot — Harness multi-agents pour le codage, séparation production / vérification</strong><br />
-Framework en Go où les agents de codage ne se notent pas eux-mêmes : le processus s'exécute sous forme de graphe avec des agents distincts pour la production, la revue et l'approbation du code. Répond au problème connu des agents AI qui déclarent leurs propres tâches accomplies sans vérification externe. Open-source, deux mille deux cents étoiles, licence MIT.<br />
-Dépôt : <a href="https://github.com/the-open-engine/zeroshot">github.com/the-open-engine/zeroshot</a> · ~2 256 étoiles · Licence MIT</p>
-<p><strong>CyberDefend — Alternative open-source à Snyk pour l'audit sécurité applicatif</strong><br />
-Plateforme ASPM (Application Security Posture Management) agentic offrant un audit de sécurité complet, développée comme alternative open-source à Snyk. Licence AGPL-3.0, proche de deux cents étoiles.<br />
-Dépôt : <a href="https://github.com/CybeDefend/cybedefend">github.com/CybeDefend/cybedefend</a> · ~195 étoiles · Licence AGPL-3.0</p>
-<p><strong>DriveCraft — Client open-source pour OneDrive, Dropbox, Mega, iCloud</strong><br />
-Wrapper léger en Rust utilisant rclone en moteur de transfert. Permet de synchroniser ses comptes cloud principaux sur toutes plateformes, remplaçant les clients propriétaires souvent gourmands. Licence Apache-2.0, près de deux cents étoiles.<br />
-Dépôt : <a href="https://github.com/fballiano/drivecraft">github.com/fballiano/drivecraft</a> · ~191 étoiles · Licence Apache-2.0</p>
-<p><strong>FujiKit — SDK et outils pour appareils photo Fujifilm X-series</strong><br />
-Spécification wire protocol open-source, SDK Swift et ligne de commande pour interagir avec les appareils Fujifilm série X. Intéressant pour les développeurs souhaitant créer des outils compatibles Fujifilm sans passer par leur API fermée. Licence MIT, cent vingt étoiles.<br />
-Dépôt : <a href="https://github.com/maam00/fujikit">github.com/maam00/fujikit</a> · ~121 étoiles · Licence MIT</p>
-<p><strong>WebBrain — Agent navigateur IAopen-source, modèle à choisir</strong><br />
-Extension Chrome et Firefox open-source permettant de faire fonctionner un agent navigateur intelligent avec n'importe quel LLM de son choix, contrairement à la plupart des solutions qui verrouillent l'accès à un fournisseur unique. Presque deux mille étoiles.<br />
-Dépôt : <a href="https://github.com/webbrain-one/webbrain">github.com/webbrain-one/webbrain</a> · ~1 807 étoiles</p>
-<p><strong>Clipy — Enregistreur d'écran orienté IA</strong><br />
-Enregistrement vidéo de l'écran couplé à la voix de l'utilisateur, pensé pour donner aux agents IA un accès direct à ce qui se passe visuellement — bugs UI, tutoriels, etc. License Apache-2.0, près de deux mille étoiles.<br />
-Dépôt : <a href="https://github.com/clipy-recorder/clipy">github.com/clipy-recorder/clipy</a> · ~1 715 étoiles · Licence Apache-2.0</p>
-<p><strong>Device — Station de production audio (DAW) libre, gratuite, multi-plateforme</strong><br />
-Logiciel DAW gratuit et open-source pour Mac, Windows et Linux. Un équivalent libre des suites de production musicale propriétaires.</p>
-<p><strong>ChargeSurf — Limiteur de charge batterie pour macOS 27 (Apple Silicon)</strong><br />
-Utilitaire open-source GPL-2.0 permettant de fixer une limite de charge de la batterie sur les MacBook Apple Silicon sous macOS 27, pour préserver la longévité de la batterie.</p>
-<p><strong>GauzzaDocs — Suite bureautique open-source conçue pour les agents IA</strong><br />
-Suite de documents (traitement de texte, tableur, présentation) pensée dès l'origine pour fonctionner avec des agents IA, plutôt qu'adapter un logiciel humain à l'IA.</p>
-<p><strong>Prism — Bot conversationnel auto-hébergé (Mirantis)</strong><br />
-Alternative open-source en Rust à Grok Bot et OpenClaw, développée par Mirantis. Agent conversationnel auto-hébergé avec persistance de mémoire. Licence Apache-2.0, trente étoiles.<br />
-Dépôt : <a href="https://github.com/Mirantis/prism">github.com/Mirantis/prism</a> · ~31 étoiles · Licence Apache-2.0</p>
-<p><strong>Folkbench — Benchmark pour détecter la dégradation silencieuse des modèles par les relais IA</strong><br />
-Outil testant si un relayeur API substitue silencieusement un modèle coûteux par un modèle moins cher. Vérification explicite de l'identité du modèle retourné, contre les « downgrades » invisibles. Dépôt : <a href="https://github.com/folkbench/folkbench">github.com/folkbench/folkbench</a></p>
-<h2>Nouveautés et mises à jour</h2>
-<p><strong>FreeRDP 3.34 — Prise en charge expérimentale des codecs AV2 et HEVC</strong><br />
-Grande mise à jour du protocole RDP open-source (client et serveur multi-plateformes) avec l'ajout du codec vidéo AV2 et du standard HEVC en mode expérimental.<br />
-<a href="https://www.phoronix.com/news/FreeRDP-3.34-Released">https://www.phoronix.com/news/FreeRDP-3.34-Released</a></p>
-<p><strong>Qodana 2026.3 — Analyse qualité de code, extensions Dart/Flutter et sécurité</strong><br />
-JetBrains publie la nouvelle version de Qodana, son outil d'analyse statique de qualité de code. Ajout du support des projets Dart et Flutter, amélioration des contrôles de sécurité.<br />
-<a href="https://jetbrains.developpez.com/actu/389608">https://jetbrains.developpez.com/actu/389608</a></p>
-<p><strong>Firefox 161 — Paramètres VPN par site, nettoyage en un clic, thèmes</strong><br />
-Mozilla publie Firefox 161 : possibilité d'activer le VPN intégré par site, nettoyage des données de navigation en un clic, remplissage automatique des codes de sécurité bancaire et nouveaux thèmes.<br />
-<a href="https://web.developpez.com/actu/389578">https://web.developpez.com/actu/389578</a></p>
-<p><strong>ROC 0.1.0 — Nouveau langage de programmation après huit ans de développement</strong><br />
-Pre-release du langage Roc, conçu par Robert Feldt. Huit ans de développement pour une syntaxe inspirée de Rust mais avec un système de type différent, axé sur la sûreté et la simplicité. Sujet remarqué sur Lobsters (vingt-sept points, quatre commentaires).<br />
-<a href="https://rtfeldman.com/roc-0.1.0">https://rtfeldman.com/roc-0.1.0</a></p>
-<h2>Extensions et greffons</h2>
-<p>Aucune extension ou greffon notable signalé cette période.</p>
-<h2>Volume</h2>
-<p>74 entrées examinées dans la shortlist pré-mâchée, 16 logiciels ou mises à jour retenus, 58 écartés (actualités matérielles, articles techniques, sujets sans rapport avec un outil utilisable, revues de presse, événements, etc.)</p>
+<h1>r/opensource — mardi 1 décembre 2026</h1>
+<h2>Essentiel</h2>
+<p><em>Une sélection de projets open source repérés cette semaine, entre outil de conformité, clients cloud et générateur de graphiques.</em></p>
+<p><strong>Keen, moteur de preuves pour la conformité ISO 27001</strong></p>
+<p>Miguel a entamé début 2026 le développement d'un outil de gestion ISMS/conformité pour un organisme certifié ISO 27001 ; l'organisme ayant depuis été déclaré insolvable, il a publié le code en open source il y a un mois ou deux. Keen (Key Evidence ENgine) s'adresse aux structures qui ont besoin d'ISO 27001, SOC 2 ou Cyber Essentials sans pouvoir s'offrir les plateformes commerciales type Drata ou Vanta, et qui refusent de voir leurs preuves de conformité enfermées chez un tiers. L'approche revendiquée est « evidence first », avec une intégration plus profonde aux données brutes du quotidien.</p>
+<p>https://keen.cloud</p>
+<p><strong>Chartcn : générer un composant de graphique depuis un CSV</strong></p>
+<p>Le projet ShadcnDeck transforme un fichier CSV en composant de graphique prêt à l'emploi, pensé pour les tableaux de bord qui en alignent plusieurs. Il propose 14 types de graphiques, des bascules de variantes par graphique, des couleurs personnalisées et deux modes d'export. Les données sont conservées dans le navigateur, ce qui simplifie le partage et la sauvegarde ; l'auteur cherche encore comment traiter de gros volumes.</p>
+<p>https://github.com/ShadcnDeck/chartcn-shadcn-chart-generator</p>
+<p><strong>DriveCraft, client unique pour OneDrive, Dropbox, Mega et iCloud</strong></p>
+<p>Écrit en Rust, DriveCraft est un client multiplateforme (macOS, Windows, Linux) qui s'appuie sur rclone pour effectuer les transferts. Il vise à remplacer les clients propriétaires, notamment celui de OneDrive, pour de simples sauvegardes de dossiers. L'auteur indique l'avoir construit avec de l'IA, mais que le cœur reste une enveloppe autour de rclone, dont l'écosystème permet d'ajouter d'autres fournisseurs.</p>
+<p>https://github.com/fballiano/drivecraft</p>
+<p><strong>Installer un système d'exploitation alternatif sur les iPhone modernes</strong></p>
+<p>Une discussion du forum r/open source imagine de pouvoir installer des OS alternatifs sur les iPhone modernes comme on le fait sur un PC. L'auteur y voit un possible basculement d'une architecture centrée sur les applications vers une architecture centrée sur les intentions, où un agent personnel persistant réserve, planifie et gère les démarches à notre place. Il plaide pour que cet agent réside sur un matériel que l'on possède.</p>
+<p>https://www.reddit.com/r/opensource/comments/1y8k0g7/what_if_we_could_install_alternative_operating/</p>
+<p><strong>COLMAP : reconstruire un modèle 3D à partir de photos</strong></p>
+<p>COLMAP est une chaîne open source de structure-from-motion et de stéréo multi-vues : à partir d'une série de photos d'un même bâtiment, objet ou lieu prises sous des angles différents, elle reconstruit un modèle 3D. Elle accepte aussi bien des collections d'images ordonnées que désordonnées. C'est un cas d'usage concret de traitement d'images à montrer en SNT, et un pont possible vers la géologie ou la biologie en SVT.</p>
+<p>https://www.opensourceprojects.dev/post/colmap</p>
+<p><strong>WebBrain, un agent de navigation qui accepte n'importe quel modèle</strong></p>
+<p>WebBrain est un agent de navigation open source qui fonctionne avec le modèle de langue choisi par l'utilisateur, au lieu d'imposer l'API d'un fournisseur unique. L'argument mis en avant est la transparence : on sait quel modèle répond et ce que deviennent les données envoyées. Un point utile à garder en tête quand on aborde avec les élèves la question des extensions qui « résument la page ».</p>
+<p>https://www.opensourceprojects.dev/post/webbrain</p>
+<p><strong>Un professeur de langue vocal en local, en une quarantaine de lignes de Bash</strong></p>
+<p>Un billet décrit un tuteur de langue en speech-to-speech qui tourne entièrement en local, en une quarantaine de lignes de Bash. Aucun service distant n'est sollicité. La démonstration est intéressante en SNT : elle montre un usage de l'IA sans compte ni connexion, et rend visible ce qui se passe sur la machine.</p>
+<p>https://www.autodidacts.io/open-source-local-ai-speech-to-speech-language-tutor/</p>
+<p><strong>FileBrowser Quantum : gestionnaire de fichiers auto-hébergé avec OIDC et LDAP</strong></p>
+<p>FileBrowser Quantum est un fork de gestionnaire de fichiers auto-hébergé, accessible depuis un simple navigateur. Il ajoute l'authentification OIDC et LDAP ainsi qu'une recherche en temps réel. L'objectif affiché est d'éviter d'empiler une dizaine de services pour accéder à des fichiers répartis sur plusieurs disques ou un NAS.</p>
+<p>https://www.opensourceprojects.dev/post/filebrowser</p>
+<p><strong>Folkbench teste si un relais d'API sert bien le modèle demandé</strong></p>
+<p>Folkbench est un banc d'essai qui vérifie qu'un relais d'API tiers renvoie bien les réponses du modèle demandé. Les relais bon marché ont un intérêt commercial à substituer discrètement un modèle plus petit, et sans test spécifique l'utilisateur ne s'en aperçoit pas. L'outil vise donc les applications qui passent par un intermédiaire plutôt que par le fournisseur d'origine.</p>
+<p>https://www.opensourceprojects.dev/post/folkbench</p>
+<p><strong>Mailflare : messagerie, calendrier, réservation et Drive en auto-hébergé</strong></p>
+<p>Mailflare réunit en auto-hébergement la messagerie, le calendrier, la prise de rendez-vous et le partage de fichiers, sur Cloudflare ou via Docker. L'argument avancé est celui du coût : une fois le domaine et les boîtes en place, les invitations de calendrier, le partage de fichiers et un lien de réservation public se facturent souvent au mois. Le projet propose de regrouper ces briques sur une infrastructure que l'on contrôle.</p>
+<p>https://www.opensourceprojects.dev/post/mailflare</p>
+<p><strong>Eglantine, émulateur de Switch 2 en C++ dérivé d'Eden, Yuzu et Sudachi</strong></p>
+<p>Eglantine est un émulateur de Switch 2 écrit en C++, dérivé d'Eden, Yuzu et Sudachi. Le projet met en avant une base de code fonctionnelle, un guide de compilation et une liste de compatibilité que l'on peut tester soi-même. Il se présente dans un domaine où les annonces sont nombreuses et les réalisations vérifiables rares.</p>
+<p>https://www.opensourceprojects.dev/post/eglantine</p>
+<p><strong>Sophon-Realtime v1, un modèle vocal open source en full-duplex</strong></p>
+<p>Sophon-Realtime v1 est une famille de modèles vocaux open source conçue en full-duplex : le système écoute pendant qu'on parle et retient la manière de dire les choses — ironie, hésitation, soupir — et pas seulement le contenu des mots. Le projet se présente comme une réponse aux assistants vocaux qui traitent la parole transcrite mais laissent échapper le ton. Le modèle est publié en open source.</p>
+<p>https://www.opensourceprojects.dev/post/sophon-realtime</p>
+<p><strong>zeroshot : sortir l'évaluation du code de l'agent qui l'a écrit</strong></p>
+<p>Le point de départ est un travers connu des agents de code : ils implémentent une fonctionnalité puis la déclarent terminée sans la vérifier, et à mesure que la fenêtre de contexte se remplit, les exigences se perdent et les hypothèses ne sont plus questionnées. zeroshot propose de ne pas laisser l'agent noter son propre travail, en exécutant le processus sous forme de graphe. Le projet est distribué en open source.</p>
+<p>https://www.opensourceprojects.dev/post/zeroshot</p>
+<p><strong>Lois, théories et principes du développement réunis en un recueil</strong></p>
+<p>Un recueil rassemble les lois, théories et principes que rencontrent les développeurs : projet qui dépasse toutes les estimations, changement d'interface « simple » qui casse une dizaine de systèmes en aval, équipe qui double d'effectif et livre plus lentement. L'intérêt du document est de donner un nom à ces motifs récurrents plutôt que de les traiter comme des malchances isolées. Le tout est accessible en ligne.</p>
+<p>https://www.opensourceprojects.dev/post/hacker-laws</p>
+<p><strong>Le langage Roc atteint la version 0.1.0 après huit ans</strong></p>
+<p>Le langage de programmation Roc publie sa version 0.1.0, huit ans après le début du projet. L'annonce revient sur ce délai et sur ce que représente ce premier jalon numéroté pour le langage et sa communauté.</p>
+<p>https://rtfeldman.com/roc-0.1.0</p>
+<p><strong>Clipy, un enregistreur d'écran que les agents d'IA peuvent regarder</strong> <em>(suite du 28 novembre)</em></p>
+<p>Clipy est un enregistreur d'écran open source conçu pour qu'un agent d'IA puisse visionner des vidéos et voir l'écran. Le projet part d'un constat concret : décrire un bug d'interface à un agent en texte seul le fait souvent se tromper trois fois de suite, et rien ne permet de lui transmettre proprement le contenu d'un tutoriel vidéo. Clipy apporte donc à l'agent un flux vidéo exploitable au lieu d'une description approximative.</p>
+<p>https://www.opensourceprojects.dev/post/clipy</p>
+<p><strong>Gnoseis, un CRM open source en quête de retours</strong> <em>(suite du 29 novembre)</em></p>
+<p>Le développeur de Gnoseis, un CRM open source décliné en versions Windows et Android, demande des retours sérieux avant d'aller plus loin. Le projet s'appuie sur deux dépôts GitHub et un site de présentation, gnoseis.org. Déjà signalé le 29 novembre, l'appel reste ouvert à ce stade.</p>
+<p>https://news.ycombinator.com/item?id=50706973</p>
+<p><strong>En bref</strong></p>
+<ul>
+<li>Nouveau Projet en Vedette (fil hebdomadaire) — https://www.reddit.com/r/opensource/comments/1y92jq9/new_project_showcase_weekly_thread/</li>
+<li>Russet, serveur FUSE en Rust pour APFS simple et chiffré sous Linux — https://github.com/thatjuan/russet</li>
+<li>PocketLLM Lite, application Android qui exécute des modèles GGUF hors ligne — https://github.com/PocketLLM/pocketllm-lite</li>
+<li>Tacie, application qui trouve des réponses dans les outils d'équipe en pleine réunion — https://github.com/basejb/tacie</li>
+<li>Windows 上装 APK，双击就能像原生软件一样用 — https://www.opensourceprojects.dev/post/apkstart</li>
+<li>FujiKit – Open-source Fujifilm X-series protocol spec, Swift SDK, and CLI — https://github.com/maam00/fujikit</li>
+<li>Project 7999, the open source origami PCB topping the "PCB Golf" competition — https://twitter.com/CapacitAnas/status/2127115374500196798</li>
+<li>Open source firmware for the Zoyi oscilloscope — https://www.eevblog.com/forum/testgear/openosc/</li>
+<li>Show HN: ChargeSurf, an open-source battery charge limiter for macOS 27 — https://github.com/mirakoz/ChargeSurf</li>
+<li>Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second — https://bel.belfortlabs.com/</li>
+<li>Uncovering Hidden TCP Throttling in the Linux Kernel — https://www.cdn77.com/blog/debugging-nginx-linux-contribution</li>
+<li>Show HN: Prism – open-source, Rust-based alternative for Grok Bot/OpenClaw — https://github.com/Mirantis/prism</li>
+<li>Cinematic RAW Studio - (CRAW) format vidéo RAW sans perte — https://www.reddit.com/r/opensource/comments/1y90nis/cinematic_raw_studio_craw_lossless_raw_video/</li>
+<li>getAnamne, extension open source pour sauvegarder localement ses conversations avec une IA — https://github.com/mdrzn/getAnamne</li>
+<li>Nvdriver, pilote noyau Linux en Rust pour GPU Nvidia, écrit en clean-room — https://github.com/QuixiAI/nvdriver</li>
+<li>gauzzaDocs, une suite bureautique open source pour les agents — https://mattgauzza.github.io/gauzzaDocs/</li>
+<li>RawLens, traitement RAW de nouvelle génération pour appareil photo Android open source — https://www.reddit.com/r/opensource/comments/1y90d1y/rawlens_bringing_nextgen_raw_processing_to_an/</li>
+<li>Un outil pour trouver de bons problèmes pour débutants dans l'open source — https://www.reddit.com/r/opensource/comments/1y8cnhi/anyone_interested_in_a_tool_to_find_good_beginner/</li>
+<li>Device, un DAW open source gratuit pour Mac, Windows et Linux — https://devicedaw.github.io/</li>
+<li>Polytoria passe en open source — https://blog.polytoria.com/polytoria-goes-open-source/</li>
+<li>Envelock, protection de code PHP open source, désormais compatible PHP 8.6 — https://github.com/miguelenred/envelock</li>
+<li>CybeDefend, une alternative open source à Snyk — https://github.com/CybeDefend/cybedefend</li>
+<li>L'IA a rendu l'open source à nouveau plaisant — https://ben.balter.com/2026/11/15/ai-made-open-source-fun-again/</li>
+<li>Show HN: Simple, fast and open-source PDF editor — https://github.com/word-sys/word-sys-pdf-editor</li>
+<li>Gram 3.6.1 released — https://gram-editor.com/posts/release-3.6.1/</li>
+<li>Friday – an open-source alternative to Devin that runs on your laptop — https://github.com/splashxmoon/friday-code</li>
+<li>A <code>fork(2)</code> in the road — https://brandur.org/fragments/fork-in-the-road</li>
+</ul>
+<h2>Divers</h2>
+<ul>
+<li>Show HN: Leaderboard of the most popular open-source developers and projects — https://git-star-ranking.com/</li>
+<li>Open-source, GPU-first EM simulation and automated meshing for KiCad — https://github.com/0xSufi/fieldforge</li>
+<li>J'ai construit un outil en ligne de commande pour un partage de fichiers simple via QUIC écrit en C++. — https://www.reddit.com/r/opensource/comments/1y9dlix/ive_built_cli_tool_for_simple_file_sharing_over/</li>
+<li>Donkey Sentences and ML Modules — https://pithlessly.github.io/donkey-sentences-and-modules</li>
+<li>Charavyuha, un pare-feu open source pour agents IA — https://quaspar.com/technologies/charavyuha</li>
+<li>Supalock : scanner de sécurité et compétences d'agent pour Supabase — https://github.com/hermes-lekkas/supalock</li>
+<li>Kapsül, organiseur de bureau Windows open source basé sur IFolderView2 — https://suleymanibis.dev/apps/kapsul</li>
+<li>Un scraper open source de Google Maps qui parcourt une zone tuile par tuile — https://github.com/userisaziz/google-maps-leads-scraper</li>
+<li>Un assistant de théorie musicale pour les accords et les gammes — https://www.reddit.com/r/opensource/comments/1y9apz4/music_theory_helper_for_chord_and_scale/</li>
+<li>QuickNav pour Linux (KDE Plasma) - Partage d'un outil de qualité de vie que j'ai créé, je cherche des retours ! — https://www.reddit.com/r/opensource/comments/1y8cgxu/quicknav_for_linux_kde_plasma_sharing_a_quality/</li>
+<li>Kestryl : Toutes les applications réseau réunies en une seule, gratuite et open source — https://www.reddit.com/r/opensource/comments/1y8vjog/kestryl_all_network_apps_merged_in_one_free_open/</li>
+<li>Open Source AI Tools for Extracting URLs — https://github.com/OpenSourceAGI</li>
+<li>J'ai créé un gestionnaire de téléchargement qui vous guide à travers tout le processus de téléchargement (liens courts, captchas, fichiers partiels, archives, etc.) — https://www.reddit.com/r/opensource/comments/1y9160w/i_made_a_download_manager_that_takes_you_through/</li>
+<li>À la recherche d'une application de notes alternative pour Joplin/Trillium qui n'est pas basée sur le lent Electron. — https://www.reddit.com/r/opensource/comments/1y8hx2k/looking_for_alternative_notes_application_for/</li>
+<li>Une interface utilisateur de terminal pilotée par le clavier pour rclone — https://www.reddit.com/r/LovingOpenSourceAI/comments/1y8pz1s/a_keyboarddriven_terminal_ui_for_rclone/</li>
+</ul>
 <footer>Édition du mardi 1 décembre 2026 — <a href="https://opware2000.github.io/veille/opensource.xml">lien du flux</a> · <a href="../../index.html">tous les flux</a></footer>
 </body>
 </html>

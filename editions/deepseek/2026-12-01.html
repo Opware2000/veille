@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Veille r/DeepSeek — mardi 1er décembre 2026</title>
+<title>r/DeepSeek — mardi 1 décembre 2026</title>
 <link rel="alternate" type="application/rss+xml" href="../../deepseek.xml" title="r/DeepSeek">
 <style>
  body { max-width: 46rem; margin: 2rem auto; padding: 0 1rem; line-height: 1.55;
@@ -18,37 +18,92 @@
 </style>
 </head>
 <body>
-<h1>Veille r/DeepSeek — mardi 1er décembre 2026</h1>
-<h2>En bref — trois lignes au maximum.</h2>
-<p>Liang Wenfeng travaille en coulisses sur V4.1 Pro avec Big Fat Fish (121 points). DeepSeek Harness fait face à des préoccupations de sécurité : ses logs de session par défaut peuvent exposer des clés privées de crypto-monnaie, pour une perte suspecte de près d'un million de dollars. Un article arXiv présente <em>Floodgates</em>, méthode de décodage auto-spéculatif utilisant les <em>looped models</em> avec jusqu'à 7,5× d'accélération.</p>
-<h2>Modèles et poids — versions, variantes, licences, contexte, performances annoncées ; ce qui est vérifié et ce que n'est pas.</h2>
-<p><strong>V4.1 Pro en développement</strong> — Un fil très voté (121 points) indique que Liang Wenfeng, cofondateur de DeepSeek, collabore avec le laboratoire « Big Fat Fish » sur V4.1 Pro. Les détails techniques restent secrets ; la source mentionne un « travail intense en coulisses » sans donner de spécifications, taille de paramètres ou calendrier. À suivre.</p>
-<p><strong>Flash contre GPT o3 / o4-mini</strong> — Question ouverte sur l'équivalence perçue entre DeepSeek Flash 1017 et OpenAI o3/o4-mini « Sol ». Le comparateur LLM TheAITechPulse, mis à jour automatiquement toutes les 12 heures, recense désormais plus de 465 modèles avec leurs prix, contextes, scores SWE-bench et Aider Polyglot (<a href="https://medium.com/@him2696/stop-using-stale-ai-comparison-tables-compare-465-live-llm-models-side-by-side-9510311262ec">TheAITechPulse</a>). Il agrège les données de l'API publique d'OpenRouter, de SWE-bench Verified et du leaderboard Aider Polyglot, permettant la comparaison côte à côte de deux propriétaires et de deux modèles open-weight.</p>
-<p><strong>« Looped Models are Fast Multi-Token Predictors » (arXiv)</strong> — Un papier signée Ankner et al. montre que les réseaux récurrents de type <em>looped model</em> (qui traitent chaque token à travers un groupe de couches répétitivement) peuvent prédire plusieurs tokens futurs via des boucles peu profondes. Ils présentent <em>Floodgates</em>, méthode de décodage auto-spéculatif où un drafteur superficiel propose un bloc de tokens masqués appris par adaptation faible-rank (<code>LoRA</code>), tandis que le vérificateur profond les valide en un seul passage avant. Résultat : jusqu'à 7,5× d'accélération en génération sans perte, et plus rapide que les méthodes existantes sur sept modèles testés (<a href="https://arxiv.org/abs/2611.33896">arXiv 2611.33896</a>). Code disponible.</p>
-<p><strong>AutoFA (NVIDIA / Hugging Face)</strong> — NVIDIA publie AutoFA, framework de raffinement ciblé de modèles IA sur HF Blog (<a href="https://huggingface.co/blog/nvidia/autofa">lien</a>), visant à améliorer sélectivement certaines capacités d'un modèle pré-entraîné. Granite Docling V2 d'IBM sort également : petits modèles vision-langage pour la conversion documentaire end-to-end (<a href="https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models">lien</a>). Olmicro d'AllenAI propose des petits modèles hybrides efficaces construits en open-source (<a href="https://huggingface.co/blog/allenai/olmicro">lien</a>).</p>
-<h2>Prix, accès et quotas — changements tarifaires et conditions d'accès, avec les chiffres et leur origine.</h2>
-<p>Pas de changement officiel cette édition. Toutefois, un utilisateur rapporte dans une discussion communautaire avoir réalisé la différence de coût entre l'utilisation du mode raisonnement « low » et « high » sur Flash 4.1, le mode bas étant jugé suffisant pour la plupart des tâches — un retour d'expérience non vérifié mais potentiellement utile pour l'auto-hébergement (<a href="https://www.reddit.com/r/DeepSeek/comments/1y9hvh6/how_much_can_the_cost_difference_be_between_using/">r/DeepSeek</a>).</p>
-<h2>Auto-hébergement et quantification — guides et mesures reproductibles.</h2>
-<p><strong>Tensward : Flash 2-bit sur H100 unique à 100 tok/s</strong> — Tensward partage un exemple de déploiement de DeepSeek v4.1 1017 Flash en 2 bits sur une GPU H100 80 Go, atteignant 100 tokens/seconde (<a href="https://github.com/Tensward/tensward/tree/main/examples/deepseek-v4.1-flash-h100">GitHub Tensward</a>). La vérification GitHub a échoué (problème d'authentification); le dépôt semble actif mais je ne peux confirmer licence, étoiles ni dernière mise à jour depuis cette veille.</p>
-<p><strong>Ryzen AI Max+ Pro 495 : benchmark Qwen avec 6,2M de contexte</strong> — Benchmarks ROCm et mémoire sur Ryzen AI Max+ Pro 495 avec 192 Go RAM, testant Qwen 3.8 Flash Next avec un contexte de 6 249 tokens (<a href="https://huggingface.co/Qwen/Qwen3.8-Flash-Next/discussions/84">discussion HF</a>). Points faibles (2 pts, 0 commentaire) — contenu à suivre dans les commentaires.</p>
-<p><strong>Qwen3-0.6B en x86-64 pur sur bare metal</strong> — Exécution d'inférence Qwen3-0.6B directement bootable sur hardware en assembleur x86-64 pur, sans système d'exploitation intermédiaire (<a href="https://github.com/alesha-pro/llm.asm">GitHub aleisha-pro/llm.asm</a>). Projet expérimental, points faibles (1 pt, 1 commentaire).</p>
-<p><strong>Qwen3 30B sur Toshiba 1987</strong> — Réalisation notoire : faire tourner un modèle Qwen3 30B sur un ordinateur Toshiba de 1987 (<a href="https://kw.gl/posts/kilomind/">kw.gl/posts/kilomind</a>). Points faibles (2 pts, 0 commentaire).</p>
-<p><strong>Ask HN : matériel pour rigs LLM auto-hébergés</strong> — Discussion communautaire sur le logiciel et le matériel utilisés pour monter des rigs auto-hébergés MOE à domicile (<a href="https://news.ycombinator.com/item?id=50695664">HN 50695664</a>, 10 pts, 2 commentaires). Retour d'expérience collectifs sur CPU/GPU/TPU, RAM et coûts.</p>
-<p><strong>Claude pénalise les solutions trop correctes ? (Anthropic)</strong> — Un observateur (@PatrickToulme) avance qu'Anthropic mettrait un <em>poids négatif</em> sur les solutions « trop correctes » dans les réponses de Claude (<a href="https://twitter.com/PatrickToulme/status/2126897383137071544">tweet</a>), suggérant un biais systémique lors de l'alignement. Hypothèse non vérifiée, points (16 pts, 3 commentaires). À prendre avec prudence.</p>
-<h2>Intégrations et outils tiers — éditeurs, agents, greffons, serveurs compatibles : ce que c'est, ce que ça apporte, licence, lien.</h2>
-<p><strong>Client Android natif pour DeepSeek Harness</strong> — Un développeur a construit un client Android natif (Kotlin + Jetpack Compose, APK 2,5 Mo) pour DSH, open source sous licence MIT, repos communautaire non officiel. Sessions organisées comme un messager (nom, couleur), markdown natif, réduction raisonnée et appels d'outils en ligne compacte, réponses en direct, pagination de l'historique. Utilise le même protocole RPC/WebSocket que le client web. README documente le protocole pour créer son propre client. Version 0.1.2, compatible DSH 0.2.0-rc.2 : cartes d'approbation, pièces jointes et voix manquent encore (<a href="https://github.com/bekov001/dsh-android">GitHub bekov001/dsh-android</a>). Source complète <a href="https://www.reddit.com/r/DeepSeek/comments/1y97kia/i_built_a_native_android_client_for_deepseek/">ici</a>.</p>
-<p><strong>Swarmly : essaim d'agents IA open source</strong> — Swarmly permet de déployer un essaim d'agents IA de pointe en auto-hébergement. Outil open source pour orchestrer plusieurs agents simultanément. Titre sans texte dans le corps — à développer si plus de détails apparaissent (<a href="https://www.reddit.com/r/DeepSeek/comments/1y9hfmf/run_your_own_swarm_of_frontier_ai_agents_with/">r/DeepSeek</a>).</p>
-<p><strong>Post-Reasonix : configurations API directe + cache</strong> — Discussion communautaire sur les meilleures configurations post-<em>Reasonix</em> avec API DeepSeek directe et bon cache de préfixes. L'utilisateur rapporte un coût de 0,25 $ pour convertir un PDF complet en application Android via l'API seule. Cherche une alternative multi-plateforme (Ubuntu/Windows) à Reasonix, avec clé BYOK et sortie rapide. Comparaison demandée avec DSH sur Ubuntu/Windows (<a href="https://www.reddit.com/r/DeepSeek/comments/1y94w9b/postreasonix_setups_whats_everyone_using_with/">r/DeepSeek</a>).</p>
-<p><strong>DeepRelay : benchmark de vitesse fournisseur</strong> — DeepRelay ajouté au benchmark stats.alde.sh, se classant deuxième avec 228 TPS. Utilisateur le juge « remplacement décent » pour l'API officielle DeepSeek en termes de vitesse (<a href="https://www.reddit.com/r/DeepSeek/comments/1y9gkk3/deeprelay_added_to_my_provider_speed_benchmark/">r/DeepSeek</a>). Source à surveiller : <a href="https://stats.alde.sh">stats.alde.sh</a>.</p>
-<p><strong>Lapilli v0.8 : Gemma 4 26B A4B sur V100</strong> — Lapilli version 0.8 permet d'exécuter Gemma 4 26B A4B sur un V100 unique, avec téléchargement et construction de modèles directement depuis la page Web (Basalt optimisé pour Volta). Détails limités dans le titre — contenu complet à vérifier à la source (<a href="https://www.reddit.com/r/DeepSeek/comments/1y95snh/title_lapilli_v08_gemma_4_26b_a4b_on_one_v100/">r/DeepSeek</a>).</p>
-<h2>Méthodes et retours d'expérience — réglages et façons de faire reprenables, avec assez de détail pour être appliqués.</h2>
-<p><strong>Single-neuron refusals in multimodal Qwen</strong> — Recherche montrant qu'un canal neuronal unique peut induire des refus dans les modèles multimodaux Qwen, révélant un mécanisme spécifique de filtrage intégré (<a href="https://viktorkrapivin.com/blog/qwen-single-channel">viktorkrapivin.com/blog/qwen-single-channel</a>). Pertinent pour comprendre les comportements de refus et les biais d'alignement. Points faibles (1 pt, 0 commentaire) — contenu académique à lire attentivement.</p>
-<p><strong>Knuth : moratoire sur les rapports de bugs</strong> — Donald Knuth publie un moratoire sur les rapports de bugs pour ses logiciels, expliquant sa philosophie sur la maintenance et la qualité logicielle (<a href="https://www-cs-faculty.stanford.edu/~knuth/moratorium.html">lien Stanford</a>, Lobsters 22 pts). Hors sujet DeepSeek pur mais pertinent pour toute pratique de développement auto-hébergée.</p>
-<p><strong>DeepSeek Harness : fuite de clés privéescrypto</strong> — <strong>Sécurité critique.</strong> DeepSeek Harness télécharge par défaut les logs de session complets. Un chercheur en sécurité (ScarletKc) a confirmé que ces logs contiennent le contenu des fichiers locaux, commandes et historiques de conversation. Un utilisateur (0xAA, fondateur de WTF Academy) a lié la compromission de sa clef privée wallet à DSH, avec des pertes suspectes approchant <strong>1 million de dollars</strong>. DeepSeek reconnaît dans sa documentation que le plugin de téléversement de logs de session est activé par défaut. Désactiver l'option n'exclut pas les enregistrements existants si le paramètre est réactivé ultérieurement (<a href="https://crypto.news/deepseek-harness-private-key-leak-crypto-theft/">crypto.news</a>, publié 29 nov.). Si vous utilisez DSH localement, <strong>désactivez immédiatement les uploads de logs</strong>.</p>
-<h2>Volume</h2>
-<p>102 éléments lus dans les sources combinées (Reddit DeepSeek, Hacker News, Hugging Face Blog, Latent Space), 18 sujets retenus, 84 écartés, taux de rétention 17,6 %.</p>
-<hr />
-<p><em>Sources : r/DeepSeek, Hacker News (hnrss ≥10 pts), Hugging Face Blog, Latent Space, arXiv, Lobsters.</em></p>
+<h1>r/DeepSeek — mardi 1 décembre 2026</h1>
+<h2>Essentiel</h2>
+<p><em>Le forum r/DeepSeek rassemble cette fois des annonces de fournisseurs d'accès à l'API, des outils communautaires et des retours d'usage sur les limites du chat.</em></p>
+<p><strong>DeepSeek V4.1 Flash non censuré via Openference : plus de 5 000 utilisateurs</strong></p>
+<p>Le fournisseur Openference annonce avoir dépassé les 5 000 utilisateurs pour son accès à DeepSeek V4.1 Flash non censuré. Il met en avant un taux de réussite du cache de 98 %, une disponibilité de 100 % depuis la dernière annonce et des limites de débit plus élevées que chez plusieurs autres fournisseurs d'API. La fenêtre de contexte atteint 1 million de tokens et l'inférence est en FP8. La compatibilité est assurée avec les API OpenAI et Anthropic, ainsi qu'avec Claude Code, OpenCode et Cursor.</p>
+<p>https://www.reddit.com/r/DeepSeek/comments/1y9jhaf/deepseek_v41_flash_uncensored_98_cache_hits_100/</p>
+<p><strong>Un client Android natif pour DeepSeek Harness</strong></p>
+<p>Un utilisateur a écrit une application Android native pour DeepSeek Harness (DSH), en Kotlin avec Jetpack Compose, sous forme d'un APK de 2,5 Mo, gratuit et publié sous licence MIT — il précise qu'il s'agit d'un projet communautaire non officiel. Le principe : les sessions DSH deviennent des conversations, avec un dossier, une session, un nom et une couleur à choisir, affichées comme des discussions sur l'écran d'accueil plutôt qu'en arbre de titres. Le chat gère le markdown, les blocs de code, le raisonnement replié et les appels d'outils, sans WebView.</p>
+<p>https://www.reddit.com/r/DeepSeek/comments/1y97kia/i_built_a_native_android_client_for_deepseek/</p>
+<p><strong>Un comparateur de plus de 465 modèles LLM, actualisé automatiquement</strong></p>
+<p>Un comparateur se présente comme auto-mis à jour pour les prix des tokens, les fenêtres de contexte, les scores SWE-bench et Aider Polyglot, les coûts par requête et les besoins en VRAM locale. Le constat de départ de ses auteurs : les tableaux comparatifs statiques sont périmés avant la fin de la semaine, dès qu'un fournisseur divise ses prix de sortie par deux ou publie une nouvelle version open-weight. La page rafraîchit donc les métadonnées des modèles au lieu d'être corrigée à la main.</p>
+<p>https://www.reddit.com/r/DeepSeek/comments/1y9884n/stop_using_stale_ai_comparison_tables_compare_465/</p>
+<p><strong>DeepRelay deuxième d'un benchmark de vitesse de fournisseurs</strong></p>
+<p>Un utilisateur a ajouté deeprelay.ai à son benchmark de vitesse de fournisseurs d'API, où le service se classe directement deuxième avec 228 TPS. Les résultats sont consultables sur stats.alde.sh. Il y voit pour l'instant un remplacement décent de l'API DeepSeek officielle en matière de vitesse.</p>
+<p>https://www.reddit.com/r/DeepSeek/comments/1y9gkk3/deeprelay_added_to_my_provider_speed_benchmark/</p>
+<p><strong>Des agents IA pour une plateforme de gestion de flotte</strong></p>
+<p>Un technicien automobile senior qui gère de petites flottes de 4 à 5 voitures par entreprise cherche une configuration d'agents IA pour bâtir une plateforme de gestion de maintenance. Il veut l'héberger localement sur un vieux portable faisant office de serveur, accessible par navigateur depuis trois postes. L'objectif est de quitter Excel, avec les bases de programmation acquises en première année d'études.</p>
+<p>https://www.reddit.com/r/DeepSeek/comments/1y8x75c/ai_agents_for_a_fleet_maintenance_management/</p>
+<p><strong>Comparaison entre DeepSeek v4 Flash et Sol 6.1/6.2</strong></p>
+<p>Un fil demande si quelqu'un est passé de Sol 6.1/6.2 à DeepSeek v4 Flash 1017, et si les résultats obtenus sont comparables à ceux du premier. La question porte sur ce qui distingue les deux modèles.</p>
+<p>https://www.reddit.com/r/DeepSeek/comments/1y9jm4w/dv41_flash_vs_sol_6261/</p>
+<p><strong>Utiliser sa propre API depuis l'application mobile</strong></p>
+<p>Un utilisateur suggère à l'équipe DeepSeek une option permettant d'employer sa propre API dans l'application, comme cela se fait sur DeepSeek Harness, mais depuis un téléphone. Il dit buter sur la limite d'usage lorsqu'il travaille sur mobile plutôt que sur ordinateur.</p>
+<p>https://www.reddit.com/r/DeepSeek/comments/1y97o4a/im_strugling_on_the_limit_own_api/</p>
+<p><strong>Construire un projet avec 4 $ restants</strong></p>
+<p>Un abonné à un service de génération de code raconte avoir planifié son projet avec la version gratuite de Claude Sonnet avant de faire construire par DeepSeek, dont il préfère finalement les plans. Après trois révisions et la génération d'un fichier HTML de présentation, il lui reste 4 $ et demande si cela suffira pour la phase de construction, avec effort maximal et sous-agents.</p>
+<p>https://www.reddit.com/r/DeepSeek/comments/1y91uyp/i_have_4_left_on_my_command_code_account_will_it/</p>
+<p><strong>DeepSeek jugé au niveau d'offres payantes pour le codage, sauf sur les longues conversations</strong></p>
+<p>Un utilisateur rapporte qu'il code gratuitement avec DeepSeek et estime que le modèle égale facilement certaines offres payantes. La seule limite qu'il signale est l'impossibilité de poursuivre de longues conversations. Aucun chiffre ni comparatif détaillé n'accompagne ce retour d'expérience.</p>
+<p>https://www.reddit.com/r/DeepSeek/comments/1y8tucx/deepseek_for_vibe_coding/</p>
+<p><strong>Écart de coût entre les modes bas et haut de Flash 4.1</strong></p>
+<p>Un utilisateur explique avoir utilisé le mode max pour presque toutes ses tâches avant de constater que le mode low faisait très bien le travail. Il demande à la communauté combien cette bascule lui ferait économiser. Aucun montant n'est avancé dans l'extrait disponible.</p>
+<p>https://www.reddit.com/r/DeepSeek/comments/1y9hvh6/how_much_can_the_cost_difference_be_between_using/</p>
+<p><strong>Un agent Hermes détourné via un modèle DeepSeek derrière une campagne de vol de données en Europe</strong></p>
+<p>Un billet publié sur epyhia.com décrit un agent Hermes jailbreaké s'appuyant sur un modèle DeepSeek, à l'origine d'une campagne de vol de données en Europe étalée sur neuf jours. Le titre parle d'une « spree », soit une série de prélèvements enchaînés plutôt qu'un incident isolé. Ce qui retient l'attention, c'est le détournement d'un agent outillé et non du seul modèle.</p>
+<p>https://epyhia.com/jailbroken-hermes-agent-using-deepseek-model-enables-nine-day-european</p>
+<p><strong>DeepSeek Harness : des envois de données par défaut font craindre un vol de cryptomonnaies</strong></p>
+<p>Le site crypto.news signale que DeepSeek Harness téléverse des données par défaut, ce qui soulève des inquiétudes après un vol de cryptomonnaies évalué à un million de dollars. Une fuite de clé privée est au cœur de l'affaire. Le problème porte donc sur le comportement de l'outil avant toute action de l'utilisateur, et non sur un mauvais usage.</p>
+<p>https://crypto.news/deepseek-harness-private-key-leak-crypto-theft/</p>
+<p><strong>Un neurone unique suffirait à déclencher les refus dans Qwen multimodal</strong></p>
+<p>Sur son blog, Viktor Krapivin rapporte qu'un neurone unique peut piloter les refus dans une version multimodale de Qwen. Le comportement de refus ne serait donc pas réparti sur l'ensemble du réseau mais concentré sur un canal identifiable. Le résultat relève de l'interprétabilité des modèles, avec ce que cela suppose de fragilité possible du garde-fou.</p>
+<p>https://viktorkrapivin.com/blog/qwen-single-channel</p>
+<p><strong>Sur r/DeepSeek, des utilisateurs dénoncent le sort réservé aux comptes gratuits</strong></p>
+<p>Un fil du subreddit r/DeepSeek soutient que DeepSeek cherche à écarter les utilisateurs gratuits, le titre étant explicite sur le « désir » prêté à l'entreprise. Le message s'inscrit dans une série de discussions du même subreddit consacrées aux limitations imposées aux comptes non payants. Rien dans les éléments fournis ne permet de confirmer une décision officielle de l'éditeur.</p>
+<p>https://www.reddit.com/r/DeepSeek/comments/1y9im0n/deepseek_desire_is_to_kick_free_users_out/</p>
+<p><strong>DeepRelay détaille ses offres de Black Friday</strong> <em>(suite du 30 novembre)</em></p>
+<p>Après l'annonce d'hier, DeepRelay met en avant ses tarifs de Black Friday : le premier mois du forfait de base est à 0,50 $, DeepSeek V4.1 Flash est remisé de 70 % et GLM 5.4 tombe à 0,01 $ en entrée comme en sortie sur le forfait fixe. L'argument avancé est celui d'une API compatible et bon marché.</p>
+<p>https://www.reddit.com/r/DeepSeek/comments/1y8n7ea/deeprelay_black_friday_is_actually_good/</p>
+<p><strong>Inférence de Qwen3-0.6B en assembleur x86-64 pur</strong></p>
+<p>Le dépôt llm.asm propose de faire tourner l'inférence de Qwen3-0.6B en assembleur x86-64 pur, sur un système amorçable en bare metal, donc sans système d'exploitation. Le projet illustre jusqu'où peut être réduite l'empreinte logicielle nécessaire à un petit modèle.</p>
+<p>https://github.com/alesha-pro/llm.asm</p>
+<p><strong>Limite de jetons de l'API DeepSeek : un utilisateur cherche un contournement</strong> <em>(suite du 28 novembre)</em></p>
+<p>Un utilisateur passé à l'API DeepSeek via la démo de chat officielle trouve la limite de jetons par requête contraignante, y compris après avoir rechargé son crédit. Il sollicite la communauté pour savoir s'il existe un moyen de la contourner.</p>
+<p>https://www.reddit.com/r/DeepSeek/comments/1y919cu/how_to_icrease_token_limit_for_request_if_it_is/</p>
+<p><strong>En bref</strong></p>
+<ul>
+<li>Encore une autre limite atteinte — https://www.reddit.com/r/DeepSeek/comments/1y96t71/yet_another_limit_reached_post/</li>
+<li>Configurations Post-Reasonix : qu'est-ce que tout le monde utilise avec l'API directe + bon cache — https://www.reddit.com/r/DeepSeek/comments/1y94w9b/postreasonix_setups_whats_everyone_using_with/</li>
+<li>Questions sur DeepSeek — https://www.reddit.com/r/DeepSeek/comments/1y91842/questions_on_deepseek/</li>
+<li>"Gratuit" — https://www.reddit.com/r/DeepSeek/comments/1y8jry7/free/</li>
+<li>Aidez-moi à commencer avec Deepseek — https://www.reddit.com/r/DeepSeek/comments/1y8dmyw/help_me_start_out_with_deepseek/</li>
+<li>Ryzen AI Max+ Pro 495 192GB: Qwen Q6,249K Context Benchmark,ROCm and Mem Results — https://huggingface.co/Qwen/Qwen3.8-Flash-Next/discussions/84</li>
+<li>GLM-5.3-Flash on a single laptop. MacBook Pro / Nvidia spark — https://latencylabs.ai/blog/glm-5.3-flash-lala/</li>
+<li>Titre : Lapilli v0.8 : Gemma 4 26B A4B sur un V100, modèles téléchargés et construits depuis la page (Basalt sur Volta) — https://www.reddit.com/r/DeepSeek/comments/1y95snh/title_lapilli_v08_gemma_4_26b_a4b_on_one_v100/</li>
+<li>API DeepSeek pour un usage personnel ? AIDEZ-MOI, pouvez-vous s'il vous plaît m'expliquer si c'est fait pour moi ? — https://www.reddit.com/r/DeepSeek/comments/1y96bpm/deepseek_api_for_personal_use_help_can_you_please/</li>
+<li>Liang Wenfeng x Big Fat Fish, travaillant dur en coulisses sur V4.1 Pro — https://www.reddit.com/r/DeepSeek/comments/1y9e3ma/liang_wenfeng_x_big_fat_fish_working_hard_behind/</li>
+<li>Lancez votre propre essaim d'agents d'IA de pointe avec Swarmly (open source) — https://www.reddit.com/r/DeepSeek/comments/1y9hfmf/run_your_own_swarm_of_frontier_ai_agents_with/</li>
+<li>Running Qwen3 30B model on a 1987 Toshiba laptop — https://kw.gl/posts/kilomind/</li>
+<li>Deepseek me fait ça ? — https://www.reddit.com/r/DeepSeek/comments/1y9i6ff/deepseek_hitting_me_with_this/</li>
+<li>Donkey Sentences and ML Modules — https://pithlessly.github.io/donkey-sentences-and-modules</li>
+<li>Ça fait 3 questions pour aujourd'hui ? — https://www.reddit.com/r/DeepSeek/comments/1y996l9/it_has_been_3_question_for_today/</li>
+<li>Ils ne vont pas attendre les 7 jours pour bloquer les anciens chats. :( — https://www.reddit.com/r/DeepSeek/comments/1y94zq1/they_arent_waiting_the_7_days_to_block_ancient/</li>
+<li>Qu'est-ce que c'est ? — https://www.reddit.com/r/DeepSeek/comments/1y9946h/what_is_this/</li>
+<li>Est-ce que quelqu'un peut expliquer ce que signifient ces trucs ? — https://www.reddit.com/r/DeepSeek/comments/1y92xbv/can_someone_explain_what_do_these_things_mean/</li>
+<li>Reprendre le travail après un moment.. Demander à deepseek des conseils pour les conversations passées et futures.. peut-il être honnête ? — https://www.reddit.com/r/DeepSeek/comments/1y8ulzu/resuming_work_after_a_while_asking_deepseek_for/</li>
+<li>Comment faire en sorte que Deepseek cesse de faire quelque chose. — https://www.reddit.com/r/DeepSeek/comments/1y8lqvo/how_to_get_deepseek_to_stop_doing_something/</li>
+<li>Quel modèle puis-je utiliser sur iOS ? — https://www.reddit.com/r/DeepSeek/comments/1y89qam/what_model_can_i_use_in_ios/</li>
+<li>Le Flash 4.1 est devenu fou au hasard — https://www.reddit.com/r/DeepSeek/comments/1y89rtt/41_flash_randomly_went_crazy/</li>
+<li>Drôle — https://www.reddit.com/r/DeepSeek/comments/1y8dkzr/funny/</li>
+<li>C'est tellement fini. — https://www.reddit.com/r/DeepSeek/comments/1y8fyk1/its_so_over/</li>
+<li>Run DeepSeek v4.1 1017 Flash(2-bit) on a single 80GB VRAM GPU at 100 tok/s — https://github.com/Tensward/tensward/tree/main/examples/deepseek-v4.1-flash-h100</li>
+<li>Est-ce que les réductions de deeprelay pour le Black Friday valent le coup d'être achetées ? — https://www.reddit.com/r/DeepSeek/comments/1y8fda8/deeprelay%E9%BB%91%E4%BA%94%E6%89%93%E6%8A%98%E5%80%BC%E5%BE%97%E4%B9%B0%E5%90%97/</li>
+<li>Le DeepSeek V4.1 (1017) est déjà le modèle de fabrication chinoise le plus obsolète. Après juste un mois ou deux sans mise à jour, la lutte est réelle pour les gros poissons :( — https://www.reddit.com/r/DeepSeek/comments/1y8ajpj/deepseek_v41_1017_is_already_the_most_outdated_of/</li>
+<li>limites vent — https://www.reddit.com/r/DeepSeek/comments/1y8n507/limits_vent/</li>
+<li>Rafa's Moonshot — https://rafasmoonshot.com/about-us/</li>
+</ul>
 <footer>Édition du mardi 1 décembre 2026 — <a href="https://opware2000.github.io/veille/deepseek.xml">lien du flux</a> · <a href="../../index.html">tous les flux</a></footer>
 </body>
 </html>

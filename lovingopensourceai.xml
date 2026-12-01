@@ -6,49 +6,57 @@
 <description>Veille quotidienne du subreddit r/LovingOpenSourceAI — éditions rédigées pour Nicolas.</description>
 <language>fr-fr</language>
 <atom:link href="https://opware2000.github.io/veille/lovingopensourceai.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Tue, 01 Dec 2026 00:22:41 +0100</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 07:28:13 +0100</lastBuildDate>
 <generator>Hermes Agent — veille_rss.py</generator>
 <ttl>15</ttl>
 <item>
-<title>Veille r/LovingOpenSourceAI — mardi 1 décembre 2026</title>
+<title>r/LovingOpenSourceAI — mardi 1 décembre 2026</title>
 <link>https://opware2000.github.io/veille/editions/lovingopensourceai/2026-12-01.html</link>
 <guid isPermaLink="false">lovingopensourceai-2026-12-01</guid>
-<pubDate>Tue, 01 Dec 2026 00:22:41 +0100</pubDate>
+<pubDate>Tue, 01 Dec 2026 07:28:13 +0100</pubDate>
 <category>r/LovingOpenSourceAI</category>
-<description><![CDATA[<h1>Veille r/LovingOpenSourceAI — mardi 1 décembre 2026</h1>
-<h2>En bref</h2>
-<p>Anthropic suspend la publication de modèles avancés pour renforcer la sécurité et prépare une annonce sur le chiffrement post-quantique ; les ingénieurs chinois utilisent exclusivement des technologies locales pour leur meilleur modèle open-weight à ce jour ; chiffrement homomorphe fonctionnel sur Llama3-8B à deux jetons/seconde.</p>
-<h2>Applications et outils nouveaux</h2>
-<p><strong>Apex Neural Studio v1.0</strong> — Station de travail locale 100 % hors ligne pour fichiers GGUF sous Windows. Développée par Markaboucher, cette application permet d'exécuter des modèles de langage directement sur son poste Windows sans connexion externe ni API tierce. Licence : non spécifiée (dépôt privé). Lien : <a href="https://github.com/markaboucher61-hash/Apex-Neural-Studio/releases/tag/v1.0.0">GitHub</a>. Vu sur Hacker News (3 votes).</p>
-<p><strong>Ramgod</strong> — Exécuteur de réseaux MoE (Mixture-of-Experts) plus gros que la RAM disponible, testé sur un Mac 8 Go avec des performances trois à cinq fois supérieures à llama.cpp. Développé par Ri4dH, l'outil utilise le swap GPU de manière intelligente pour charger uniquement les experts nécessaires au token généré. Licence : non spécifiée. Dépôt : <a href="https://github.com/Ri4dH/ramgod">github.com/Ri4dH/ramgod</a> — 7 étoiles, dernière mise à jour 27 nov. 2026. Vu sur Hacker News (3 votes).</p>
-<p><strong>WebBrain</strong> — Agent de navigation web open source conçu pour fonctionner avec des LLM locaux (Ollama, llama.cpp). Permet à un modèle hébergé en local de parcourir des pages web, cliquer, remplir des formulaires et extraire du contenu. Idéal pour automatiser des tâches web sans exposer de données à un service cloud. Licence : Apache-2.0. Dépôt : <a href="https://github.com/webbrain-one/webbrain">github.com/webbrain-one/webbrain</a> — 1 807 étoiles, dernière mise à jour 29 nov. 2026. Vu sur Hacker News (9 votes, 7 commentaires).</p>
-<p><strong>ratclone</strong> — Interface terminale pilotée au clavier (touches Vim) pour rclone. Navigue entre comptes rclone et disque local dans un ou deux panneaux, copie et déplace des fichiers, renomme et supprime, tout en gardant les transferts en arrière-plan même après fermeture de la session SSH. Développement actif : 39 étoiles, licence MIT, dernière mise à jour 30 nov. 2026. Dépôt : <a href="https://github.com/SyscallBrain/ratclone">github.com/SyscallBrain/ratclone</a>. Posté sur Reddit /r/LovingOpenSourceAI.</p>
-<p><strong>Dictate</strong> — Clavier de dactylographie pour iPhone qui nettoie et corrige le texte généré par la voix directement sur l'appareil, sans envoi vers le cloud. Conçu par Satvik Sinha, il traite tout localement. Licence : MIT. Dépôt : <a href="https://github.com/satviksinha/dictate">github.com/satviksinha/dictate</a> — 19 étoiles, dernière mise à jour 30 nov. 2026. Vu sur Hacker News (11 votes).</p>
-<p><strong>Local Bakery</strong> — Générateur de vidéo alimenté par l'IA tournant localement mais capable d'utiliser des modèles cloud si nécessaire. Prend en charge à la fois les modèles ouverts exécutés chez soi et les modèles accessibles via API. Site : <a href="https://localbakery.co">localbakery.co</a>. Vu sur Hacker News (17 votes).</p>
-<h2>Nouveautés et mises à jour</h2>
-<p><strong>Granite Docling V2</strong> — Deux modèles compacts (500 M et 2 M de paramètres) de type vision-langage pour la conversion complète de documents en format structuré (DocLang). Le modèle 500 M atteint 18,49 pages par seconde sur un GPU unique tout en conservant titres, tableaux, formules et images dans leur ordre de lecture. Les deux versions sont ouvertes sous licence Apache 2.0 et fonctionnent avec Hugging Face Transformers, vLLM et MLX-VML. Source : <a href="https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models">blog HuggingFace</a>.</p>
-<p><strong>Olmicro</strong> — Famille de cinq modèles de base entièrement ouverts (275 M à 2,7 M de paramètres), développée par AllenAI pour la recherche et l'expérimentation. Architecture hybride réduisant la mémoire requise pour les longs contextes (jusqu'à 64 K tokens). Entraînement complet publié : poids, checkpoints intermédiaires, données et code. Idéal pour les laboratoires académiques disposant de ressources modestes. Source : <a href="https://huggingface.co/blog/allenai/olmicro">blog HuggingFace</a>.</p>
-<p><strong>Datasette Charts 0.5a0</strong> — Simon Willison ajoute trois types de graphiques à son extension Datasette : calendriers thermiques (densité de dates sur une année), diagrammes en boîte (variance numérique par quartiles) et tracés « actifs au fil du temps » détectant les paires début/fin de date. Source : <a href="https://simonwillison.net/2026/Nov/28/datasette-charts/">simonwillison.net</a>.</p>
-<p><strong>sqlite-utils 4.2.2</strong> — Version correctives substantielle de l'utilitaire Python de manipulation SQLite, avec contributions de douze contributeurs. Source : <a href="https://simonwillison.net/2026/Nov/29/sqlite-utils/">simonwillison.net</a>.</p>
-<h2>Volume</h2>
-<p>73 entrées examinées dans la fenêtre des quatre derniers jours, 10 retenues (applications + nouveautés), 63 écartées (articles d'actualité, analyses, discussions, opinions).</p>]]></description>
-<content:encoded><![CDATA[<h1>Veille r/LovingOpenSourceAI — mardi 1 décembre 2026</h1>
-<h2>En bref</h2>
-<p>Anthropic suspend la publication de modèles avancés pour renforcer la sécurité et prépare une annonce sur le chiffrement post-quantique ; les ingénieurs chinois utilisent exclusivement des technologies locales pour leur meilleur modèle open-weight à ce jour ; chiffrement homomorphe fonctionnel sur Llama3-8B à deux jetons/seconde.</p>
-<h2>Applications et outils nouveaux</h2>
-<p><strong>Apex Neural Studio v1.0</strong> — Station de travail locale 100 % hors ligne pour fichiers GGUF sous Windows. Développée par Markaboucher, cette application permet d'exécuter des modèles de langage directement sur son poste Windows sans connexion externe ni API tierce. Licence : non spécifiée (dépôt privé). Lien : <a href="https://github.com/markaboucher61-hash/Apex-Neural-Studio/releases/tag/v1.0.0">GitHub</a>. Vu sur Hacker News (3 votes).</p>
-<p><strong>Ramgod</strong> — Exécuteur de réseaux MoE (Mixture-of-Experts) plus gros que la RAM disponible, testé sur un Mac 8 Go avec des performances trois à cinq fois supérieures à llama.cpp. Développé par Ri4dH, l'outil utilise le swap GPU de manière intelligente pour charger uniquement les experts nécessaires au token généré. Licence : non spécifiée. Dépôt : <a href="https://github.com/Ri4dH/ramgod">github.com/Ri4dH/ramgod</a> — 7 étoiles, dernière mise à jour 27 nov. 2026. Vu sur Hacker News (3 votes).</p>
-<p><strong>WebBrain</strong> — Agent de navigation web open source conçu pour fonctionner avec des LLM locaux (Ollama, llama.cpp). Permet à un modèle hébergé en local de parcourir des pages web, cliquer, remplir des formulaires et extraire du contenu. Idéal pour automatiser des tâches web sans exposer de données à un service cloud. Licence : Apache-2.0. Dépôt : <a href="https://github.com/webbrain-one/webbrain">github.com/webbrain-one/webbrain</a> — 1 807 étoiles, dernière mise à jour 29 nov. 2026. Vu sur Hacker News (9 votes, 7 commentaires).</p>
-<p><strong>ratclone</strong> — Interface terminale pilotée au clavier (touches Vim) pour rclone. Navigue entre comptes rclone et disque local dans un ou deux panneaux, copie et déplace des fichiers, renomme et supprime, tout en gardant les transferts en arrière-plan même après fermeture de la session SSH. Développement actif : 39 étoiles, licence MIT, dernière mise à jour 30 nov. 2026. Dépôt : <a href="https://github.com/SyscallBrain/ratclone">github.com/SyscallBrain/ratclone</a>. Posté sur Reddit /r/LovingOpenSourceAI.</p>
-<p><strong>Dictate</strong> — Clavier de dactylographie pour iPhone qui nettoie et corrige le texte généré par la voix directement sur l'appareil, sans envoi vers le cloud. Conçu par Satvik Sinha, il traite tout localement. Licence : MIT. Dépôt : <a href="https://github.com/satviksinha/dictate">github.com/satviksinha/dictate</a> — 19 étoiles, dernière mise à jour 30 nov. 2026. Vu sur Hacker News (11 votes).</p>
-<p><strong>Local Bakery</strong> — Générateur de vidéo alimenté par l'IA tournant localement mais capable d'utiliser des modèles cloud si nécessaire. Prend en charge à la fois les modèles ouverts exécutés chez soi et les modèles accessibles via API. Site : <a href="https://localbakery.co">localbakery.co</a>. Vu sur Hacker News (17 votes).</p>
-<h2>Nouveautés et mises à jour</h2>
-<p><strong>Granite Docling V2</strong> — Deux modèles compacts (500 M et 2 M de paramètres) de type vision-langage pour la conversion complète de documents en format structuré (DocLang). Le modèle 500 M atteint 18,49 pages par seconde sur un GPU unique tout en conservant titres, tableaux, formules et images dans leur ordre de lecture. Les deux versions sont ouvertes sous licence Apache 2.0 et fonctionnent avec Hugging Face Transformers, vLLM et MLX-VML. Source : <a href="https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models">blog HuggingFace</a>.</p>
-<p><strong>Olmicro</strong> — Famille de cinq modèles de base entièrement ouverts (275 M à 2,7 M de paramètres), développée par AllenAI pour la recherche et l'expérimentation. Architecture hybride réduisant la mémoire requise pour les longs contextes (jusqu'à 64 K tokens). Entraînement complet publié : poids, checkpoints intermédiaires, données et code. Idéal pour les laboratoires académiques disposant de ressources modestes. Source : <a href="https://huggingface.co/blog/allenai/olmicro">blog HuggingFace</a>.</p>
-<p><strong>Datasette Charts 0.5a0</strong> — Simon Willison ajoute trois types de graphiques à son extension Datasette : calendriers thermiques (densité de dates sur une année), diagrammes en boîte (variance numérique par quartiles) et tracés « actifs au fil du temps » détectant les paires début/fin de date. Source : <a href="https://simonwillison.net/2026/Nov/28/datasette-charts/">simonwillison.net</a>.</p>
-<p><strong>sqlite-utils 4.2.2</strong> — Version correctives substantielle de l'utilitaire Python de manipulation SQLite, avec contributions de douze contributeurs. Source : <a href="https://simonwillison.net/2026/Nov/29/sqlite-utils/">simonwillison.net</a>.</p>
-<h2>Volume</h2>
-<p>73 entrées examinées dans la fenêtre des quatre derniers jours, 10 retenues (applications + nouveautés), 63 écartées (articles d'actualité, analyses, discussions, opinions).</p>]]></content:encoded>
+<description><![CDATA[<h1>r/LovingOpenSourceAI — mardi 1 décembre 2026</h1>
+<h2>Essentiel</h2>
+<p><em>Une sélection dominée par l'IA à poids ouverts : exécution locale sur mobile, chiffrement homomorphe et nouveaux modèles publiés hors des grands laboratoires américains.</em></p>
+<p><strong>PocketLLM Lite : faire tourner des modèles GGUF hors ligne sur Android</strong></p>
+<p>Le projet PocketLLM Lite, publié sur GitHub, est une application Android open source qui exécute des modèles au format GGUF directement sur l'appareil, sans connexion réseau. L'intérêt pour un usage en établissement tient à l'absence de serveur distant : tout le calcul reste local.</p>
+<p>https://github.com/PocketLLM/pocketllm-lite</p>
+<p><strong>Un modèle à poids ouverts chinois conçu uniquement avec des technologies locales</strong></p>
+<p>The Register rapporte que des acteurs chinois ont produit ce qui est présenté comme le meilleur modèle à poids ouverts à ce jour, en s'appuyant exclusivement sur des technologies locales. La démonstration porte autant sur la performance du modèle que sur l'autonomie de la chaîne technique.</p>
+<p>https://www.theregister.com/ai-and-ml/2026/11/30/chinese-giants-use-only-local-tech-on-best-open-weight-model-to-date/5313239</p>
+<p><strong>Songe, outil expérimental d'entraînement d'un modèle d'IA en local</strong></p>
+<p>Présenté sur le forum r/LovingOpenSourceAI, Songe est un outil expérimental qui entraîne un modèle d'IA déjà exécuté sur l'ordinateur de l'utilisateur. Il transforme les corrections faites pendant les sessions de codage en exemples d'entraînement exploitables. Il peut ainsi entraîner un petit add-on pour le modèle pendant que l'agent de codage est inactif.</p>
+<p>https://www.reddit.com/r/LovingOpenSourceAI/comments/1y8auht/songe_an_experimental_tool_for_training_an_ai/</p>
+<p><strong>En bref</strong></p>
+<ul>
+<li>Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second — https://bel.belfortlabs.com/</li>
+<li>Homomorphically Encrypted Llama3-8B at 2 tokens/sec — https://www.jeremykun.com/2026/11/30/belfort-fhe-llama/</li>
+<li>Donkey Sentences and ML Modules — https://pithlessly.github.io/donkey-sentences-and-modules</li>
+<li>Why JSON escaping broke llama.cpp prompt lookup (79% –&gt; 11%), but not native MTP — https://l8w8.github.io/videos/json-escaping-prompt-lookup-vs-mtp/</li>
+<li>Show HN: laiaric-open – Fast, open-weight text-to-JSON model — https://github.com/raycollabs/laiaric</li>
+<li>Une interface utilisateur de terminal pilotée par le clavier pour rclone — https://www.reddit.com/r/LovingOpenSourceAI/comments/1y8pz1s/a_keyboarddriven_terminal_ui_for_rclone/</li>
+</ul>]]></description>
+<content:encoded><![CDATA[<h1>r/LovingOpenSourceAI — mardi 1 décembre 2026</h1>
+<h2>Essentiel</h2>
+<p><em>Une sélection dominée par l'IA à poids ouverts : exécution locale sur mobile, chiffrement homomorphe et nouveaux modèles publiés hors des grands laboratoires américains.</em></p>
+<p><strong>PocketLLM Lite : faire tourner des modèles GGUF hors ligne sur Android</strong></p>
+<p>Le projet PocketLLM Lite, publié sur GitHub, est une application Android open source qui exécute des modèles au format GGUF directement sur l'appareil, sans connexion réseau. L'intérêt pour un usage en établissement tient à l'absence de serveur distant : tout le calcul reste local.</p>
+<p>https://github.com/PocketLLM/pocketllm-lite</p>
+<p><strong>Un modèle à poids ouverts chinois conçu uniquement avec des technologies locales</strong></p>
+<p>The Register rapporte que des acteurs chinois ont produit ce qui est présenté comme le meilleur modèle à poids ouverts à ce jour, en s'appuyant exclusivement sur des technologies locales. La démonstration porte autant sur la performance du modèle que sur l'autonomie de la chaîne technique.</p>
+<p>https://www.theregister.com/ai-and-ml/2026/11/30/chinese-giants-use-only-local-tech-on-best-open-weight-model-to-date/5313239</p>
+<p><strong>Songe, outil expérimental d'entraînement d'un modèle d'IA en local</strong></p>
+<p>Présenté sur le forum r/LovingOpenSourceAI, Songe est un outil expérimental qui entraîne un modèle d'IA déjà exécuté sur l'ordinateur de l'utilisateur. Il transforme les corrections faites pendant les sessions de codage en exemples d'entraînement exploitables. Il peut ainsi entraîner un petit add-on pour le modèle pendant que l'agent de codage est inactif.</p>
+<p>https://www.reddit.com/r/LovingOpenSourceAI/comments/1y8auht/songe_an_experimental_tool_for_training_an_ai/</p>
+<p><strong>En bref</strong></p>
+<ul>
+<li>Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second — https://bel.belfortlabs.com/</li>
+<li>Homomorphically Encrypted Llama3-8B at 2 tokens/sec — https://www.jeremykun.com/2026/11/30/belfort-fhe-llama/</li>
+<li>Donkey Sentences and ML Modules — https://pithlessly.github.io/donkey-sentences-and-modules</li>
+<li>Why JSON escaping broke llama.cpp prompt lookup (79% –&gt; 11%), but not native MTP — https://l8w8.github.io/videos/json-escaping-prompt-lookup-vs-mtp/</li>
+<li>Show HN: laiaric-open – Fast, open-weight text-to-JSON model — https://github.com/raycollabs/laiaric</li>
+<li>Une interface utilisateur de terminal pilotée par le clavier pour rclone — https://www.reddit.com/r/LovingOpenSourceAI/comments/1y8pz1s/a_keyboarddriven_terminal_ui_for_rclone/</li>
+</ul>]]></content:encoded>
 </item>
 <item>
 <title>Veille r/LovingOpenSourceAI — lundi 30 novembre 2026</title>

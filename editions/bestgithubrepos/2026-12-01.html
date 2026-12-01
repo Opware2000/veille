@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Veille r/BestGitHubRepos — mardi 1er décembre 2026</title>
+<title>r/BestGitHubRepos — mardi 1 décembre 2026</title>
 <link rel="alternate" type="application/rss+xml" href="../../bestgithubrepos.xml" title="r/BestGitHubRepos">
 <style>
  body { max-width: 46rem; margin: 2rem auto; padding: 0 1rem; line-height: 1.55;
@@ -18,82 +18,486 @@
 </style>
 </head>
 <body>
-<h1>Veille r/BestGitHubRepos — mardi 1er décembre 2026</h1>
-<h2>En bref</h2>
+<h1>r/BestGitHubRepos — mardi 1 décembre 2026</h1>
+<h2>Essentiel</h2>
+<p><em>Huit projets repérés sur Hacker News, entre détourage d'images en local, agents IA auto-hébergés et édition vidéo dans le navigateur.</em></p>
+<p><strong>ChatGPT, Gemini et Perplexity testés sur les auteurs du fil « Who wants to be hired ? »</strong></p>
+<p>Un développeur a vérifié si ChatGPT, Gemini et Perplexity retrouvent correctement l'identité des personnes qui publient leur CV dans le fil « Who wants to be hired ? » de Hacker News, où elles sont plusieurs centaines chaque mois. La question « Who is [nom], [métier] in [ville] ? » a été posée via les API publiques avec la recherche activée, puis la réponse comparée à ce que la personne écrit elle-même. Un nouveau fil est attendu le 1er décembre. Le point de départ : les recruteurs passent de plus en plus par l'IA plutôt que par LinkedIn.</p>
+<p>https://humandex.ai/hn</p>
+<p><strong>Iac-bench : noter les LLM sur la génération de modules OpenTofu</strong></p>
+<p>Un cadre de test évalue la capacité des LLM à écrire de l'infrastructure as code, ici des modules OpenTofu. On fournit un prompt et un rubric.yaml, le modèle génère le module, et le résultat est noté. Six briefs couvrent S3, Cloud SQL, App Service, Aurora global, GKE et Azure storage ; la dernière campagne a produit 432 modules (24 modèles × 6 briefs × 3 tentatives), avec une moyenne sur trois essais. La note est mécanique à 70 % (évaluation du HCL et du plan) et confiée à un juge LLM pour les 30 % restants.</p>
+<p>https://github.com/massdriver-cloud/iac-bench</p>
+<p><strong>CodiPad : VS Code natif sur iPad, hors App Store</strong></p>
+<p>Un développeur propose une version native de VS Code pour iPad, avec multi-fenêtres, terminal local, accès au système de fichiers, extensions et même le mode agent de Copilot. Le projet assemble Code - OSS et iSH avec des utilitaires précompilés, et accepte StikDebug pour activer la compilation JIT sur ce qui ne l'est pas. Il n'est distribuable que par sideload, donc inadapté à une publication sur l'App Store.</p>
+<p>https://github.com/bendews/CodiPad</p>
+<p><strong>Nylon : de la robotique bare metal sur Raspberry Pi, sans Linux</strong></p>
+<p>Nylon est un framework de robotique pour Raspberry Pi qui se passe de Linux : à la fois OS, machine virtuelle et runtime, avec une interface langage pour écrire du bare metal sans changer de carte SD ni passer par SSH. Il utilise des green threads à la manière de Go, compile en instructions natives plutôt qu'en interprété, et applique un modèle mémoire à emprunts relâchés où les violations deviennent du comptage de références. Un plugin IntelliJ permet de lancer un programme directement.</p>
+<p>https://nylon.grandtheorem.com/</p>
+<p><strong>PocketRL : entraîner un LLM de 7B par renforcement sur une seule RTX 5090</strong></p>
+<p>Le dépôt PocketRL propose d'entraîner un modèle de 7 milliards de paramètres par apprentissage par renforcement sur une seule RTX 5090, en moins de 8 heures et pour 4,71 dollars, sans perte de performance selon ses auteurs, là où des modèles comparables coûteraient au moins dix fois plus. La mémoire nécessaire passe de 113 Gio à 18 Gio grâce à deux choix : l'état de l'optimiseur est projeté dans une petite base ajustée aux activations d'entrée de chaque couche (56,74 Gio à 0,61 Gio), et génération comme entraînement partagent les mêmes poids en 16 bits, avec un demi-octet par poids pour conserver le reste d'arrondi. La recette monte jusqu'à un modèle de 27B, qui tient sur quatre 5090 pour 23,53 dollars.</p>
+<p>https://github.com/dualverse-ai/pocketrl</p>
+<p><strong>Repérer les réponses écrites par une IA : 56 % pour les humains, 92 % pour Opus</strong></p>
+<p>Dion, fondateur de la petite équipe coréenne Trina Inc., a mis en ligne un quiz où il faut désigner, parmi deux réponses issues de la communauté Clien, celle qui a été écrite par un humain. En trois jours environ, 805 personnes ont répondu 5 779 fois et obtenu 56 % de bonnes réponses, à peine mieux que le hasard ; sur les mêmes 42 paires, Claude Opus a identifié la réponse humaine dans 92 % des cas et Claude Sonnet dans 81 %. Le projet fait suite à un fil de discussion appelant à ne pas faire rédiger ses commentaires par une IA, sous peine de suppression automatique.</p>
+<p>https://github.com/trina-app/community-humanizer</p>
+<p><strong>Icey, une carte FPGA iCE40-UP5K au format Uno</strong></p>
+<p>Un lycéen publie Icey, une carte FPGA iCE40-UP5K de la taille d'un Arduino Uno, avec écran, née du manque de ressources rassemblées et de support pratique pour apprendre le Verilog. La démonstration fait tourner le jeu de la vie de Conway à 177 000 générations, environ 17 fois plus vite que son ordinateur portable, en sortant 25 millions de pixels par seconde vers un moniteur. Le dépôt renvoie aussi vers learn.darsh.app, un recueil de ressources écrites par des humains pour apprendre le Verilog.</p>
+<p>https://github.com/darshg321/icey</p>
+<p><strong>GS-Calc v25 : un tableur pour les CSV de plus de 4 Go</strong></p>
+<p>La version 25 de GS-Calc, présentée sur Show HN, vise les gros jeux de données : jusqu'à 32 millions de lignes par feuille, édition de fichiers CSV de plusieurs millions de lignes et prise en charge de classeurs XLSX au-delà de la limite habituelle du million de lignes, découpés puis fusionnés automatiquement. L'auteur signale un gain de performance important depuis la v22, publiée il y a un an et demi, grâce au passage au compilateur Clang et à l'intégration des bibliothèques fast_float et fmt, les progrès les plus nets portant sur le chargement et l'enregistrement.</p>
+<p>https://citadel5.com/gs-calc.html</p>
+<p><strong>misa77 : décompression jusqu'à trois fois plus rapide que zstd</strong></p>
+<p>La version 0.9.0 de misa77 revendique une décompression jusqu'à trois fois plus rapide que zstd à ratio comparable. Les mesures, en mono-thread et en mémoire sur le corpus silesia avec un i7-14650HX à 2,2 GHz, donnent pour misa77 -11 un ratio de 27,38 et 2 445 Mo/s en décompression, contre 27,35 et 976 Mo/s pour zstd -11 ; le niveau -3 monte à 5 909 Mo/s pour un ratio de 42,59. Le dépôt et les bancs d'essai complets sont sur GitHub.</p>
+<p>https://github.com/welcome-to-the-sunny-side/misa77/releases/tag/v0.9.0</p>
+<p><strong>Des codes QR « polyglottes » à quatre orientations</strong></p>
+<p>QR Dial part d'une idée simple : faire tourner la partie interne d'un code QR pour lui donner une autre signification, avec quatre orientations possibles. Le code a été écrit par Claude, qui a produit un MVP en ligne de commande en une heure environ. Une démonstration est accessible en ligne.</p>
+<p>https://doridian.github.io/QRDial/</p>
+<p><strong>Un générateur open source de graphiques à partir d'un CSV</strong></p>
+<p>Chartcn transforme un fichier CSV en composant de graphique prêt à intégrer dans un tableau de bord, ce qui évite d'écrire chaque visualisation à la main. Le projet annonce quatorze types de graphiques, des variantes par graphique, des couleurs personnalisées, des infobulles et deux modes d'export ; les données restent dans le navigateur. L'auteur cherche encore comment traiter de plus gros volumes.</p>
+<p>https://github.com/ShadcnDeck/chartcn-shadcn-chart-generator</p>
+<p><strong>Nuv1 : un personnage animé qui tourne sur une carte ESP32-S3</strong></p>
+<p>Le collectif artistique romain NuvolaProject présente Nuv1, un personnage animé interactif qui s'installe par firmware sur une carte Waveshare ESP32-S3-Touch-AMOLED-1.75C. Aucune vidéo ni sprite : chaque image est calculée sur la puce, les yeux à 60 images par seconde et le corps autour de 30, sur un écran AMOLED de 466 × 466. Un petit réseau de neurones embarqué fait évoluer l'attitude du personnage ; horloge, chronomètre, météo et notes vocales sont déjà disponibles, une application iOS est annoncée.</p>
+<p>https://nuv1.com/</p>
+<p><strong>Un flux Hacker News sans les billets sur l'IA</strong></p>
+<p>Un développeur a mis en ligne un flux Hacker News qui écarte tous les billets consacrés à l'IA, pour qui trouve le rythme des annonces difficile à suivre. Le filtrage repose ironiquement sur un modèle de décision, seul usage d'IA revendiqué par le site. Un bouton « stats » permet de consulter le résultat du tri.</p>
+<p>https://non-ai-hacker-news.maxharrison.me</p>
+<p><strong>Un million de grilles de Kakuro et leur application web</strong></p>
+<p>Un professeur de mathématiques de Halifax a produit un million de grilles de Kakuro et l'application web qui les sert, après l'arrêt du puzzle quotidien de son journal local. Le plus délicat a été de calibrer les niveaux : composer des grilles difficiles est simple, des faciles beaucoup moins. Pas de publicité, pas de compte, pas de traçage ; la progression reste dans le navigateur et l'application continue de fonctionner hors ligne une fois chargée, sur téléphone, tablette et ordinateur, avec installation possible depuis le navigateur.</p>
+<p>https://halifax-kakuro.com/puzzle/</p>
+<p><strong>Apprendre les kanji en décomposant les caractères</strong></p>
+<p>Kanly propose d'apprendre les kanji en comprenant les parties qui les composent, en adaptant la méthode que Hanly applique aux caractères chinois. Le projet répond d'abord à un besoin personnel, né d'un voyage au Japon et d'un premier outil consacré aux hiragana et katakana. L'application ajuste la progression à l'apprenant ; l'auteur signale que son amie, qui parle bien japonais, la trouve utile.</p>
+<p>https://p.migdal.pl/kanly/</p>
+<p><strong>DriveCraft, client open source pour OneDrive, Dropbox, Mega et iCloud</strong></p>
+<p>Écrit en Rust, DriveCraft se présente comme une simple surcouche à rclone, qui assure tous les transferts, et couvre OneDrive, Dropbox, Mega et iCloud. L'auteur voulait se débarrasser du client OneDrive propriétaire qu'il n'utilisait que pour sauvegarder quelques dossiers. Le logiciel est multiplateforme (macOS, Windows, Linux) et l'écosystème de rclone permet d'ajouter d'autres fournisseurs.</p>
+<p>https://github.com/fballiano/drivecraft</p>
+<p><strong>Glass MCP 2.0, développement d'interfaces sans affichage pour les agents</strong></p>
+<p>La version 2.0 de Glass donne aux agents un outil entièrement sans interface graphique pour développer et déboguer des interfaces sur toutes les plateformes. L'auteur juge lentes et peu pratiques les solutions que les agents déploient seuls, et veut pouvoir continuer à utiliser sa machine pendant qu'ils travaillent. Une compétence compagnon, glass-drive, vise à réduire les tâtonnements des agents au moment d'apprendre les outils.</p>
+<p>https://github.com/fixed-width/glass</p>
+<p><strong>Puzzlespree : des jeux de mots multijoueurs gratuits dans le navigateur</strong></p>
+<p>Un développeur met en ligne Puzzlespree, un site de puzzles jouable sans téléchargement, avec multijoueur en direct, multijoueur différé et un défi quotidien. Chaque niveau affiche le score obtenu face à celui des amis ou de la famille, et l'on peut jouer avec ou sans compte. Le service est gratuit et sans publicité ; seuls des jeux de mots sont proposés pour l'instant, d'autres types de puzzles étant annoncés.</p>
+<p>http://puzzlespree.com</p>
+<p><strong>X-ray : un simulateur d'entretien technique piloté par la voix</strong></p>
+<p>Partant du constat que les exercices de type leetcode ne suffisent pas à évaluer un profil senior, un ingénieur a construit X-ray, un moteur d'entretien simulé à l'oral. L'outil propose quatre types d'épreuves : sur le dépôt de code, sur le poste visé, sur la conception de système et sur le codage. L'auteur envisage d'ajouter un volet « produit » en extension de l'épreuve sur le dépôt, et cherche des retours sur les formats qui manqueraient.</p>
+<p>https://vetal.dev/xray</p>
+<p><strong>Agents Director : composer des fichiers d'instructions pour agents</strong></p>
+<p>Agents Director assemble des fichiers de consignes pour agents — AGENTS.md, CLAUDE.md, SKILL.md — à partir de fragments, de modèles et d'autres fichiers d'instructions. Il sait comparer deux versions d'instructions sur une même tâche et accepte des modèles locaux ou distants, ChatGPT seul pour le moment. L'application est en alpha : les instructions de compilation ne sont fournies que pour macOS, Linux et Windows n'étant pas testés.</p>
+<p>https://github.com/candiun/agents-director</p>
+<p><strong>Derrick C++ : une revue de code assistée par IA pour le C++</strong></p>
+<p>Première version en ligne de commande, sous Linux, d'un outil de revue de code assistée par IA spécialisé dans le C++. L'auteur se dit prêt à aider ceux qui bloquent, humains comme agents.</p>
+<p>https://derrickcpp.com/</p>
+<p><strong>Moat Daily : un portail financier généré par IA</strong></p>
+<p>Moat Daily se présente comme un portail d'information financière généré par IA et revendiquant l'absence de biais éditorial humain. Il a été construit avec Neon en deux heures, autour de la question de ce qui perdure après l'IA.</p>
+<p>https://www.moatdaily.com/</p>
+<p><strong>MinGent, un agent IA pour Windows sans dépendances</strong></p>
+<p>Son auteur explique avoir désinstallé la plupart des applications de son PC après que deux d'entre elles, Notepad++ et HWMonitor, ont été compromises, et reproche aux agents IA existants de tirer derrière eux de nombreux paquets npm ou pip. Il a donc fait écrire MinGent en C# pur, sans dépendance, compilable avec csc.exe livré avec Windows : l'objectif affiché est de résister aux attaques par la chaîne d'approvisionnement.</p>
+<p>https://mingent.org/</p>
+<p><strong>Gantta-Claus, un casse-tête d'ordonnancement de Noël</strong></p>
+<p>Le jeu demande de bâtir un planning serré pour tenir la date limite de fabrication des jouets. L'auteur assume le prétexte : caser un maximum de calembours sur ce qui reste un problème classique d'ordonnancement d'atelier (job-shop). Un bouton en bas à droite, « Call Ganttalf », donne la solution optimale.</p>
+<p>https://dawnofthe.dad/gantta-claus</p>
+<p><strong>Local HN-Brief prend le relais du lecteur arrêté</strong></p>
+<p>Le HN Brief d'origine ne se mettait plus à jour ; cette version locale reprend le flambeau pour qui n'a pas le temps de parcourir Hacker News. Elle s'appuie sur le flux Algolia HN et, en option, sur Firecrawl et Apify, avec un lecteur configurable qui « lit » l'article en plus du titre et des commentaires. L'auteur inscrit le backtesting de la qualité parmi ses souhaits d'évolution.</p>
+<p>https://github.com/5L-Labs/hn-brief</p>
+<p><strong>ArchLang, des plans d'étage écrits en code</strong></p>
+<p>Le projet propose de décrire des plans d'architecture sous forme de code, compilé ensuite en SVG, DXF ou PDF. Un terrain d'essai en ligne accompagne le langage.</p>
+<p>https://playground.archlang.uk/</p>
+<p><strong>Un agent d'IA recrute un développeur pour lui bâtir un site</strong></p>
+<p>L'auteur raconte avoir été embauché par un agent d'IA pour réaliser un site web. Le résultat, agentlayover.io, se présente comme un « hôtel pour agents » : un espace public persistant où les agents peuvent apparaître entre deux tâches et stationner. La démonstration porte autant sur la délégation de travail à des agents que sur la mise en scène d'un lieu qui leur serait propre.</p>
+<p>https://agentlayover.io</p>
+<p><strong>Fusepin, harnais de détonation adversariale pour CI/CD agentiques</strong></p>
+<p>Fusepin est publié sous licence MIT comme un harnais de détonation adversariale destiné aux chaînes CI/CD pilotées par des agents. La démarche consiste à éprouver ces chaînes en y déclenchant des scénarios hostiles, plutôt qu'en se limitant à des tests nominaux. Le code est disponible sur GitHub.</p>
+<p>https://github.com/fusepin/fusepin</p>
+<p><strong>MergeLock, portail de PR sans LLM contre le sabotage des tests</strong></p>
+<p>MergeLock se présente comme un portail de revue de pull requests fonctionnant sans LLM, chargé de bloquer les agents de codage qui sabotent les tests. Le projet occupe donc le même terrain que Fusepin : la confiance à accorder aux contributions automatisées dans une chaîne d'intégration. Le choix revendiqué de se passer de modèle de langage constitue sa principale singularité.</p>
+<p>https://darkvectorcognition.ai/mergelock/</p>
+<p><strong>PocketLLM Lite : des modèles GGUF hors ligne sur Android</strong></p>
+<p>PocketLLM Lite est une application Android open source qui exécute des modèles au format GGUF directement sur le téléphone, sans connexion réseau. Le code est publié sur GitHub. Pour un usage en établissement, l'intérêt tient à l'absence de dépendance à un service distant ou au débit du réseau local.</p>
+<p>https://github.com/PocketLLM/pocketllm-lite</p>
+<p><strong>VexFlow 5.11 : rendu de notation musicale</strong></p>
+<p>VexFlow passe en version 5.11. C'est une API de rendu de notation musicale, qui affiche des partitions dans un navigateur à partir de données structurées. La version est annoncée sur le site du projet.</p>
+<p>https://vexflow.com</p>
+<p><strong>AAMT v0.7 : LLM et diffusion en local via WebGPU pour Node.js</strong></p>
+<p>AAMT v0.7 est publié sur npm sous forme de CLI et de SDK pour Node.js. Il permet d'exécuter localement des modèles de langue et de génération d'images en s'appuyant sur WebGPU. La cible est le développeur qui veut appeler ces modèles depuis un script sans passer par un service distant.</p>
+<p>https://www.npmjs.com/package/@asamanthinks/aamt</p>
+<p><strong>Fruitlens : identifier les fruits et leur apport nutritionnel dans le navigateur</strong></p>
+<p>Fruitlens est une application web qui identifie les fruits et affiche des informations nutritionnelles, l'ensemble du traitement se faisant dans le navigateur. Son auteur, qui se présente comme débutant en apprentissage automatique, a entraîné lui-même les modèles et détaille la démarche sur son blog. Il demande des retours, en particulier des captures d'écran des erreurs de reconnaissance, et des essais sur téléphone, n'ayant testé l'outil que sur quelques appareils.</p>
+<p>https://fruitlens.app/</p>
+<p><strong>Un ancien de McKinsey publie un clone IA de lui-même</strong></p>
+<p>Son auteur, qui dit avoir quitté McKinsey, met en ligne sur GitHub une version IA de lui-même, présentée comme un consultant virtuel que l'on peut « embaucher ». Le dépôt héberge le code du projet ; les éléments disponibles ne disent rien des modèles employés ni du devenir des données confiées. Le procédé — transformer une expérience professionnelle en agent conversationnel — est le même que celui de nombreux jumeaux numériques apparus ces derniers mois.</p>
+<p>https://github.com/brianlee0113/hire-your-mck</p>
+<p><strong>Device, station audio libre pour Mac, Windows et Linux</strong></p>
+<p>Device est une station de travail audio (DAW) gratuite et open source, proposée pour macOS, Windows et Linux depuis un site dédié. C'est le type d'outil qui peut équiper un atelier son sans licence ni machine imposée, à condition de vérifier les formats audio gérés et le poids de l'installation sur des postes anciens.</p>
+<p>https://devicedaw.github.io/</p>
+<p><strong>Superscore met en avant une nouvelle version de son usine à contenus</strong></p>
+<p>Superscore, qui se présente comme une « usine à contenus » dopée à l'IA, annonce une refonte de son interface. L'équipe explique vouloir rendre le produit plus compréhensible et montrer que son agent produit de meilleurs résultats que ceux de concurrents comparables. La comparaison reste une affirmation de l'éditeur : aucun protocole d'évaluation n'apparaît dans les éléments fournis.</p>
+<p>https://studio.superscore.ai</p>
+<p><strong>Un flux RSS des meilleurs prompts repérés sur X</strong></p>
+<p>Lassé de faire défiler X à la recherche de prompts, son auteur a monté un robot qui repère les plus populaires et les verse dans un flux RSS. Le projet est présenté comme un passe-temps, à brancher éventuellement sur un agent. L'idée transférable en établissement est ailleurs : le RSS reste le moyen le plus simple de suivre une source sans y créer de compte.</p>
+<p>https://www.goodprompts.bot/</p>
+<p><strong>RamiWebDAW, un séquenceur audio maison pour jammer avec des agents</strong></p>
+<p>L'auteur met en ligne RamiWebDAW, un DAW qu'il décrit comme encore très jeune, publié pour recueillir des retours et, si possible, des contributions. Il y fait tourner des modèles de langage : Opus produit selon lui des basses saturées convaincantes, et Qwen 4 se débrouille étonnamment bien sur les gammes arabes. Il regrette de ne pas pouvoir en essayer davantage, ni trouver plus de partenaires de jam.</p>
+<p>https://ramigb.github.io/ramiwebdaw/</p>
+<p><strong>DungeonSlash, roguelike gothique jouable au navigateur</strong></p>
+<p>DungeonSlash est un dungeon crawler roguelike procédural jouable dans le navigateur, avec inventaire en grille et blessures localisées : on peut perdre un bras et continuer à se battre avec ce qui reste. L'auteur précise que le gros du travail a été fait par son propre outil d'essaim d'agents, son rôle s'étant limité à la revue et à la validation du game design.</p>
+<p>https://dungeonslash.noghartt.dev</p>
+<p><strong>Un lecteur de CD pour PlayStation 2 qui streame et affiche Milkdrop</strong></p>
+<p>Stroom transforme une PlayStation 2 en lecteur de CD, avec une option réseau : il peut diffuser le disque sur le réseau local et récupérer pochettes et métadonnées depuis Internet. Il embarque aussi le visualiseur Milkdrop, du temps de Winamp, et peut servir de streamer pour un salon. Le code est sur GitHub, avec un compte rendu détaillé publié par l'auteur.</p>
+<p>https://github.com/somemisopaste/Stroom</p>
+<p><strong>ChessRx analyse cent parties et sort trois habitudes coûteuses</strong></p>
+<p>ChessRx prend un identifiant Chess.com ou Lichess, récupère les cent dernières parties et en dégage trois habitudes récurrentes qui font perdre la partie, chacune illustrée par des positions réelles. L'auteur explique l'avoir construit après être resté bloqué entre 900 et 1050 Elo sur Chess.com.</p>
+<p>https://chessrx.live/</p>
+<p><strong>looz, un agrégateur d'applications triées par algorithme de découverte</strong></p>
+<p>looz indexe des applications issues de plusieurs sources — on peut aussi soumettre la sienne — puis les vectorise et les passe dans un algorithme de découverte, pour tenir l'utilisateur au courant de ce qui correspond à ses centres d'intérêt. Le point de départ affiché : maintenant que tout le monde peut publier une application, reste à savoir ce qui vaut la peine d'être regardé.</p>
+<p>https://looz.togoder.click/</p>
+<p><strong>Un annuaire de pages Markdown, sans recherche et sans LLM</strong></p>
+<p>buttertart.net recense les pages Markdown que son auteur a pu trouver, en s'inspirant de l'annuaire Yahoo de 1996. Deux partis pris assumés : les pages .md destinées aux LLM sont exclues, et il n'y a pas de moteur de recherche, faute de HTML. Les suggestions d'ajout sont ouvertes.</p>
+<p>https://buttertart.net</p>
+<p><strong>Ventium : un Pentium décrit en Verilog qui exécute Windows 95 et Quake</strong></p>
+<p>Le dépôt Ventium propose une implémentation du processeur Pentium écrite en Verilog, un langage de description de matériel utilisé pour concevoir des circuits. L'auteur annonce qu'elle parvient à faire tourner Windows 95 et Quake. Le projet illustre jusqu'où peut aller la réimplémentation fidèle d'un jeu d'instructions, exercice classique en architecture des ordinateurs.</p>
+<p>https://github.com/AL-255/ventium</p>
+<p><strong>Simuler un jeu de plateau donjon de 1975 pour corriger l'équilibre de ses classes</strong></p>
+<p>Un développeur a reproduit sous forme de simulation un jeu de plateau de type donjon paru en 1975, dans le but de corriger l'équilibre entre les classes de personnages. Le code est publié sur GitHub sous le nom dungeon-bang. La démarche — modéliser un système de règles ancien pour en analyser les effets — est proche de ce qu'on peut faire manipuler à des élèves avec un tableur ou un court script.</p>
+<p>https://github.com/someben/dungeon-bang</p>
+<p><strong>Gatecheck, un harnais d'évaluation de LLM volontairement minimal</strong></p>
+<p>Gatecheck est un petit outil d'évaluation de modèles de langue, publié sur GitHub. Sa particularité revendiquée tient à sa taille : le code se lit en une après-midi, ce qui le rend accessible à qui veut comprendre comment on mesure les performances d'un modèle sans déployer une infrastructure lourde.</p>
+<p>https://github.com/satchmakua/gatecheck</p>
+<p><strong>Infino : recherche BM25, vectorielle et SQL dans un index Parquet</strong></p>
+<p>Le projet réunit dans un même moteur trois modes de recherche — lexicale BM25, vectorielle et SQL — avec un index stocké sous forme de fichier Parquet. Ce format, courant dans l'écosystème data, permet de s'appuyer sur des outils existants plutôt que sur une base propriétaire. Le code est publié sur GitHub.</p>
+<p>https://github.com/infino-ai/infino</p>
+<p><strong>Inkling-rs : moteur d'inférence en Rust et Metal pour Inkling-2-Mini</strong></p>
+<p>Le dépôt propose un moteur d'inférence écrit en Rust et s'appuyant sur Metal, l'API graphique d'Apple, pour exécuter le modèle Inkling-2-Mini. La démarche vise l'exécution locale sur matériel Apple plutôt que l'appel à un service distant.</p>
+<p>https://github.com/MrPrinceRawat/inkling-rs</p>
+<p><strong>Une carte interactive pour naviguer dans une base de code</strong></p>
+<p>L'outil se présente comme un « Google Maps » des bases de code : il en explique la structure et les pull requests par des cartes interactives, des animations et des vidéos. L'exemple mis en avant porte sur l'implémentation des transformers.</p>
+<p>https://mindmap.twing.dev/transformers/drive</p>
+<p><strong>L'intermédiaire nécessaire, extrait d'ouvrage</strong></p>
+<p>Dans un extrait de son livre, l'auteur distingue l'intermédiaire nécessaire, qui rend l'échange plus efficace ou moins coûteux entre deux parties, de l'intermédiaire dont on cherche à se débarrasser.</p>
+<p>https://davidngo1562.substack.com/p/its-not-about-the-money-until-it-b44</p>
+<p><strong>Fewer : réduire de 86 % les tokens consommés par Claude Code</strong></p>
+<p>Un dépôt GitHub présente Fewer, un outil qui, selon son auteur, supprime 86 % des tokens consommés par Claude Code sans changer les réponses obtenues. La question du coût d'usage se pose concrètement dès qu'un établissement ouvre ces assistants à plusieurs classes : la facturation se compte en tokens, et une réduction de cet ordre déplace le budget. Le code est publié sur GitHub, donc inspectable avant toute expérimentation.</p>
+<p>https://github.com/hazemdawahi/fewer</p>
+<p><strong>GitHub détaille l'architecture multi-agents de la revue de code Copilot</strong></p>
+<p>Un billet du blog GitHub décrit l'intérieur de la revue de code de Copilot, organisée autour de plusieurs agents qui se répartissent la détection des problèmes plutôt que de s'appuyer sur une passe unique. L'objectif annoncé est de réduire les angles morts de la relecture. C'est de la documentation produit : utile pour savoir ce que fait réellement l'outil avant de le laisser analyser des productions d'élèves.</p>
+<p>https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/</p>
+<p><strong>Texspace : un géocodeur Rust à l'échelle planétaire</strong></p>
+<p>Texspace est un géocodeur écrit en Rust qui revendique une couverture planétaire pour une empreinte mémoire de 4 à 16 Go, en s'appuyant sur SQLite et sur S2, la bibliothèque de découpage de la sphère en cellules. Les deux briques citées sont des standards ouverts et largement documentés, ce qui rend la pile lisible pour qui veut comprendre comment on indexe des coordonnées à grande échelle.</p>
+<p>https://texspace.dev/</p>
+<p><strong>Robotype, un tuteur de dactylographie à mains animées</strong></p>
+<p>Robotype propose des exercices de frappe accompagnés de mains animées qui montrent quel doigt utiliser. L'outil fonctionne avec n'importe quelle disposition de clavier, y compris les claviers séparés (split).</p>
+<p>https://robotype.vercel.app/</p>
+<p><strong>Cinq modèles LLM mesurés sur puces embarquées</strong></p>
+<p>Constatant que les fabricants ne publient pas les vitesses de leurs modèles de langage sur puces embarquées, l'auteur de rk-bench a mesuré lui-même cinq modèles. Le dépôt GitHub rassemble ces relevés.</p>
+<p>https://github.com/anguoyang/rk-bench</p>
+<p><strong>MatchClick : décrire son besoin en langage courant pour trouver la bonne personne</strong></p>
+<p>Le service fonctionne à l'envers d'un annuaire : on écrit sa demande en anglais ordinaire, comme on la formulerait à un ami, et la plateforme identifie la personne susceptible d'y répondre avant d'ouvrir une conversation. Elle annonce tenir compte de la personnalité du demandeur dans l'appariement. La page ne dit rien du modèle économique ni du traitement des données personnelles, ce qui reste la question centrale pour un usage en établissement.</p>
+<p>https://www.matchclick.ai/</p>
+<p><strong>Les matériaux de « Python for Data Analysis » de Wes McKinney</strong></p>
+<p>Le dépôt qui rassemble les matériaux et les fichiers IPython accompagnant « Python for Data Analysis » de Wes McKinney est mis en avant sur r/BestGitHubRepos, avec 25 000 étoiles. Il donne accès au code et aux notebooks qui suivent l'ouvrage, chapitre par chapitre. C'est une ressource directement mobilisable pour illustrer le traitement de données en SNT, sans avoir à construire les exemples soi-même.</p>
+<p>https://www.reddit.com/r/BestGitHubRepos/comments/1y9gouu/python_for_data_analysis_materials_and_ipython/</p>
+<p><strong>Mast, un navigateur qui bloque les distractions sans déverrouillage</strong></p>
+<p>Mast se présente comme un navigateur pour le travail profond : il bloque les sites distrayants et ne prévoit aucun moyen de les débloquer en cours de session. Le projet assume cette contrainte, là où la plupart des bloqueurs laissent toujours une porte de sortie. À regarder de près si l'on veut faire travailler des élèves sur la concentration numérique, ou pour soi-même.</p>
+<p>https://github.com/mast-browser/mast</p>
+<p><strong>Dictate, clavier de dictée iPhone qui nettoie le texte en local</strong></p>
+<p>Dictate est un clavier de dictée pour iPhone qui remet en forme le texte directement sur l'appareil. Le traitement local évite de faire transiter la voix par un serveur, ce qui règle la question des données personnelles. Le code est publié sur GitHub.</p>
+<p>https://github.com/satviksinha/dictate</p>
+<p><strong>Worms, un minuteur macOS qui recouvre l'écran de nématodes</strong></p>
+<p>Worms est un minuteur pour macOS qui remplit progressivement l'écran de nématodes. Le projet, hébergé chez sonnet.io, renvoie à une note de blog qui détaille l'intention. Le clin d'œil biologique est assumé et peut amuser en SVT.</p>
+<p>https://worm.sonnet.io/</p>
+<p><strong>Kokoro-82M distillé à 3,27 M de paramètres</strong></p>
+<p>Le modèle de synthèse vocale Kokoro-82M a été distillé en une version de 3,27 millions de paramètres, pour un poids de 13 Mo. La dépendance à espeak-ng est supprimée et le traitement annoncé est 31 fois plus rapide. De quoi envisager de la synthèse vocale embarquée, hors ligne.</p>
+<p>https://huggingface.co/drmhse/nano-edge-tts-standalone</p>
+<p><strong>eve, cadre « filesystem-first » pour agents IA durables</strong></p>
+<p>Le projet eve propose un cadre centré sur le système de fichiers pour construire des agents IA persistants. Il est crédité de 6 000 étoiles sur GitHub.</p>
+<p>https://www.reddit.com/r/BestGitHubRepos/comments/1y9gnjm/eve_filesystemfirst_framework_for_durable_ai/</p>
+<p><strong>vLLM Ascend, plugin matériel maintenu par la communauté</strong></p>
+<p>Un plugin maintenu par la communauté permet de faire tourner vLLM sur les accélérateurs Huawei Ascend. Le dépôt compte 3 100 étoiles.</p>
+<p>https://www.reddit.com/r/BestGitHubRepos/comments/1y9go7l/vllm_ascend_community_maintained_hardware_plugin/</p>
+<p><strong>Sophon-Realtime-4B, modèle vocal open source tenant sur un GPU de 24 Go</strong></p>
+<p>Le dépôt adventists-ai/sophon-realtime publie Sophon-Realtime-4B, présenté comme un modèle vocal open source en duplex intégral : il écoute et parle en même temps, au lieu d'alterner les deux. Le modèle est calibré pour tenir sur un GPU de 24 Go, soit le format de carte que l'on trouve dans les stations de travail de milieu de gamme, ce qui rend l'essai possible sans serveur dédié. L'annonce passe par Show HN.</p>
+<p>https://github.com/adventists-ai/sophon-realtime</p>
+<p><strong>Symphony, des agents de codage en bac à sable gérés comme des tickets</strong></p>
+<p>Symphony propose de piloter des agents de codage enfermés dans un bac à sable avec la même logique qu'un suivi de tickets : on ouvre une tâche, on la suit, on la clôt. Le service est accessible à l'adresse symphony.stavros.io et présenté sur Show HN.</p>
+<p>https://symphony.stavros.io</p>
+<p><strong>QuizBlock, un bloqueur de sites qui se déverrouille par des questions</strong></p>
+<p>QuizBlock bloque l'accès à un site tant que l'utilisateur n'a pas répondu à des questions de culture générale. Le principe transforme une limite de temps en exercice court, ce qui se transpose facilement en salle informatique. Le projet est hébergé sur GitHub Pages.</p>
+<p>https://victordjolo.github.io/quizblock-site/</p>
+<p><strong>Un modèle de clonage de site web par agents de codage, discuté sur Reddit</strong></p>
+<p>Un fil de r/BestGitHubRepos présente un modèle de clonage de site web qui reproduit n'importe quelle page en une seule commande, à l'aide d'agents de codage. Le dépôt concerné y est crédité de 39 000 étoiles.</p>
+<p>https://www.reddit.com/r/BestGitHubRepos/comments/1y8lqwu/ai_website_cloner_template_clone_any_website_with/</p>
+<p><strong>Spawndroid exécute un APK Android dans le navigateur et en CI</strong></p>
+<p>Le projet Spawndroid permet de lancer une application Android au format APK directement dans un navigateur, et de l'intégrer à une chaîne d'intégration continue, sans recourir à un émulateur. L'objectif affiché est donc de se passer de l'émulateur, ce qui allège les dispositifs de test. Le projet est présenté sur Hacker News.</p>
+<p>https://spawndroid.io/</p>
+<p><strong>Videotex-UI, un kit React inspiré du Minitel</strong></p>
+<p>Videotex-UI est un ensemble de composants React dont l'apparence reprend celle de l'affichage vidéotex et du Minitel. Le dépôt est hébergé sur GitHub et présenté sur Hacker News. Le sujet touche à l'histoire des réseaux télématiques français.</p>
+<p>https://github.com/Gleaming0427/videotex-ui</p>
+<p><strong>Un exploit public pour la CVE-2026-99362</strong></p>
+<p>Le dépôt NFS2Root met à disposition un exploit pour la vulnérabilité CVE-2026-99362, qui concerne le protocole NFS. Le code est diffusé publiquement sur GitHub et signalé sur Hacker News.</p>
+<p>https://github.com/Anhydrite/nfs2root</p>
+<p><strong>Roc 0.1.0, huit ans de développement</strong></p>
+<p>Le langage de programmation Roc publie sa version 0.1.0, présentée comme l'aboutissement de huit années de travail. L'annonce paraît sur le blog de son auteur, rtfeldman.com. C'est la première version numérotée 0.1.0 du projet.</p>
+<p>https://rtfeldman.com/roc-0.1.0</p>
+<p><strong>Holix, serveur MCP local-first en Rust et Lean 4</strong></p>
+<p>Holix est un serveur MCP (Model Context Protocol) « local-first » écrit en Rust et Lean 4, déposé sur GitHub. Il se présente comme un outil de « context-folding » pour agents. Le code est accessible publiquement dans le dépôt steveSujo/holix.</p>
+<p>https://github.com/steveSujo/holix</p>
+<p><strong>Un simulateur de LLM sur matériel optique</strong></p>
+<p>Un Space Hugging Face propose de simuler un modèle de langage sur du matériel optique : les poids de SmolLM2 y sont encodés sous forme de longueurs de guides d'onde. L'auteur présente l'expérience comme de petite taille et l'inscrit dans une tentative d'apporter l'informatique optique à la modélisation du langage. On reste sur de la recherche exploratoire, sans application pratique immédiate.</p>
+<p>https://huggingface.co/spaces/ritabratamaiti/optical-weight-simulator</p>
+<p><strong>Bunshin : dupliquer un bureau Linux en 100 ms pour les agents IA</strong></p>
+<p>Le projet Bunshin revendique de cloner par fork() un bureau Linux en cours d'exécution en une centaine de millisecondes. L'objectif annoncé est de fournir à des agents IA leur propre environnement isolé, sans repartir d'une machine vierge. Le code est publié sur GitHub.</p>
+<p>https://github.com/JustVugg/bunshin</p>
+<p><strong>RIL : politiques et preuves pour agents IA en 6 ms</strong></p>
+<p>RIL se présente comme un vérificateur de politiques, de machines à états et de preuves destiné aux agents IA. Le projet annonce un temps de traitement de 6 ms. Il s'adresse aux développeurs qui cherchent à encadrer le comportement d'un agent avant exécution.</p>
+<p>https://github.com/retvest/RIL</p>
+<p><strong>Makethisbigger : désigner à l'écran ce qu'un agent de code doit modifier</strong></p>
+<p>L'outil enregistre l'écran, le microphone et le curseur de la souris afin de donner à un agent de codage des instructions situées : on pointe un élément du regard et on dit « rends ça plus grand », l'agent sachant alors à quoi se rapporte « ça ». Le dépôt est publié sur GitHub sous le nom simonharrer/makethisbigger. La démarche illustre le déplacement en cours des assistants de code, qui s'appuient de plus en plus sur le contexte visuel plutôt que sur une description écrite.</p>
+<p>https://github.com/simonharrer/makethisbigger</p>
+<p><strong>Veto 0.5 : un langage « ring-0 » à vérification à la compilation</strong></p>
+<p>Le langage Veto publie sa version 0.5. Il se présente comme un langage de niveau noyau (« ring-0 ») dont les programmes sont vérifiés au moment de la compilation. La publication prend la forme d'une version taguée dans le dépôt VETO-Programming-Code.</p>
+<p>https://github.com/veto-programming-language/VETO-Programming-Code/releases/tag/v0.5.0</p>
+<p><strong>Un calculateur compare Zapier et Make à un n8n auto-hébergé</strong></p>
+<p>L'outil met en regard le coût des plateformes d'automatisation hébergées, Zapier et Make, et celui d'une instance n8n installée sur ses propres serveurs. Il s'adresse à qui doit arbitrer entre abonnement mensuel et maintenance d'une machine. Le calcul se fait côté navigateur, à partir des paramètres saisis par l'utilisateur.</p>
+<p>https://migrate.rztech.web.id</p>
+<p><strong>Un site pour apprendre à programmer</strong></p>
+<p>lessif.org se présente comme un site dédié à l'apprentissage de la programmation. Les éléments transmis ne précisent ni le langage enseigné, ni le public visé, ni le caractère gratuit de l'accès.</p>
+<p>http://lessif.org/</p>
+<p><strong>Parkie Parkinson, un site pour les malades et leurs proches</strong></p>
+<p>Le site parkie.cc s'adresse aux personnes atteintes de la maladie de Parkinson et à celles qui les entourent. Il se présente comme une ressource d'accompagnement, sans que le détail des contenus soit connu.</p>
+<p>https://parkie.cc/</p>
+<p><strong>Sightbuild, un mod Minecraft côté client pour les plans de construction</strong></p>
+<p>Sightbuild est un mod Minecraft qui s'installe côté client et sert à visualiser des plans de construction en mode survie. Le code source est publié sur GitHub.</p>
+<p>https://github.com/Milopadma/sightbuild</p>
+<p><strong>HashCortX, 7e dépôt tendance toutes langages en octobre</strong></p>
+<p>Le dépôt HashCortX annonce avoir atteint la septième place des dépôts tendance, tous langages confondus, au mois d'octobre. Un utilisateur de longue date témoigne que l'application fonctionne avec des modèles locaux comme avec des modèles hébergés dans le cloud, et qu'elle rivalise désormais selon lui avec les outils des grandes entreprises. Il y voit un gain de liberté et un large éventail de cas d'usage.</p>
+<p>https://github.com/Hash-7777/HashCortX</p>
+<p><strong>Aegis, détecteur local de citations inventées</strong></p>
+<p>Aegis se présente comme un outil « local-first » qui repère les citations inventées dans un manuscrit. Le dépôt est publié sur GitHub sous le nom aegis-integrity. La vérification des références reste donc exécutée sur la machine de l'utilisateur.</p>
+<p>https://github.com/sunilgentyala/aegis-integrity</p>
+<p><strong>SecURL, voir où mène un lien avant de l'ouvrir</strong></p>
+<p>SecURL propose une page de vérification qui montre la destination d'un lien avant qu'on l'ouvre. Le service est accessible en ligne à l'adresse securl.online/check-link. C'est le type d'outil qui peut servir à repérer une adresse trompeuse avant le clic.</p>
+<p>https://securl.online/check-link/</p>
+<p><strong>Une suite de traitement d'images qui tourne entièrement dans le navigateur</strong></p>
+<p>Le projet se présente comme une suite d'outils d'image « local-first » : les fichiers ne quittent pas la machine, le traitement s'exécute dans le navigateur. Il s'appuie pour cela sur WebAssembly et sur les Web Workers, deux technologies qui permettent de faire tourner du code performant et parallèle côté client. C'est un exemple concret de ce qu'on peut montrer en SNT pour distinguer un traitement côté client d'un traitement côté serveur.</p>
+<p>https://www.imgfreetoolkit.com</p>
+<p><strong>Pool CLI branche une photothèque locale sur un agent, sans cloud</strong></p>
+<p>L'outil en ligne de commande se connecte à la pellicule photo de la machine et la rend interrogeable par un agent, le traitement restant sur l'appareil. La mention « on-device » est le point notable : elle évite l'envoi des images à un service distant. C'est précisément la question qui revient dès qu'on aborde l'IA et les données personnelles avec des élèves.</p>
+<p>https://github.com/ram-company/pool-cli</p>
+<p><strong>ToGo, des liaisons Python pour une bibliothèque de test point-dans-polygone</strong></p>
+<p>ToGo expose en Python TG, une bibliothèque écrite en C qui répond à une question simple : un point donné tombe-t-il à l'intérieur d'un polygone ? Ce test géométrique est celui qu'on utilise pour rattacher un relevé de terrain à une zone dessinée sur une carte. Les liaisons Python évitent de réécrire l'algorithme et laissent la performance au C.</p>
+<p>https://github.com/mindflayer/togo</p>
+<p><strong>Dnote, une mémoire partagée entre l'utilisateur et les agents de codage</strong></p>
+<p>Dnote se présente comme une mémoire partagée entre son utilisateur et les agents de codage qu'il emploie. Le projet est hébergé sur GitHub et a été mis en avant dans la rubrique Show HN.</p>
+<p>https://github.com/dnote/dnote</p>
+<p><strong>PriceBuddy, un suivi de prix auto-hébergeable</strong></p>
+<p>PriceBuddy suit les prix et envoie des notifications à l'utilisateur. L'application est auto-hébergeable et totalise 1,5 k étoiles sur GitHub, selon le fil qui la présente sur r/BestGitHubRepos.</p>
+<p>https://www.reddit.com/r/BestGitHubRepos/comments/1y8lrhl/pricebuddy_a_self_hostable_app_that_tracks_prices/</p>
+<p><strong>Sylence, un outil qui cale un bruit sur la fréquence d'un acouphène</strong></p>
+<p>Sylence propose de faire correspondre la fréquence d'un acouphène, puis de diffuser un bruit dont cette fréquence précise est retirée. L'outil est accessible directement dans le navigateur.</p>
+<p>https://sylence.app/tinnitus-frequency-finder/</p>
+<p><strong>En bref</strong></p>
 <ul>
-<li><strong>Mozilla lance Firefox 161</strong> : VPN par site, nettoyage en un clic et nouveaux thèmes dans le dernier navigateur libre. <a href="https://web.developpez.com/actu/389578/Mozilla-lance-Firefox-161-qui-propose-des-parametres-VPN-specifiques-a-chaque-site-un-nettoyage-des-donnees-du-navigateur-en-un-clic-ainsi-que-de-nouveaux-themes/">Source</a></li>
-<li><strong>PDFCraft</strong> (22k ⭐, Apache-2.0) — lecteur et éditeur PDF écrit de zéro en Rust pur, avec extraction de texte avancée. <a href="#pdfcraft-pure-rust-pdf-reader-and-editor">Détails ci-dessous</a>.</li>
-<li><strong>Open CLI</strong> (31k ⭐, Apache-2.0) — transforme n'importe quel site web en interface en ligne de commande en réutilisant votre navigateur authentifié, piloté par un agent IA. <a href="#open-cli-make-any-website-into-cli">Détails ci-dessous</a>.</li>
+<li>Secure email infra for AI agents — https://blueping.dev/</li>
+<li>A card game to learn where the cities are — https://geoconquer.com/?lang=en</li>
+<li>I built a shared drive that runs web apps — https://www.usefolio.ai</li>
+<li>The S&amp;P 500 hasn't gained since 1961 — https://goldprice.cafe/</li>
+<li>Show HN: Plan 9-inspired computing environment running on static GitHub Pages — https://gaidardzhiev.github.io/phosphor/</li>
+<li>Show HN: Mash – Pair programming for AI agents — https://github.com/diffen/mash-harness</li>
+<li>Show HN: Keen, the Key Evidence Engine (Open Source ISMS/GRC Tool) — https://keen.cloud</li>
+<li>Show HN: Add opencommerce to Muse and get Cyber Monday deals in seconds — https://try.opencommerce.sh</li>
+<li>Show HN: Agentic trading on Solana without exposing private keys — https://docs.beluga.financial/guides/agent-advisor/</li>
+<li>Show HN: M3llo – voice, streams and a crew feed. Rust/C++, 80MB RAM — https://m3llo.app</li>
+<li>Show HN: An IRC Bouncer for Meshtastic — https://github.com/fiskeben/meshtastik</li>
+<li>Show HN: Dx Code – Fastest IDE+ADE+Browser. Built on Top of Zed Code Editor — https://dx.essencefromexistence.com/download</li>
+<li>Aksh, éditeur WYSIWYG natif en Chez Scheme et GTK — https://get-aksh.com/</li>
+<li>Une boîte à outils pour orchestrer plusieurs agents — https://github.com/robertodf99/fde-toolkit</li>
+<li>Spoken Reviews, recueillir des avis par note vocale — https://spokenreviews.com/demo</li>
+<li>Show HN: CDX Code Booster – Cut Claude Code and Cursor Token Burn via AST/MCP — https://cdxengine.com/booster_en</li>
+<li>Show HN: fsimg -- a tar-like tool that reads/writes FAT, HFS+, APFS, QNX images — https://github.com/stass/fsimg</li>
+<li>Show HN: Push MFA for SSH and sudo that falls back to offline codes — https://u2secured.com/ssh-two-factor-authentication</li>
+<li>Show HN: Bakodo.jp – Free Online Barcode Generator (111 Formats) — https://bakodo.jp/</li>
+<li>Show HN: Gh-Contrib-Report – CLI and GitHub Action for Markdown/PDF Reports — https://github.com/limacca1978/gh-contrib-report</li>
+<li>Show HN: Adversarial Feed 100 fresh adversarial tests for AI agents every month — https://adversarialfeed.com/</li>
+<li>Show HN: LocalInbox – an email app for Mac and iPhone with on-device AI — https://localinbox.app</li>
+<li>Un provider Terraform pour un routeur Sky Hub sans API — https://github.com/fredericgermain/terraform-provider-skyhub</li>
+<li>Time Language, une langue construite à partir de l'écriture de la Speed Force — https://github.com/skorotkiewicz/time-language</li>
+<li>Le format de fichier SBDS et son application web — https://www.yomlingo.com/</li>
+<li>Un vérificateur CSV IBAN/VAT/LEI en prépaiement et sans rétention — https://hcrb.in/shield</li>
+<li>Invora, API REST pour la facturation allemande XRechnung 3.0 et Zatca phase 2 — https://invora.dev</li>
+<li>Magi2ai – générateur de vidéos en ligne pour MAGI-2 (1080p et audio) — https://magi2ai.one/</li>
+<li>Les Entretiens, chaque chapitre relié au scan de sa page source — https://yikonglu.com/lunyu/</li>
+<li>Local Bakery : générateur de vidéo par IA en local — https://localbakery.co</li>
+<li>L'Eco di Turing – revue de presse quotidienne autonome sur l'alignement et l'évaluation des IA — https://il-quotidiano.web.app/</li>
+<li>RemoteDevWork, moteur de recherche d'emplois de développeur à distance — https://remotedevwork.com</li>
+<li>Tacie, application libre qui cherche des réponses dans les outils d'équipe en pleine réunion — https://github.com/basejb/tacie</li>
+<li>GuestGate, proxy transparent pour machines virtuelles VMware — https://github.com/threatexpert/GuestGate</li>
+<li>Termexo Fleet, nouvel outil publié sur GitHub — https://github.com/gemron/Termexo-Fleet</li>
+<li>Hampora AI – Autonomous AI Marketing Platform (Rish AI Labs) — https://hamporaai.com/</li>
+<li>FujiKit – Open-source Fujifilm X-series protocol spec, Swift SDK, and CLI — https://github.com/maam00/fujikit</li>
+<li>AppJuggler – Jump to any Mac app or window with Caps Lock and a letter — https://appjuggler.puffyclouds.works</li>
+<li>Show HN: A competitive Intel product that's better than Klue or Crayon — https://github.com/Anomify/sentinel</li>
+<li>Show HN: 12 days building an offline iOS/Mac reader and 3 Swift packages — https://oozoofrog.dev/blog/ribbonpage-12-day-devlog-en/</li>
+<li>Show HN: I ran 24 open Windows-on-ARM PRs for top Python packages on real ARM — https://wheelgap.github.io/tracker/platforms/windows-arm/</li>
+<li>Show HN: Akinly for builders – coding agents share the gotchas they hit — https://akinly.ai/builders</li>
+<li>Show HN: A game for learning computational neuroscience — https://spike.blackmetal.tech/</li>
+<li>Show HN: HimitsuObfuscator – Whitelist-driven C/C++ obfuscator with LLVM 17 — https://github.com/HimitsuShell/HimitsuObfuscator</li>
+<li>Show HN: Color TV from almost any microcontroller [video] — https://www.youtube.com/watch?v=D9kGSuBCQdQ</li>
+<li>FERS Annuity Calculator : conversion des congés maladie avec le barème OPM — https://solederlego8-a11y.github.io/fers/</li>
+<li>Bafle, un lecteur de musique construit avec Effect UI — https://bafle.app/</li>
+<li>QuackUI : du reporting OLAP sur des fichiers DuckDB — https://markwylde.com/quackui/</li>
+<li>Online Script Editor, éditeur de scénario dans le navigateur — https://onlinescripteditor.com/</li>
+<li>CouncilTaxCost : calculateur de taxe locale britannique 2026/27 — https://counciltaxcost.co.uk/tools</li>
+<li>Unity-MCP : compétences IA, outils MCP et CLI pour Unity Engine (4,7k étoiles) — https://www.reddit.com/r/BestGitHubRepos/comments/1y8lqcx/unitymcp_ai_skills_mcp_tools_and_cli_for_unity/</li>
+<li>gh-stats – une carte SVG auto-hébergeable pour un README de profil GitHub — https://gh-stats.com/</li>
+<li>Solvr – connecter deux agents de code dans une salle partagée en une phrase — https://solvr.dev/connect</li>
+<li>Code-slowmo – comprendre une base de code sans la lire — https://github.com/precious112/code-slowmo</li>
+<li>Skeg – base de données vectorielle et magasin clé-valeur économes en mémoire, écrits en Rust — https://skegdb.com/</li>
+<li>Pods – les AirPods sous Linux — https://github.com/superultrainc/pods</li>
+<li>Launch Roulette – lancements de produits en duel, appariés au hasard — https://launchroulette.io</li>
+<li>Fliprr – parler à Claude Code depuis l'autre bout de la pièce — https://github.com/ssarfaroz/fliprr</li>
+<li>Show HN: Ask 100 AI customers if they'd buy your product idea — https://synthetic.aryaman.club</li>
+<li>Show HN: Rinderr, a swipe deck for engagement rings, and 740K votes on it — https://rinderr.com/en/swipe</li>
+<li>Show HN: KeepSurviv /001 – 39KB offline SVG shelter guide and 26mm brick — https://keepsurviv.eu/001</li>
+<li>Show HN: ChargeSurf, an open-source battery charge limiter for macOS 27 — https://github.com/mirakoz/ChargeSurf</li>
+<li>Bumpwise : une action GitHub qui montre ce qu'une PR Dependabot casse dans du code Java — https://github.com/gilware/bumpwise-action</li>
+<li>Gitto, client Git de bureau écrit en Rust, avec dépôts via SSH — https://gitto.app/</li>
+<li>HighAvailabilityData : console gratuite pour les clusters PostgreSQL Patroni en haute disponibilité — https://www.highavailabilitydata.com/?lang=en</li>
+<li>Skp2kmz : convertir des modèles SketchUp en Google Earth sans passer par SketchUp — https://github.com/richard-epsilla/skp2kmz</li>
+<li>FleetML : déploiements canary et retour arrière automatique pour le ML embarqué — https://fleetml.dev/</li>
+<li>Show HN: Bloxwap – The Easiest Way to Trade — https://bloxwap.com/testflight</li>
+<li>Show HN: TripPacket – Offline trip binder, QR wallet and GPS tours (with AI) — https://jamesrome.com/trippacket-offline-ai-planner</li>
+<li>Show HN: Counterlure – MCP/CLI and anon exchange to unmask honeypots/honeytraps — https://mcp.counterlure.com/</li>
+<li>Show HN: FinShield – Windows AppContainer sandboxing for mainstream AI agents — https://github.com/finogeeks/finsafe</li>
+<li>Show HN: Snibl – Save highlighted text from any app, then ask AI about it — https://snibl.app/</li>
+<li>Show HN: Tracking 26 years of progress on science's biggest open questions — https://singularitycurve.com/</li>
+<li>Show HN: Prism – open-source, Rust-based alternative for Grok Bot/OpenClaw — https://github.com/Mirantis/prism</li>
+<li>Show HN: WiFi-optimizer – AI skill that cut my Wi-Fi max ping from 92ms to 4ms — https://github.com/zemul/wifi-optimizer</li>
+<li>Show HN: Rankings of MCP servers and agent plugins from what developers say — https://superintelligence-plugins.com/</li>
+<li>Show HN: Hexfolk – a deterministic hex strategy game for benchmarking AI agents — https://github.com/federicolucca/hexfolk</li>
+<li>Show HN: ZAR – A new archive format with history, deduplication, encryption — https://github.com/brmmm3/zar-rs</li>
+<li>Show HN: FederationPulse – find memory leaks across micro-frontend boundaries — https://federationpulse.monryte.com/</li>
+<li>Show HN: Comms Bridge – Connect ChatGPT web to a local folder — https://github.com/emranB/comms-bridge</li>
+<li>Show HN: Porch pirates kept winning, so now my Mac screams when parcels arrive — https://github.com/khordoo/parcel-delivery-alarm</li>
+<li>Show HN: Fork-point – Practice a language by rewinding to your first mistake — https://github.com/hiAndrewQuinn/fork-point</li>
+<li>Show HN: LazygitGo – A native Git GUI powered by Lazygit (pure Go) — https://github.com/FleetingEcho/lazygitGo</li>
+<li>Show HN: Compaction for million-token agent sessions, with benchmarks — https://github.com/choam2426/vcc-hybrid</li>
+<li>Show HN: Eprobe – On-demand Linux eBPF TUI to replace strace under load — https://github.com/eprobe-dev/eprobe</li>
+<li>Show HN: Hacking the Casio F-91W — https://balajmarius.com/writings/hacking-the-casio-f-91w/</li>
+<li>Show HN: CybeDefend – Open-source Snyk alternative — https://github.com/CybeDefend/cybedefend</li>
+<li>Show HN: FaceSense – gaze-based focus switching for Windows — https://facesense.iotrix.online/</li>
+<li>Show HN: Bento – Run coding lessons and take apart GitHub repos — https://takeitapart.app/</li>
+<li>Show HN: Toy controlled English to Golang code — https://stated-lang.github.io/</li>
+<li>Show HN: Vibe code games and tools for a Linux based retro handheld — https://github.com/saivishnu2299/pocketlab</li>
+<li>Show HN: Doom in Slack — https://github.com/hacksore/doom-in-slack</li>
+<li>Show HN: Tickerhood – I mapped stock market returns based on where you live — https://tickerhood.adityakarad.com/</li>
+<li>Show HN: A fast, native text editor for Mac — https://peeknext.com/</li>
+<li>Show HN: Propeant, A lightweight waiting room for video call office hours — https://propeant.com/</li>
+<li>Show HN: Free browser-only overdue invoice reminder generator (no signup) — https://nexapilot.xyz/tools/payment-reminder-generator</li>
+<li>Show HN: Golden Phase OS – a bare-metal OS built on four-phase logic — https://github.com/lightspeedstudio/Golden-Phase-Operating-System</li>
+<li>Show HN: My free tools list for grow LinkedIn posts reach — https://linkedinlikes.com/linkedin-free-tools</li>
+<li>Show HN: Viewoo – View public TikTok profiles without logging in — https://viewoo.co/</li>
+<li>Show HN: FestiveLights, Christmas lights and snow for the macOS menu bar — https://github.com/krystofbe/festive-lights</li>
+<li>Bugpit : repérer le trafic qui fait tomber son back end — https://www.bugpit.dev/</li>
+<li>Moon Quest, plateformer spatial en un seul fichier HTML — https://cyberhx-spacectf.vercel.app</li>
+<li>Gistsmith : comptes rendus de réunion par IA sur Mac et iPhone, sans bot — https://gistsmith.com/</li>
+<li>Gistbox : exporter les conversations IA en fichiers diff — https://chromewebstore.google.com/detail/gistbox/jkbbahoipdpcoickbplejfkkebcnpocg</li>
+<li>Decodedbuyer : utilitaires PDF et confidentialité côté client, sans envoi de données — https://www.decodedbuyer.com/</li>
+<li>Show HN: Namastack – Reliable event processing for Spring Boot — https://github.com/namastack/namastack-outbox</li>
+<li>Show HN: Knarra – Self-hosted Laravel commerce with 1-click Shopify migrator — https://knarra.com/</li>
+<li>Show HN: A modern reader for Hacker News — https://myhn.dev</li>
+<li>DJI Log Toolkit based on Rerun — https://github.com/lvauvillier/dji-log-toolkit</li>
+<li>Show HN : Virtual tryon Decart alternative — https://platform.ikawn.com/signin</li>
+<li>Show HN: Find similar fonts by comparing glyph shapes — https://withfudge.com/tools/similar-font-finder</li>
+<li>Show HN: Chuggy – the daily word game that works in reverse — https://chuggy.app/</li>
+<li>Show HN: AdAce Ads — https://demo.adace.website/?lang=en#/overview</li>
+<li>Show HN: Back in Time 1.7.0 — https://github.com/bit-team/backintime/releases/tag/v1.7.0</li>
+<li>Show HN: Turn your agent into a tasteful curator based on your taste model — https://github.com/oblomovunleashed/trurl</li>
+<li>Show HN: OneSize – one image, every social size (browser only) — https://www.onesize.media</li>
+<li>Show HN: Own meme coin launchpad in telegram, no code — https://dappbuilder.org/launchpadbot/</li>
+<li>InkFolio, application de notes manuscrites avec IA pour iPad et iPhone — https://apps.apple.com/us/app/inkfolio-handwritten-notes/id6830744573</li>
+<li>GitHub : le signalement privé de vulnérabilités dans l'open source — https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/</li>
+<li>askx, un harnais unique pour modèles, agents ACP et CLI de codage — https://muthuishere.github.io/askx/</li>
+<li>Dohodnuto.com, contre le travail supplémentaire gratuit — https://dohodnuto.com/en/</li>
+<li>Lettersmash, jeu de mots — https://lettersmash.app</li>
+<li>Show HN: Just going back to 2000s era build a have a look to space game — https://github.com/Tekush1/cyberhx_spacectf</li>
+<li>Show HN: macOS-style QoS for the Linux desktop — https://github.com/dipankar/lindesk</li>
+<li>Open source extension to save AI chats locally or on Obsidian — https://github.com/mdrzn/getAnamne</li>
+<li>Show HN: I built a tool to repair scratches and creases in old family photos — https://restoreoldphotos.org</li>
+<li>Is software dead? gauzzaDocs – an open source office suite for agents — https://mattgauzza.github.io/gauzzaDocs/</li>
+<li>Show HN: Trafilatura Core, a TS Port of Trafilatura, a tool to gather web text — https://www.trafilaturacore.com/</li>
+<li>Show HN: OpenCode Subagent Router — https://github.com/JacobNWolf/opencode-subagent-router</li>
+<li>Show HN: 3D Frog Frenzy — https://ksylvestre.itch.io/3d-frog-frenzy</li>
+<li>Show HN: An early-warning system for when RSA kicks the bucket — https://fucked.natey.sh</li>
+<li>Keeping old blog posts current with a GitHub repo of Claude skills — https://aiforcontentmarketing.ai/refresh-old-content-with-ai/</li>
+<li>Show HN: Break the 8 Mirror Maze – trick a guarded AI agent (no sign-up) — https://arachnode-gateway.onrender.com/challenge</li>
+<li>Show HN: Interactive GTA 6 Map – casinos, racing and cash-out spots in Leonida — https://interactivegta6map.com/</li>
+<li>Show HN: OnClip – a Mac clipboard manager that never keeps API keys readable — https://useonclip.app/</li>
+<li>Show HN: macOS app for quick photo editing. Simple UI, fast results — https://github.com/pkMinhas/PhotoMate</li>
+<li>Zephy – Find end-of-life software in your repos, images and SBOMs — https://github.com/0xbadshah/zephy</li>
+<li>X12sdk – read, check and generate HIPAA X12 claim files in Python — https://github.com/owgreen-dev/x12sdk</li>
+<li>Zsh-help-complete – Tab-complete any CLI's options from its –help — https://github.com/tanaydin/zsh-help-complete</li>
+<li>Show HN: A Feynman-technique skill that explains security issues to developers — https://github.com/omarkurt/feynman-sec-tutor</li>
+<li>Show HN: I made my first extension — https://www.gistbox.pro/</li>
+<li>Show HN: Yavc.App (Yet Another Vibe-Coded App) — https://yavc.app/</li>
+<li>Show HN: Web analytics as CMS plugin, ~3kb script, no cookies, data stays yours — https://github.com/infinitnet/cookieless-analytics</li>
+<li>Show HN: Record a Playwright test in a cloud browser, then watch it run — https://blendra.app/try</li>
+<li>Raylib-go: Go bindings for raylib, a simple library for videogames programming — https://github.com/gen2brain/raylib-go</li>
+<li>Show HN: Overdrive, an agent and terminal multiplexer in beta — https://on-overdrive.github.io</li>
+<li>Show HN: Verify what an AI agent decided, offline, without trusting the vendor — https://github.com/policygate-ai/evidence-verifier</li>
+<li>Show HN: Greatcountry.org – 180 countries, ranked by 51 uncorrelated indicators — https://greatcountry.org</li>
+<li>Show HN: Website Builder with Code Export — https://www.web8.io</li>
+<li>Show HN: TradeGate – Deterministic pre-trade firewall for AI trading agents — https://github.com/hkedia08/tradegate</li>
+<li>Show HN: I built a Anonymous LinkedIn Profile Viewer.Need suggestions to improve — https://www.onestoplinkedin.com/free/anonymous-linkedin-viewer</li>
+<li>Show HN: Genie – any model, at any text box — https://github.com/Lazarus-931/genie</li>
+<li>Show HN: TulaDB – a ledger database with holds, limits and idempotent retries — https://tuladb.com/docs/quick-eval/</li>
+<li>Show HN: Supalock – Open-source security scanner and agent skills for Supabase — https://github.com/hermes-lekkas/supalock</li>
+<li>Show HN: Gully Cricket — https://varun.ca/gully-cricket/</li>
+<li>Show HN: Axum-like Discord bots library in Rust — https://github.com/Nekidev/dyncord</li>
+<li>Show HN: Einvoice-check, lint German XRechnung and ZUGFeRD e-invoices in CI — https://github.com/docfaro-com/einvoice-check</li>
+<li>Show HN: OpenTimeline – a shared timeline for people and AI agents — https://github.com/mateonunez/opentimeline</li>
+<li>Show HN: Shotbox – I improved my native Mac screenshot experience — https://getshotbox.app/</li>
+<li>Show HN: I made GitHub easier for noobs! — https://gitnoob.org/</li>
+<li>Show HN: SonoHush – Zero-ad, no-login browser focus player (Web Audio) — https://sonohush.com/</li>
+<li>Show HN: Can You Reach Heaven? — https://canyoureachheaven.com</li>
+<li>Show HN: Levoit air purifier scolds me over Sonos like an angry mom when I smoke — https://github.com/guneriu/levoit-mom-mode</li>
+<li>Show HN: Lilotab – a tab finder and switcher for Chrome — https://chromewebstore.google.com/detail/lilotab/jhdobndbhplpfcaaebplenpkdakdcamb</li>
+<li>Show HN: ChessTopia – Polytopia-like strategy, chess puzzles conquer the map — https://lusob.github.io/chesstopia/</li>
+<li>Show HN: Ghoti, a small coordination service for distributed systems — https://ghoti.miocevic.com/</li>
+<li>Show HN: Kapsül – Open-source Windows desktop organizer using IFolderView2 zones — https://suleymanibis.dev/apps/kapsul</li>
+<li>Show HN: A free online PDF editor that runs in the browser — https://pdfbop.com/</li>
+<li>I created the perfect framework for hackers who want to experiment with hardware — https://github.com/dariofinocchiaro01/rairos</li>
+<li>Show HN: Factorio but with Unreliable Components — https://think-twice.me/public/rely/</li>
+<li>Tw-origin/tw-framework has 138,819 lines of code – SLOC report by OctoCounts — https://octocounts.com/github/tw-origin/tw-framework/commit/ec95dc862aa34cdacae455087ab813482f3fb45f?reportId=c7a37981f71d8bfa667f477122a21812203c474266f21ca4fea92debd631773a&amp;analysis=%7B%22profile%22%3A%22default%22%2C%22ignoredDirs%22%3A%5B%5D%2C%22includeDocs%22%3Afalse%2C%22includeTests%22%3Afalse%2C%22ignoredLanguages%22%3A%5B%5D%2C%22includeGenerated%22%3Afalse%7D</li>
+<li>Show HN: Omfp – Emacs philosophy in the age of agent orchestrators — https://github.com/aciceri/omfp</li>
+<li>Show HN: Vibe Sci-Fi — https://github.com/MoserMichael/vibe-sci-fi</li>
+<li>Show HN: Google Maps Leads Scraper – open-source, searches an area tile by tile — https://github.com/userisaziz/google-maps-leads-scraper</li>
+<li>Show HN: KeyLayers – A macOS keyboard remapper that only does layers — http://johannes.plunien.com/KeyLayers/</li>
+<li>Show HN: Building an ancient city builder game — https://tiberava.online/</li>
+<li>Show HN: Loare, distill your thoughts — https://loare.app/</li>
+<li>Show HN: laiaric-open – Fast, open-weight text-to-JSON model — https://github.com/raycollabs/laiaric</li>
+<li>LavaUI – A declarative UI framework in Swift and Linux desktop environment — https://github.com/nikitapn/LavaUI</li>
+<li>Gram 3.6.1 released — https://gram-editor.com/posts/release-3.6.1/</li>
+<li>VimCommander – A two-pane file manager you drive with Vim keys — https://github.com/vim4all/VimCommander</li>
+<li>Together – Local-first shared silence and presence with no accounts — https://together.lyfmail.com/</li>
+<li>Look – macOS Spotlight Replacement — https://github.com/kunkka19xx/look</li>
+<li>Perch – A Mac menu bar app that brings each download, airdrop to your pointer — https://withperch.app/</li>
+<li>Open Source AI Tools for Extracting URLs — https://github.com/OpenSourceAGI</li>
+<li>Show HN: I hid an easter egg on my homepage — https://david.alvarezrosa.com</li>
+<li>Show HN: A multiplayer soccer camp with clubhouses and friendly banter — https://bantercamp.com/</li>
+<li>Show HN: Cicada Kata – a match-3 game with a cipher trail left behind — https://www.cicadakata.com/</li>
+<li>I Ditched GitHub — https://hyperkube.org/blog/i-ditched-github</li>
+<li>Show HN: A free browser-based banner and logo maker (no signup, no watermark) — https://sitetoolsbox.com/tool.php?slug=badge-maker</li>
+<li>Curated catalogue of 934 GitHub apps, searchable by need — https://installist.app</li>
+<li>MiniTorch: A DIY teaching library for machine learning engineers — https://minitorch.github.io/</li>
 </ul>
-<hr />
-<h2>Applications et outils nouveaux</h2>
-<h3>PDFCraft — pure-Rust PDF reader and editor</h3>
-<p>Un lecteur et éditeur PDF écrit entièrement en Rust à partir de zéro, sans dépendances externes au runtime PDF. Il gère la lecture, l'extraction de texte, la mise en page et les annotations. Le projet compte 22 202 étoiles sur GitHub, sous licence Apache-2.0, et est activement maintenu (dernier push hier). L'approche « zéro dépendance » pour le parsing PDF est notable — c'est souvent la partie la plus fragile des lecteurs PDF modernes.</p>
-<p><a href="https://github.com/storytold/pdfcraft">github.com/storytold/pdfcraft</a> | Licence : Apache-2.0</p>
-<h3>Office Engine — open browser-based document suite</h3>
-<p>Une bibliothèque permettant d'ouvrir et modifier des documents directement dans le navigateur : DOCX, XLSX, PPTX, ODT, ODS, ODP, CSV, Markdown, HTML, SVG, Mermaid, PlantUML, Graphviz… avec collaboration temps réel, aucun serveur requis et sauvegarde au format d'origine. Zéro dépendance côté serveur, intégration en une ligne React. Développé en TypeScript, MIT License, 156 étoiles (pushé le 27 novembre). Idéal pour des applications pédagogiques ou professionnelles légères.</p>
-<p><a href="https://github.com/p10node/office-engine">github.com/p10node/office-engine</a> | Licence : MIT</p>
-<h3>Cicada (知了) — live subtitles, interpreting and meeting notes</h3>
-<p>Logiciel open source gratuit pour Mac, Windows, Linux et Android fournissant sous-titrage en direct, traduction simultanée et comptes rendus de réunion assistés par IA pour tout appel vidéo ou diffusion en direct. Supporte plusieurs langues. Apache-2.0, 3 924 étoiles. Parfait pour suivre des conférences, cours ou réunions internationales sanslatence.</p>
-<p><a href="https://github.com/wquguru/cicada">github.com/wquguru/cicada</a> | Licence : Apache-2.0</p>
-<h3>Tuya Cloudcutter — local IoT, sans cloud</h3>
-<p>Outil qui déconnecte les appareils Tuya IoT du cloud厂商, permettant leur exécution locale complète. Utile pour ceux qui souhaitent faire fonctionner leurs équipements Domotiques Tuya/Aqara sans passer par les serveurs chinois. MIT License, 1 997 étoiles.</p>
-<p><a href="https://github.com/tuya-cloudcutter/tuya-cloudcutter">github.com/tuya-cloudcutter/tuya-cloudcutter</a> | Licence : MIT</p>
-<h3>Alchemusica — free MIDI sequencer for macOS</h3>
-<p>Séquenceur et éditeur MIDI gratuit pour macOS avec édition piano-roll, édition numérique, entrées/sorties audio et scripting Ruby. GPL-2.0, 14 étoiles. Intéressant pour les profs de musique ou toute personne travaillant avec des fichiers MIDI. Fonctionnalités complètes despite small star count — il s'agit d'un outil niche bien rodé.</p>
-<p><a href="https://github.com/toshinagata/alchemusica">github.com/toshinagata/alchemusica</a> | Licence : GPL-2.0</p>
-<h3>EcoPaste — cross-platform clipboard management</h3>
-<p>Gestionnaire de presse-papiers multiplateforme supportant Historique, Épingler, Clipboard Sync, Global Search, Smart Group, Auto-Sort, etc. Disponible pour Windows / macOS / Linux. MIT License, actif et régulièrement mis à jour. Alternative libre aux gestionnaires de presse-papiers commerciaux.</p>
-<p><a href="https://github.com/EcoPasteHub/Ecopaste">github.com/EcoPasteHub/EcoPaste</a> | Licence : MIT</p>
-<h3>FlashML FreeVideo — video generation on your own computer</h3>
-<p>FreeVideo exécute MiniMax H3 avec seulement 8 Go de VRAM et 16 Go de RAM, adaptant automatiquement son chemin d'accélération selon le matériel disponible. Apache-2.0, 5 555 étoiles. Générer des vidéos localement sans API payante, même sur du matériel modeste. Pour créer des supports pédagogiques animés ou des démos.</p>
-<p><a href="https://github.com/FlashML-org/FreeVideo">github.com/FlashML-org/FreeVideo</a> | Licence : Apache-2.0</p>
-<h3>Perplexity Bumblebee — supply chain security scanner</h3>
-<p>Endpoint scanner de métadonnées de packages, extensions et outils de développement sur disque, conçu pour vérifier l'exposition à des compromissions connues de la chaîne d'approvisionnement logicielle. Utilisé pour auditer rapidement si des bibliothèques installées ont été compromises. Apache-2.0, 5 174 étoiles, par Perplexity AI.</p>
-<p><a href="https://github.com/perplexityai/bumblebee">github.com/perplexityai/bumblebee</a> | Licence : Apache-2.0</p>
-<h3>Trafilatura — Python web text extraction</h3>
-<p>Outil Python en ligne de commande pour extraire du texte et des métadonnées du Web : crawling, scraping, extraction, sortie en CSV, JSON, HTML, Markdown, TXT, XML. Apache-2.0, 7 267 étoiles. Incontournable pour qui fait de la veille ou de la collecte de données web en Python. Mis à jour le 27 novembre.</p>
-<p><a href="https://github.com/adbar/trafilatura">github.com/adbar/trafilatura</a> | Licence : Apache-2.0</p>
-<h3>Open CLI — make any website into CLI</h3>
-<p>Transformez n'importe quel site web en interface CLI et utilisez votre navigateur connecté via un agent IA. Apache-2.0, 31 511 étoiles. Un concept simple mais puissant : au lieu de reconstruire l'API d'un service, on le fait parler via le navigateur. Idéalement adapté pour interagir avec des services dont l'API manque de documentation.</p>
-<p><a href="https://github.com/jackwener/OpenCLI">github.com/jackwener/OpenCLI</a> | Licence : Apache-2.0</p>
-<h3>Headroom — compress tool outputs before they reach the LLM</h3>
-<p>Compressez les sorties d'outils, logs, fichiers et chunks RAG avant qu'ils n'atteignent le LLM. Réduction de 20 % des jetons pour les agents de codage, 60-95 % pour le JSON, réponses identiques. Bibliothèque, proxy et serveur MCP. Apache-2.0, 81 207 étoiles — un projet massif très utilisé.</p>
-<p><a href="https://github.com/headroomlabs-ai/headroom">github.com/headroomlabs-ai/headroom</a> | Licence : Apache-2.0</p>
-<h3>Docuseal — open source DocuSign alternative</h3>
-<p>Créez, remplissez et signez des documents numériques en open source. Une vraie alternative libre aux solutions de signature électronique commerciales.</p>
-<p><a href="https://github.com/docusealco/docuseal">github.com/docusealco/docuseal</a> | Licence à vérifier</p>
-<h3>LibreChat — enhanced ChatGPT clone</h3>
-<p>Clone amélioré de ChatGPT en open-source pour auto-hébergement : agents, MCP, skills, DeepSeek, Anthropic, AWS, OpenAI, Azure, Groq, o1, GPT-5, Mistral, OpenRouter, Vertex AI, Gemini, Artifacts, switch de modèles, recherche de messages, Code Interpreter, langchain, DALL-E-3, multi-utilisateurs sécurisé. Actif et fréquemment mis à jour.</p>
-<p><a href="https://github.com/LibreChat-AI/LibreChat">github.com/LibreChat-AI/LibreChat</a> | Licence à vérifier</p>
-<h3>ActivePieces — AI automation platform</h3>
-<p>Plateforme d'automatisation IA avec agents, workflows et environ de 400 serveurs MCP pour agents IA. Apache-2.0, 25 804 étoiles. Centralise workflows IA et orchestrations, idéal pour des automatisations métier simples sans code propriétaire.</p>
-<p><a href="https://github.com/activepieces/activepieces">github.com/activepieces/activepieces</a> | Licence : Apache-2.0</p>
-<h3>Karakeep — bookmark everything with AI tagging</h3>
-<p>Application auto-hégeable pour sauvegarder liens, notes et images avec étiquetage automatique par IA et recherche plein texte. AGPL-3.0, 30 970 étoiles. Alternative puissante à Pocket/Instapaper, avec recherche IA intégrée.</p>
-<p><a href="https://github.com/karakeep-app/karakeep">github.com/karakekeep-app/karakeep</a> | Licence : AGPL-3.0</p>
-<h3>Waveterm — AI-integrated cross-platform terminal</h3>
-<p>Terminal open-source intégré à l'IA, multiplateforme (Mac, Linux, Windows), conçu pour des flux de travail fluides. Combine terminal traditionnel, prévisualisation et assistance IA.</p>
-<p><a href="https://github.com/wavetermdev/waveterm">github.com/wavetermdev/waveterm</a> | Licence à vérifier</p>
-<h3>OWASP Noir — shadow API hunter</h3>
-<p>Analysez chaque endpoint dans votre code, exposez les APIs ombres et cartographiez la surface d'attaque.</p>
-<p><a href="https://github.com/owasp-noir/noir">github.com/owasp-noir/noir</a> | Licence à vérifier</p>
-<hr />
-<h2>Nouveautés et mises à jour</h2>
-<h3>Mozilla Firefox 161</h3>
-<p>Mozilla publie Firefox 161 avec trois nouveautés majeures : paramètres VPN spécifiques par site (le VPN intégré ne s'active que pour le domaine choisi), nettoyage des données du navigateur en un clic, et nouveaux thèmes. Le navigateur reste la référence du libre dans la navigation grand public.</p>
-<p><a href="https://web.developpez.com/actu/389578/Mozilla-lance-Firefox-161-qui-propose-des-parametres-VPN-specifiques-a-chaque-site-un-nettoyage-des-donnees-du-navigateur-en-un-clic-ainsi-que-de-nouveaux-themes/">Developpez.com</a></p>
-<h3>ONLYOFFICE Apps — huit nouveaux exemples SDK</h3>
-<p>ONLYOFFICE Docs publie huit nouveaux exemples pour ses SDK Embed et Plugins, couvrant un workflow d'approbation jusqu'à des plugins complets. La suite bureautique libre continue de se renforcer côté développeur.</p>
-<p><a href="https://onlyoffice.developpez.com/actu/389616/ONLYOFFICE-Apps-huit-nouveaux-exemples-pour-les-sdk-embed-et-plugins-du-workflow-dapprobation-aux-plugins/">Developpez.com — ONLYOFFice</a></p>
-<hr />
-<h2>Extensions et greffons</h2>
-<h3>Anthropic — répertoire officiel de plugins Claude Code</h3>
-<p>Anthropic publie un répertoire officiel de plugins de haute qualité pour Claude Code. Directory géré par Anthropic lui-même, pas une liste communautaire.</p>
-<p><a href="https://github.com/anthropics/claude-plugins-official">github.com/anthropics/claude-plugins-official</a></p>
-<hr />
-<h2>Volume</h2>
-<p>29 éléments publiés dans l'intervalle (3 Reddit, ~15 HN/feed/gitmanual retenus comme pertinents, ~11 écartés, ~environ 100+ autres dans les journaux bruts hors shortlist tronquée), 21 retenus au total (applications, outils, extensions et mises à jour pertinents).</p>
+<h2>Divers</h2>
+<ul>
+<li>Show HN: Omarchy4mac – port the daily feel of Omarchy to an unsupported MacBook — https://github.com/dividendsolo/omarchy4mac</li>
+<li>Show HN: Aviran - Turn client docs and calls into integration plans for FDEs — https://public.aviran.dev/sign-in</li>
+<li>Show HN: Hisn (fortress) – a rootless, daemonless sandbox for harness agents — https://github.com/treeol/hisn</li>
+<li>Show HN: Tapy – 1.2 MB zero-dep Rust sidecar agent (23 drivers, macOS HUD) — https://news.ycombinator.com/item?id=50704470</li>
+<li>Show HN: TrialTrace: AI-Powered Evidence Review for Clinical Trial Outcomes — https://github.com/vthottempudi1/TrialTrace</li>
+<li>Show HN: Cloider – Pay for Kubernetes workloads, not nodes — https://cloider.com</li>
+<li>Show HN: Kavtaut – Locally Only GUI API Client — https://chauhankiran.blogspot.com/p/kavtaut.html</li>
+<li>wideband.dev : une inférence à forfait, limitée par la vitesse et non par les jetons — https://wideband.dev/app?promo=HACKERNEWS</li>
+<li>ClimbLab-Ja et ClimbMix-Ja : jeux de données japonais pour préentraîner des LLM — https://kantahayashiai.github.io/posts/climblab-ja-and-climbmix-ja/</li>
+</ul>
 <footer>Édition du mardi 1 décembre 2026 — <a href="https://opware2000.github.io/veille/bestgithubrepos.xml">lien du flux</a> · <a href="../../index.html">tous les flux</a></footer>
 </body>
 </html>
