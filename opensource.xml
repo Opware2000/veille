@@ -6,9 +6,154 @@
 <description>Veille quotidienne du subreddit r/opensource — éditions rédigées pour Nicolas.</description>
 <language>fr-fr</language>
 <atom:link href="https://opware2000.github.io/veille/opensource.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Mon, 30 Nov 2026 01:03:11 +0100</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 01:04:38 +0100</lastBuildDate>
 <generator>Hermes Agent — veille_rss.py</generator>
 <ttl>15</ttl>
+<item>
+<title>Veille r/opensource — mardi 01 décembre 2026</title>
+<link>https://opware2000.github.io/veille/editions/opensource/2026-12-01.html</link>
+<guid isPermaLink="false">opensource-2026-12-01</guid>
+<pubDate>Tue, 01 Dec 2026 01:04:38 +0100</pubDate>
+<category>r/opensource</category>
+<description><![CDATA[<h1>Veille r/opensource — mardi 01 décembre 2026</h1>
+<h2>En bref — trois lignes au maximum.</h2>
+<p>Le fil s'ouvre autour d'une annonce majeure : un pilote Linux pour GPU Nvidia écrit entièrement en Rust, par des tiers sans accès au code propriétaire. Les discussions Hacker News sont vives (centaines de points). Le reste de l'édition montre une forte activité dans les outils d'agents IA, les émulateurs de console et les utilitaires de productivité.</p>
+<h2>Applications et outils nouveaux</h2>
+<p><strong>NvDriver — Pilote Linux open-source pour GPU Nvidia, écrit en Rust</strong><br />
+Un pilote Linux pour les cartes graphiques Nvidia développé en chambre blanche (<em>clean-room</em>) depuis rien, sans utiliser le code propriétaires de Nvidia ni les pilotes自由 existants. Écrit intégralement en Rust pour le noyau Linux, il vise à fournir un pilote fonctionnel et indépendant. L'annonce suscite une attention énorme sur Hacker News (plus de cent points, près de cent commentaires), alimentée par le contexte actuel entourant Nvidia. La page du dépôt existe mais n'a pu être interrogée par l'API GitHub (limites d'appels).<br />
+<a href="https://github.com/QuixiAI/nvdriver">https://github.com/QuixiAI/nvdriver</a></p>
+<p><strong>Eglantine — Émulateur Nintendo Switch 2 expérimental</strong><br />
+Projet C++ visant à émuler la Nintendo Switch 2, fondé sur les travaux d'EdeN, Yuzu et Sudachi. Disponible pour Windows, Linux et macOS. Plus de six mille étoiles en quelques jours, signe d'un intérêt massif mais aussi d'un projet très récent. Licence GPL-3.0.<br />
+Dépôt : <a href="https://github.com/eglantine-community/eglantine">github.com/eglantine-community/eglantine</a> · ~6 300 étoiles · Licence GPL-3.0</p>
+<p><strong>ApkStart — Lanceur d'applications Android natif sur Windows</strong><br />
+Permet d'ouvrir un fichier APK en double-cliquant dessus, comme un programme Windows classique : fenêtre indépendante, icône dans le bureau, sans émulateur lourd ni launcher dédié. Utilise un runtime QEMU intégré. Développé initialement en chinois mais adapté à un usage international. Licence MIT, plus de dix mille étoiles.<br />
+Dépôt : <a href="https://github.com/routinemiku/apkstart">github.com/routinemiku/apkstart</a> · ~10 653 étoiles · Licence MIT</p>
+<p><strong>FileBrowser Quantum — Gestionnaire de fichiers auto-hébergé avec authentification entreprise</strong><br />
+Fork amélioré du projet FileBrowser, ajoute le support de l'OIDC et LDAP pour l'intégration en environnement d'entreprise, ainsi qu'une recherche en temps réel. Interface web, multi-plateforme. Licence Apache-2.0, presque neuf mille étoiles.<br />
+Dépôt : <a href="https://github.com/gtsteffaniak/filebrowser">github.com/gtsteffaniak/filebrowser</a> · ~9 374 étoiles · Licence Apache-2.0</p>
+<p><strong>Mailflare — Messagerie, calendrier, prise de rendez-vous et stockage auto-hébergés</strong><br />
+Suite complète pour professionnels et équipes : messagerie électronique, calendrier partagé, lien de prise de rendez-vous public et partage de fichiers. Déploiement possible sur Cloudflare ou Docker. Licence AGPL-3.0, plus de huit mille étoiles.<br />
+Dépôt : <a href="https://github.com/hieunc229/mailflare">github.com/hieunc229/mailflare</a> · ~8 150 étoiles · Licence AGPL-3.0</p>
+<p><strong>Lunella Translator — Traduction vocale en temps réel</strong><br />
+Application de traduction orale live, disponible sur le web (backend Go) et iOS. Résout le problème des langues étrangères lors de conférences ou de conversations directes : traduit l'audio en temps réel plutôt que de se limiter à la transcription texte. Open-source.</p>
+<p><strong>Sophon Realtime — Modèle vocal ouvert à double échange sensible à l'intonation</strong><br />
+Modèle de voix full-duplex (écoute pendant qu'il parle) capable de percevoir le ton de la conversation — sarcasme, hésitation — et de répondre avec un registre correspondant. Propulsé par Adventist AI. Dépot : <a href="https://github.com/adventists-ai/sophon-realtime">github.com/adventists-ai/sophon-realtime</a></p>
+<p><strong>ZeroShot — Harness multi-agents pour le codage, séparation production / vérification</strong><br />
+Framework en Go où les agents de codage ne se notent pas eux-mêmes : le processus s'exécute sous forme de graphe avec des agents distincts pour la production, la revue et l'approbation du code. Répond au problème connu des agents AI qui déclarent leurs propres tâches accomplies sans vérification externe. Open-source, deux mille deux cents étoiles, licence MIT.<br />
+Dépôt : <a href="https://github.com/the-open-engine/zeroshot">github.com/the-open-engine/zeroshot</a> · ~2 256 étoiles · Licence MIT</p>
+<p><strong>CyberDefend — Alternative open-source à Snyk pour l'audit sécurité applicatif</strong><br />
+Plateforme ASPM (Application Security Posture Management) agentic offrant un audit de sécurité complet, développée comme alternative open-source à Snyk. Licence AGPL-3.0, proche de deux cents étoiles.<br />
+Dépôt : <a href="https://github.com/CybeDefend/cybedefend">github.com/CybeDefend/cybedefend</a> · ~195 étoiles · Licence AGPL-3.0</p>
+<p><strong>DriveCraft — Client open-source pour OneDrive, Dropbox, Mega, iCloud</strong><br />
+Wrapper léger en Rust utilisant rclone en moteur de transfert. Permet de synchroniser ses comptes cloud principaux sur toutes plateformes, remplaçant les clients propriétaires souvent gourmands. Licence Apache-2.0, près de deux cents étoiles.<br />
+Dépôt : <a href="https://github.com/fballiano/drivecraft">github.com/fballiano/drivecraft</a> · ~191 étoiles · Licence Apache-2.0</p>
+<p><strong>FujiKit — SDK et outils pour appareils photo Fujifilm X-series</strong><br />
+Spécification wire protocol open-source, SDK Swift et ligne de commande pour interagir avec les appareils Fujifilm série X. Intéressant pour les développeurs souhaitant créer des outils compatibles Fujifilm sans passer par leur API fermée. Licence MIT, cent vingt étoiles.<br />
+Dépôt : <a href="https://github.com/maam00/fujikit">github.com/maam00/fujikit</a> · ~121 étoiles · Licence MIT</p>
+<p><strong>WebBrain — Agent navigateur IAopen-source, modèle à choisir</strong><br />
+Extension Chrome et Firefox open-source permettant de faire fonctionner un agent navigateur intelligent avec n'importe quel LLM de son choix, contrairement à la plupart des solutions qui verrouillent l'accès à un fournisseur unique. Presque deux mille étoiles.<br />
+Dépôt : <a href="https://github.com/webbrain-one/webbrain">github.com/webbrain-one/webbrain</a> · ~1 807 étoiles</p>
+<p><strong>Clipy — Enregistreur d'écran orienté IA</strong><br />
+Enregistrement vidéo de l'écran couplé à la voix de l'utilisateur, pensé pour donner aux agents IA un accès direct à ce qui se passe visuellement — bugs UI, tutoriels, etc. License Apache-2.0, près de deux mille étoiles.<br />
+Dépôt : <a href="https://github.com/clipy-recorder/clipy">github.com/clipy-recorder/clipy</a> · ~1 715 étoiles · Licence Apache-2.0</p>
+<p><strong>Device — Station de production audio (DAW) libre, gratuite, multi-plateforme</strong><br />
+Logiciel DAW gratuit et open-source pour Mac, Windows et Linux. Un équivalent libre des suites de production musicale propriétaires.</p>
+<p><strong>ChargeSurf — Limiteur de charge batterie pour macOS 27 (Apple Silicon)</strong><br />
+Utilitaire open-source GPL-2.0 permettant de fixer une limite de charge de la batterie sur les MacBook Apple Silicon sous macOS 27, pour préserver la longévité de la batterie.</p>
+<p><strong>GauzzaDocs — Suite bureautique open-source conçue pour les agents IA</strong><br />
+Suite de documents (traitement de texte, tableur, présentation) pensée dès l'origine pour fonctionner avec des agents IA, plutôt qu'adapter un logiciel humain à l'IA.</p>
+<p><strong>Prism — Bot conversationnel auto-hébergé (Mirantis)</strong><br />
+Alternative open-source en Rust à Grok Bot et OpenClaw, développée par Mirantis. Agent conversationnel auto-hébergé avec persistance de mémoire. Licence Apache-2.0, trente étoiles.<br />
+Dépôt : <a href="https://github.com/Mirantis/prism">github.com/Mirantis/prism</a> · ~31 étoiles · Licence Apache-2.0</p>
+<p><strong>Folkbench — Benchmark pour détecter la dégradation silencieuse des modèles par les relais IA</strong><br />
+Outil testant si un relayeur API substitue silencieusement un modèle coûteux par un modèle moins cher. Vérification explicite de l'identité du modèle retourné, contre les « downgrades » invisibles. Dépôt : <a href="https://github.com/folkbench/folkbench">github.com/folkbench/folkbench</a></p>
+<h2>Nouveautés et mises à jour</h2>
+<p><strong>FreeRDP 3.34 — Prise en charge expérimentale des codecs AV2 et HEVC</strong><br />
+Grande mise à jour du protocole RDP open-source (client et serveur multi-plateformes) avec l'ajout du codec vidéo AV2 et du standard HEVC en mode expérimental.<br />
+<a href="https://www.phoronix.com/news/FreeRDP-3.34-Released">https://www.phoronix.com/news/FreeRDP-3.34-Released</a></p>
+<p><strong>Qodana 2026.3 — Analyse qualité de code, extensions Dart/Flutter et sécurité</strong><br />
+JetBrains publie la nouvelle version de Qodana, son outil d'analyse statique de qualité de code. Ajout du support des projets Dart et Flutter, amélioration des contrôles de sécurité.<br />
+<a href="https://jetbrains.developpez.com/actu/389608">https://jetbrains.developpez.com/actu/389608</a></p>
+<p><strong>Firefox 161 — Paramètres VPN par site, nettoyage en un clic, thèmes</strong><br />
+Mozilla publie Firefox 161 : possibilité d'activer le VPN intégré par site, nettoyage des données de navigation en un clic, remplissage automatique des codes de sécurité bancaire et nouveaux thèmes.<br />
+<a href="https://web.developpez.com/actu/389578">https://web.developpez.com/actu/389578</a></p>
+<p><strong>ROC 0.1.0 — Nouveau langage de programmation après huit ans de développement</strong><br />
+Pre-release du langage Roc, conçu par Robert Feldt. Huit ans de développement pour une syntaxe inspirée de Rust mais avec un système de type différent, axé sur la sûreté et la simplicité. Sujet remarqué sur Lobsters (vingt-sept points, quatre commentaires).<br />
+<a href="https://rtfeldman.com/roc-0.1.0">https://rtfeldman.com/roc-0.1.0</a></p>
+<h2>Extensions et greffons</h2>
+<p>Aucune extension ou greffon notable signalé cette période.</p>
+<h2>Volume</h2>
+<p>74 entrées examinées dans la shortlist pré-mâchée, 16 logiciels ou mises à jour retenus, 58 écartés (actualités matérielles, articles techniques, sujets sans rapport avec un outil utilisable, revues de presse, événements, etc.)</p>]]></description>
+<content:encoded><![CDATA[<h1>Veille r/opensource — mardi 01 décembre 2026</h1>
+<h2>En bref — trois lignes au maximum.</h2>
+<p>Le fil s'ouvre autour d'une annonce majeure : un pilote Linux pour GPU Nvidia écrit entièrement en Rust, par des tiers sans accès au code propriétaire. Les discussions Hacker News sont vives (centaines de points). Le reste de l'édition montre une forte activité dans les outils d'agents IA, les émulateurs de console et les utilitaires de productivité.</p>
+<h2>Applications et outils nouveaux</h2>
+<p><strong>NvDriver — Pilote Linux open-source pour GPU Nvidia, écrit en Rust</strong><br />
+Un pilote Linux pour les cartes graphiques Nvidia développé en chambre blanche (<em>clean-room</em>) depuis rien, sans utiliser le code propriétaires de Nvidia ni les pilotes自由 existants. Écrit intégralement en Rust pour le noyau Linux, il vise à fournir un pilote fonctionnel et indépendant. L'annonce suscite une attention énorme sur Hacker News (plus de cent points, près de cent commentaires), alimentée par le contexte actuel entourant Nvidia. La page du dépôt existe mais n'a pu être interrogée par l'API GitHub (limites d'appels).<br />
+<a href="https://github.com/QuixiAI/nvdriver">https://github.com/QuixiAI/nvdriver</a></p>
+<p><strong>Eglantine — Émulateur Nintendo Switch 2 expérimental</strong><br />
+Projet C++ visant à émuler la Nintendo Switch 2, fondé sur les travaux d'EdeN, Yuzu et Sudachi. Disponible pour Windows, Linux et macOS. Plus de six mille étoiles en quelques jours, signe d'un intérêt massif mais aussi d'un projet très récent. Licence GPL-3.0.<br />
+Dépôt : <a href="https://github.com/eglantine-community/eglantine">github.com/eglantine-community/eglantine</a> · ~6 300 étoiles · Licence GPL-3.0</p>
+<p><strong>ApkStart — Lanceur d'applications Android natif sur Windows</strong><br />
+Permet d'ouvrir un fichier APK en double-cliquant dessus, comme un programme Windows classique : fenêtre indépendante, icône dans le bureau, sans émulateur lourd ni launcher dédié. Utilise un runtime QEMU intégré. Développé initialement en chinois mais adapté à un usage international. Licence MIT, plus de dix mille étoiles.<br />
+Dépôt : <a href="https://github.com/routinemiku/apkstart">github.com/routinemiku/apkstart</a> · ~10 653 étoiles · Licence MIT</p>
+<p><strong>FileBrowser Quantum — Gestionnaire de fichiers auto-hébergé avec authentification entreprise</strong><br />
+Fork amélioré du projet FileBrowser, ajoute le support de l'OIDC et LDAP pour l'intégration en environnement d'entreprise, ainsi qu'une recherche en temps réel. Interface web, multi-plateforme. Licence Apache-2.0, presque neuf mille étoiles.<br />
+Dépôt : <a href="https://github.com/gtsteffaniak/filebrowser">github.com/gtsteffaniak/filebrowser</a> · ~9 374 étoiles · Licence Apache-2.0</p>
+<p><strong>Mailflare — Messagerie, calendrier, prise de rendez-vous et stockage auto-hébergés</strong><br />
+Suite complète pour professionnels et équipes : messagerie électronique, calendrier partagé, lien de prise de rendez-vous public et partage de fichiers. Déploiement possible sur Cloudflare ou Docker. Licence AGPL-3.0, plus de huit mille étoiles.<br />
+Dépôt : <a href="https://github.com/hieunc229/mailflare">github.com/hieunc229/mailflare</a> · ~8 150 étoiles · Licence AGPL-3.0</p>
+<p><strong>Lunella Translator — Traduction vocale en temps réel</strong><br />
+Application de traduction orale live, disponible sur le web (backend Go) et iOS. Résout le problème des langues étrangères lors de conférences ou de conversations directes : traduit l'audio en temps réel plutôt que de se limiter à la transcription texte. Open-source.</p>
+<p><strong>Sophon Realtime — Modèle vocal ouvert à double échange sensible à l'intonation</strong><br />
+Modèle de voix full-duplex (écoute pendant qu'il parle) capable de percevoir le ton de la conversation — sarcasme, hésitation — et de répondre avec un registre correspondant. Propulsé par Adventist AI. Dépot : <a href="https://github.com/adventists-ai/sophon-realtime">github.com/adventists-ai/sophon-realtime</a></p>
+<p><strong>ZeroShot — Harness multi-agents pour le codage, séparation production / vérification</strong><br />
+Framework en Go où les agents de codage ne se notent pas eux-mêmes : le processus s'exécute sous forme de graphe avec des agents distincts pour la production, la revue et l'approbation du code. Répond au problème connu des agents AI qui déclarent leurs propres tâches accomplies sans vérification externe. Open-source, deux mille deux cents étoiles, licence MIT.<br />
+Dépôt : <a href="https://github.com/the-open-engine/zeroshot">github.com/the-open-engine/zeroshot</a> · ~2 256 étoiles · Licence MIT</p>
+<p><strong>CyberDefend — Alternative open-source à Snyk pour l'audit sécurité applicatif</strong><br />
+Plateforme ASPM (Application Security Posture Management) agentic offrant un audit de sécurité complet, développée comme alternative open-source à Snyk. Licence AGPL-3.0, proche de deux cents étoiles.<br />
+Dépôt : <a href="https://github.com/CybeDefend/cybedefend">github.com/CybeDefend/cybedefend</a> · ~195 étoiles · Licence AGPL-3.0</p>
+<p><strong>DriveCraft — Client open-source pour OneDrive, Dropbox, Mega, iCloud</strong><br />
+Wrapper léger en Rust utilisant rclone en moteur de transfert. Permet de synchroniser ses comptes cloud principaux sur toutes plateformes, remplaçant les clients propriétaires souvent gourmands. Licence Apache-2.0, près de deux cents étoiles.<br />
+Dépôt : <a href="https://github.com/fballiano/drivecraft">github.com/fballiano/drivecraft</a> · ~191 étoiles · Licence Apache-2.0</p>
+<p><strong>FujiKit — SDK et outils pour appareils photo Fujifilm X-series</strong><br />
+Spécification wire protocol open-source, SDK Swift et ligne de commande pour interagir avec les appareils Fujifilm série X. Intéressant pour les développeurs souhaitant créer des outils compatibles Fujifilm sans passer par leur API fermée. Licence MIT, cent vingt étoiles.<br />
+Dépôt : <a href="https://github.com/maam00/fujikit">github.com/maam00/fujikit</a> · ~121 étoiles · Licence MIT</p>
+<p><strong>WebBrain — Agent navigateur IAopen-source, modèle à choisir</strong><br />
+Extension Chrome et Firefox open-source permettant de faire fonctionner un agent navigateur intelligent avec n'importe quel LLM de son choix, contrairement à la plupart des solutions qui verrouillent l'accès à un fournisseur unique. Presque deux mille étoiles.<br />
+Dépôt : <a href="https://github.com/webbrain-one/webbrain">github.com/webbrain-one/webbrain</a> · ~1 807 étoiles</p>
+<p><strong>Clipy — Enregistreur d'écran orienté IA</strong><br />
+Enregistrement vidéo de l'écran couplé à la voix de l'utilisateur, pensé pour donner aux agents IA un accès direct à ce qui se passe visuellement — bugs UI, tutoriels, etc. License Apache-2.0, près de deux mille étoiles.<br />
+Dépôt : <a href="https://github.com/clipy-recorder/clipy">github.com/clipy-recorder/clipy</a> · ~1 715 étoiles · Licence Apache-2.0</p>
+<p><strong>Device — Station de production audio (DAW) libre, gratuite, multi-plateforme</strong><br />
+Logiciel DAW gratuit et open-source pour Mac, Windows et Linux. Un équivalent libre des suites de production musicale propriétaires.</p>
+<p><strong>ChargeSurf — Limiteur de charge batterie pour macOS 27 (Apple Silicon)</strong><br />
+Utilitaire open-source GPL-2.0 permettant de fixer une limite de charge de la batterie sur les MacBook Apple Silicon sous macOS 27, pour préserver la longévité de la batterie.</p>
+<p><strong>GauzzaDocs — Suite bureautique open-source conçue pour les agents IA</strong><br />
+Suite de documents (traitement de texte, tableur, présentation) pensée dès l'origine pour fonctionner avec des agents IA, plutôt qu'adapter un logiciel humain à l'IA.</p>
+<p><strong>Prism — Bot conversationnel auto-hébergé (Mirantis)</strong><br />
+Alternative open-source en Rust à Grok Bot et OpenClaw, développée par Mirantis. Agent conversationnel auto-hébergé avec persistance de mémoire. Licence Apache-2.0, trente étoiles.<br />
+Dépôt : <a href="https://github.com/Mirantis/prism">github.com/Mirantis/prism</a> · ~31 étoiles · Licence Apache-2.0</p>
+<p><strong>Folkbench — Benchmark pour détecter la dégradation silencieuse des modèles par les relais IA</strong><br />
+Outil testant si un relayeur API substitue silencieusement un modèle coûteux par un modèle moins cher. Vérification explicite de l'identité du modèle retourné, contre les « downgrades » invisibles. Dépôt : <a href="https://github.com/folkbench/folkbench">github.com/folkbench/folkbench</a></p>
+<h2>Nouveautés et mises à jour</h2>
+<p><strong>FreeRDP 3.34 — Prise en charge expérimentale des codecs AV2 et HEVC</strong><br />
+Grande mise à jour du protocole RDP open-source (client et serveur multi-plateformes) avec l'ajout du codec vidéo AV2 et du standard HEVC en mode expérimental.<br />
+<a href="https://www.phoronix.com/news/FreeRDP-3.34-Released">https://www.phoronix.com/news/FreeRDP-3.34-Released</a></p>
+<p><strong>Qodana 2026.3 — Analyse qualité de code, extensions Dart/Flutter et sécurité</strong><br />
+JetBrains publie la nouvelle version de Qodana, son outil d'analyse statique de qualité de code. Ajout du support des projets Dart et Flutter, amélioration des contrôles de sécurité.<br />
+<a href="https://jetbrains.developpez.com/actu/389608">https://jetbrains.developpez.com/actu/389608</a></p>
+<p><strong>Firefox 161 — Paramètres VPN par site, nettoyage en un clic, thèmes</strong><br />
+Mozilla publie Firefox 161 : possibilité d'activer le VPN intégré par site, nettoyage des données de navigation en un clic, remplissage automatique des codes de sécurité bancaire et nouveaux thèmes.<br />
+<a href="https://web.developpez.com/actu/389578">https://web.developpez.com/actu/389578</a></p>
+<p><strong>ROC 0.1.0 — Nouveau langage de programmation après huit ans de développement</strong><br />
+Pre-release du langage Roc, conçu par Robert Feldt. Huit ans de développement pour une syntaxe inspirée de Rust mais avec un système de type différent, axé sur la sûreté et la simplicité. Sujet remarqué sur Lobsters (vingt-sept points, quatre commentaires).<br />
+<a href="https://rtfeldman.com/roc-0.1.0">https://rtfeldman.com/roc-0.1.0</a></p>
+<h2>Extensions et greffons</h2>
+<p>Aucune extension ou greffon notable signalé cette période.</p>
+<h2>Volume</h2>
+<p>74 entrées examinées dans la shortlist pré-mâchée, 16 logiciels ou mises à jour retenus, 58 écartés (actualités matérielles, articles techniques, sujets sans rapport avec un outil utilisable, revues de presse, événements, etc.)</p>]]></content:encoded>
+</item>
 <item>
 <title>Veille r/opensource — lundi 30 novembre 2026</title>
 <link>https://opware2000.github.io/veille/editions/opensource/2026-11-30.html</link>
