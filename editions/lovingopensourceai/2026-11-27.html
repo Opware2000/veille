@@ -32,7 +32,7 @@
 <p>OpenFal fournit une API HTTP compatible avec fal.ai pour faire tourner localement Qwen-Image-2.1, Wan 2.2 et MiniMax H3 (génération vidéo, face swap, audio stéréo). Contrairement à ComfyUI, on évite les graphes de nœuds : un CLI détecte le matériel, télécharge les poids vérifiés, et met en place un point de terminaison local, un queue manager et un Studio web.</p>
 <p>Le runtime utilise le block-offloading PyTorch plutôt que le continuous batching — c'est séquentiel au lieu de concurrent, ce qui convient aux GPU grand public où la mémoire peut être juste. Compatible Windows, Linux et macOS.</p>
 <p>License MIT, dépôt créé le 16/11.<br />
-<a href="https://github.com/esokullu/openfal">esokullu/openfal</a> — site : https://openfal.org</p>
+<a href="https://github.com/esokullu/openfal">esokullu/openfal</a> — site : <a href="https://openfal.org">https://openfal.org</a></p>
 <h3>RustingStrata — Moteur GGUF Rust, modèles &gt; VRAM sur CUDA et Vulkan</h3>
 <p>RustingStrata est un moteur d'inférence LLM écrit en pur Rust, capable de charger des modèles GGUF plus volumineux que la VRAM disponible grâce à un système de tiering entre GPU et RAM hôte. Supporte CUDA et Vulkan comme accélérateurs matériels. Déjà près de 500 étoiles en quelques jours seulement.</p>
 <p>Le projet vise les développeurs Rust qui souhaitent intégrer l'inférence locale directement dans leurs applications sans passer par Python. Licence <code>NOASSERTION</code> (à vérifier).<br />

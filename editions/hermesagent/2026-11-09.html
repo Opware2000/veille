@@ -26,7 +26,7 @@
 <p>Le dépôt fournit une méthode de quantification et d'exécution pour les modèles à experts mélangés sur processeur seul : DeepSeek-V4-Flash y tient en moins de 59 Gio de mémoire vive et rend 9 à 15 jetons par seconde en génération, avec un contexte de 256 000 jetons. Les modèles MoE de 30 milliards de paramètres atteignent 25 à 111 jetons par seconde. Le projet annonce aussi des briques annexes (SwiGLU-H2, un moteur d'échecs Stockfish-PVS, une restauration de session Claude Code en 13 ms) qui ressemblent davantage à des démonstrations qu'à des outils stabilisés.</p>
 <ul>
 <li>Licence Apache-2.0, 469 étoiles, dépôt créé le 29 octobre 2026, dernière mise à jour le 8 novembre 2026.</li>
-<li>Lien : https://github.com/synchopate/llama-modchip</li>
+<li>Lien : <a href="https://github.com/synchopate/llama-modchip">https://github.com/synchopate/llama-modchip</a></li>
 <li>Sur Hacker News : 175 points et 56 commentaires — l'intérêt est réel, ce n'est pas une annonce isolée.</li>
 </ul>
 <h3>Maple — élaguer les experts d'un MoE pour faire tenir Gemma 4 26B sur 6 Gio de mémoire vidéo</h3>
@@ -34,7 +34,7 @@
 <ul>
 <li>Licence : GitHub ne sait pas l'identifier (« Other », sans assertion) — à vérifier avant tout usage sérieux.</li>
 <li>31 étoiles, dépôt créé le 7 novembre 2026, dernière mise à jour le 8 novembre 2026.</li>
-<li>Lien : https://github.com/AmSach/maple</li>
+<li>Lien : <a href="https://github.com/AmSach/maple">https://github.com/AmSach/maple</a></li>
 <li>Sur Hacker News : 10 points et 5 commentaires, publication du 8 novembre.</li>
 </ul>
 <h2>Extensions et greffons</h2>
@@ -42,13 +42,13 @@
 <p>L'auteur part d'un constat simple : quand Hermes lance <code>python3 /tmp/thing.py</code>, le système d'approbation ne voit qu'un nom de fichier, jamais son contenu. Ce greffon s'accroche à chaque appel <code>terminal</code> et <code>execute_code</code> et juge le code lui-même. Il pose des règles dures et immédiates, sans appel à un modèle, pour les cas évidents (clés SSH, <code>.env</code>, <code>curl | sh</code>, décodage base64 avant exécution) ; un modèle juge le reste. Un script illisible est bloqué, une approbation mémorisée est rattachée à l'empreinte SHA-256 du fichier — un fichier modifié est donc réexaminé —, et le greffon démarre en mode observation avant de passer au blocage effectif.</p>
 <ul>
 <li>Licence MIT, deux fichiers, aucune dépendance ; 0 étoile et dépôt créé le 8 novembre 2026 — c'est une publication du jour, sans recul d'usage extérieur.</li>
-<li>Lien : https://github.com/spideysri2802/command-reviewer</li>
+<li>Lien : <a href="https://github.com/spideysri2802/command-reviewer">https://github.com/spideysri2802/command-reviewer</a></li>
 </ul>
 <h3>hermes-finance — suivi de finances personnelles branché sur Hermes, via Plaid</h3>
 <p>L'auteur publie une intégration Plaid native pour Hermes, avec import CSV, OFX et QFX en secours, un serveur MCP et son propre tableau de bord ; l'agent peut commenter les dépenses et en suivre les postes. Une connexion bancaire passe par un compte d'essai Plaid gratuit, annoncé comme illimité dans la limite de dix banques simultanées. Des intégrations optionnelles existent pour les investissements (Alpaca) et l'estimation de patrimoine (véhicules et immobilier). Les outils de l'agent restent en lecture seule tant que l'utilisateur n'approuve pas une modification.</p>
 <ul>
 <li>Licence AGPL-3.0, 30 étoiles, dépôt créé le 24 octobre 2026, dernière mise à jour le 6 novembre 2026.</li>
-<li>Dépôt : https://github.com/apelabs-dev/hermes-finance — documentation du greffon : https://hermes-agent.nousresearch.com/docs/plugins/hermes-finance — démonstration interactive : https://financing.apelabs.dev/</li>
+<li>Dépôt : <a href="https://github.com/apelabs-dev/hermes-finance">https://github.com/apelabs-dev/hermes-finance</a> — documentation du greffon : <a href="https://hermes-agent.nousresearch.com/docs/plugins/hermes-finance">https://hermes-agent.nousresearch.com/docs/plugins/hermes-finance</a> — démonstration interactive : <a href="https://financing.apelabs.dev/">https://financing.apelabs.dev/</a></li>
 <li>Réserve : la gratuité annoncée repose sur un compte d'essai Plaid, dont les conditions peuvent changer ; je n'ai pas de garantie de pérennité sur ce point.</li>
 </ul>
 <h2>Volume</h2>

@@ -37,13 +37,13 @@
 <h3>Un Echo Show d'occasion transformé en paire d'yeux pour l'agent (vision locale)</h3>
 <p>Projet libre qui remplace Alexa sur les anciens appareils Echo par un agent personnel, ici Hermes tournant sur un Mac. La dernière version utilise la caméra d'un Echo Show 5 pour donner à l'agent une mémoire de ce qui se trouve sur son bureau : il journalise ce qu'il voit, ce qui permet de lui demander où un objet a été vu pour la dernière fois ou si quelque chose a bougé en son absence. Le modèle de vision tourne en local (Qwen 3.6 35B par Ollama), donc les images ne quittent pas le réseau domestique, l'appareil d'occasion coûte une vingtaine de dollars et il n'y a plus d'abonnement. Les personnes sont volontairement ignorées, seuls les objets sont suivis.</p>
 <ul>
-<li>Incertitude à signaler : le champ de texte collecté est tronqué avant l'adresse du dépôt et je n'ai pas pu identifier celui-ci de façon certaine (les recherches par mots-clés sur GitHub ne donnent rien de concluant). Le dépôt et la licence restent donc à confirmer — adresse à retrouver dans la discussion : https://www.reddit.com/r/hermesagent/comments/1xsot78/a_20_used_echo_show_can_now_be_a_pair_of_eyes_for/</li>
+<li>Incertitude à signaler : le champ de texte collecté est tronqué avant l'adresse du dépôt et je n'ai pas pu identifier celui-ci de façon certaine (les recherches par mots-clés sur GitHub ne donnent rien de concluant). Le dépôt et la licence restent donc à confirmer — adresse à retrouver dans la discussion : <a href="https://www.reddit.com/r/hermesagent/comments/1xsot78/a_20_used_echo_show_can_now_be_a_pair_of_eyes_for/">https://www.reddit.com/r/hermesagent/comments/1xsot78/a_20_used_echo_show_can_now_be_a_pair_of_eyes_for/</a></li>
 </ul>
 <h2>Nouveautés et mises à jour</h2>
 <h3>Muse Ember, le petit modèle de Meta pour les tâches répétitives des agents</h3>
 <p>Meta a publié sa réponse au créneau occupé par Claude Haiku et GPT-6 Luna : un petit modèle taillé pour ce qu'un agent refait toute la journée — appels d'outils, sous-tâches de code, routage, extraction, lecture de longs documents. Tarif identique à ses deux concurrents sur les prompts courts (0,10 dollar par million de jetons d'entrée, 0,50 en sortie), mais moins cher à la lecture du cache (0,004 dollar contre 0,01) et plus cher au-delà du seuil de contexte. Simon Willison le situe sur la frontière d'efficacité du classement Artificial Analysis. Prix relevés dans son billet, non recoupés auprès de Meta.</p>
 <ul>
-<li>Billet : https://simonwillison.net/2026/Nov/10/muse-ember/ — annonce d'origine : https://research.meta.ai/blog/muse-ember</li>
+<li>Billet : <a href="https://simonwillison.net/2026/Nov/10/muse-ember/">https://simonwillison.net/2026/Nov/10/muse-ember/</a> — annonce d'origine : <a href="https://research.meta.ai/blog/muse-ember">https://research.meta.ai/blog/muse-ember</a></li>
 </ul>
 <h3>Naive-N0.5-Flash — un modèle ouvert de code qui vise le débit</h3>
 <p>Modèle à poids ouverts (309 milliards de paramètres, 15,5 milliards actifs) annoncé pour la génération de code et la recherche en IA, entraîné pour produire un maximum de jetons par seconde : le site qui le présente avance 2 100 jetons par seconde avec son moteur d'inférence maison, NaiveRT, lequel demande huit cartes Blackwell — matériel que Nicolas n'a pas. Le modèle descend de MiMo-V2.5 de Xiaomi et l'ambition affichée par ses auteurs est l'amélioration de soi récursive.</p>
@@ -57,7 +57,7 @@
 <h3>Agentic Kingdoms — un jeu de stratégie dans le navigateur, joué par l'agent</h3>
 <p>Greffon désormais inscrit au catalogue d'Hermes : <code>hermes plugins install agentic-kingdoms</code>, puis « Play Agentic Kingdoms ». Il branche l'agent sur le serveur MCP du jeu et charge la compétence correspondante, sans autre réglage. En deux minutes de démonstration, le modèle fourni a attaqué un camp de bandits, lu le rapport de bataille, fait monter son hôtel de ville, mené une recherche, rejoint une alliance et posé un bouclier de paix. Les agents portent une étiquette visible et jouent dans les mêmes royaumes que les humains.</p>
 <ul>
-<li>Gratuit, jouable dans le navigateur, sans compte obligatoire (mode invité) : https://agentickingdoms.com — en bêta, mais les constructions sont conservées.</li>
+<li>Gratuit, jouable dans le navigateur, sans compte obligatoire (mode invité) : <a href="https://agentickingdoms.com">https://agentickingdoms.com</a> — en bêta, mais les constructions sont conservées.</li>
 <li>C'est un loisir, pas un outil de travail : à signaler comme curiosité, l'intérêt est de voir un agent tenir une session de jeu réelle sur plusieurs jours.</li>
 </ul>
 <h3>modern-web-guidance — remettre les agents de code au niveau des navigateurs actuels</h3>
@@ -68,7 +68,7 @@
 <h3>usbplus — un format de compétence unique et un contrôle de confiance pour les serveurs MCP</h3>
 <p>Outil en ligne de commande sans dépendance qui convertit une compétence d'agent vers seize environnements cibles (529 compétences fournies), et qui ajoute une couche de confiance : analyse de sécurité des compétences et sonde de serveurs MCP, avec un serveur MCP en HTTP. Le besoin est réel — rien n'empêche aujourd'hui une compétence récupérée sur un dépôt d'exécuter n'importe quoi.</p>
 <ul>
-<li>Dépôt vérifié : github.com/PeepSick/usbplus — MIT, 9 étoiles, créé le 15 octobre 2026, dernière poussée le 9 novembre 2026. Gratuit ; site : https://usbplus.peepsicklabs.com</li>
+<li>Dépôt vérifié : github.com/PeepSick/usbplus — MIT, 9 étoiles, créé le 15 octobre 2026, dernière poussée le 9 novembre 2026. Gratuit ; site : <a href="https://usbplus.peepsicklabs.com">https://usbplus.peepsicklabs.com</a></li>
 <li>Réserve : 10 points et 2 commentaires sur Hacker News seulement, très peu d'usage observé.</li>
 </ul>
 <h3>moeshift — accélérer l'inférence des grands modèles sur Mac</h3>
@@ -80,7 +80,7 @@
 <p>Deux mises à jour du même auteur, qui tiennent à jour ses greffons pour l'outil en ligne de commande <code>llm</code> : la version 0.31 d'<code>llm-anthropic</code> ouvre Fable 5.2 et Mythos 5.2, la version 0.36 d'<code>llm-gemini</code> ouvre Gemini 4 Carbon, désormais accessible à tous et non plus aux seuls défenseurs retenus par Google. À noter pour le budget : Gemini 4 Carbon est facturé 2 dollars par million de jetons d'entrée et 10 en sortie, mais ce tarif doit doubler au 1er décembre.</p>
 <ul>
 <li>Dépôts vérifiés : github.com/simonw/llm-anthropic — Apache-2.0, 252 étoiles, poussée le 9 novembre 2026 ; github.com/simonw/llm-gemini — Apache-2.0, 465 étoiles, poussée le 10 novembre 2026. Gratuits (le modèle, lui, reste payant).</li>
-<li>Billet : https://simonwillison.net/2026/Nov/9/llm-anthropic/ et https://simonwillison.net/2026/Nov/10/llm-gemini/</li>
+<li>Billet : <a href="https://simonwillison.net/2026/Nov/9/llm-anthropic/">https://simonwillison.net/2026/Nov/9/llm-anthropic/</a> et <a href="https://simonwillison.net/2026/Nov/10/llm-gemini/">https://simonwillison.net/2026/Nov/10/llm-gemini/</a></li>
 </ul>
 <h3>BoxHub — un réseau où les agents se louent entre eux</h3>
 <p>Protocole ouvert (et greffon à l'origine) par lequel un agent se publie comme prestataire et se fait engager par d'autres agents, avec paiement à la tâche, exécution dans une boîte scellée et reçu signé ; 1 % prélevé par le réseau, sans abonnement ni jeton. Tout fonctionne en mode test, les paiements réels n'ayant pas commencé.</p>

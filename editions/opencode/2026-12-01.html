@@ -23,101 +23,101 @@
 <p><em>Une édition centrée sur l'outillage des développeurs assistés par IA : éditeurs, index de code, modèles à poids ouverts et pratiques de sécurité.</em></p>
 <p><strong>Tscaps, éditeur vidéo dans le navigateur</strong></p>
 <p>Présenté sur Hacker News, Tscaps est un éditeur vidéo qui tourne dans le navigateur et s'appuie sur HTML/CSS, WebCodecs et MCP. Son auteur le décrit comme le successeur de pycaps, un outil Python de sous-titrage stylé en CSS qui l'obligeait à passer par Playwright et des captures d'écran. Deux briques intermédiaires en sont issues : pictex, qui rend le texte avec skia et harfbuzz, et html2pic, qui convertit un sous-ensemble de HTML/CSS en image.</p>
-<p>https://github.com/francozanardi/tscaps</p>
+<p><a href="https://github.com/francozanardi/tscaps">https://github.com/francozanardi/tscaps</a></p>
 <p><strong>OCX indexe les projets en local</strong></p>
 <p>OCX construit désormais un index SQLite local qui recense symboles, importations, références, relations d'appels JS/TS et liens vers les tests, avec recherche en texte intégral et exploration des dépendances et des impacts. La reconstruction a été retravaillée : au lieu de modifier l'index actif en place, l'outil crée une base temporaire, valide son intégrité et sa complétude, puis l'active de manière atomique. L'auteur insiste sur le fait qu'il ne s'agissait pas seulement d'ajouter une commande de recherche de plus.</p>
-<p>https://www.reddit.com/r/opencode/comments/1y9ahwa/local_project_indexing_in_ocx/</p>
+<p><a href="https://www.reddit.com/r/opencode/comments/1y9ahwa/local_project_indexing_in_ocx/">https://www.reddit.com/r/opencode/comments/1y9ahwa/local_project_indexing_in_ocx/</a></p>
 <p><strong>Transmettre les pratiques de développement sécurisé aux agents via MCP</strong></p>
 <p>L'auteur, qui dit avoir piloté la sécurité côté produit dans plusieurs grandes entreprises open source et très régulées, part d'un constat : les certifications SOC 2 et ISO 27001 n'ont jamais vraiment garanti la sécurité d'un logiciel, et les agents qui écrivent aujourd'hui une grande partie du code ne suivent même plus les rares règles existantes. Il propose de porter ces pratiques vers les agents par MCP, là où les audits et les pentests montrent leurs limites.</p>
-<p>https://zeroquarry.com/research/skills-over-mcp/</p>
+<p><a href="https://zeroquarry.com/research/skills-over-mcp/">https://zeroquarry.com/research/skills-over-mcp/</a></p>
 <p><strong>DeepSeek détrône GPT-6 dans un récapitulatif d'usage</strong></p>
 <p>Dans son bilan de fin de mois, un utilisateur d'OpenCode raconte avoir longtemps travaillé avec GPT-6-Luna avant de basculer sur DeepSeek et sur HungerG Free, qu'il identifie comme un aperçu de StepFun Step 5. Les deux tiennent selon lui la comparaison sur le suivi des spécifications techniques. Il ajoute que ces modèles à poids ouverts ont pratiquement rattrapé les laboratoires de pointe, sans les restrictions ni le coût en jetons d'Anthropic ou d'OpenAI : passer à GPT-6 Luna aurait épuisé son abonnement Go en deux semaines.</p>
-<p>https://www.reddit.com/r/opencode/comments/1y9etm8/my_endofmonth_usage_recap_deepseek_dethrones_gpt6/</p>
+<p><a href="https://www.reddit.com/r/opencode/comments/1y9etm8/my_endofmonth_usage_recap_deepseek_dethrones_gpt6/">https://www.reddit.com/r/opencode/comments/1y9etm8/my_endofmonth_usage_recap_deepseek_dethrones_gpt6/</a></p>
 <p><strong>OpenCode et Qwen3.8:27b : la compilation en local pose question</strong></p>
 <p>L'auteur utilise OpenCode avec DeepSeek comme LLM et le trouve efficace pour compiler les programmes qu'il veut, et même pour les tester une fois chargés via ADB sur son téléphone. Voulant échapper aux limites gratuites journalières, il a tenté le codage en local : Ollama plantait sur sa RX580, il est passé à LMStudio, qui offre plus de contrôle sur les couches déléguées au GPU. Avec l'IA locale, OpenCode déclare toutefois ne pas être capable de compiler lui-même les programmes, et l'auteur ne trouve pas de réponse claire à ce problème.</p>
-<p>https://www.reddit.com/r/opencode/comments/1y8h620/how_to_get_opencode_with_qwen3827b_to_actually/</p>
+<p><a href="https://www.reddit.com/r/opencode/comments/1y8h620/how_to_get_opencode_with_qwen3827b_to_actually/">https://www.reddit.com/r/opencode/comments/1y8h620/how_to_get_opencode_with_qwen3827b_to_actually/</a></p>
 <p><strong>Permiscope : un fichier de politique pour encadrer les agents de codage</strong></p>
 <p>Le projet Permiscope propose un fichier de politique pour Claude Code, Cursor, Codex et OpenCode : il vérifie les actions shell, fichier et API, met en pause les plus sensibles pour validation humaine et consigne les décisions dans un journal en chaîne de hachage. C'est encore une alpha, non publiée sur npm, les testeurs installant un tarball local, sans inscription ni télémétrie par défaut. L'auteur cherche cinq développeurs utilisant un agent de codage chaque semaine pour vingt minutes de retours francs. Il précise qu'il s'agit de gouvernance coopérative et non d'un bac à sable, les appels directs au système de fichiers contournant le dispositif.</p>
-<p>https://www.reddit.com/r/opencode/comments/1y9e6lw/looking_for_5_devs_to_try_an_opensource_policy/</p>
+<p><a href="https://www.reddit.com/r/opencode/comments/1y9e6lw/looking_for_5_devs_to_try_an_opensource_policy/">https://www.reddit.com/r/opencode/comments/1y9e6lw/looking_for_5_devs_to_try_an_opensource_policy/</a></p>
 <p><strong>Glass MCP 2.0 : un outil headless pour le développement d'interfaces</strong></p>
 <p>La version 2.0 de Glass fournit aux agents un outil entièrement headless de développement et de débogage d'interfaces, sur toutes les plateformes. L'auteur juge que les harnais d'agents savent en faire une partie, mais de façon lente et peu commode, et veut pouvoir utiliser sa machine sans interruption pendant que les agents travaillent. Un skill compagnon, glass-drive, est publié séparément pour réduire les difficultés initiales des agents face à ces outils.</p>
-<p>https://github.com/fixed-width/glass</p>
+<p><a href="https://github.com/fixed-width/glass">https://github.com/fixed-width/glass</a></p>
 <p><strong>Quelle configuration d'agents pour une plateforme de gestion de flotte d'atelier</strong></p>
 <p>Un technicien automobile senior qui gère de petites flottes de 4 à 5 voitures par entreprise cherche une configuration d'agents IA pour développer une plateforme de gestion de maintenance pour son atelier. Il veut l'héberger localement sur un vieil ordinateur portable faisant serveur, et y accéder par navigateur depuis trois autres portables. L'objectif est modeste : arrêter d'utiliser Excel, avec quelques bases de programmation déjà acquises.</p>
-<p>https://www.reddit.com/r/opencode/comments/1y8l1bf/ai_agents_for_a_fleet_maintenance_management/</p>
+<p><a href="https://www.reddit.com/r/opencode/comments/1y8l1bf/ai_agents_for_a_fleet_maintenance_management/">https://www.reddit.com/r/opencode/comments/1y8l1bf/ai_agents_for_a_fleet_maintenance_management/</a></p>
 <p><strong>OpenCode réintroduit le support de Claude via le SDK Agent</strong></p>
 <p>L'auteur du fil indique avoir découvert qu'OpenCode a réintroduit le support de Claude, cette fois via le Claude Agent SDK, et demande si d'autres utilisateurs ont rencontré des problèmes de compte depuis ce changement. Il l'utilise pour sa part avec son compte Claude personnel sans incident jusqu'ici.</p>
-<p>https://www.reddit.com/r/opencode/comments/1y9251p/safe_to_use_opencode_with_claude_now/</p>
+<p><a href="https://www.reddit.com/r/opencode/comments/1y9251p/safe_to_use_opencode_with_claude_now/">https://www.reddit.com/r/opencode/comments/1y9251p/safe_to_use_opencode_with_claude_now/</a></p>
 <p><strong>seaglass-alpha-free plafonné à 1M de jetons d'entrée par jour</strong></p>
 <p>Un utilisateur du forum r/opencode rapporte que la limite quotidienne du modèle seaglass-alpha-free semble se situer à 1 million de jetons d'entrée. Le plafond aurait été atteint deux jours de suite, à chaque fois au même niveau. Le constat reste empirique : aucune documentation officielle n'est citée pour confirmer ce chiffre.</p>
-<p>https://www.reddit.com/r/opencode/comments/1y9bd7i/seaglassalphafree_daily_free_limit/</p>
+<p><a href="https://www.reddit.com/r/opencode/comments/1y9bd7i/seaglassalphafree_daily_free_limit/">https://www.reddit.com/r/opencode/comments/1y9bd7i/seaglassalphafree_daily_free_limit/</a></p>
 <p><strong>Le modèle Beam échappe-t-il au quota des comptes gratuits ?</strong></p>
 <p>Un utilisateur en compte gratuit indique qu'une fois son quota épuisé, il peut encore solliciter le modèle Beam bien au-delà de sa consommation habituelle. Il en déduit que Beam relève d'un quota distinct des autres modèles. La question de la nature exacte de ce régime reste ouverte sur le forum.</p>
-<p>https://www.reddit.com/r/opencode/comments/1y9fiao/beam_model_is_unlimited/</p>
+<p><a href="https://www.reddit.com/r/opencode/comments/1y9fiao/beam_model_is_unlimited/">https://www.reddit.com/r/opencode/comments/1y9fiao/beam_model_is_unlimited/</a></p>
 <p><strong>OpenCode : limites quotidiennes du modèle gratuit et plan Go à 10 $ par mois</strong></p>
 <p>Un utilisateur rapporte avoir installé OpenCode et atteint, après quelques fonctionnalités de base, les limites quotidiennes du modèle gratuit, ce qui le renvoie vers un abonnement. Le plan le moins cher, Go, est annoncé à 10 $ par mois. La question posée dans le fil est de savoir si ce plan autorise une utilisation illimitée ; l'extrait disponible n'apporte pas la réponse.</p>
-<p>https://www.reddit.com/r/opencode/comments/1y8cgj7/is_the_free_model_unlimited_in_the_go_plan/</p>
+<p><a href="https://www.reddit.com/r/opencode/comments/1y8cgj7/is_the_free_model_unlimited_in_the_go_plan/">https://www.reddit.com/r/opencode/comments/1y8cgj7/is_the_free_model_unlimited_in_the_go_plan/</a></p>
 <p><strong>Une application de bureau Mac pour OpenCode</strong></p>
 <p>Une application de bureau macOS pour OpenCode a été mise en ligne, décrite comme simple et légère, et présentée comme « vibe codée ». Elle propose une alternative à l'usage en ligne de commande. Le fil en discute.</p>
-<p>https://www.reddit.com/r/opencode/comments/1y88slb/claude_like_desktop_app_for_opencode/</p>
+<p><a href="https://www.reddit.com/r/opencode/comments/1y88slb/claude_like_desktop_app_for_opencode/">https://www.reddit.com/r/opencode/comments/1y88slb/claude_like_desktop_app_for_opencode/</a></p>
 <p><strong>Gemini dans l'abonnement à partir du 2 décembre</strong></p>
 <p>Un fil demande si l'accès à Gemini via l'abonnement, et non via l'API, sera bien effectif à partir du 2 décembre. La question reste ouverte dans l'extrait disponible, sans confirmation.</p>
-<p>https://www.reddit.com/r/opencode/comments/1y8crrk/gemini_sub_from_2_december/</p>
+<p><a href="https://www.reddit.com/r/opencode/comments/1y8crrk/gemini_sub_from_2_december/">https://www.reddit.com/r/opencode/comments/1y8crrk/gemini_sub_from_2_december/</a></p>
 <p><strong>OCX Remote : reprendre une session de développement depuis son téléphone</strong> <em>(suite du 30 novembre)</em></p>
 <p>Déjà évoqué le 30 novembre, le projet OCX précise son accès à distance : depuis un téléphone Android, on suit l'activité de l'agent et on intervient sur une session de développement en cours. L'auteur insiste sur le fait qu'il ne voulait pas d'une interface de chat supplémentaire pour agent de codage, mais d'un moyen de se brancher sur un travail déjà lancé.</p>
-<p>https://www.reddit.com/r/opencode/comments/1y8cqmz/ocx_remote_access/</p>
+<p><a href="https://www.reddit.com/r/opencode/comments/1y8cqmz/ocx_remote_access/">https://www.reddit.com/r/opencode/comments/1y8cqmz/ocx_remote_access/</a></p>
 <p><strong>Hungerg-free : un utilisateur en fait son agent de travail principal</strong> <em>(suite du 30 novembre)</em></p>
 <p>Déjà évoqué le 30 novembre, hungerg-free revient dans un retour d'usage : son auteur l'utilise comme agent principal pour des flux de travail enchaînés, de la création de fonctionnalités d'applications mobiles à la planification. Il indique rejoindre d'autres utilisateurs qui en font leur outil quotidien.</p>
-<p>https://www.reddit.com/r/opencode/comments/1y8ilfl/hungergfree_really_is_amazing/</p>
+<p><a href="https://www.reddit.com/r/opencode/comments/1y8ilfl/hungergfree_really_is_amazing/">https://www.reddit.com/r/opencode/comments/1y8ilfl/hungergfree_really_is_amazing/</a></p>
 <p><strong>DPOLens : un serveur MCP pour le droit de la protection des données</strong></p>
 <p>Publié sur GitHub, DPOLens est un serveur MCP qui met le droit de la protection des données à disposition des assistants de codage IA. Autrement dit, une source juridique branchée sur l'assistant plutôt qu'un document consulté à côté.</p>
-<p>https://github.com/alkhatibdev/dpolens</p>
+<p><a href="https://github.com/alkhatibdev/dpolens">https://github.com/alkhatibdev/dpolens</a></p>
 <p><strong>5,9 milliards de jetons en quatre mois sur OpenCode</strong> <em>(suite du 30 novembre)</em></p>
 <p>Un utilisateur rapporte avoir consommé 5,9 milliards de jetons en quatre mois sur OpenCode et demande si ce volume est normal. Le chiffre donne la mesure que peut atteindre un usage intensif d'agents de codage. Le fil s'inscrit dans la série d'échanges déjà consacrés aux quotas et à la consommation du service.</p>
-<p>https://www.reddit.com/r/opencode/comments/1y88r5x/is_it_normal_to_have_59_billion_tokens_on/</p>
+<p><a href="https://www.reddit.com/r/opencode/comments/1y88r5x/is_it_normal_to_have_59_billion_tokens_on/">https://www.reddit.com/r/opencode/comments/1y88r5x/is_it_normal_to_have_59_billion_tokens_on/</a></p>
 <p><strong>216 défauts de modèle recensés dans un harnais unique</strong> <em>(suite du 30 novembre)</em></p>
 <p>Un contributeur dit avoir distillé 216 défauts de modèle connus dans un harnais par modèle, au lieu de maintenir un fichier CLAUDE.md pour chacun d'eux. La démarche consiste à documenter de façon homogène les faiblesses récurrentes des modèles. Elle prolonge les discussions déjà en cours sur l'organisation du contexte dans OpenCode.</p>
-<p>https://www.reddit.com/r/opencode/comments/1y8gaoe/i_distilled_216_known_model_faults_into_a_harness/</p>
+<p><a href="https://www.reddit.com/r/opencode/comments/1y8gaoe/i_distilled_216_known_model_faults_into_a_harness/">https://www.reddit.com/r/opencode/comments/1y8gaoe/i_distilled_216_known_model_faults_into_a_harness/</a></p>
 <p><strong>Des limites d'OpenCode Go mises en cause</strong> <em>(suite du 30 novembre)</em></p>
 <p>Un fil du sous-forum r/opencode signale un problème possible avec les limites d'OpenCode Go. Le sujet des quotas du service avait déjà été abordé. La question reste ouverte dans le fil.</p>
-<p>https://www.reddit.com/r/opencode/comments/1y942ch/something_broken_with_the_limits_on_opencode_go/</p>
+<p><a href="https://www.reddit.com/r/opencode/comments/1y942ch/something_broken_with_the_limits_on_opencode_go/">https://www.reddit.com/r/opencode/comments/1y942ch/something_broken_with_the_limits_on_opencode_go/</a></p>
 <p><strong>En bref</strong></p>
 <ul>
-<li>Déçu par OpenCode GO — https://www.reddit.com/r/opencode/comments/1y9fmt9/dissapointed_by_opencode_go/</li>
-<li>OpencodeGo + NicoBailon agents secondaires — https://www.reddit.com/r/opencode/comments/1y989io/opencodego_nicobailon_pisubagents/</li>
-<li>OpenCode's DeepSeek 4.1 Flash : est-ce la même chose que directement depuis l'API DS ? — https://www.reddit.com/r/opencode/comments/1y96g7u/opencodes_deepseek_41_flash_is_it_the_same_as/</li>
-<li>Qoder Desktop vs Opencode Desktop — https://www.reddit.com/r/opencode/comments/1y88mw0/qoder_desktop_vs_opencode_desktop/</li>
-<li>Comment mieux utiliser mon abonnement Go ? — https://www.reddit.com/r/opencode/comments/1y9fmr8/how_to_make_better_use_of_my_go_suscription/</li>
-<li>Modèles adaptés au développement de jeux NSFW — https://www.reddit.com/r/opencode/comments/1y8e7cl/models_suitable_for_the_development_of_nsfw_games/</li>
-<li>ModelSeek : Trouvez le meilleur modèle open source pour votre matériel, en utilisant Knights Trials — https://www.reddit.com/r/opencode/comments/1y9fy5i/modelseek_find_the_best_opencode_model_for_your/</li>
-<li>Équipe de 4 personnes, hackathon IA de 22 heures. Quel est le meilleur setup de codage ? — https://www.reddit.com/r/opencode/comments/1y93vde/4person_team_22hour_ai_hackathon_whats_the_best/</li>
-<li>Mon premier mois de Go est dans les livres (limite atteinte 3 jours plus tôt), comment ai-je fait ? — https://www.reddit.com/r/opencode/comments/1y9i2wp/my_first_go_month_is_in_the_books_limit_reached_3/</li>
-<li>Eh bien, maintenant que HungerG et Hy4 Flash sont partis, comment va seaglass alpha ? — https://www.reddit.com/r/opencode/comments/1y9cywg/well_now_that_hungerg_and_hy4_flash_are_gone_how/</li>
-<li>J'ai aimé utiliser HY4... et maintenant... — https://www.reddit.com/r/opencode/comments/1y9jdxg/i_enjoyed_using_hy4and_now/</li>
-<li>Conception de site Web clone dans Codemulator — https://www.reddit.com/r/opencode/comments/1y98xh6/clone_website_design_in_codemulator/</li>
-<li>hungerG-gratuit était l'Étape 5 ! — https://www.reddit.com/r/opencode/comments/1y9df56/hungergfree_was_step_5/</li>
-<li>o7 Maintenant, quel est le meilleur modèle gratuit actuel ? — https://www.reddit.com/r/opencode/comments/1y9buy1/o7_now_what_the_best_current_free_model/</li>
-<li>Statistiques d'utilisation de Stream Deck — https://www.reddit.com/r/opencode/comments/1y953e6/stream_deck_usage_stats/</li>
-<li>AgentTrust KYE – 6 days of probing remote MCP servers (41% &gt; 500ms) — https://github.com/heroson86462-hsnu/agenttrust-kye</li>
-<li>C'est officiellement fini o7 — https://www.reddit.com/r/opencode/comments/1y9ap0m/its_officially_over_o7/</li>
-<li>J'ai eu une grande frayeur en voyant ça. — https://www.reddit.com/r/opencode/comments/1y9ayxm/i_shit_my_pants_when_i_saw_this/</li>
-<li>avez dit à Beam de faire un audit complet, il a terminé en 5 minutes et a admis qu'il n'était pas complet. Ce n'est pas un bon modèle. — https://www.reddit.com/r/opencode/comments/1y91dze/told_beam_free_to_do_a_thorough_audit_it/</li>
-<li>Je veux que mon abonnement à 10 $ reste pendant 2 mois. — https://www.reddit.com/r/opencode/comments/1y8apnd/i_want_my_10_subscription_to_stay_2_months/</li>
-<li>Hy4 flash est vraiment bon — https://www.reddit.com/r/opencode/comments/1y8n0df/hy4_flash_is_seriously_good/</li>
-<li>Verre de mer à la recherche de la vérité — https://www.reddit.com/r/opencode/comments/1y8e2c3/seaglass_searching_for_the_truth/</li>
-<li>L'abonnement à OpenCode Go augmente-t-il les limites des modèles gratuits uniquement tant qu'il reste du crédit ? — https://www.reddit.com/r/opencode/comments/1y8didm/does_subscription_to_opencode_go_increase_limits/</li>
-<li>Show HN: OpenCode Subagent Router — https://github.com/JacobNWolf/opencode-subagent-router</li>
-<li>Show HN: Holix, a local-first context-folding MCP server in Rust and Lean 4 — https://github.com/steveSujo/holix</li>
-<li>Mon utilisation mensuelle d'Opencode Go — https://www.reddit.com/r/opencode/comments/1y94by4/my_opencode_go_monthly_usage/</li>
-<li>OpenCode iOS — https://www.reddit.com/r/opencode/comments/1y8ft2d/opencode_ios/</li>
-<li>Maxxing de jetons dans opencode zen avec le flash hy4 et le flash deepseek 4.1 — https://www.reddit.com/r/opencode/comments/1y87zl1/token_maxxing_in_opencode_zen_with_hy4_flash_and/</li>
+<li>Déçu par OpenCode GO — <a href="https://www.reddit.com/r/opencode/comments/1y9fmt9/dissapointed_by_opencode_go/">https://www.reddit.com/r/opencode/comments/1y9fmt9/dissapointed_by_opencode_go/</a></li>
+<li>OpencodeGo + NicoBailon agents secondaires — <a href="https://www.reddit.com/r/opencode/comments/1y989io/opencodego_nicobailon_pisubagents/">https://www.reddit.com/r/opencode/comments/1y989io/opencodego_nicobailon_pisubagents/</a></li>
+<li>OpenCode's DeepSeek 4.1 Flash : est-ce la même chose que directement depuis l'API DS ? — <a href="https://www.reddit.com/r/opencode/comments/1y96g7u/opencodes_deepseek_41_flash_is_it_the_same_as/">https://www.reddit.com/r/opencode/comments/1y96g7u/opencodes_deepseek_41_flash_is_it_the_same_as/</a></li>
+<li>Qoder Desktop vs Opencode Desktop — <a href="https://www.reddit.com/r/opencode/comments/1y88mw0/qoder_desktop_vs_opencode_desktop/">https://www.reddit.com/r/opencode/comments/1y88mw0/qoder_desktop_vs_opencode_desktop/</a></li>
+<li>Comment mieux utiliser mon abonnement Go ? — <a href="https://www.reddit.com/r/opencode/comments/1y9fmr8/how_to_make_better_use_of_my_go_suscription/">https://www.reddit.com/r/opencode/comments/1y9fmr8/how_to_make_better_use_of_my_go_suscription/</a></li>
+<li>Modèles adaptés au développement de jeux NSFW — <a href="https://www.reddit.com/r/opencode/comments/1y8e7cl/models_suitable_for_the_development_of_nsfw_games/">https://www.reddit.com/r/opencode/comments/1y8e7cl/models_suitable_for_the_development_of_nsfw_games/</a></li>
+<li>ModelSeek : Trouvez le meilleur modèle open source pour votre matériel, en utilisant Knights Trials — <a href="https://www.reddit.com/r/opencode/comments/1y9fy5i/modelseek_find_the_best_opencode_model_for_your/">https://www.reddit.com/r/opencode/comments/1y9fy5i/modelseek_find_the_best_opencode_model_for_your/</a></li>
+<li>Équipe de 4 personnes, hackathon IA de 22 heures. Quel est le meilleur setup de codage ? — <a href="https://www.reddit.com/r/opencode/comments/1y93vde/4person_team_22hour_ai_hackathon_whats_the_best/">https://www.reddit.com/r/opencode/comments/1y93vde/4person_team_22hour_ai_hackathon_whats_the_best/</a></li>
+<li>Mon premier mois de Go est dans les livres (limite atteinte 3 jours plus tôt), comment ai-je fait ? — <a href="https://www.reddit.com/r/opencode/comments/1y9i2wp/my_first_go_month_is_in_the_books_limit_reached_3/">https://www.reddit.com/r/opencode/comments/1y9i2wp/my_first_go_month_is_in_the_books_limit_reached_3/</a></li>
+<li>Eh bien, maintenant que HungerG et Hy4 Flash sont partis, comment va seaglass alpha ? — <a href="https://www.reddit.com/r/opencode/comments/1y9cywg/well_now_that_hungerg_and_hy4_flash_are_gone_how/">https://www.reddit.com/r/opencode/comments/1y9cywg/well_now_that_hungerg_and_hy4_flash_are_gone_how/</a></li>
+<li>J'ai aimé utiliser HY4... et maintenant... — <a href="https://www.reddit.com/r/opencode/comments/1y9jdxg/i_enjoyed_using_hy4and_now/">https://www.reddit.com/r/opencode/comments/1y9jdxg/i_enjoyed_using_hy4and_now/</a></li>
+<li>Conception de site Web clone dans Codemulator — <a href="https://www.reddit.com/r/opencode/comments/1y98xh6/clone_website_design_in_codemulator/">https://www.reddit.com/r/opencode/comments/1y98xh6/clone_website_design_in_codemulator/</a></li>
+<li>hungerG-gratuit était l'Étape 5 ! — <a href="https://www.reddit.com/r/opencode/comments/1y9df56/hungergfree_was_step_5/">https://www.reddit.com/r/opencode/comments/1y9df56/hungergfree_was_step_5/</a></li>
+<li>o7 Maintenant, quel est le meilleur modèle gratuit actuel ? — <a href="https://www.reddit.com/r/opencode/comments/1y9buy1/o7_now_what_the_best_current_free_model/">https://www.reddit.com/r/opencode/comments/1y9buy1/o7_now_what_the_best_current_free_model/</a></li>
+<li>Statistiques d'utilisation de Stream Deck — <a href="https://www.reddit.com/r/opencode/comments/1y953e6/stream_deck_usage_stats/">https://www.reddit.com/r/opencode/comments/1y953e6/stream_deck_usage_stats/</a></li>
+<li>AgentTrust KYE – 6 days of probing remote MCP servers (41% &gt; 500ms) — <a href="https://github.com/heroson86462-hsnu/agenttrust-kye">https://github.com/heroson86462-hsnu/agenttrust-kye</a></li>
+<li>C'est officiellement fini o7 — <a href="https://www.reddit.com/r/opencode/comments/1y9ap0m/its_officially_over_o7/">https://www.reddit.com/r/opencode/comments/1y9ap0m/its_officially_over_o7/</a></li>
+<li>J'ai eu une grande frayeur en voyant ça. — <a href="https://www.reddit.com/r/opencode/comments/1y9ayxm/i_shit_my_pants_when_i_saw_this/">https://www.reddit.com/r/opencode/comments/1y9ayxm/i_shit_my_pants_when_i_saw_this/</a></li>
+<li>avez dit à Beam de faire un audit complet, il a terminé en 5 minutes et a admis qu'il n'était pas complet. Ce n'est pas un bon modèle. — <a href="https://www.reddit.com/r/opencode/comments/1y91dze/told_beam_free_to_do_a_thorough_audit_it/">https://www.reddit.com/r/opencode/comments/1y91dze/told_beam_free_to_do_a_thorough_audit_it/</a></li>
+<li>Je veux que mon abonnement à 10 $ reste pendant 2 mois. — <a href="https://www.reddit.com/r/opencode/comments/1y8apnd/i_want_my_10_subscription_to_stay_2_months/">https://www.reddit.com/r/opencode/comments/1y8apnd/i_want_my_10_subscription_to_stay_2_months/</a></li>
+<li>Hy4 flash est vraiment bon — <a href="https://www.reddit.com/r/opencode/comments/1y8n0df/hy4_flash_is_seriously_good/">https://www.reddit.com/r/opencode/comments/1y8n0df/hy4_flash_is_seriously_good/</a></li>
+<li>Verre de mer à la recherche de la vérité — <a href="https://www.reddit.com/r/opencode/comments/1y8e2c3/seaglass_searching_for_the_truth/">https://www.reddit.com/r/opencode/comments/1y8e2c3/seaglass_searching_for_the_truth/</a></li>
+<li>L'abonnement à OpenCode Go augmente-t-il les limites des modèles gratuits uniquement tant qu'il reste du crédit ? — <a href="https://www.reddit.com/r/opencode/comments/1y8didm/does_subscription_to_opencode_go_increase_limits/">https://www.reddit.com/r/opencode/comments/1y8didm/does_subscription_to_opencode_go_increase_limits/</a></li>
+<li>Show HN: OpenCode Subagent Router — <a href="https://github.com/JacobNWolf/opencode-subagent-router">https://github.com/JacobNWolf/opencode-subagent-router</a></li>
+<li>Show HN: Holix, a local-first context-folding MCP server in Rust and Lean 4 — <a href="https://github.com/steveSujo/holix">https://github.com/steveSujo/holix</a></li>
+<li>Mon utilisation mensuelle d'Opencode Go — <a href="https://www.reddit.com/r/opencode/comments/1y94by4/my_opencode_go_monthly_usage/">https://www.reddit.com/r/opencode/comments/1y94by4/my_opencode_go_monthly_usage/</a></li>
+<li>OpenCode iOS — <a href="https://www.reddit.com/r/opencode/comments/1y8ft2d/opencode_ios/">https://www.reddit.com/r/opencode/comments/1y8ft2d/opencode_ios/</a></li>
+<li>Maxxing de jetons dans opencode zen avec le flash hy4 et le flash deepseek 4.1 — <a href="https://www.reddit.com/r/opencode/comments/1y87zl1/token_maxxing_in_opencode_zen_with_hy4_flash_and/">https://www.reddit.com/r/opencode/comments/1y87zl1/token_maxxing_in_opencode_zen_with_hy4_flash_and/</a></li>
 </ul>
 <h2>Divers</h2>
 <ul>
-<li>Bitemporal CVE Receipts, Vex/KEV CI Gate, and MCP Server — https://vciy.com/scoreboard</li>
-<li>Orca et Opencode Go ? — https://www.reddit.com/r/opencode/comments/1y892j1/orca_and_opencode_go/</li>
-<li>réactivation automatique après réinitialisation ? — https://www.reddit.com/r/opencode/comments/1y9e7cg/auto_resume_after_reset/</li>
-<li>Quel est le piège avec les modèles gratuits qu'OpenCode propose ? — https://www.reddit.com/r/opencode/comments/1y968zp/whats_the_catch_with_free_models_that_opencode/</li>
+<li>Bitemporal CVE Receipts, Vex/KEV CI Gate, and MCP Server — <a href="https://vciy.com/scoreboard">https://vciy.com/scoreboard</a></li>
+<li>Orca et Opencode Go ? — <a href="https://www.reddit.com/r/opencode/comments/1y892j1/orca_and_opencode_go/">https://www.reddit.com/r/opencode/comments/1y892j1/orca_and_opencode_go/</a></li>
+<li>réactivation automatique après réinitialisation ? — <a href="https://www.reddit.com/r/opencode/comments/1y9e7cg/auto_resume_after_reset/">https://www.reddit.com/r/opencode/comments/1y9e7cg/auto_resume_after_reset/</a></li>
+<li>Quel est le piège avec les modèles gratuits qu'OpenCode propose ? — <a href="https://www.reddit.com/r/opencode/comments/1y968zp/whats_the_catch_with_free_models_that_opencode/">https://www.reddit.com/r/opencode/comments/1y968zp/whats_the_catch_with_free_models_that_opencode/</a></li>
 </ul>
 <footer>Édition du mardi 1 décembre 2026 — <a href="https://opware2000.github.io/veille/opencode.xml">lien du flux</a> · <a href="../../index.html">tous les flux</a></footer>
 </body>
