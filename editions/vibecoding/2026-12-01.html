@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Veille r/vibecoding — mardi 1er décembre 2026</title>
+<link rel="alternate" type="application/rss+xml" href="../../vibecoding.xml" title="r/vibecoding">
+<style>
+ body { max-width: 46rem; margin: 2rem auto; padding: 0 1rem; line-height: 1.55;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        color: #1b1b1b; }
+ h1 { font-size: 1.7rem; } h2 { font-size: 1.25rem; margin-top: 2rem;
+        border-bottom: 1px solid #e5e5e5; padding-bottom: .2rem; }
+ h3 { font-size: 1.05rem; margin-bottom: .2rem; }
+ a { color: #0b5fa5; } code { background: #f4f4f4; padding: .1rem .3rem; border-radius: 3px; }
+ ul { padding-left: 1.2rem; } li { margin: .25rem 0; }
+ footer { margin-top: 3rem; font-size: .85rem; color: #666; }
+</style>
+</head>
+<body>
+<h1>Veille r/vibecoding — mardi 1er décembre 2026</h1>
+<h2>En bref — trois lignes au maximum.</h2>
+<p>Cursor bascule vers Grok Build, l'identité xAI s'impose dans l'édifice du codage agentique. La recherche publique mesure les angles morts de sécurité des applications écrites par des agents. Deux utilitaires visent à réduire la consommation de jetons des outils Claude Code et Cursor.</p>
+<h2>Applications et outils nouveaux</h2>
+<h3>Grok Build — Cursor est maintenant Grok Build</h3>
+<p>xAI réinvestit Cursor sous le nom Grok Build. L'outil, déjà installé par des centaines de milliers de développeurs, conserve son interface et ses capacités de codage assisté mais intègre désormais les modèles Grok d'xAI avec d'autres options. Annoncé publiquement ce lundi 30 novembre, le changement d'identité intervient alors que le marché des IDE agents se densifie (Claude Code, Codex, Copilot, et de nombreuses alternatives). <a href="https://grok.com/news/cursor-is-now-grok-build">Source</a></p>
+<h3>NSM — Neuro-Swarm Mesh, mémoire distribuée pour agents IA</h3>
+<p>Un développeur présente un système de mémoire persistante et partagée entre différents harnais d'agents (Claude Code, Cursor, Codex et tout support MCP). Chaque agent lit et écrit un fichier local commun ; un petit modèle d'embeddings et un reranker, optionnels et téléchargeables en 250 Mo, alimentent une récupération vectorielle fonctionnant exclusivement sur le CPU. Les anciennes entrées sont compressées automatiquement pour économiser de l'espace. L'auteur l'a développé pendant près d'un an, à partir d'un SaaS dont la version locale gratuite s'est avérée supérieure. Libre et open source.</p>
+<p><a href="https://www.reddit.com/r/vibecoding/comments/1y9f7vp/">Source</a></p>
+<h3>Localcode — codage agentique local sur Mac en une commande</h3>
+<p>Outil open source permettant de lancer un environnement de codage assisté par IA directement sur sa machine macOS, sans dépendre d'un service cloud. Installable en une seule ligne de commande.</p>
+<p><a href="https://github.com/mjwsolo/localcode">Source</a></p>
+<h3>RamiWebDAW — station de travail audio open source bâtie par des agents</h3>
+<p>Après vingt-trois ans d'utilisation de FL Studio et une carrière d'ingénieur logiciel, un développeur a utilisé Epoptes — son propre outil d'orchestration d'agents libre — pour construire une DAW complète en une semaine. La solution supporte les plugins VST natifs, dispose d'un moteur DSP programmable nommé Pandora où les agents écrivent leurs propres effets audio, offre une conversion audio-MIDI, et permet aux agents humains et IA de collaborer au sein du même projet. Binaires précompilés disponibles, toujours en phase précoce.</p>
+<p><a href="https://ramigb.github.io/ramiwebdaw/">Source</a></p>
+<h3>Visual Mode — interface visuelle pour Claude Code</h3>
+<p>Projet permettant de naviguer graphiquement dans les fichiers et structures de code lors d'une session Claude Code, fournissant une perspective visuelle complémentaire à l'interface texte habituelle.</p>
+<p><a href="https://visual-mode.com/">Source</a></p>
+<h3>Ek — langage de programmation conçu pour le codage agentique</h3>
+<p>Proposition d'un nouveau langage de programmation pensé dès l'origine pour être manipulé par des agents de codage. L'idée part d'un constat : si les agents écrivent la majeure partie du code, peut-être faut-il concevoir un language qui facilite cette collaboration homme-agent plutôt que de simplement utiliser les langages existants. En phase très précoce, encore conceptuelle.</p>
+<p><a href="https://medium.com/@monibsaadi/ek-a-programming-language-designed-for-agentic-coding-4a33282383a4">Source</a></p>
+<h3>Project Notes — prise de notes manuscrite et tapée pour Linux</h3>
+<p>Application Electron+React écrite quasi entièrement avec Claude Code. Support du stylet avec pression, surlignage, lasso, texte et formes intégrés, liens croisés entre pages (@-liens), recherche plein texte et assistant IA local via Ollama (lecture de notes, écriture manuscrite, PDF, fichiers Office). Fichiers JSON simples stockables sur Nextcloud, Dropbox ou Git. Bins RPM, DEB, AppImage et Flatpak disponibles.</p>
+<p><a href="https://www.reddit.com/r/vibecoding/comments/1y99qns/">Source</a></p>
+<h3>Fewer — réduire de 86 % les jetons Claude Code</h3>
+<p>Extension indiquant réduire massivement le nombre de jetons consommés par Claude Code tout en produisant les mêmes résultats. Méthode non spécifiée dans l'introduction du projet.</p>
+<p><a href="https://github.com/hazemdawahi/fewer">Source</a></p>
+<h3>CDX Code Booster — optimisation des jetons par AST/MCP</h3>
+<p>Utilitaire travaillant avec Claude Code et Cursor pour diminuer la consommation de jetons en passant par une analyse AST (arbre syntaxique abstrait) et l'architecture MCP.</p>
+<p><a href="https://cdxengine.com/booster_en">Source</a></p>
+<h3>Makethisbigger — parler et pointer pour instruire son agent</h3>
+<p>Enregistre l'écran, le micro et le curseur souris afin de donner des instructions visuelles précises à un agent de codage. L'utilisateur pointe avec la souris sur l'élément concerné et donne sa directive oralement, par exemple « agrandir ça ». L'agent reçoit ainsi le contexte visuel exact de ce que l'utilisateur veut modifier.</p>
+<p><a href="https://github.com/simonharrer/makethisbigger">Source</a></p>
+<h3>Agentic Signal — agents IA assemblés à partir de nœuds</h3>
+<p>Ouvre la possibilité de construire des agents IA à partir de nœuds connectés, exécutables sur des modèles locaux. Approche modulaire pour des workflows multi-étapes.</p>
+<p><a href="https://github.com/code-forge-temple/agentic-signal">Source</a></p>
+<h3>Alder — savoir quand un magasin vous doit un remboursement</h3>
+<p>Site web indiquant si un vendeur (cible initialement Target et Best Buy) vous rembourse la différence après une baisse de prix. On colle son email de commande, il extrait les articles et indique le délai applicable, puis rédige le message à envoyer au service client. Toutes les données traitées localement dans le navigateur, aucun compte requis. Mode pré-achat disponible pour anticiper les remboursements possibles.</p>
+<p><a href="https://alder-money.vercel.app">Source</a></p>
+<h3>Fliprr — Commander Claude Code depuis n'importe où dans la pièce</h3>
+<p>Lance Claude Code depuis un terminal shell, en interceptant les commandes non reconnues et en les envoyant à l'assistant IA au lieu de retourner une erreur. Fonctionne avec zsh, bash et Fish. Les commandes valides (<code>git status</code>, <code>ls</code>, etc.) continuent de s'exécuter normalement.</p>
+<p><a href="https://github.com/ssarfaroz/fliprr">Source</a></p>
+<h3>Cates — norme d'économie de jetons pour les agents de codage</h3>
+<p>Microsoft publie une initiative de standardisation autour de l'économie de jetons pour les workflows de codage assisté par IA. Objectif : harmoniser la mesure et le suivi des coûts de tokens dans les pipelines agents.</p>
+<p><a href="https://github.com/microsoft/cates">Source</a></p>
+<h2>Nouveautés et mises à jour</h2>
+<h3>OpenAI — GPT-6.2 Astra et Sol</h3>
+<p>OpenAI lance deux variantes de son modèle GPT-6.2 : Astra (positionné sur la qualité pure, index d'intelligence 62, juste derrière Claude Fable 5.2 à 65) et Sol (plus économique, liant Astra au coût par tâche selon les tests d'Artificial Analysis). Retour d'influenceurs mitigé sur Astra, malgré un positionnement tarifaire compétitif — Sol semble devenir le modèle principal en conditions réelles.</p>
+<p><a href="https://openai.com/index/introducing-gpt-6-2-astra-sol/">Source</a></p>
+<h3>Google DeepMind — Gemini 4 Neon</h3>
+<p>Quatrième modèle de la série Gemini 4 en sept semaines. Gemma 4 Neon se positionne comme l'alternative de Google à Opus et Sol, avec des benchmarks favorables malgré une taille inférieure à Carbon (le modèle précédent). Fait partie d'une politique de publication accélérée.</p>
+<p><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/">Source</a></p>
+<h3>JetBrains — hausse des prix début 2027</h3>
+<p>Annonce d'une augmentation des prix de toutes les abonnements JetBrains à compter du 1er février 2027. Déjà discutée largement sur Hacker News (38 points, 46 commentaires), cet avis touche tous les éditeurs de logiciels de développement, y compris ceux dont les tarifs sont parmi les plus élevés du secteur.</p>
+<p><a href="https://blog.jetbrains.com/blog/2026/11/30/jetbrains-subscription-prices-will-increase-on-february-1-2027/">Source</a></p>
+<h3>Anthropic — pause dans les avancées</h3>
+<p>Anthropic confirme avoir suspendu la sortie de ses modèles de pointe avancés afin de mener des évaluations de sécurité approfondies avant toute nouvelle publication. Parallèlement, Reuters rapporte qu'Anthropic prévoit une annonce importante sur le chiffrement post-quantique.</p>
+<p><a href="https://www.cnn.com/2026/11/30/tech/anthropic-pause-ai-models-safety-concerns">Source CNN</a> · <a href="https://www.reuters.com/technology/anthropic-plans-announcement-around-security-post-quantum-encryption-sources-say-2026-11-30/">Source Reuters</a></p>
+<h2>Extensions et greffons</h2>
+<h3>Ensemble d'icônes gratuit — remplacement de Lucide (900 icônes, MIT)</h3>
+<p>Pack d'icônes libre, licence MIT, conçue pour être interchangeables avec le populaire ensemble Lucide. Idéal pour remplacer progressivement les icônes d'un projet sans changer de dépendances majeures. 900 icônes au total.</p>
+<p><a href="https://www.reddit.com/r/vibecoding/comments/1y92v1y/">Source</a></p>
+<h3>Extension Artificial Analysis — comparer les services modèles côté client</h3>
+<p>Extension de navigateur étendant le site Artificial Analysis, permettant de voir directement quelle plateforme propose le meilleur rapport performance/prix pour un modèle donné, affichée côté client. Gratuit.</p>
+<p><a href="https://www.reddit.com/r/vibecoding/comments/1y8cxts/">Source</a></p>
+<h3>Plugin Orca — visualiser les agents comme des orbes</h3>
+<p>Greffon pour l'éditeur Orca qui affiche vos agents de codage sous forme d'orbes animés flottant entre les fichiers, offrant une vue spatiale de leur activité.</p>
+<p><a href="https://www.reddit.com/r/vibecoding/comments/1y8dgtw/">Source</a></p>
+<h2>Volume</h2>
+<p>~80 postes analysés sur r/vibecoding, ~150 entrées issues de Hacker News et Lobsters, 65 retenus, 165 écartés (jeux, projets ludiques, retours subjectifs, discussions générales et sujets sans lien direct avec un outil logiciel).</p>
+<footer>Édition du mardi 1 décembre 2026 — <a href="https://opware2000.github.io/veille/vibecoding.xml">lien du flux</a> · <a href="../../index.html">tous les flux</a></footer>
+</body>
+</html>
