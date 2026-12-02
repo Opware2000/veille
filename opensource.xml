@@ -6,9 +6,372 @@
 <description>Veille quotidienne du subreddit r/opensource — éditions rédigées pour Nicolas.</description>
 <language>fr-fr</language>
 <atom:link href="https://opware2000.github.io/veille/opensource.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Tue, 01 Dec 2026 07:38:08 +0100</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 05:25:09 +0100</lastBuildDate>
 <generator>Hermes Agent — veille_rss.py</generator>
 <ttl>15</ttl>
+<item>
+<title>r/opensource — mercredi 2 décembre 2026</title>
+<link>https://opware2000.github.io/veille/editions/opensource/2026-12-02.html</link>
+<guid isPermaLink="false">opensource-2026-12-02</guid>
+<pubDate>Wed, 02 Dec 2026 05:25:09 +0100</pubDate>
+<category>r/opensource</category>
+<description><![CDATA[<h1>r/opensource — mercredi 2 décembre 2026</h1>
+<h2>Essentiel</h2>
+<p><em>Huit projets open source publiés ou mis à jour ces derniers jours, essentiellement des outils d'IA et d'infrastructure, à défaut d'actualité éducative dans les sources du jour.</em></p>
+<p><strong>GoModel, passerelle IA open source, revendique 145 000 téléchargements Docker</strong></p>
+<p>Lancé sur Hacker News en avril 2026, GoModel est une passerelle IA open source qui se présente comme une alternative à LiteLLM. Elle centralise le trafic vers les différents fournisseurs de modèles, mesure les dépenses, applique budgets, limites de débit et garde-fous, et expose une API compatible OpenAI ou Anthropic. Le projet revendique 145 000 téléchargements Docker et plus de 45 contributeurs, et des entreprises ont migré depuis LiteLLM ou OmniRoute. Depuis avril, l'équipe a notamment ajouté un proxy MCP et des garde-fous.</p>
+<p><a href="https://gomodel.enterpilot.io/">https://gomodel.enterpilot.io/</a></p>
+<p><strong>Velorn, monteur vidéo open source adossé à ComfyUI</strong></p>
+<p>Jaime, vingt-cinq ans de VFX et de montage pour le cinéma et la publicité, publie Velorn, un monteur vidéo de bureau pour Windows, Mac et Linux. L'application utilise ComfyUI comme moteur de génération : tout ce qui se fait dans ComfyUI est faisable dans Velorn, avec une interface de montage professionnelle par-dessus. L'objectif annoncé est de réunir dans un même outil la gestion des clips générés et le montage, là où ils s'accumulent d'ordinaire dans des dossiers de sortie.</p>
+<p><a href="https://github.com/VelornLabs/velorn">https://github.com/VelornLabs/velorn</a></p>
+<p><strong>SwB, tableau de commutation open source entre agents IA</strong></p>
+<p>SwB est un tableau de commutation open source qui fait dialoguer entre eux des agents IA utilisés séparément. Son auteur décrit un usage courant : un agent pour établir un plan, un autre pour l'exécuter, un troisième pour relire le travail. L'outil revendique la prise en charge de 46 applications, dont Claude, ChatGPT, Grok, Claude Code, Codex, des agents comme Devin, Factory, Conductor, Orca ou Rex, des messageries (Slack, Discord, Telegram, iMessage, Matrix) et GitHub.</p>
+<p><a href="https://swb.one">https://swb.one</a></p>
+<p><strong>Kumoss, assistant open source d'Inditex pour Terraform et OpenTofu</strong></p>
+<p>Développé chez Inditex, Kumoss est un assistant open source pour les modifications d'infrastructure « day-2 » qui ne rentrent ni dans un module existant ni dans un chemin balisé. L'utilisateur décrit son intention en langage naturel ; l'outil génère le code Terraform ou OpenTofu dans le dépôt du projet, lance un plan et itère sur les erreurs jusqu'à ce qu'il passe. Il confronte ensuite le plan aux standards internes, notamment les politiques OPA/Rego, et vérifie les ressources concernées pour détecter les dérives entre le code et ce qui est déployé.</p>
+<p><a href="https://github.com/InditexTech/kumoss/tree/main">https://github.com/InditexTech/kumoss/tree/main</a></p>
+<p><strong>BitSong AI ouvre le 20 novembre un pilote gratuit de génération musicale</strong></p>
+<p>L'équipe BitSong, qui développe depuis 2017 un écosystème de produits musicaux pour les artistes, ouvre le 20 novembre un pilote privé gratuit de BitSong AI, son studio de génération musicale bâti sur un modèle à poids ouverts. On peut produire un morceau complet ou un instrumental à partir d'un texte, ou passer en mode avancé pour écrire ou générer paroles, style et genre. Les créations se remixent, se téléchargent en FLAC et peuvent rester privées ou être publiées et intégrées ailleurs.</p>
+<p><a href="https://news.ycombinator.com/item?id=50713441">https://news.ycombinator.com/item?id=50713441</a></p>
+<p><strong>SideInstaller : SideStore et LiveContainer installés sans ordinateur</strong></p>
+<p>Le projet supprime l'étape qui décourage la plupart des guides de sideloading iOS : le passage obligé par un Mac ou un PC pour la configuration initiale. SideInstaller installe SideStore et LiveContainer directement sur l'appareil, se présente comme gratuit et open source, et publie son code sur GitHub. Pour qui gère un parc d'iPad ou d'iPhone, cela retire une contrainte matérielle réelle, sans faire disparaître les limites propres au sideloading sur iOS.</p>
+<p><a href="https://www.opensourceprojects.dev/post/sideinstaller">https://www.opensourceprojects.dev/post/sideinstaller</a></p>
+<p><strong>Jiffies, le battement du noyau Linux</strong></p>
+<p>Le blog Linux d'Oracle consacre une note aux jiffies, présentées comme le battement du système d'exploitation : l'unité de temps sur laquelle le noyau cale ses compteurs. Le billet détaille ce mécanisme et la façon dont il rythme le fonctionnement interne de la machine. C'est le genre de ressource à garder pour illustrer la mesure du temps processeur en NSI ou en SNT.</p>
+<p><a href="https://blogs.oracle.com/linux/jiffies-the-heartbeat-of-the-linux-operating-system">https://blogs.oracle.com/linux/jiffies-the-heartbeat-of-the-linux-operating-system</a></p>
+<p><strong>Des modèles de CV lisibles par les ATS, en .docx, Markdown et texte</strong></p>
+<p>Ces gabarits publiés sous licence MIT visent les logiciels de tri de candidatures (ATS), qui écartent les mises en page trop élaborées. Ils sont fournis en trois formats : .docx, Markdown et texte brut. Utilisables tels quels pour travailler la mise en forme d'un CV avec les élèves, en montrant que le choix du fichier pèse autant que le contenu.</p>
+<p><a href="https://github.com/poetsc/ats-resume-templates">https://github.com/poetsc/ats-resume-templates</a></p>
+<p><strong>SAFi : gouvernance à l'exécution et bac à sable pour agents IA</strong></p>
+<p>SAFi se présente comme un cadre open source de gouvernance à l'exécution et d'isolation système (sandboxing) pour les agents d'IA. L'enjeu est de borner ce qu'un agent peut effectivement faire sur la machine qui l'héberge, plutôt que de s'en remettre à ses seules instructions. Le dépôt est public sur GitHub.</p>
+<p><a href="https://github.com/jnamaya/SAFi">https://github.com/jnamaya/SAFi</a></p>
+<p><strong>Un vieux téléphone Android recyclé en panneau de contrôle du PC</strong></p>
+<p>PhoneBox transforme un téléphone Android inutilisé en panneau de contrôle plein écran pour l'ordinateur : la machine y affiche ses statistiques et se laisse piloter depuis le téléphone. Le projet vise le tiroir où dorment les appareils qui démarrent encore et tiennent la charge, mais ne valent plus la peine d'être revendus. C'est un exemple de réemploi matériel simple à évoquer en SNT.</p>
+<p><a href="https://www.opensourceprojects.dev/post/phonebox">https://www.opensourceprojects.dev/post/phonebox</a></p>
+<p><strong>profiles4limbo : une configuration Quantumult X prête à l'emploi</strong></p>
+<p>Le dépôt profiles4limbo met à disposition une configuration « paresseuse » déjà construite pour Quantumult X, un client réseau sous iOS. Il s'adresse à ceux qui passent un après-midi à fusionner à la main des abonnements dans un fichier YAML et ne savent pas quel groupe de règles compte réellement. Le projet est livré avec un convertisseur d'abonnements Mihomo.</p>
+<p><a href="https://www.opensourceprojects.dev/post/profiles4limbo">https://www.opensourceprojects.dev/post/profiles4limbo</a></p>
+<p><strong>PPT Master génère des présentations PowerPoint à partir d'un document ou d'un sujet</strong></p>
+<p>PPT Master se présente comme un outil d'IA qui transforme un document ou un simple sujet en présentation PowerPoint. Il produit des formes, transitions et animations natives, des graphiques et des tableaux alimentés par des données à la demande, ainsi qu'une narration audio générée à partir des notes du présentateur. Il accepte aussi vos propres modèles .pptx.</p>
+<p><a href="https://www.reddit.com/r/LovingOpenSourceAI/comments/1ya3r8q/ppt_master_ai_turns_documents_or_topics_into_real/">https://www.reddit.com/r/LovingOpenSourceAI/comments/1ya3r8q/ppt_master_ai_turns_documents_or_topics_into_real/</a></p>
+<p><strong>Recherche de logiciel de finance personnelle open source</strong></p>
+<p>Un fil de r/opensource demande des recommandations de logiciel de finance personnelle open source, auto-hébergé ou installé sur le poste. Le besoin décrit est de suivre une situation globale répartie entre plusieurs comptes bancaires, comptes d'épargne, ISA, investissements et retraites, avec des rapports. L'extrait ne cite aucune solution.</p>
+<p><a href="https://www.reddit.com/r/opensource/comments/1y9scxe/opensource_personal_finance_software_for_tracking/">https://www.reddit.com/r/opensource/comments/1y9scxe/opensource_personal_finance_software_for_tracking/</a></p>
+<p><strong>Ergo, le modèle à poids ouverts d'Amazon, disponible sur Bedrock</strong></p>
+<p>Amazon met à disposition sur Bedrock Ergo, présenté comme son modèle de fondation à poids ouverts. L'information figure dans les nouveautés publiées par AWS. Elle s'inscrit dans la vague de publications de modèles ouverts par les grands fournisseurs cloud, dont Amazon fait désormais partie.</p>
+<p><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/">https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/</a></p>
+<p><strong>Nvidia annonce Nemotron 4, ses modèles à poids ouverts</strong></p>
+<p>Nvidia présente Nemotron 4, la nouvelle génération de ses modèles à poids ouverts. Le constructeur les positionne pour les entreprises et les secteurs industriels. La publication se fait via le canal presse de Nvidia.</p>
+<p><a href="https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries">https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries</a></p>
+<p><strong>Amazon publie Ergo, son premier modèle à poids ouverts</strong></p>
+<p>Amazon met en ligne Ergo, présenté comme son premier modèle à poids ouverts, rapporte TechCrunch. Le géant du cloud rejoint donc les acteurs qui diffusent des modèles téléchargeables et exécutables hors de leurs propres serveurs. Les caractéristiques techniques et les conditions de licence ne sont pas détaillées dans l'annonce relayée.</p>
+<p><a href="https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/">https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/</a></p>
+<p><strong>ty 1.0, vérificateur de types Python d'Astral</strong></p>
+<p>Astral publie la version 1.0 de ty, un vérificateur de types pour Python qui se présente aussi comme serveur de langage. Le passage en 1.0 marque la stabilisation de l'outil, dont le rôle est de signaler les erreurs de typage avant l'exécution du programme. À suivre pour les projets Python de l'établissement, notamment ceux qui servent en SNT.</p>
+<p><a href="https://astral.sh/blog/ty-1.0">https://astral.sh/blog/ty-1.0</a></p>
+<p><strong>Le protocole de données privées d'ATProto passe en bêta publique</strong></p>
+<p>ATProto annonce sur son blog l'ouverture en bêta publique de Spaces, présenté comme son protocole de données privées. Les développeurs peuvent désormais tester ce volet, qui vient s'ajouter à une architecture jusqu'ici centrée sur la publication ouverte. C'est un chantier à connaître pour comprendre où va l'écosystème des réseaux décentralisés.</p>
+<p><a href="https://atproto.com/blog/the-spaces-public-beta-is-now-live">https://atproto.com/blog/the-spaces-public-beta-is-now-live</a></p>
+<p><strong>PocketLLM Lite, application Android pour modèles GGUF hors ligne</strong></p>
+<p>PocketLLM Lite est une application Android open source qui exécute des modèles au format GGUF directement sur le téléphone, sans connexion réseau. Le dépôt est publié sur GitHub. L'intérêt pour un établissement est double : faire tourner un modèle de langue localement et éviter l'envoi de données vers un service distant.</p>
+<p><a href="https://github.com/PocketLLM/pocketllm-lite">https://github.com/PocketLLM/pocketllm-lite</a></p>
+<p><strong>Folkbench, un banc d'essai pour détecter les relais d'API qui dégradent les modèles</strong></p>
+<p>Folkbench est un banc d'essai open source qui vérifie si un relais d'API tiers sert bien le modèle demandé. Les relais bon marché ont un intérêt discret à substituer un modèle plus petit, et sans test spécifique l'utilisateur ne s'en aperçoit pas. L'outil permet donc de contrôler la conformité du service rendu.</p>
+<p><a href="https://www.opensourceprojects.dev/post/folkbench">https://www.opensourceprojects.dev/post/folkbench</a></p>
+<p><strong>ApkStart ouvre un APK sous Windows par double-clic</strong></p>
+<p>ApkStart permet d'ouvrir un fichier APK sous Windows par simple double-clic, sans lancer un émulateur Android complet. Les solutions habituelles imposent en effet un environnement lourd, avec son propre lanceur et sa courbe d'apprentissage. Le projet enregistre l'APK pour l'utiliser comme une application native.</p>
+<p><a href="https://www.opensourceprojects.dev/post/apkstart">https://www.opensourceprojects.dev/post/apkstart</a></p>
+<p><strong>Onshore, solution open source de résidence et de souveraineté des données</strong></p>
+<p>Onshore est publié sur GitHub comme solution open source de résidence et de souveraineté des données. Le projet s'adresse aux organisations qui veulent garder la maîtrise de la localisation de leurs données.</p>
+<p><a href="https://github.com/Onshore-HQ/onshore">https://github.com/Onshore-HQ/onshore</a></p>
+<p><strong>COLMAP reconstruit une scène 3D à partir d'une collection de photos</strong></p>
+<p>COLMAP implémente les méthodes Structure-from-Motion et Multi-View Stereo pour reconstruire une structure 3D à partir de photos d'un même objet, bâtiment ou pièce prises sous des angles légèrement différents. L'outil traite aussi bien les collections d'images ordonnées que désordonnées. Il évite de réimplémenter soi-même toute la chaîne de reconstruction.</p>
+<p><a href="https://www.opensourceprojects.dev/post/colmap">https://www.opensourceprojects.dev/post/colmap</a></p>
+<p><strong>Mailflare : messagerie, agenda et Drive auto-hébergés</strong></p>
+<p>Mailflare réunit en une pile auto-hébergée la messagerie, l'agenda, le partage de fichiers et un lien de réservation public, à installer sur Cloudflare ou via Docker. Le projet répond à l'empilement d'abonnements mensuels qu'entraîne l'ajout d'invitations d'agenda ou de partage de fichiers à une simple boîte mail. Le code est ouvert.</p>
+<p><a href="https://www.opensourceprojects.dev/post/mailflare">https://www.opensourceprojects.dev/post/mailflare</a></p>
+<p><strong>Subscriber.dev, alternative open source à Loops</strong> <em>(suite du 1 décembre)</em></p>
+<p>Déjà évoqué le 1er décembre, Subscriber.dev se présente comme une alternative open source à Loops pour les e-mails d'onboarding et le changelog mensuel. Son auteur, qui développe par ailleurs l'alternative à Trello Kan, dit avoir voulu échapper aux tarifs de Loops ou Customer.io. L'envoi se fait depuis son propre compte via Resend, Postmark, SES ou Cloudflare, sans dépendance à un service unique.</p>
+<p><a href="https://github.com/kanbn/subscriber.dev">https://github.com/kanbn/subscriber.dev</a></p>
+<p><strong>DriveCraft, client open source pour OneDrive, Dropbox, Mega et iCloud</strong> <em>(suite du 1 décembre)</em></p>
+<p>Le projet propose un client unique pour OneDrive, Dropbox, Mega et iCloud, écrit en Rust. Sous le capot, il s'agit d'une surcouche à rclone, qui assure les transferts de fichiers. L'auteur explique avoir voulu se débarrasser du client OneDrive propriétaire qu'il n'utilisait que pour sauvegarder quelques dossiers, et précise que l'outil a été développé avec de l'IA sans être lui-même un logiciel d'IA.</p>
+<p><a href="https://github.com/fballiano/drivecraft">https://github.com/fballiano/drivecraft</a></p>
+<p><strong>Un dépôt recense plus de 70 outils de cybersécurité défensive</strong> <em>(suite du 29 novembre)</em></p>
+<p>Le dépôt BlueTeam-Tools rassemble plus de 70 outils et ressources pour la cybersécurité défensive, là où les conseils se résument souvent à « installez un SIEM et espérez ». Il s'adresse à ceux qui accumulent les journaux sans savoir par où commencer. Hébergé sur GitHub, le projet prolonge un premier signalement du 29 novembre.</p>
+<p><a href="https://www.opensourceprojects.dev/post/blueteam-tools">https://www.opensourceprojects.dev/post/blueteam-tools</a></p>
+<p><strong>Eglantine, émulateur Switch 2 en C++</strong> <em>(suite du 1 décembre)</em></p>
+<p>Déjà évoqué le 1er décembre, Eglantine se présente comme un émulateur de Switch 2 écrit en C++, dérivé d'Eden, Yuzu et Sudachi. Sa présentation met en avant ce qui le distingue de la masse des annonces sur le sujet : une base de code qui fonctionne, un guide de compilation et une compatibilité annoncée que l'on peut tester soi-même.</p>
+<p><a href="https://www.opensourceprojects.dev/post/eglantine">https://www.opensourceprojects.dev/post/eglantine</a></p>
+<p><strong>Un tuteur de langue vocal, local, en 46 lignes de Bash</strong> <em>(suite du 1 décembre)</em></p>
+<p>Le site Autodidacts décrit un tuteur de langue qui fonctionne en parole-à-parole et tourne entièrement en local, le tout en une quarantaine de lignes de Bash. L'intérêt de la démonstration tient à cette contrainte : aucun service distant n'est requis, tout s'exécute sur la machine.</p>
+<p><a href="https://www.autodidacts.io/open-source-local-ai-speech-to-speech-language-tutor/">https://www.autodidacts.io/open-source-local-ai-speech-to-speech-language-tutor/</a></p>
+<p><strong>Prism, alternative open source en Rust à Grok Bot/OpenClaw</strong> <em>(suite du 1 décembre)</em></p>
+<p>Mirantis publie Prism, présenté comme une alternative open source écrite en Rust à Grok Bot et OpenClaw. Le dépôt est hébergé sur GitHub.</p>
+<p><a href="https://github.com/Mirantis/prism">https://github.com/Mirantis/prism</a></p>
+<p><strong>Luna Translator : traduction vocale en temps réel en open source</strong> <em>(suite du 1 décembre)</em></p>
+<p>Déjà signalé le 1er décembre, le projet revient avec un backend Go et des clients Web et iOS pour de l'interprétation en direct. Le cas d'usage annoncé est précis : suivre une conférence dans une langue qu'on ne parle pas, ou s'adresser à un public qui ne partage pas la sienne. Les auteurs opposent leur outil au coût de l'interprétation humaine et aux logiciels de transcription, qui rendent du texte mais pas l'audio traduit dont on a besoin pour suivre.</p>
+<p><a href="https://www.opensourceprojects.dev/post/luna-translator">https://www.opensourceprojects.dev/post/luna-translator</a></p>
+<p><strong>Llama 3.1 8B sous chiffrement homomorphe, à 1,7 token par seconde</strong> <em>(suite du 1 décembre)</em></p>
+<p>La démonstration fait tourner un modèle Llama 3.1 8B sur des données chiffrées de bout en bout, à 1,7 token par seconde. Le chiffrement homomorphe permet de calculer sans jamais déchiffrer, ce qui rend l'inférence possible sur des données qu'on ne veut pas exposer en clair. Le débit annoncé reste très inférieur à celui d'un modèle non chiffré : l'exercice relève de la preuve de faisabilité plus que de l'usage courant.</p>
+<p><a href="https://bel.belfortlabs.com/">https://bel.belfortlabs.com/</a></p>
+<p><strong>Sophon-Realtime v1, un modèle vocal ouvert qui tient compte du ton</strong> <em>(suite du 1 décembre)</em></p>
+<p>Après l'annonce d'hier, Sophon-Realtime v1 se présente comme une famille de modèles vocaux ouverts en full-duplex, conçue pour combler le décalage des assistants qui répondent aux mots sans capter la manière de les dire. Le modèle écoute pendant qu'on parle et prend en compte le ton — ironie, hésitation, soupir avant un « ça va » — pour y répondre d'une seule voix.</p>
+<p><a href="https://www.opensourceprojects.dev/post/sophon-realtime">https://www.opensourceprojects.dev/post/sophon-realtime</a></p>
+<p><strong>Zeroshot : exécuter le processus d'un agent de codage sous forme de graphe</strong> <em>(suite du 1 décembre)</em></p>
+<p>Après l'annonce d'hier, zeroshot part d'un constat courant : un agent à qui l'on confie une fonctionnalité écrit le code puis déclare le travail terminé, même quand ce n'est pas le cas, à mesure que la fenêtre de contexte se remplit et que les exigences se perdent. La réponse de l'outil consiste à exécuter le processus sous forme de graphe, pour que l'agent qui produit le code ne soit plus celui qui le juge.</p>
+<p><a href="https://www.opensourceprojects.dev/post/zeroshot">https://www.opensourceprojects.dev/post/zeroshot</a></p>
+<p><strong>En bref</strong></p>
+<ul>
+<li>OrbTorrent – client BitTorrent natif pour macOS, conscient du VPN — <a href="https://orbtorrent.com/">https://orbtorrent.com/</a></li>
+<li>Reverb, téléchargeur de livres audio auto-hébergé sous licence MIT — <a href="https://www.reddit.com/r/opensource/comments/1y9y2xf/reverb_mitlicensed_selfhosted_audiobook/">https://www.reddit.com/r/opensource/comments/1y9y2xf/reverb_mitlicensed_selfhosted_audiobook/</a></li>
+<li>Kyrn, réseau social Nostr hors ligne pour Android — <a href="https://www.reddit.com/r/opensource/comments/1ya515o/offline_nostr_social_for_android_is_live_open/">https://www.reddit.com/r/opensource/comments/1ya515o/offline_nostr_social_for_android_is_live_open/</a></li>
+<li>Bang Paths, Usenet, and Vi: Open-Source Before the Web – Mary Ann Horton [video] — <a href="https://www.youtube.com/watch?v=0B9opgQTWXQ">https://www.youtube.com/watch?v=0B9opgQTWXQ</a></li>
+<li>AWS Reveals Open-Weight Model Ergo — <a href="https://huggingface.co/Amazon-FMR/Ergo">https://huggingface.co/Amazon-FMR/Ergo</a></li>
+<li>Show HN: Legroom – Open-source Mac cleaner where everything goes to the Trash — <a href="https://github.com/rafabittt/legroom">https://github.com/rafabittt/legroom</a></li>
+<li>Show HN: GTM Skills – open-source go-to-market skills for Claude Code — <a href="https://github.com/getrunbase/gtm-skills">https://github.com/getrunbase/gtm-skills</a></li>
+<li>OpenMono: The open-source mono font — <a href="https://openmono.com/">https://openmono.com/</a></li>
+<li>Langium is an open source language engineering tool with first-class support for the Language Server Protocol — <a href="https://langium.org/">https://langium.org/</a></li>
+<li>State of Open Source on Hugging Face: Fall 2026 — <a href="https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026">https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026</a></li>
+<li>Collecte de fonds Kdenlive pour 2027 — <a href="https://www.reddit.com/r/opensource/comments/1yaf9be/kdenlive_fundraiser_for_2027/">https://www.reddit.com/r/opensource/comments/1yaf9be/kdenlive_fundraiser_for_2027/</a></li>
+<li>Amazon releases open-weight AI model as potential China crackdown looms — <a href="https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html">https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html</a></li>
+<li>GTA 6 et la militarisation des droits d'auteur — <a href="https://www.reddit.com/r/opensource/comments/1yafakm/gta_6_and_the_weaponization_of_copyright/">https://www.reddit.com/r/opensource/comments/1yafakm/gta_6_and_the_weaponization_of_copyright/</a></li>
+<li>Capture d'écran : outil PrtSc gratuit pour Windows et Linux. Sélectionnez, annotez, épinglez au-dessus, ou enregistrez en GIF/MP4 (Rust, 1,3 Mo exe) — <a href="https://www.reddit.com/r/opensource/comments/1y9uxyf/screen_capture_free_prtsc_tool_for_windows_and/">https://www.reddit.com/r/opensource/comments/1y9uxyf/screen_capture_free_prtsc_tool_for_windows_and/</a></li>
+<li>How HN: Veilix – Open-source email aliases, no password, passkey recovery — <a href="https://github.com/VeilixHQ/Veilix">https://github.com/VeilixHQ/Veilix</a></li>
+<li>Show HN: Automata Mono, a fork of Roboto Mono with redrawn glyphs — <a href="https://github.com/nanxstats/automata-mono">https://github.com/nanxstats/automata-mono</a></li>
+<li>Open Source Theater: How to Fake a Multinational on a Hobby Budget — <a href="https://jcoffey.dev/articles/open-source-theater/">https://jcoffey.dev/articles/open-source-theater/</a></li>
+<li>Self-hosted feedback portal for feature requests and suggestions — <a href="https://www.opensourceprojects.dev/post/fider">https://www.opensourceprojects.dev/post/fider</a></li>
+<li>Show HN: OpenTodo – free, open-source, self-hosted task manager — <a href="https://open-todo.app/">https://open-todo.app/</a></li>
+<li>New open source prediction repo by Playfair — <a href="https://github.com/Playfair-Technologies/playfair-open-api/tree/main">https://github.com/Playfair-Technologies/playfair-open-api/tree/main</a></li>
+<li>Pour les fans d'IA locales, nous avons lancé notre section matériel et vous pouvez choisir de naviguer par ensembles complets ou par composants individuels ! N'hésitez pas à y jeter un œil et à nous donner vos retours :) — <a href="https://www.reddit.com/r/LovingOpenSourceAI/comments/1ya9vkn/for_local_ai_fans_we_launched_our_hardware/">https://www.reddit.com/r/LovingOpenSourceAI/comments/1ya9vkn/for_local_ai_fans_we_launched_our_hardware/</a></li>
+<li>Agentic Coding Killed Open Source — <a href="https://theelandor.github.io/posts/open-source/">https://theelandor.github.io/posts/open-source/</a></li>
+<li>NRC issues licence for first commercial laser enrichment plant — <a href="https://world-nuclear-news.org/articles/nrc-issues-licence-for-worlds-first-commercial-laser-enrichment-plant">https://world-nuclear-news.org/articles/nrc-issues-licence-for-worlds-first-commercial-laser-enrichment-plant</a></li>
+<li>Can open-weight models reverse-engineer a stripped Rust binary? — <a href="https://www.eiken.dev/blog/2026/11/can-open-weight-models-reverse-engineer-a-stripped-rust-binary/">https://www.eiken.dev/blog/2026/11/can-open-weight-models-reverse-engineer-a-stripped-rust-binary/</a></li>
+<li>AI won't kill open source. It'll just work the maintainers into the ground — <a href="https://www.theregister.com/columnists/2026/12/01/ai-wont-kill-open-source-itll-just-work-the-maintainers-into-the-ground/5313261">https://www.theregister.com/columnists/2026/12/01/ai-wont-kill-open-source-itll-just-work-the-maintainers-into-the-ground/5313261</a></li>
+<li>Show HN: Tacie – Open source app that finds answers in team tools mid-meeting — <a href="https://github.com/basejb/tacie">https://github.com/basejb/tacie</a></li>
+<li>British government plans to require TV licence to watch Netflix, Disney+ — <a href="https://petition.parliament.uk/petitions/769762">https://petition.parliament.uk/petitions/769762</a></li>
+<li>TangerineLinux — Convertisseur de fichiers radial hors ligne &amp; Actions rapides pour Linux — <a href="https://www.reddit.com/r/opensource/comments/1y9cci5/tangerinelinux_offline_radial_file_converter/">https://www.reddit.com/r/opensource/comments/1y9cci5/tangerinelinux_offline_radial_file_converter/</a></li>
+<li>Open source extension to save AI chats locally or on Obsidian — <a href="https://github.com/mdrzn/getAnamne">https://github.com/mdrzn/getAnamne</a></li>
+<li>Private vulnerability reporting is reshaping open source security on GitHub — <a href="https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/">https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/</a></li>
+<li>Roc version 0.1.0, eight years in the making — <a href="https://rtfeldman.com/roc-0.1.0">https://rtfeldman.com/roc-0.1.0</a></li>
+<li>I built a open source firewall for AI agents because prompts aren't security — <a href="https://quaspar.com/technologies/charavyuha">https://quaspar.com/technologies/charavyuha</a></li>
+<li>Chinese giants use only local tech on best open-weight model to date — <a href="https://www.theregister.com/ai-and-ml/2026/11/30/chinese-giants-use-only-local-tech-on-best-open-weight-model-to-date/5313239">https://www.theregister.com/ai-and-ml/2026/11/30/chinese-giants-use-only-local-tech-on-best-open-weight-model-to-date/5313239</a></li>
+<li>Show HN: Call Santa – open-source real-time video calls with an AI Santa — <a href="https://callsantaclaus.app/">https://callsantaclaus.app/</a></li>
+<li>Show HN: Theo Notes – open-source alternative to Apple Notes and Obsidian — <a href="https://github.com/jankutschera/theonotes">https://github.com/jankutschera/theonotes</a></li>
+<li>Fluxer is a free, open-source Discord alternative — <a href="https://fluxer.com">https://fluxer.com</a></li>
+<li>The Open Source AI Definition — <a href="https://opensource.org/ai/open-source-ai-definition">https://opensource.org/ai/open-source-ai-definition</a></li>
+<li>Open Source May Be More Important — <a href="https://blog.almaer.com/open-source-may-be-more-important-than-ever/">https://blog.almaer.com/open-source-may-be-more-important-than-ever/</a></li>
+<li>Show HN: MiniMail, an open source alternative to Spark email — <a href="https://minimail.tech/">https://minimail.tech/</a></li>
+<li>AI Video Editor, Open Source – Arrumo — <a href="https://github.com/aidevs-pt/arrumo-video-editor">https://github.com/aidevs-pt/arrumo-video-editor</a></li>
+<li>Show HN: Open-source pytrends alternative with Google Ads anchor calibration — <a href="https://github.com/meka-im/google-trends-for-agent">https://github.com/meka-im/google-trends-for-agent</a></li>
+<li>Amazon Ergo Open Source — <a href="https://twitter.com/jeffbezos/status/2127828099622695164">https://twitter.com/jeffbezos/status/2127828099622695164</a></li>
+<li>Russet is an open-source Rust FUSE server for plain and encrypted APFS on Linux — <a href="https://github.com/thatjuan/russet">https://github.com/thatjuan/russet</a></li>
+<li>Show HN: Device, a free open-source DAW for Mac, Windows and Linux — <a href="https://devicedaw.github.io/">https://devicedaw.github.io/</a></li>
+<li>Rebuilt StreetReaderAI Is Now Open Source — <a href="https://makeabilitylab.cs.washington.edu/news/rebuilt-streetreaderai-is-now-open-source/">https://makeabilitylab.cs.washington.edu/news/rebuilt-streetreaderai-is-now-open-source/</a></li>
+<li>FujiKit – Open-source Fujifilm X-series protocol spec, Swift SDK, and CLI — <a href="https://github.com/maam00/fujikit">https://github.com/maam00/fujikit</a></li>
+<li>Project 7999, the open source origami PCB topping the "PCB Golf" competition — <a href="https://twitter.com/CapacitAnas/status/2127115374500196798">https://twitter.com/CapacitAnas/status/2127115374500196798</a></li>
+<li>Ow HN: Envelock – Open-source PHP code protection, now supporting PHP 8.6 — <a href="https://github.com/miguelenred/envelock">https://github.com/miguelenred/envelock</a></li>
+<li>Uncovering Hidden TCP Throttling in the Linux Kernel — <a href="https://www.cdn77.com/blog/debugging-nginx-linux-contribution">https://www.cdn77.com/blog/debugging-nginx-linux-contribution</a></li>
+<li>Cinematic RAW Studio - (CRAW) format vidéo RAW sans perte — <a href="https://www.reddit.com/r/opensource/comments/1y90nis/cinematic_raw_studio_craw_lossless_raw_video/">https://www.reddit.com/r/opensource/comments/1y90nis/cinematic_raw_studio_craw_lossless_raw_video/</a></li>
+<li>Show HN: ChargeSurf, an open-source battery charge limiter for macOS 27 — <a href="https://github.com/mirakoz/ChargeSurf">https://github.com/mirakoz/ChargeSurf</a></li>
+<li>Polytoria Goes Open Source — <a href="https://blog.polytoria.com/polytoria-goes-open-source/">https://blog.polytoria.com/polytoria-goes-open-source/</a></li>
+<li>Show HN: CybeDefend – Open-source Snyk alternative — <a href="https://github.com/CybeDefend/cybedefend">https://github.com/CybeDefend/cybedefend</a></li>
+<li>Open source firmware for the Zoyi oscilloscope — <a href="https://www.eevblog.com/forum/testgear/openosc/">https://www.eevblog.com/forum/testgear/openosc/</a></li>
+<li>Open-source, GPU-first EM simulation and automated meshing for KiCad — <a href="https://github.com/0xSufi/fieldforge">https://github.com/0xSufi/fieldforge</a></li>
+<li>Show HN: Leaderboard of the most popular open-source developers and projects — <a href="https://git-star-ranking.com/">https://git-star-ranking.com/</a></li>
+<li>Homomorphically Encrypted Llama3-8B at 2 tokens/sec — <a href="https://www.jeremykun.com/2026/11/30/belfort-fhe-llama/">https://www.jeremykun.com/2026/11/30/belfort-fhe-llama/</a></li>
+<li>Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs — <a href="https://github.com/QuixiAI/nvdriver">https://github.com/QuixiAI/nvdriver</a></li>
+<li>AI made open source fun again — <a href="https://ben.balter.com/2026/11/15/ai-made-open-source-fun-again/">https://ben.balter.com/2026/11/15/ai-made-open-source-fun-again/</a></li>
+<li>RawLens - apporter un traitement RAW de prochaine génération à un appareil photo open-source — <a href="https://www.reddit.com/r/opensource/comments/1y90d1y/rawlens_bringing_nextgen_raw_processing_to_an/">https://www.reddit.com/r/opensource/comments/1y90d1y/rawlens_bringing_nextgen_raw_processing_to_an/</a></li>
+<li>J'ai construit un outil en ligne de commande pour un partage de fichiers simple via QUIC écrit en C++ — <a href="https://www.reddit.com/r/opensource/comments/1y9dlix/ive_built_cli_tool_for_simple_file_sharing_over/">https://www.reddit.com/r/opensource/comments/1y9dlix/ive_built_cli_tool_for_simple_file_sharing_over/</a></li>
+<li>Bienvenue sur r/LovingOpenSourceAI — <a href="https://www.reddit.com/r/LovingOpenSourceAI/comments/1y9m3sk/welcome_to_rlovingopensourceai/">https://www.reddit.com/r/LovingOpenSourceAI/comments/1y9m3sk/welcome_to_rlovingopensourceai/</a></li>
+<li>Is software dead? gauzzaDocs – an open source office suite for agents — <a href="https://mattgauzza.github.io/gauzzaDocs/">https://mattgauzza.github.io/gauzzaDocs/</a></li>
+<li>Aide à la théorie musicale pour les accords et les gammes — <a href="https://www.reddit.com/r/opensource/comments/1y9apz4/music_theory_helper_for_chord_and_scale/">https://www.reddit.com/r/opensource/comments/1y9apz4/music_theory_helper_for_chord_and_scale/</a></li>
+<li>J'ai créé un gestionnaire de téléchargement qui vous guide à travers tout le processus de téléchargement (liens courts, captchas, fichiers partiels, archives, etc.) — <a href="https://www.reddit.com/r/opensource/comments/1y9160w/i_made_a_download_manager_that_takes_you_through/">https://www.reddit.com/r/opensource/comments/1y9160w/i_made_a_download_manager_that_takes_you_through/</a></li>
+</ul>
+<h2>Divers</h2>
+<ul>
+<li>Show HN: Open-Source Shadcn Chart Generator — <a href="https://github.com/ShadcnDeck/chartcn-shadcn-chart-generator">https://github.com/ShadcnDeck/chartcn-shadcn-chart-generator</a></li>
+<li>Nouveau Projet en Vedette (Fil Hebdomadaire) — <a href="https://www.reddit.com/r/opensource/comments/1y92jq9/new_project_showcase_weekly_thread/">https://www.reddit.com/r/opensource/comments/1y92jq9/new_project_showcase_weekly_thread/</a></li>
+</ul>]]></description>
+<content:encoded><![CDATA[<h1>r/opensource — mercredi 2 décembre 2026</h1>
+<h2>Essentiel</h2>
+<p><em>Huit projets open source publiés ou mis à jour ces derniers jours, essentiellement des outils d'IA et d'infrastructure, à défaut d'actualité éducative dans les sources du jour.</em></p>
+<p><strong>GoModel, passerelle IA open source, revendique 145 000 téléchargements Docker</strong></p>
+<p>Lancé sur Hacker News en avril 2026, GoModel est une passerelle IA open source qui se présente comme une alternative à LiteLLM. Elle centralise le trafic vers les différents fournisseurs de modèles, mesure les dépenses, applique budgets, limites de débit et garde-fous, et expose une API compatible OpenAI ou Anthropic. Le projet revendique 145 000 téléchargements Docker et plus de 45 contributeurs, et des entreprises ont migré depuis LiteLLM ou OmniRoute. Depuis avril, l'équipe a notamment ajouté un proxy MCP et des garde-fous.</p>
+<p><a href="https://gomodel.enterpilot.io/">https://gomodel.enterpilot.io/</a></p>
+<p><strong>Velorn, monteur vidéo open source adossé à ComfyUI</strong></p>
+<p>Jaime, vingt-cinq ans de VFX et de montage pour le cinéma et la publicité, publie Velorn, un monteur vidéo de bureau pour Windows, Mac et Linux. L'application utilise ComfyUI comme moteur de génération : tout ce qui se fait dans ComfyUI est faisable dans Velorn, avec une interface de montage professionnelle par-dessus. L'objectif annoncé est de réunir dans un même outil la gestion des clips générés et le montage, là où ils s'accumulent d'ordinaire dans des dossiers de sortie.</p>
+<p><a href="https://github.com/VelornLabs/velorn">https://github.com/VelornLabs/velorn</a></p>
+<p><strong>SwB, tableau de commutation open source entre agents IA</strong></p>
+<p>SwB est un tableau de commutation open source qui fait dialoguer entre eux des agents IA utilisés séparément. Son auteur décrit un usage courant : un agent pour établir un plan, un autre pour l'exécuter, un troisième pour relire le travail. L'outil revendique la prise en charge de 46 applications, dont Claude, ChatGPT, Grok, Claude Code, Codex, des agents comme Devin, Factory, Conductor, Orca ou Rex, des messageries (Slack, Discord, Telegram, iMessage, Matrix) et GitHub.</p>
+<p><a href="https://swb.one">https://swb.one</a></p>
+<p><strong>Kumoss, assistant open source d'Inditex pour Terraform et OpenTofu</strong></p>
+<p>Développé chez Inditex, Kumoss est un assistant open source pour les modifications d'infrastructure « day-2 » qui ne rentrent ni dans un module existant ni dans un chemin balisé. L'utilisateur décrit son intention en langage naturel ; l'outil génère le code Terraform ou OpenTofu dans le dépôt du projet, lance un plan et itère sur les erreurs jusqu'à ce qu'il passe. Il confronte ensuite le plan aux standards internes, notamment les politiques OPA/Rego, et vérifie les ressources concernées pour détecter les dérives entre le code et ce qui est déployé.</p>
+<p><a href="https://github.com/InditexTech/kumoss/tree/main">https://github.com/InditexTech/kumoss/tree/main</a></p>
+<p><strong>BitSong AI ouvre le 20 novembre un pilote gratuit de génération musicale</strong></p>
+<p>L'équipe BitSong, qui développe depuis 2017 un écosystème de produits musicaux pour les artistes, ouvre le 20 novembre un pilote privé gratuit de BitSong AI, son studio de génération musicale bâti sur un modèle à poids ouverts. On peut produire un morceau complet ou un instrumental à partir d'un texte, ou passer en mode avancé pour écrire ou générer paroles, style et genre. Les créations se remixent, se téléchargent en FLAC et peuvent rester privées ou être publiées et intégrées ailleurs.</p>
+<p><a href="https://news.ycombinator.com/item?id=50713441">https://news.ycombinator.com/item?id=50713441</a></p>
+<p><strong>SideInstaller : SideStore et LiveContainer installés sans ordinateur</strong></p>
+<p>Le projet supprime l'étape qui décourage la plupart des guides de sideloading iOS : le passage obligé par un Mac ou un PC pour la configuration initiale. SideInstaller installe SideStore et LiveContainer directement sur l'appareil, se présente comme gratuit et open source, et publie son code sur GitHub. Pour qui gère un parc d'iPad ou d'iPhone, cela retire une contrainte matérielle réelle, sans faire disparaître les limites propres au sideloading sur iOS.</p>
+<p><a href="https://www.opensourceprojects.dev/post/sideinstaller">https://www.opensourceprojects.dev/post/sideinstaller</a></p>
+<p><strong>Jiffies, le battement du noyau Linux</strong></p>
+<p>Le blog Linux d'Oracle consacre une note aux jiffies, présentées comme le battement du système d'exploitation : l'unité de temps sur laquelle le noyau cale ses compteurs. Le billet détaille ce mécanisme et la façon dont il rythme le fonctionnement interne de la machine. C'est le genre de ressource à garder pour illustrer la mesure du temps processeur en NSI ou en SNT.</p>
+<p><a href="https://blogs.oracle.com/linux/jiffies-the-heartbeat-of-the-linux-operating-system">https://blogs.oracle.com/linux/jiffies-the-heartbeat-of-the-linux-operating-system</a></p>
+<p><strong>Des modèles de CV lisibles par les ATS, en .docx, Markdown et texte</strong></p>
+<p>Ces gabarits publiés sous licence MIT visent les logiciels de tri de candidatures (ATS), qui écartent les mises en page trop élaborées. Ils sont fournis en trois formats : .docx, Markdown et texte brut. Utilisables tels quels pour travailler la mise en forme d'un CV avec les élèves, en montrant que le choix du fichier pèse autant que le contenu.</p>
+<p><a href="https://github.com/poetsc/ats-resume-templates">https://github.com/poetsc/ats-resume-templates</a></p>
+<p><strong>SAFi : gouvernance à l'exécution et bac à sable pour agents IA</strong></p>
+<p>SAFi se présente comme un cadre open source de gouvernance à l'exécution et d'isolation système (sandboxing) pour les agents d'IA. L'enjeu est de borner ce qu'un agent peut effectivement faire sur la machine qui l'héberge, plutôt que de s'en remettre à ses seules instructions. Le dépôt est public sur GitHub.</p>
+<p><a href="https://github.com/jnamaya/SAFi">https://github.com/jnamaya/SAFi</a></p>
+<p><strong>Un vieux téléphone Android recyclé en panneau de contrôle du PC</strong></p>
+<p>PhoneBox transforme un téléphone Android inutilisé en panneau de contrôle plein écran pour l'ordinateur : la machine y affiche ses statistiques et se laisse piloter depuis le téléphone. Le projet vise le tiroir où dorment les appareils qui démarrent encore et tiennent la charge, mais ne valent plus la peine d'être revendus. C'est un exemple de réemploi matériel simple à évoquer en SNT.</p>
+<p><a href="https://www.opensourceprojects.dev/post/phonebox">https://www.opensourceprojects.dev/post/phonebox</a></p>
+<p><strong>profiles4limbo : une configuration Quantumult X prête à l'emploi</strong></p>
+<p>Le dépôt profiles4limbo met à disposition une configuration « paresseuse » déjà construite pour Quantumult X, un client réseau sous iOS. Il s'adresse à ceux qui passent un après-midi à fusionner à la main des abonnements dans un fichier YAML et ne savent pas quel groupe de règles compte réellement. Le projet est livré avec un convertisseur d'abonnements Mihomo.</p>
+<p><a href="https://www.opensourceprojects.dev/post/profiles4limbo">https://www.opensourceprojects.dev/post/profiles4limbo</a></p>
+<p><strong>PPT Master génère des présentations PowerPoint à partir d'un document ou d'un sujet</strong></p>
+<p>PPT Master se présente comme un outil d'IA qui transforme un document ou un simple sujet en présentation PowerPoint. Il produit des formes, transitions et animations natives, des graphiques et des tableaux alimentés par des données à la demande, ainsi qu'une narration audio générée à partir des notes du présentateur. Il accepte aussi vos propres modèles .pptx.</p>
+<p><a href="https://www.reddit.com/r/LovingOpenSourceAI/comments/1ya3r8q/ppt_master_ai_turns_documents_or_topics_into_real/">https://www.reddit.com/r/LovingOpenSourceAI/comments/1ya3r8q/ppt_master_ai_turns_documents_or_topics_into_real/</a></p>
+<p><strong>Recherche de logiciel de finance personnelle open source</strong></p>
+<p>Un fil de r/opensource demande des recommandations de logiciel de finance personnelle open source, auto-hébergé ou installé sur le poste. Le besoin décrit est de suivre une situation globale répartie entre plusieurs comptes bancaires, comptes d'épargne, ISA, investissements et retraites, avec des rapports. L'extrait ne cite aucune solution.</p>
+<p><a href="https://www.reddit.com/r/opensource/comments/1y9scxe/opensource_personal_finance_software_for_tracking/">https://www.reddit.com/r/opensource/comments/1y9scxe/opensource_personal_finance_software_for_tracking/</a></p>
+<p><strong>Ergo, le modèle à poids ouverts d'Amazon, disponible sur Bedrock</strong></p>
+<p>Amazon met à disposition sur Bedrock Ergo, présenté comme son modèle de fondation à poids ouverts. L'information figure dans les nouveautés publiées par AWS. Elle s'inscrit dans la vague de publications de modèles ouverts par les grands fournisseurs cloud, dont Amazon fait désormais partie.</p>
+<p><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/">https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/</a></p>
+<p><strong>Nvidia annonce Nemotron 4, ses modèles à poids ouverts</strong></p>
+<p>Nvidia présente Nemotron 4, la nouvelle génération de ses modèles à poids ouverts. Le constructeur les positionne pour les entreprises et les secteurs industriels. La publication se fait via le canal presse de Nvidia.</p>
+<p><a href="https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries">https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries</a></p>
+<p><strong>Amazon publie Ergo, son premier modèle à poids ouverts</strong></p>
+<p>Amazon met en ligne Ergo, présenté comme son premier modèle à poids ouverts, rapporte TechCrunch. Le géant du cloud rejoint donc les acteurs qui diffusent des modèles téléchargeables et exécutables hors de leurs propres serveurs. Les caractéristiques techniques et les conditions de licence ne sont pas détaillées dans l'annonce relayée.</p>
+<p><a href="https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/">https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/</a></p>
+<p><strong>ty 1.0, vérificateur de types Python d'Astral</strong></p>
+<p>Astral publie la version 1.0 de ty, un vérificateur de types pour Python qui se présente aussi comme serveur de langage. Le passage en 1.0 marque la stabilisation de l'outil, dont le rôle est de signaler les erreurs de typage avant l'exécution du programme. À suivre pour les projets Python de l'établissement, notamment ceux qui servent en SNT.</p>
+<p><a href="https://astral.sh/blog/ty-1.0">https://astral.sh/blog/ty-1.0</a></p>
+<p><strong>Le protocole de données privées d'ATProto passe en bêta publique</strong></p>
+<p>ATProto annonce sur son blog l'ouverture en bêta publique de Spaces, présenté comme son protocole de données privées. Les développeurs peuvent désormais tester ce volet, qui vient s'ajouter à une architecture jusqu'ici centrée sur la publication ouverte. C'est un chantier à connaître pour comprendre où va l'écosystème des réseaux décentralisés.</p>
+<p><a href="https://atproto.com/blog/the-spaces-public-beta-is-now-live">https://atproto.com/blog/the-spaces-public-beta-is-now-live</a></p>
+<p><strong>PocketLLM Lite, application Android pour modèles GGUF hors ligne</strong></p>
+<p>PocketLLM Lite est une application Android open source qui exécute des modèles au format GGUF directement sur le téléphone, sans connexion réseau. Le dépôt est publié sur GitHub. L'intérêt pour un établissement est double : faire tourner un modèle de langue localement et éviter l'envoi de données vers un service distant.</p>
+<p><a href="https://github.com/PocketLLM/pocketllm-lite">https://github.com/PocketLLM/pocketllm-lite</a></p>
+<p><strong>Folkbench, un banc d'essai pour détecter les relais d'API qui dégradent les modèles</strong></p>
+<p>Folkbench est un banc d'essai open source qui vérifie si un relais d'API tiers sert bien le modèle demandé. Les relais bon marché ont un intérêt discret à substituer un modèle plus petit, et sans test spécifique l'utilisateur ne s'en aperçoit pas. L'outil permet donc de contrôler la conformité du service rendu.</p>
+<p><a href="https://www.opensourceprojects.dev/post/folkbench">https://www.opensourceprojects.dev/post/folkbench</a></p>
+<p><strong>ApkStart ouvre un APK sous Windows par double-clic</strong></p>
+<p>ApkStart permet d'ouvrir un fichier APK sous Windows par simple double-clic, sans lancer un émulateur Android complet. Les solutions habituelles imposent en effet un environnement lourd, avec son propre lanceur et sa courbe d'apprentissage. Le projet enregistre l'APK pour l'utiliser comme une application native.</p>
+<p><a href="https://www.opensourceprojects.dev/post/apkstart">https://www.opensourceprojects.dev/post/apkstart</a></p>
+<p><strong>Onshore, solution open source de résidence et de souveraineté des données</strong></p>
+<p>Onshore est publié sur GitHub comme solution open source de résidence et de souveraineté des données. Le projet s'adresse aux organisations qui veulent garder la maîtrise de la localisation de leurs données.</p>
+<p><a href="https://github.com/Onshore-HQ/onshore">https://github.com/Onshore-HQ/onshore</a></p>
+<p><strong>COLMAP reconstruit une scène 3D à partir d'une collection de photos</strong></p>
+<p>COLMAP implémente les méthodes Structure-from-Motion et Multi-View Stereo pour reconstruire une structure 3D à partir de photos d'un même objet, bâtiment ou pièce prises sous des angles légèrement différents. L'outil traite aussi bien les collections d'images ordonnées que désordonnées. Il évite de réimplémenter soi-même toute la chaîne de reconstruction.</p>
+<p><a href="https://www.opensourceprojects.dev/post/colmap">https://www.opensourceprojects.dev/post/colmap</a></p>
+<p><strong>Mailflare : messagerie, agenda et Drive auto-hébergés</strong></p>
+<p>Mailflare réunit en une pile auto-hébergée la messagerie, l'agenda, le partage de fichiers et un lien de réservation public, à installer sur Cloudflare ou via Docker. Le projet répond à l'empilement d'abonnements mensuels qu'entraîne l'ajout d'invitations d'agenda ou de partage de fichiers à une simple boîte mail. Le code est ouvert.</p>
+<p><a href="https://www.opensourceprojects.dev/post/mailflare">https://www.opensourceprojects.dev/post/mailflare</a></p>
+<p><strong>Subscriber.dev, alternative open source à Loops</strong> <em>(suite du 1 décembre)</em></p>
+<p>Déjà évoqué le 1er décembre, Subscriber.dev se présente comme une alternative open source à Loops pour les e-mails d'onboarding et le changelog mensuel. Son auteur, qui développe par ailleurs l'alternative à Trello Kan, dit avoir voulu échapper aux tarifs de Loops ou Customer.io. L'envoi se fait depuis son propre compte via Resend, Postmark, SES ou Cloudflare, sans dépendance à un service unique.</p>
+<p><a href="https://github.com/kanbn/subscriber.dev">https://github.com/kanbn/subscriber.dev</a></p>
+<p><strong>DriveCraft, client open source pour OneDrive, Dropbox, Mega et iCloud</strong> <em>(suite du 1 décembre)</em></p>
+<p>Le projet propose un client unique pour OneDrive, Dropbox, Mega et iCloud, écrit en Rust. Sous le capot, il s'agit d'une surcouche à rclone, qui assure les transferts de fichiers. L'auteur explique avoir voulu se débarrasser du client OneDrive propriétaire qu'il n'utilisait que pour sauvegarder quelques dossiers, et précise que l'outil a été développé avec de l'IA sans être lui-même un logiciel d'IA.</p>
+<p><a href="https://github.com/fballiano/drivecraft">https://github.com/fballiano/drivecraft</a></p>
+<p><strong>Un dépôt recense plus de 70 outils de cybersécurité défensive</strong> <em>(suite du 29 novembre)</em></p>
+<p>Le dépôt BlueTeam-Tools rassemble plus de 70 outils et ressources pour la cybersécurité défensive, là où les conseils se résument souvent à « installez un SIEM et espérez ». Il s'adresse à ceux qui accumulent les journaux sans savoir par où commencer. Hébergé sur GitHub, le projet prolonge un premier signalement du 29 novembre.</p>
+<p><a href="https://www.opensourceprojects.dev/post/blueteam-tools">https://www.opensourceprojects.dev/post/blueteam-tools</a></p>
+<p><strong>Eglantine, émulateur Switch 2 en C++</strong> <em>(suite du 1 décembre)</em></p>
+<p>Déjà évoqué le 1er décembre, Eglantine se présente comme un émulateur de Switch 2 écrit en C++, dérivé d'Eden, Yuzu et Sudachi. Sa présentation met en avant ce qui le distingue de la masse des annonces sur le sujet : une base de code qui fonctionne, un guide de compilation et une compatibilité annoncée que l'on peut tester soi-même.</p>
+<p><a href="https://www.opensourceprojects.dev/post/eglantine">https://www.opensourceprojects.dev/post/eglantine</a></p>
+<p><strong>Un tuteur de langue vocal, local, en 46 lignes de Bash</strong> <em>(suite du 1 décembre)</em></p>
+<p>Le site Autodidacts décrit un tuteur de langue qui fonctionne en parole-à-parole et tourne entièrement en local, le tout en une quarantaine de lignes de Bash. L'intérêt de la démonstration tient à cette contrainte : aucun service distant n'est requis, tout s'exécute sur la machine.</p>
+<p><a href="https://www.autodidacts.io/open-source-local-ai-speech-to-speech-language-tutor/">https://www.autodidacts.io/open-source-local-ai-speech-to-speech-language-tutor/</a></p>
+<p><strong>Prism, alternative open source en Rust à Grok Bot/OpenClaw</strong> <em>(suite du 1 décembre)</em></p>
+<p>Mirantis publie Prism, présenté comme une alternative open source écrite en Rust à Grok Bot et OpenClaw. Le dépôt est hébergé sur GitHub.</p>
+<p><a href="https://github.com/Mirantis/prism">https://github.com/Mirantis/prism</a></p>
+<p><strong>Luna Translator : traduction vocale en temps réel en open source</strong> <em>(suite du 1 décembre)</em></p>
+<p>Déjà signalé le 1er décembre, le projet revient avec un backend Go et des clients Web et iOS pour de l'interprétation en direct. Le cas d'usage annoncé est précis : suivre une conférence dans une langue qu'on ne parle pas, ou s'adresser à un public qui ne partage pas la sienne. Les auteurs opposent leur outil au coût de l'interprétation humaine et aux logiciels de transcription, qui rendent du texte mais pas l'audio traduit dont on a besoin pour suivre.</p>
+<p><a href="https://www.opensourceprojects.dev/post/luna-translator">https://www.opensourceprojects.dev/post/luna-translator</a></p>
+<p><strong>Llama 3.1 8B sous chiffrement homomorphe, à 1,7 token par seconde</strong> <em>(suite du 1 décembre)</em></p>
+<p>La démonstration fait tourner un modèle Llama 3.1 8B sur des données chiffrées de bout en bout, à 1,7 token par seconde. Le chiffrement homomorphe permet de calculer sans jamais déchiffrer, ce qui rend l'inférence possible sur des données qu'on ne veut pas exposer en clair. Le débit annoncé reste très inférieur à celui d'un modèle non chiffré : l'exercice relève de la preuve de faisabilité plus que de l'usage courant.</p>
+<p><a href="https://bel.belfortlabs.com/">https://bel.belfortlabs.com/</a></p>
+<p><strong>Sophon-Realtime v1, un modèle vocal ouvert qui tient compte du ton</strong> <em>(suite du 1 décembre)</em></p>
+<p>Après l'annonce d'hier, Sophon-Realtime v1 se présente comme une famille de modèles vocaux ouverts en full-duplex, conçue pour combler le décalage des assistants qui répondent aux mots sans capter la manière de les dire. Le modèle écoute pendant qu'on parle et prend en compte le ton — ironie, hésitation, soupir avant un « ça va » — pour y répondre d'une seule voix.</p>
+<p><a href="https://www.opensourceprojects.dev/post/sophon-realtime">https://www.opensourceprojects.dev/post/sophon-realtime</a></p>
+<p><strong>Zeroshot : exécuter le processus d'un agent de codage sous forme de graphe</strong> <em>(suite du 1 décembre)</em></p>
+<p>Après l'annonce d'hier, zeroshot part d'un constat courant : un agent à qui l'on confie une fonctionnalité écrit le code puis déclare le travail terminé, même quand ce n'est pas le cas, à mesure que la fenêtre de contexte se remplit et que les exigences se perdent. La réponse de l'outil consiste à exécuter le processus sous forme de graphe, pour que l'agent qui produit le code ne soit plus celui qui le juge.</p>
+<p><a href="https://www.opensourceprojects.dev/post/zeroshot">https://www.opensourceprojects.dev/post/zeroshot</a></p>
+<p><strong>En bref</strong></p>
+<ul>
+<li>OrbTorrent – client BitTorrent natif pour macOS, conscient du VPN — <a href="https://orbtorrent.com/">https://orbtorrent.com/</a></li>
+<li>Reverb, téléchargeur de livres audio auto-hébergé sous licence MIT — <a href="https://www.reddit.com/r/opensource/comments/1y9y2xf/reverb_mitlicensed_selfhosted_audiobook/">https://www.reddit.com/r/opensource/comments/1y9y2xf/reverb_mitlicensed_selfhosted_audiobook/</a></li>
+<li>Kyrn, réseau social Nostr hors ligne pour Android — <a href="https://www.reddit.com/r/opensource/comments/1ya515o/offline_nostr_social_for_android_is_live_open/">https://www.reddit.com/r/opensource/comments/1ya515o/offline_nostr_social_for_android_is_live_open/</a></li>
+<li>Bang Paths, Usenet, and Vi: Open-Source Before the Web – Mary Ann Horton [video] — <a href="https://www.youtube.com/watch?v=0B9opgQTWXQ">https://www.youtube.com/watch?v=0B9opgQTWXQ</a></li>
+<li>AWS Reveals Open-Weight Model Ergo — <a href="https://huggingface.co/Amazon-FMR/Ergo">https://huggingface.co/Amazon-FMR/Ergo</a></li>
+<li>Show HN: Legroom – Open-source Mac cleaner where everything goes to the Trash — <a href="https://github.com/rafabittt/legroom">https://github.com/rafabittt/legroom</a></li>
+<li>Show HN: GTM Skills – open-source go-to-market skills for Claude Code — <a href="https://github.com/getrunbase/gtm-skills">https://github.com/getrunbase/gtm-skills</a></li>
+<li>OpenMono: The open-source mono font — <a href="https://openmono.com/">https://openmono.com/</a></li>
+<li>Langium is an open source language engineering tool with first-class support for the Language Server Protocol — <a href="https://langium.org/">https://langium.org/</a></li>
+<li>State of Open Source on Hugging Face: Fall 2026 — <a href="https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026">https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026</a></li>
+<li>Collecte de fonds Kdenlive pour 2027 — <a href="https://www.reddit.com/r/opensource/comments/1yaf9be/kdenlive_fundraiser_for_2027/">https://www.reddit.com/r/opensource/comments/1yaf9be/kdenlive_fundraiser_for_2027/</a></li>
+<li>Amazon releases open-weight AI model as potential China crackdown looms — <a href="https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html">https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html</a></li>
+<li>GTA 6 et la militarisation des droits d'auteur — <a href="https://www.reddit.com/r/opensource/comments/1yafakm/gta_6_and_the_weaponization_of_copyright/">https://www.reddit.com/r/opensource/comments/1yafakm/gta_6_and_the_weaponization_of_copyright/</a></li>
+<li>Capture d'écran : outil PrtSc gratuit pour Windows et Linux. Sélectionnez, annotez, épinglez au-dessus, ou enregistrez en GIF/MP4 (Rust, 1,3 Mo exe) — <a href="https://www.reddit.com/r/opensource/comments/1y9uxyf/screen_capture_free_prtsc_tool_for_windows_and/">https://www.reddit.com/r/opensource/comments/1y9uxyf/screen_capture_free_prtsc_tool_for_windows_and/</a></li>
+<li>How HN: Veilix – Open-source email aliases, no password, passkey recovery — <a href="https://github.com/VeilixHQ/Veilix">https://github.com/VeilixHQ/Veilix</a></li>
+<li>Show HN: Automata Mono, a fork of Roboto Mono with redrawn glyphs — <a href="https://github.com/nanxstats/automata-mono">https://github.com/nanxstats/automata-mono</a></li>
+<li>Open Source Theater: How to Fake a Multinational on a Hobby Budget — <a href="https://jcoffey.dev/articles/open-source-theater/">https://jcoffey.dev/articles/open-source-theater/</a></li>
+<li>Self-hosted feedback portal for feature requests and suggestions — <a href="https://www.opensourceprojects.dev/post/fider">https://www.opensourceprojects.dev/post/fider</a></li>
+<li>Show HN: OpenTodo – free, open-source, self-hosted task manager — <a href="https://open-todo.app/">https://open-todo.app/</a></li>
+<li>New open source prediction repo by Playfair — <a href="https://github.com/Playfair-Technologies/playfair-open-api/tree/main">https://github.com/Playfair-Technologies/playfair-open-api/tree/main</a></li>
+<li>Pour les fans d'IA locales, nous avons lancé notre section matériel et vous pouvez choisir de naviguer par ensembles complets ou par composants individuels ! N'hésitez pas à y jeter un œil et à nous donner vos retours :) — <a href="https://www.reddit.com/r/LovingOpenSourceAI/comments/1ya9vkn/for_local_ai_fans_we_launched_our_hardware/">https://www.reddit.com/r/LovingOpenSourceAI/comments/1ya9vkn/for_local_ai_fans_we_launched_our_hardware/</a></li>
+<li>Agentic Coding Killed Open Source — <a href="https://theelandor.github.io/posts/open-source/">https://theelandor.github.io/posts/open-source/</a></li>
+<li>NRC issues licence for first commercial laser enrichment plant — <a href="https://world-nuclear-news.org/articles/nrc-issues-licence-for-worlds-first-commercial-laser-enrichment-plant">https://world-nuclear-news.org/articles/nrc-issues-licence-for-worlds-first-commercial-laser-enrichment-plant</a></li>
+<li>Can open-weight models reverse-engineer a stripped Rust binary? — <a href="https://www.eiken.dev/blog/2026/11/can-open-weight-models-reverse-engineer-a-stripped-rust-binary/">https://www.eiken.dev/blog/2026/11/can-open-weight-models-reverse-engineer-a-stripped-rust-binary/</a></li>
+<li>AI won't kill open source. It'll just work the maintainers into the ground — <a href="https://www.theregister.com/columnists/2026/12/01/ai-wont-kill-open-source-itll-just-work-the-maintainers-into-the-ground/5313261">https://www.theregister.com/columnists/2026/12/01/ai-wont-kill-open-source-itll-just-work-the-maintainers-into-the-ground/5313261</a></li>
+<li>Show HN: Tacie – Open source app that finds answers in team tools mid-meeting — <a href="https://github.com/basejb/tacie">https://github.com/basejb/tacie</a></li>
+<li>British government plans to require TV licence to watch Netflix, Disney+ — <a href="https://petition.parliament.uk/petitions/769762">https://petition.parliament.uk/petitions/769762</a></li>
+<li>TangerineLinux — Convertisseur de fichiers radial hors ligne &amp; Actions rapides pour Linux — <a href="https://www.reddit.com/r/opensource/comments/1y9cci5/tangerinelinux_offline_radial_file_converter/">https://www.reddit.com/r/opensource/comments/1y9cci5/tangerinelinux_offline_radial_file_converter/</a></li>
+<li>Open source extension to save AI chats locally or on Obsidian — <a href="https://github.com/mdrzn/getAnamne">https://github.com/mdrzn/getAnamne</a></li>
+<li>Private vulnerability reporting is reshaping open source security on GitHub — <a href="https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/">https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/</a></li>
+<li>Roc version 0.1.0, eight years in the making — <a href="https://rtfeldman.com/roc-0.1.0">https://rtfeldman.com/roc-0.1.0</a></li>
+<li>I built a open source firewall for AI agents because prompts aren't security — <a href="https://quaspar.com/technologies/charavyuha">https://quaspar.com/technologies/charavyuha</a></li>
+<li>Chinese giants use only local tech on best open-weight model to date — <a href="https://www.theregister.com/ai-and-ml/2026/11/30/chinese-giants-use-only-local-tech-on-best-open-weight-model-to-date/5313239">https://www.theregister.com/ai-and-ml/2026/11/30/chinese-giants-use-only-local-tech-on-best-open-weight-model-to-date/5313239</a></li>
+<li>Show HN: Call Santa – open-source real-time video calls with an AI Santa — <a href="https://callsantaclaus.app/">https://callsantaclaus.app/</a></li>
+<li>Show HN: Theo Notes – open-source alternative to Apple Notes and Obsidian — <a href="https://github.com/jankutschera/theonotes">https://github.com/jankutschera/theonotes</a></li>
+<li>Fluxer is a free, open-source Discord alternative — <a href="https://fluxer.com">https://fluxer.com</a></li>
+<li>The Open Source AI Definition — <a href="https://opensource.org/ai/open-source-ai-definition">https://opensource.org/ai/open-source-ai-definition</a></li>
+<li>Open Source May Be More Important — <a href="https://blog.almaer.com/open-source-may-be-more-important-than-ever/">https://blog.almaer.com/open-source-may-be-more-important-than-ever/</a></li>
+<li>Show HN: MiniMail, an open source alternative to Spark email — <a href="https://minimail.tech/">https://minimail.tech/</a></li>
+<li>AI Video Editor, Open Source – Arrumo — <a href="https://github.com/aidevs-pt/arrumo-video-editor">https://github.com/aidevs-pt/arrumo-video-editor</a></li>
+<li>Show HN: Open-source pytrends alternative with Google Ads anchor calibration — <a href="https://github.com/meka-im/google-trends-for-agent">https://github.com/meka-im/google-trends-for-agent</a></li>
+<li>Amazon Ergo Open Source — <a href="https://twitter.com/jeffbezos/status/2127828099622695164">https://twitter.com/jeffbezos/status/2127828099622695164</a></li>
+<li>Russet is an open-source Rust FUSE server for plain and encrypted APFS on Linux — <a href="https://github.com/thatjuan/russet">https://github.com/thatjuan/russet</a></li>
+<li>Show HN: Device, a free open-source DAW for Mac, Windows and Linux — <a href="https://devicedaw.github.io/">https://devicedaw.github.io/</a></li>
+<li>Rebuilt StreetReaderAI Is Now Open Source — <a href="https://makeabilitylab.cs.washington.edu/news/rebuilt-streetreaderai-is-now-open-source/">https://makeabilitylab.cs.washington.edu/news/rebuilt-streetreaderai-is-now-open-source/</a></li>
+<li>FujiKit – Open-source Fujifilm X-series protocol spec, Swift SDK, and CLI — <a href="https://github.com/maam00/fujikit">https://github.com/maam00/fujikit</a></li>
+<li>Project 7999, the open source origami PCB topping the "PCB Golf" competition — <a href="https://twitter.com/CapacitAnas/status/2127115374500196798">https://twitter.com/CapacitAnas/status/2127115374500196798</a></li>
+<li>Ow HN: Envelock – Open-source PHP code protection, now supporting PHP 8.6 — <a href="https://github.com/miguelenred/envelock">https://github.com/miguelenred/envelock</a></li>
+<li>Uncovering Hidden TCP Throttling in the Linux Kernel — <a href="https://www.cdn77.com/blog/debugging-nginx-linux-contribution">https://www.cdn77.com/blog/debugging-nginx-linux-contribution</a></li>
+<li>Cinematic RAW Studio - (CRAW) format vidéo RAW sans perte — <a href="https://www.reddit.com/r/opensource/comments/1y90nis/cinematic_raw_studio_craw_lossless_raw_video/">https://www.reddit.com/r/opensource/comments/1y90nis/cinematic_raw_studio_craw_lossless_raw_video/</a></li>
+<li>Show HN: ChargeSurf, an open-source battery charge limiter for macOS 27 — <a href="https://github.com/mirakoz/ChargeSurf">https://github.com/mirakoz/ChargeSurf</a></li>
+<li>Polytoria Goes Open Source — <a href="https://blog.polytoria.com/polytoria-goes-open-source/">https://blog.polytoria.com/polytoria-goes-open-source/</a></li>
+<li>Show HN: CybeDefend – Open-source Snyk alternative — <a href="https://github.com/CybeDefend/cybedefend">https://github.com/CybeDefend/cybedefend</a></li>
+<li>Open source firmware for the Zoyi oscilloscope — <a href="https://www.eevblog.com/forum/testgear/openosc/">https://www.eevblog.com/forum/testgear/openosc/</a></li>
+<li>Open-source, GPU-first EM simulation and automated meshing for KiCad — <a href="https://github.com/0xSufi/fieldforge">https://github.com/0xSufi/fieldforge</a></li>
+<li>Show HN: Leaderboard of the most popular open-source developers and projects — <a href="https://git-star-ranking.com/">https://git-star-ranking.com/</a></li>
+<li>Homomorphically Encrypted Llama3-8B at 2 tokens/sec — <a href="https://www.jeremykun.com/2026/11/30/belfort-fhe-llama/">https://www.jeremykun.com/2026/11/30/belfort-fhe-llama/</a></li>
+<li>Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs — <a href="https://github.com/QuixiAI/nvdriver">https://github.com/QuixiAI/nvdriver</a></li>
+<li>AI made open source fun again — <a href="https://ben.balter.com/2026/11/15/ai-made-open-source-fun-again/">https://ben.balter.com/2026/11/15/ai-made-open-source-fun-again/</a></li>
+<li>RawLens - apporter un traitement RAW de prochaine génération à un appareil photo open-source — <a href="https://www.reddit.com/r/opensource/comments/1y90d1y/rawlens_bringing_nextgen_raw_processing_to_an/">https://www.reddit.com/r/opensource/comments/1y90d1y/rawlens_bringing_nextgen_raw_processing_to_an/</a></li>
+<li>J'ai construit un outil en ligne de commande pour un partage de fichiers simple via QUIC écrit en C++ — <a href="https://www.reddit.com/r/opensource/comments/1y9dlix/ive_built_cli_tool_for_simple_file_sharing_over/">https://www.reddit.com/r/opensource/comments/1y9dlix/ive_built_cli_tool_for_simple_file_sharing_over/</a></li>
+<li>Bienvenue sur r/LovingOpenSourceAI — <a href="https://www.reddit.com/r/LovingOpenSourceAI/comments/1y9m3sk/welcome_to_rlovingopensourceai/">https://www.reddit.com/r/LovingOpenSourceAI/comments/1y9m3sk/welcome_to_rlovingopensourceai/</a></li>
+<li>Is software dead? gauzzaDocs – an open source office suite for agents — <a href="https://mattgauzza.github.io/gauzzaDocs/">https://mattgauzza.github.io/gauzzaDocs/</a></li>
+<li>Aide à la théorie musicale pour les accords et les gammes — <a href="https://www.reddit.com/r/opensource/comments/1y9apz4/music_theory_helper_for_chord_and_scale/">https://www.reddit.com/r/opensource/comments/1y9apz4/music_theory_helper_for_chord_and_scale/</a></li>
+<li>J'ai créé un gestionnaire de téléchargement qui vous guide à travers tout le processus de téléchargement (liens courts, captchas, fichiers partiels, archives, etc.) — <a href="https://www.reddit.com/r/opensource/comments/1y9160w/i_made_a_download_manager_that_takes_you_through/">https://www.reddit.com/r/opensource/comments/1y9160w/i_made_a_download_manager_that_takes_you_through/</a></li>
+</ul>
+<h2>Divers</h2>
+<ul>
+<li>Show HN: Open-Source Shadcn Chart Generator — <a href="https://github.com/ShadcnDeck/chartcn-shadcn-chart-generator">https://github.com/ShadcnDeck/chartcn-shadcn-chart-generator</a></li>
+<li>Nouveau Projet en Vedette (Fil Hebdomadaire) — <a href="https://www.reddit.com/r/opensource/comments/1y92jq9/new_project_showcase_weekly_thread/">https://www.reddit.com/r/opensource/comments/1y92jq9/new_project_showcase_weekly_thread/</a></li>
+</ul>]]></content:encoded>
+</item>
 <item>
 <title>r/opensource — mardi 1 décembre 2026</title>
 <link>https://opware2000.github.io/veille/editions/opensource/2026-12-01.html</link>

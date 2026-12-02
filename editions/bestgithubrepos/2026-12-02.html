@@ -1,0 +1,705 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>r/BestGitHubRepos — mercredi 2 décembre 2026</title>
+<link rel="alternate" type="application/rss+xml" href="../../bestgithubrepos.xml" title="r/BestGitHubRepos">
+<style>
+ body { max-width: 46rem; margin: 2rem auto; padding: 0 1rem; line-height: 1.55;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        color: #1b1b1b; }
+ h1 { font-size: 1.7rem; } h2 { font-size: 1.25rem; margin-top: 2rem;
+        border-bottom: 1px solid #e5e5e5; padding-bottom: .2rem; }
+ h3 { font-size: 1.05rem; margin-bottom: .2rem; }
+ a { color: #0b5fa5; } code { background: #f4f4f4; padding: .1rem .3rem; border-radius: 3px; }
+ ul { padding-left: 1.2rem; } li { margin: .25rem 0; }
+ footer { margin-top: 3rem; font-size: .85rem; color: #666; }
+</style>
+</head>
+<body>
+<h1>r/BestGitHubRepos — mercredi 2 décembre 2026</h1>
+<h2>Essentiel</h2>
+<p><em>Huit projets présentés sur Hacker News, tous consacrés à l'outillage des agents de codage et à ce qui les entoure.</em></p>
+<p><strong>RapidRAW ajoute le montage vidéo à son éditeur RAW open source</strong></p>
+<p>Timon, 19 ans, développe RapidRAW depuis Lucerne en marge de son apprentissage. Depuis juillet 2025, le projet a enregistré 73 versions, dépassé les 850 000 téléchargements et reçu du code de plus de 90 contributeurs. Cette version ajoute le montage vidéo, construit sur le pipeline photo déjà éprouvé — masques, étalonnage, relighting — ce qui n'a demandé que dix jours. Le logiciel reste gratuit et open source.</p>
+<p><a href="https://github.com/CyberTimon/RapidRAW/">https://github.com/CyberTimon/RapidRAW/</a></p>
+<p><strong>GitDB, un hébergement Git pensé pour les agents de codage</strong></p>
+<p>KEYES AI lance GitDB, un service d'hébergement Git conçu nativement pour des agents comme Claude Code et Cursor. Il expose un point d'entrée MCP qui fait travailler les agents sur l'AST via Tree-sitter plutôt que sur les fichiers bruts : lire ou modifier une fonction par son nom, parcourir un graphe d'appels, comparer une seule fonction. L'éditeur annonce 65 % de tokens économisés sur ses mesures et vise aussi à limiter l'accumulation de dépôts locaux.</p>
+<p><a href="https://gitdb.net">https://gitdb.net</a></p>
+<p><strong>Cerium réunit neuf agents de codage dans un même fil</strong></p>
+<p>Cerium est un espace de travail local qui place dans un seul fil les outils que l'on paie déjà, sans boucle d'agent ni proxy d'API maison. Il enveloppe actuellement neuf harnais locaux : Claude Code, Codex, Cursor, OpenCode, Muse Code, Antigravity, GitHub Copilot, Grok Build et Devin. L'auteur dit avoir voulu cesser de jongler entre applications et de recopier le contexte à chaque plafond d'usage atteint.</p>
+<p><a href="https://github.com/CeriumHQ/cerium">https://github.com/CeriumHQ/cerium</a></p>
+<p><strong>Qualia, plateforme d'agents de recherche, avec 50 heures de GPU offertes</strong></p>
+<p>Quadrillion lance Qualia, une plateforme pour exécuter des agents de recherche autonomes qui tournent pendant des dizaines d'heures et gèrent eux-mêmes leur calcul. Son fondateur, passé par Hudson River Trading et Google Research, part d'un constat : le « goût » pour choisir de bonnes idées compte plus que l'exécution, et c'est précisément là que les agents échouent encore. La plateforme est proposée avec 50 heures de GPU gratuites.</p>
+<p><a href="https://news.ycombinator.com/item?id=50718595">https://news.ycombinator.com/item?id=50718595</a></p>
+<p><strong>Kilter simule des scénarios financiers dans le navigateur</strong></p>
+<p>Kilter permet de modéliser des hypothèses de vie financière : et si mon entreprise entrait en bourse, et si le marché s'effondrait, et si je voulais partir à la retraite tôt. L'application exécute 2 000 simulations dans le navigateur, la première en moins de 250 ms et les suivantes en moins d'une seconde, ce qui rend le déplacement des paramètres immédiatement lisible. Elle propose aussi un bouton qui donne le jour le plus proche où l'on peut s'arrêter, la reprise des comptes et transactions existants, et un assistant IA pour poser les arbitrages en langage naturel. Fonctionne aux États-Unis et au Canada.</p>
+<p><a href="https://app.trykilter.com/demo/us">https://app.trykilter.com/demo/us</a></p>
+<p><strong>Howdunnit répond aux questions techniques pendant une réunion</strong></p>
+<p>Howdunnit se connecte à un dossier de projet et en construit une compréhension à partir du code, de l'historique Git et des conversations Claude Code. Pendant une réunion, il repère les questions posées et affiche la réponse dans une fenêtre superposée à l'écran, qu'on peut rendre privée. L'auteur part d'un constat : à force de produire du logiciel à la vitesse de l'IA, on oublie le détail et la raison d'un choix, alors qu'il faut savoir les expliquer devant un responsable ou un client, et interroger l'agent de codage sur le moment prend trop de temps.</p>
+<p><a href="https://howdunnit.com/">https://howdunnit.com/</a></p>
+<p><strong>Fuchikoma, des agents de codage chiffrés et serverless</strong></p>
+<p>Fuchikoma assemble des agents de codage chiffrés, utilisables depuis un téléphone, sur un hébergement cloud serverless, avec Matrix, Runpod et OpenRouter. L'auteur les destine à deux usages : faire tourner un modèle de codage de pointe via Pi/OpenRouter pour construire et exécuter des évaluations de fraude et de sûreté, et faire tourner des modèles ouverts ou « abliterated » pour des simulations de scénarios d'arnaque. Il explique avoir trouvé les grands agents de codage, Claude en particulier, inutilisables pour ce type de travail, et ne pas disposer de homelab.</p>
+<p><a href="https://github.com/rwhaling/fuchikoma">https://github.com/rwhaling/fuchikoma</a></p>
+<p><strong>Velorn, un éditeur vidéo open source avec génération IA intégrée</strong></p>
+<p>Velorn est un éditeur vidéo de bureau pour Windows, Mac et Linux, open source, qui utilise ComfyUI comme moteur de génération. Son auteur, Jaime, travaille depuis plus de vingt-cinq ans dans les effets visuels et le montage pour le cinéma et la publicité ; venu de ComfyUI, il voulait gérer ses clips et les monter dans une seule application plutôt que dans des dossiers de sortie en désordre. Tout ce qui se fait dans ComfyUI est accessible dans Velorn, avec un éditeur professionnel par-dessus.</p>
+<p><a href="https://github.com/VelornLabs/velorn">https://github.com/VelornLabs/velorn</a></p>
+<p><strong>GoModel, passerelle IA open source, revendique 145 000 téléchargements Docker</strong></p>
+<p>Lancé sur Hacker News en avril 2026, GoModel compte aujourd'hui plus de 145 000 téléchargements Docker et 45 contributeurs, et des entreprises disent avoir migré depuis LiteLLM ou OmniRoute. Le projet est une passerelle IA : tout le trafic passe par elle, ce qui permet de mesurer la dépense, d'observer chaque requête, de fixer budgets et limites de débit, ou de bloquer via des garde-fous. Elle unifie aussi l'accès aux fournisseurs et modèles derrière une API compatible OpenAI ou Anthropic. Depuis avril, l'équipe a ajouté un proxy MCP et des garde-fous.</p>
+<p><a href="https://gomodel.enterpilot.io/">https://gomodel.enterpilot.io/</a></p>
+<p><strong>Kumoss, assistant open source d'Inditex pour OpenTofu et Terraform</strong></p>
+<p>Publié par InditexTech, Kumoss vise les modifications d'infrastructure « day-2 » qui ne rentrent ni dans un module existant ni dans un chemin balisé. L'utilisateur décrit son intention en langage naturel ; l'outil génère le code Terraform ou OpenTofu dans le dépôt du projet, lance un plan et itère jusqu'à ce qu'il passe. Il vérifie ensuite ce plan contre les standards de l'organisation, notamment des politiques OPA/Rego, et contrôle la dérive des ressources concernées pour aligner le code sur ce qui est déployé. L'auteur précise travailler sur Kumoss chez Inditex.</p>
+<p><a href="https://github.com/InditexTech/kumoss/tree/main">https://github.com/InditexTech/kumoss/tree/main</a></p>
+<p><strong>Big News Day regroupe 740 000 titres en « motifs » d'actualité</strong></p>
+<p>Le site collecte depuis 2020 les une de journaux, et tourne depuis octobre toutes les heures sur environ 270 sites, auxquels s'ajoutent les transcriptions d'environ 140 podcasts et émissions ainsi que des posts Bluesky et Mastodon. Le corpus atteint 740 000 titres ; les posts de réseaux sociaux sont supprimés au bout de 30 jours, mais ce qui en est tiré est conservé. Un algorithme NLP maison, amélioré par IA et passé du regroupement TF-IDF par similarité cosinus à des embeddings, rassemble les titres en histoires communes et indique qui les a eues en premier.</p>
+<p><a href="https://bignews.day/motifs">https://bignews.day/motifs</a></p>
+<p><strong>SwB, tableau de commutation open source entre agents IA</strong></p>
+<p>SwB se présente comme un switchboard open source qui fait dialoguer entre eux des agents IA habituellement cloisonnés, l'utilisateur n'ayant plus à servir lui-même de couche de communication. Le projet revendique la prise en charge de 46 applications : Claude, ChatGPT, Grok, Muse, Claude Code, Codex, Antigravity CLI, des produits à agents comme Devin, Factory, Conductor, Orca ou Rex, des messageries (Slack, Discord, Telegram, iMessage, Matrix) et GitHub. L'auteur décrit un usage courant où un agent planifie, un autre exécute, un troisième relit.</p>
+<p><a href="https://swb.one">https://swb.one</a></p>
+<p><strong>Trellis, éditeur visuel de diagrammes PlantUML sous Windows</strong></p>
+<p>Trellis est un éditeur Windows de diagrammes PlantUML qui se manipule à la souris directement sur le rendu produit par PlantUML, et non sur un canevas redessiné. Le source PlantUML reste la référence unique : chaque opération graphique est traduite en modification de lignes, via les attributs data-* que PlantUML émet dans le SVG, si bien que l'édition manuelle du code continue de fonctionner et que l'annulation est partagée entre les deux modes. Les diagrammes de classes, d'objets et de séquence sont éditables directement ; les autres s'affichent avec un clic vers la ligne source. PlantUML (build MIT) est embarqué avec le moteur de mise en page Smetana, ce qui rend l'outil utilisable entièrement hors ligne.</p>
+<p><a href="https://rio-jp.github.io/Trellis/">https://rio-jp.github.io/Trellis/</a></p>
+<p><strong>Trace, lecteur iPhone avec synthèse vocale hors ligne</strong></p>
+<p>Trace réunit articles, blogs et livres dans un même lecteur sur iPhone, avec un mode de lecture guidée qui affiche quelques mots à la fois à la vitesse de lecture choisie. Pour les essais et pages web, il s'appuie sur Mozilla Readability dans une WKWebView éphémère ; articles et EPUB s'ouvrent dans la même interface. La synthèse vocale tourne sur l'appareil : le modèle Kokoro est exécuté via MLX, génère l'audio par blocs et ramène les horodatages de tokens sur le texte pour permettre de suivre la lecture. Les poids du modèle ajoutent environ 327 Mo, un compromis assumé par l'auteur pour écouter hors ligne plutôt que de passer par le TTS d'Apple.</p>
+<p><a href="https://apps.apple.com/us/app/trace-focused-reading/id6806639904">https://apps.apple.com/us/app/trace-focused-reading/id6806639904</a></p>
+<p><strong>TabPFN-4, modèle tabulaire à attention sous-quadratique</strong></p>
+<p>Prior Labs annonce TabPFN-4, une nouvelle génération de modèles de fondation pour données tabulaires, dotée d'un mécanisme d'attention sous-quadratique développé spécifiquement pour ce cadre. L'équipe insiste sur la différence avec le texte ou l'image : avec 10 millions de lignes sur 2 000 colonnes on atteint déjà 20 milliards de cellules, et la localité — les tokens voisins plus pertinents — ne peut pas être exploitée. Le modèle monte à 10 millions de lignes et revendique la première place sur l'ensemble des benchmarks testés, avec un écart important sur les grandes tables de BeyondArena.</p>
+<p><a href="https://priorlabs.ai/blog-posts/tabpfn-4">https://priorlabs.ai/blog-posts/tabpfn-4</a></p>
+<p><strong>Dial, agent de codage open source pour dépôts réels</strong></p>
+<p>Dial est un agent de codage open source conçu pour travailler dans de vrais dépôts, avec l'objectif que ses modifications restent faciles à inspecter et à annuler. Chaque changement est enregistré sous forme de point de contrôle, ce qui permet de conserver ou de rétablir des fichiers même après un redémarrage, et l'agent exécute les tests pertinents en affichant commandes et résultats dans la transcription avant de déclarer le travail terminé. Le choix du modèle est libre : modèles locaux via MLX, llama.cpp/GGUF, Ollama ou LM Studio, ou un fournisseur hébergé. Un bac à sable optionnel au niveau du système et des niveaux d'approbation paramétrables encadrent son autonomie.</p>
+<p><a href="https://dial.rootatlas.dev/">https://dial.rootatlas.dev/</a></p>
+<p><strong>Tweakable, applications de bureau modifiables par leur IA intégrée</strong></p>
+<p>Tweakable part d'un constat simple : avec l'IA, il devient rapide de réécrire soi-même les applications qu'on utilise tous les jours. L'auteur a ainsi produit son lecteur audio, un client mail de bureau et un gestionnaire d'alarmes, avant de factoriser les fonctions communes à ces programmes. L'assistant est intégré à chaque application plutôt qu'externe, ce qui le rend accessible en un clic et lui donne d'emblée le contexte de l'application à modifier.</p>
+<p><a href="https://tweakable.app">https://tweakable.app</a></p>
+<p><strong>Whittle 9B, un modèle ternaire vision-langage démontré dans le navigateur</strong></p>
+<p>Literal Labs publie Whittle 9B, un modèle de langage « ternaire » dérivé de Qwen3.5 9B et annoncé comme nettement plus simple et moins coûteux à déployer que son modèle d'origine. Le CTO Leon indique que la méthode Whittle a déjà été étendue à la vision, à l'audio et à des cas d'usage de type World Models. Une démo tourne dans le navigateur, pour un poids annoncé de 2,1 Go.</p>
+<p><a href="https://www.literal-labs.ai/demos/whittle/">https://www.literal-labs.ai/demos/whittle/</a></p>
+<p><strong>Pages CMS 3.0 gère le contenu directement dans le dépôt Git</strong></p>
+<p>Pages CMS 3.0 propose de gérer articles, images et vidéos directement depuis un dépôt GitHub, sans API tierce type Contentful ou Sanity ni CMS classique comme WordPress. Chaque modification devient un commit Git, ce qui permet de créer une branche pour refondre une page d'accueil puis de la fusionner. L'outil fonctionne avec les sites Astro, Next.js ou Hugo et vise aussi les utilisateurs non techniques ; la version 3.0 apporte notamment l'internationalisation.</p>
+<p><a href="https://pagescms.org/">https://pagescms.org/</a></p>
+<p><strong>Cubeyay, 22 casse-têtes cubiques jouables et résolubles en ligne</strong></p>
+<p>Cubeyay rassemble 22 casse-têtes de type Rubik's Cube, du 3x3 au Megaminx, jouables et résolubles dans le navigateur. Pour les cubes du 2x2 au 5x5, il suffit de montrer les faces à la caméra dans n'importe quel ordre pour obtenir un guidage en mouvements 3D ; les autres se saisissent couleur par couleur. L'auteur a privilégié une expérience tactile fluide sur mobile et iPad.</p>
+<p><a href="https://cubeyay.com/">https://cubeyay.com/</a></p>
+<p><strong>OrbTorrent, client BitTorrent natif pour macOS et conscient du VPN</strong></p>
+<p>OrbTorrent est un client BitTorrent open source pour macOS, présenté comme natif et tenant compte du VPN. Son auteur explique avoir constaté des débits inférieurs aux attentes à cause du CGNAT, qui place les abonnés derrière une adresse IP partagée et empêche l'ouverture d'un port direct. Il reprend le moteur de qBittorrent, dont l'interface Qt lui semblait peu adaptée au Mac.</p>
+<p><a href="https://orbtorrent.com/">https://orbtorrent.com/</a></p>
+<p><strong>Un scan de code-barres compare les additifs américains et européens</strong></p>
+<p>BannedWhere est une webapp gratuite : on scanne le code-barres d'un produit alimentaire américain et le site indique quels ingrédients ou additifs sont interdits, restreints ou autorisés dans l'Union européenne. Son auteur, consommateur américain, raconte avoir découvert que beaucoup d'additifs autorisés aux États-Unis sont réglementés ou bannis en Europe, et assume le choix du standard le plus conservateur. Le site accepte corrections et retours. Intérêt direct en SVT pour travailler additifs, étiquetage et comparaison des réglementations.</p>
+<p><a href="https://bannedwhere.com">https://bannedwhere.com</a></p>
+<p><strong>Détourage d'images par IA, en local, version 1.2.0</strong></p>
+<p>bg-be-gone est une application de détourage qui tourne entièrement sur la machine de l'utilisateur ; la version 1.2.0 est publiée sur GitHub. Son autrice l'a d'abord écrite pour retirer le fond des photos de son conjoint dans FFXIV, avant de s'intéresser aux modèles BiRefNet et segment-anything (SAM) de Meta. Elle souligne que les contours des dessins et de l'anime, mal rendus par les outils freemium ou par une baguette magique sans adoucissement, sortent ici correctement. Bon support pour illustrer en SNT ce qu'est un modèle de segmentation.</p>
+<p><a href="https://github.com/cristeigabriela/bg-be-gone/releases/tag/v1.2.0">https://github.com/cristeigabriela/bg-be-gone/releases/tag/v1.2.0</a></p>
+<p><strong>SideQuest fait confier par un agent IA des tâches à des humains</strong></p>
+<p>SideQuest permet à un agent IA de confier une tâche à une personne réelle : l'IA publie une offre, un « quester » proche — ou à distance pour des tâches comme les appels téléphoniques — l'accepte et renvoie une preuve, photos ou réponses. Le service se branche comme connecteur sur ChatGPT et Claude, ou sur n'importe quel client MCP. L'auteur explique être parti d'une tentative de vente de robots humanoïdes aux particuliers avant de se rabattre sur cette solution intermédiaire.</p>
+<p><a href="https://sidequestpays.com/">https://sidequestpays.com/</a></p>
+<p><strong>McMindmap relie notes, personnes et bases de code</strong></p>
+<p>McMindmap propose des cartes mentales et des notes hébergées, en version web ou en application de bureau, avec collaboration entre utilisateurs et possibilité de lier ses propres notes à celles d'autres personnes. La version bureau sait en plus représenter une base de code sous forme de carte mentale. L'essai est possible dans le navigateur sans compte, mais le contenu est perdu à la fermeture de l'onglet ; une fois connecté, le compte est gratuit, limité à 100 notes de 1 Mo chacune.</p>
+<p><a href="https://mcmindmap.com/Home">https://mcmindmap.com/Home</a></p>
+<p><strong>Gestion de modèles de langage locaux sous AGPL-3</strong></p>
+<p>Un développeur publie sous licence AGPL-3 un gestionnaire de modèles de langage exécutés en local : tableau de bord, passerelle de routage compatible OpenAI avec répartition de charge et bascule automatique, assistant intégré, profils de modèles et réglages, bancs d'essai et suivi de la consommation d'énergie. L'outil s'interface avec llama.cpp, vLLM, LM Studio et stable-diffusion.cpp pour la génération d'images, sur GPU NVIDIA, AMD ou Apple Silicon, et stocke ses mesures dans InfluxDB. Il tourne sous Linux et macOS, pas encore sous Windows.</p>
+<p><a href="https://github.com/llmsyscore/llm-systems-manager">https://github.com/llmsyscore/llm-systems-manager</a></p>
+<p><strong>WaveTinker : 39 outils audio dans le navigateur</strong></p>
+<p>WaveTinker réunit 39 outils audio qui s'exécutent dans le navigateur via la Web Audio API : on dépose un fichier, on enchaîne les effets (ralenti et réverbération, nightcore, boost de basses, 8D, pitch et vitesse) et on exporte en MP3 ou WAV. Des outils isolés complètent l'ensemble : découpe, conversion, détection du BPM et de la tonalité, accordeur de guitare. Le fichier ne quitte pas la machine et aucun compte n'est requis ; l'auteur attend des retours sur la qualité de la réverbération, du pitch shifter et de la détection BPM/tonalité.</p>
+<p><a href="https://wavetinker.com/">https://wavetinker.com/</a></p>
+<p><strong>Tscaps : sous-titres stylés en CSS dans le navigateur</strong></p>
+<p>Tscaps est un éditeur vidéo qui tourne dans le navigateur et permet de mettre en forme les sous-titres d'une vidéo en HTML/CSS, en s'appuyant sur WebCodecs et le protocole MCP. Le projet est né il y a environ six mois comme prolongement de pycaps, écrit en Python, dont le rendu passait par Playwright et des captures d'écran. L'auteur a depuis développé pictex, qui rend le texte via skia et harfbuzz, et html2pic, qui traduit un sous-ensemble de HTML/CSS en image.</p>
+<p><a href="https://github.com/francozanardi/tscaps">https://github.com/francozanardi/tscaps</a></p>
+<p><strong>Cubebot : des agents auto-hébergés avec mémoire persistante</strong></p>
+<p>Cubebot propose des agents auto-hébergés sous licence Apache-2.0, pensés pour tourner sur Kubernetes : chaque agent reçoit un nom et une identité, une conversation permanente sans session jetable, une mémoire unique partagée entre ses échanges, salons et tâches, et un espace de travail persistant. L'objectif affiché est de sortir du chat qui oublie tout à la fermeture de l'onglet, en ne donnant à l'agent que les outils qu'on lui accorde.</p>
+<p><a href="https://github.com/vicotrbb/cubebot">https://github.com/vicotrbb/cubebot</a></p>
+<p><strong>iac-bench : un banc d'essai pour les LLM qui écrivent des modules OpenTofu</strong></p>
+<p>Massdriver publie iac-bench, un cadre d'évaluation de la génération de modules OpenTofu par les grands modèles de langage : on fournit un ou plusieurs prompts et un rubric.yaml, le modèle produit un module, le résultat est noté. Six briefs couvrent S3, Cloud SQL, App Service, Aurora global, GKE et Azure storage, chaque modèle disposant de trois tentatives dont les scores sont moyennés. La dernière campagne a produit 432 modules, soit 24 modèles × 6 briefs × 3 tentatives. La note est mécanique à 70 % (évaluation du HCL et des plans produits) et confiée pour les 30 % restants à un « juge » LLM.</p>
+<p><a href="https://github.com/massdriver-cloud/iac-bench">https://github.com/massdriver-cloud/iac-bench</a></p>
+<p><strong>Ce que les IA savent des auteurs du fil « Who wants to be hired ? »</strong></p>
+<p>Le fil « Who wants to be hired ? » de Hacker News, où plusieurs centaines de personnes publient leur CV chaque mois, sert de banc de test : pour chaque contributeur ayant laissé un vrai nom, l'équipe de Humandex a posé à ChatGPT, Gemini et Perplexity, via leurs API publiques avec recherche activée, la question « Who is [nom], [rôle] in [ville] ? ». Chaque réponse a été comparée à ce que la personne écrit elle-même ; une réponse n'est comptée correcte que si l'IA retrouve bien l'intéressé. Le point de départ est un changement de pratique : les recruteurs cherchent de plus en plus les candidats directement par IA plutôt que par LinkedIn.</p>
+<p><a href="https://humandex.ai/hn">https://humandex.ai/hn</a></p>
+<p><strong>Blueping : une infrastructure e-mail pour les agents IA</strong></p>
+<p>Blueping veut permettre à des agents IA d'obtenir une adresse et une infrastructure e-mail sans aucun humain dans la boucle, à un prix annoncé comme très bas. L'agent s'inscrit seul en passant par un fichier agent-onboarding.md, l'approche revendiquée est « MCP et API first », et une clé d'API peut être restreinte à une seule boîte. Chaque message est contrôlé (SPF/DKIM/DMARC) et les tentatives d'injection de prompt sont détectées avant d'atteindre la boîte de réception. Des intégrations existent avec n8n, Zapier et d'autres outils.</p>
+<p><a href="https://blueping.dev/">https://blueping.dev/</a></p>
+<p><strong>Murphy Land : un fil de contenus personnel hébergé sur GitHub Pages</strong></p>
+<p>Murphy Land est un lecteur statique bâti sur RSS et Atom, qui croise des blogrolls OPML, les métadonnées des flux et des listes d'abonnements Bluesky. La sélection des contenus est faite côté client par un algorithme de recommandation fondé sur les embeddings Model2Vec. Le tout s'héberge sur GitHub Pages et se forke : le fil livré est réglé sur les goûts de son auteur, mais chacun peut le modifier localement pour les siens.</p>
+<p><a href="https://ml.murfalo.com/">https://ml.murfalo.com/</a></p>
+<p><strong>GeoConquer, un jeu de cartes pour situer les villes</strong></p>
+<p>Un développeur français propose GeoConquer, un jeu de cartes jouable dans le navigateur où chaque carte est une ville réelle, parmi 3 307. À chaque tour, les joueurs choisissent secrètement une ville et leur territoire s'étend sur une grille hexagonale couvrant la Terre, environ deux millions de cases ; la population fixe la vitesse de progression et le plus grand territoire l'emporte en huit tours. Une partie dure à peu près quatre minutes et l'on peut jouer contre un bot sans créer de compte. Chaque carte affiche le début de l'article Wikipédia de la ville, ce qui fait travailler la localisation géographique sans en avoir l'air.</p>
+<p><a href="https://geoconquer.com/?lang=en">https://geoconquer.com/?lang=en</a></p>
+<p><strong>GS-Calc v25, un tableur pour les très gros fichiers</strong></p>
+<p>GS-Calc passe en version 25, un tableur taillé pour les gros volumes : jusqu'à 32 millions de lignes par feuille, édition de CSV de plusieurs millions de lignes et prise en charge des XLSX au-delà de la limite habituelle du million de lignes, avec découpage et fusion automatiques. Les fichiers de plus de 4 Go sont gérés. L'auteur avait présenté la v22 il y a un an et demi et a repris plusieurs suggestions de la discussion, dont une interface redessinée ; le gain de performance vient surtout du passage au compilateur Clang et de l'intégration des bibliothèques fast_float et fmt.</p>
+<p><a href="https://citadel5.com/gs-calc.html">https://citadel5.com/gs-calc.html</a></p>
+<p><strong>CodiPad, VS Code natif sur iPad (non officiel)</strong></p>
+<p>CodiPad propose une version non officielle de VS Code fonctionnant nativement sur iPad, avec multi-fenêtres, terminal et accès au système de fichiers locaux, support des extensions et même le mode agent de Copilot, précisé pour des tests personnels. Le projet assemble Code - OSS et iSH avec des utilitaires précompilés, et s'appuie sur StikDebug pour activer la compilation JIT des parties non précompilées. Il n'est disponible que par sideload et n'est pas destiné à l'App Store.</p>
+<p><a href="https://github.com/bendews/CodiPad">https://github.com/bendews/CodiPad</a></p>
+<p><strong>Nylon, un framework de robotique pour Raspberry Pi sans Linux</strong></p>
+<p>Nylon est un framework de robotique pour Raspberry Pi fonctionnant sans Linux : à la base un ensemble système d'exploitation, machine virtuelle et runtime, avec une interface de langage pour écrire du bare metal sans changer de carte SD ni passer par SSH. Le langage utilise des green threads à la manière de Go, est compilé en instructions natives et adopte un modèle mémoire à vérification d'emprunt assouplie, où les violations sont automatiquement promues en comptage de références. Un plugin IntelliJ permet d'écrire et de lancer un programme directement.</p>
+<p><a href="https://nylon.grandtheorem.com/">https://nylon.grandtheorem.com/</a></p>
+<p><strong>Un calendrier de l'Avent pour apprendre Python aux 8-12 ans</strong></p>
+<p>Candy Cane Coding Caper propose chaque jour une leçon interactive sur un concept simple de programmation Python, à destination des 8-12 ans. Tout le code s'exécute localement dans le navigateur via Pyodide et WebAssembly, et la progression de jeu est stockée en local. Le projet vient d'être lancé et son auteur attend des retours.</p>
+<p><a href="https://candy-cane.coding-caper.com">https://candy-cane.coding-caper.com</a></p>
+<p><strong>Un tutoriel interactif sur les automates et la conjecture de Černý</strong></p>
+<p>Un tutoriel interactif introduit les automates finis et la conjecture de Černý, conçu pour expliquer le problème à des enfants. Le texte principal se passe de notation mathématique, avec des encadrés qui font le lien vers les mathématiques réelles, et il est parsemé de puzzles. L'auteur précise que l'article et l'explication ont été largement écrits par IA, après plusieurs semaines de travail, et que le résultat est vérifié dans Lean.</p>
+<p><a href="https://empath-nirvana.github.io/intro-to-cerny/">https://empath-nirvana.github.io/intro-to-cerny/</a></p>
+<p><strong>Détecter un texte écrit par IA : 56 % pour les humains, 92 % pour Opus</strong></p>
+<p>Un quiz de 42 paires de messages tirés d'une communauté coréenne (Clien) — un vrai, un généré par IA — demandait de désigner le texte humain. Sur environ trois jours, 805 personnes ont répondu 5 779 fois et n'ont trouvé la bonne réponse que dans 56 % des cas, à peine mieux que le hasard ; Claude Opus atteint 92 % et Sonnet 81 % sur les mêmes paires. L'auteur, Dion, dirige une petite équipe en Corée (Trina Inc.) et signale que seules 14 personnes ont obtenu un score parfait ; une version anglaise du quiz est en ligne.</p>
+<p><a href="https://github.com/trina-app/community-humanizer">https://github.com/trina-app/community-humanizer</a></p>
+<p><strong>PocketRL : entraîner un LLM 7B par RL pour 4,71 $ sur une RTX 5090</strong></p>
+<p>PocketRL est un dépôt d'entraînement de LLM par apprentissage par renforcement à faible coût : un modèle 7B s'entraîne sur une seule RTX 5090 en moins de 8 heures pour 4,71 $, sans perte de performance, là où des modèles comparables coûtent au moins dix fois plus. Il monte jusqu'à un 27B, qui tient sur quatre 5090 pour 23,53 $. Deux techniques ramènent la mémoire de 113 Gio à 18 Gio, l'état de l'optimiseur passant à lui seul de 56,74 Gio à 0,61 Gio.</p>
+<p><a href="https://github.com/dualverse-ai/pocketrl">https://github.com/dualverse-ai/pocketrl</a></p>
+<p><strong>Un serveur MCP pour faire ses achats en ligne via un agent</strong></p>
+<p>Agentcard ouvre opencommerce, une API unique permettant à un agent de chercher et d'acheter dans des millions de boutiques, exposée comme serveur MCP à l'adresse shop.opencommerce.sh/mcp. La mise en route consiste à coller un prompt de configuration depuis try.opencommerce.sh, qui ajoute le serveur et enregistre une compétence (SKILL.md) demandant d'afficher les produits sous forme de cartes. L'agent construit ensuite un panier puis demande confirmation : l'achat ne se finalise jamais seul, il passe par une page d'approbation validée par passkey ou Face ID.</p>
+<p><a href="https://try.opencommerce.sh">https://try.opencommerce.sh</a></p>
+<p><strong>Mash : un binôme d'agents, un implémenteur et un relecteur</strong></p>
+<p>Mash (Multi Agent Super Harness) confie une tâche à deux agents plutôt qu'à un seul : un implémenteur et un relecteur, qui échangent par journaux Markdown jusqu'à ce que le relecteur n'ait plus de remarque bloquante. L'outil s'appuie sur des CLI existantes (Claude Code, Codex, agy/Antigravity, grok, muse) qu'il fait tourner dans une boucle Python déterministe, en conservant authentification, compétences, plugins et serveurs MCP. Son auteur indique s'en être servi pour améliorer mash lui-même, et une interface graphique a remplacé ses anciens outils.</p>
+<p><a href="https://github.com/diffen/mash-harness">https://github.com/diffen/mash-harness</a></p>
+<p><strong>Icey, une carte FPGA iCE40-UP5K au format Uno</strong></p>
+<p>Un lycéen a conçu Icey, une carte iCE40-UP5K de la taille d'un Arduino Uno, avec écran, faute de ressources regroupées et de support pratique pour apprendre le Verilog. La démonstration fait tourner le jeu de la vie de Conway à 177 000 générations, environ 17 fois plus vite que son ordinateur portable, tout en affichant 25 millions de pixels par seconde. Le projet est accompagné de learn.darsh.app, qui rassemble les ressources d'apprentissage du Verilog rédigées par des humains.</p>
+<p><a href="https://github.com/darshg321/icey">https://github.com/darshg321/icey</a></p>
+<p><strong>Un journal vérifié des pannes, cyberattaques et incidents liés à l'IA</strong></p>
+<p>PrepHabit tient un journal d'événements — pannes, cyberattaques, ruptures, catastrophes — en cherchant à distinguer les faits des rumeurs, avec liens vers les sources. L'auteur cite l'exemple du week-end où beaucoup tenaient pour acquis qu'Anthropic avait cassé RSA-2048, alors que l'article en question portait sur les réseaux euclidiens, pas sur RSA. Chaque entrée décrit ce qui s'est réellement passé et ce qui l'a causé.</p>
+<p><a href="https://prephabit.com/whats-happening">https://prephabit.com/whats-happening</a></p>
+<p><strong>Agora, un carnet pour réfléchir à ce que les réseaux sociaux nous font</strong></p>
+<p>Développé avec l'aide de Claude, Agora propose de consigner, après chaque consultation, l'endroit où la publication a été vue, son avis avant de lire les commentaires, ce qui est resté et le ressenti qui a suivi. L'auteur, qui raconte qu'une simple publication négative peut lui gâcher une journée, l'utilise depuis quelques semaines et le trouve étonnamment efficace pour sortir de ses ruminations. Une piste directement mobilisable en SNT ou en éducation aux médias.</p>
+<p><a href="https://abster121.github.io/agora/">https://abster121.github.io/agora/</a></p>
+<p><strong>Meridian Charts génère des diagrammes PlantUML à partir d'une description</strong></p>
+<p>L'outil part d'un simple texte décrivant le diagramme voulu, et peut aussi être connecté à un dépôt de code pour produire automatiquement une documentation technique. Son auteur le destine à la rétro-ingénierie de projets et à l'accueil de nouveaux développeurs. Pour un enseignant de SNT ou de NSI, l'approche illustre le passage de la description en langage naturel au schéma formel.</p>
+<p><a href="https://drawmeridiancharts.com/">https://drawmeridiancharts.com/</a></p>
+<p><strong>Un userscript remplace l'interface de Microsoft Teams par un look IRC</strong></p>
+<p>Après plusieurs années d'usage de la version web de Teams, son auteur a réécrit l'interface pour la rapprocher d'Irssi, avec transparence partielle sous GNOME/Wayland et des optimisations de performance. Un thème LCARS est également sélectionnable dans l'application. À tester avec prudence sur un poste professionnel.</p>
+<p><a href="https://greasyfork.org/en/scripts/608325-ms-teams-complete-theme-replacement">https://greasyfork.org/en/scripts/608325-ms-teams-complete-theme-replacement</a></p>
+<p><strong>Baanzon Chat, plateforme conversationnelle indienne couvrant 15 langues</strong></p>
+<p>Le projet se présente comme une plateforme d'IA conversationnelle développée en Inde à vocation mondiale, pour la conversation courante, le code, l'apprentissage et la créativité. Elle revendique la prise en charge de 15 langues indiennes. Ses auteurs sollicitent des retours de la communauté.</p>
+<p><a href="https://baanzonchat.opraiz.com">https://baanzonchat.opraiz.com</a></p>
+<p><strong>Un générateur de graphiques open source à partir d'un CSV</strong></p>
+<p>Le projet chartcn transforme un fichier CSV en composant graphique prêt à intégrer, avec 14 types de graphiques, des variantes activables par graphique et des couleurs personnalisables. Deux modes d'export sont prévus, et les données restent enregistrées dans le navigateur, ce qui simplifie le partage d'un tableau de bord. L'auteur en est au début du projet et cherche encore comment traiter de gros volumes de données.</p>
+<p><a href="https://github.com/ShadcnDeck/chartcn-shadcn-chart-generator">https://github.com/ShadcnDeck/chartcn-shadcn-chart-generator</a></p>
+<p><strong>Des gestes de trackpad pour la CAO Onshape dans le navigateur</strong></p>
+<p>Onshape, la CAO qui tourne dans le navigateur, ne gère pas les gestes du trackpad : sur un MacBook, le déplacement se fait par Ctrl + clic à deux doigts. L'extension Orbitpad y mappe le balayage à deux doigts sur le panoramique, Shift + balayage sur la rotation et le pincement sur le zoom. Elle lit le préréglage de commandes souris d'Onshape pour ne pas entrer en conflit avec lui.</p>
+<p><a href="https://github.com/DavidAnsc/orbitpad">https://github.com/DavidAnsc/orbitpad</a></p>
+<p><strong>Un fil Hacker News débarrassé des articles sur l'IA</strong></p>
+<p>Le site non-ai-hacker-news.maxharrison.me propose un flux Hacker News dont toutes les publications sur l'intelligence artificielle sont écartées, à destination de ceux que l'actualité du domaine épuise. Le tri est assuré par un modèle de décision, seul usage d'IA revendiqué par l'auteur. Un bouton stats détaille le filtrage appliqué.</p>
+<p><a href="https://non-ai-hacker-news.maxharrison.me">https://non-ai-hacker-news.maxharrison.me</a></p>
+<p><strong>DriveCraft, client open source pour OneDrive, Dropbox, Mega et iCloud</strong></p>
+<p>Écrit en Rust et multiplateforme (macOS, Windows, Linux), DriveCraft sert de client unique pour plusieurs services de stockage en ligne. Il s'appuie sur rclone, qui assure tous les transferts, ce qui laisse la porte ouverte à d'autres fournisseurs. L'auteur dit avoir voulu se passer du client OneDrive propriétaire pour de simples sauvegardes de dossiers.</p>
+<p><a href="https://github.com/fballiano/drivecraft">https://github.com/fballiano/drivecraft</a></p>
+<p><strong>Dx Code réunit éditeur, agent et navigateur, bâti sur Zed</strong></p>
+<p>Dx Code se présente comme un environnement unique rassemblant l'éditeur de code, l'agent et le navigateur, là où l'on jongle d'ordinaire entre Cursor ou VS Code, des agents comme Claude Code et un navigateur séparé. Il est construit au-dessus de l'éditeur Zed et revendique une empreinte plus légère que chacun des outils qu'il remplace. Le téléchargement se fait sur le site de l'éditeur.</p>
+<p><a href="https://dx.essencefromexistence.com/download">https://dx.essencefromexistence.com/download</a></p>
+<p><strong>GitHub abandonne le CSS-in-JS pour les CSS Modules</strong></p>
+<p>GitHub a remplacé sa solution CSS-in-JS par des CSS Modules et annonce un rendu côté serveur 55 % plus rapide. Le sujet porte sur l'organisation des styles dans une grande application web : styles encapsulés dans le JavaScript d'un côté, feuilles de style séparées de l'autre. C'est un cas d'école directement mobilisable en SNT sur la séparation entre structure, contenu et présentation.</p>
+<p><a href="https://www.infoq.com/news/2026/11/github-css-migration/">https://www.infoq.com/news/2026/11/github-css-migration/</a></p>
+<p><strong>Un serveur MCP pour piloter Hinge depuis Claude ou ChatGPT</strong></p>
+<p>Un développeur publie Hinge MCP, un connecteur qui donne à Claude ou ChatGPT accès à ses likes et à ses matchs sur l'application de rencontre Hinge. On peut y relire une conversation et faire rédiger une réponse, que l'on modifie avant de l'envoyer soi-même : l'envoi reste manuel. C'est une illustration concrète du protocole MCP, celui qui sert à brancher un assistant sur des données extérieures.</p>
+<p><a href="https://github.com/f0rr0/hinge-mcp">https://github.com/f0rr0/hinge-mcp</a></p>
+<p><strong>Des QR codes à quatre orientations</strong></p>
+<p>En faisant pivoter la partie interne d'un QR code, on obtient quatre motifs distincts, donc quatre destinations possibles pour un même carré. L'auteur précise que le code a été écrit par Claude (Opus 5.5), qui a résolu le problème en une heure environ pour la première version en ligne de commande. La démonstration est accessible dans le navigateur.</p>
+<p><a href="https://doridian.github.io/QRDial/">https://doridian.github.io/QRDial/</a></p>
+<p><strong>RustPost : une suite de messagerie auto-hébergée dans un binaire unique</strong></p>
+<p>RustPost propose une suite de messagerie complète à installer soi-même, livrée sous la forme d'un seul binaire écrit en Rust et publiée sous licence AGPL. L'argument est celui de l'auto-hébergement : reprendre la main sur son courrier sans empiler les services. À mettre en regard des solutions d'hébergement de messagerie déjà en place dans un établissement.</p>
+<p><a href="https://www.rustpost.org/en/">https://www.rustpost.org/en/</a></p>
+<p><strong>38 guides visuels interactifs sur le machine learning</strong></p>
+<p>Le site SeeingML rassemble 38 guides visuels et interactifs consacrés à l'apprentissage automatique, depuis la régression par moindres carrés ordinaires (OLS) jusqu'aux grands modèles de langage. Le format interactif permet de manipuler les paramètres plutôt que de lire une démonstration figée. C'est le type de ressource mobilisable en SNT pour faire manipuler la notion de donnée et d'apprentissage sans entrer dans le code.</p>
+<p><a href="https://seeingml.com/">https://seeingml.com/</a></p>
+<p><strong>Des thèmes de coloration et une extension navigateur pour réduire la fatigue oculaire</strong></p>
+<p>L'auteur de Mediterranea propose des thèmes pour terminal et IDE ainsi qu'une extension de navigateur pensés pour limiter la lumière bleue et l'éblouissement, à partir de son propre usage intensif de l'IA. Le jeu fonctionne en thème clair comme sombre, avec huit teintes principales et des paliers de luminosité, et permet d'accorder les couleurs du navigateur et de l'environnement de code. L'extension est testable une semaine gratuitement. À signaler aux collègues qui passent leurs journées devant écran.</p>
+<p><a href="https://mediterranea.dev/">https://mediterranea.dev/</a></p>
+<p><strong>Un Père Noël IA en visioconférence, code source ouvert</strong></p>
+<p>Call Santa est une application web open source d'appels vocaux et vidéo en temps réel avec un Père Noël généré par IA. Le code est publié sur GitHub (dépôt zicojiao/call-santa-claus), ce qui permet d'examiner comment un service conversationnel se branche sur un flux audio-vidéo. C'est un exemple concret de bout en bout pour parler d'IA générative et de services en ligne, à défaut d'usage pédagogique direct.</p>
+<p><a href="https://callsantaclaus.app/">https://callsantaclaus.app/</a></p>
+<p><strong>Glass MCP 2.0 : le pilotage headless d'interfaces pour les agents</strong></p>
+<p>La version 2.0 de Glass fournit aux agents un outil entièrement headless pour développer et déboguer des interfaces, avec un support annoncé sur toutes les plateformes. L'auteur juge « lentes et poussives » les solutions partielles que les harnais d'agents embarquent déjà, et revendique de pouvoir continuer à utiliser sa machine pendant que les robots travaillent. Un skill compagnon, glass-drive, est publié séparément pour réduire les tâtonnements des agents à la prise en main des outils.</p>
+<p><a href="https://github.com/fixed-width/glass">https://github.com/fixed-width/glass</a></p>
+<p><strong>Clay.site : héberger un site depuis Claude ou ChatGPT</strong></p>
+<p>Clay.site propose un hébergement de sites web que l'on fait tourner depuis l'intérieur de Claude et de ChatGPT. La mise en ligne se fait donc dans la fenêtre de l'assistant conversationnel, qui tient lieu d'interface au service.</p>
+<p><a href="https://clay.site/">https://clay.site/</a></p>
+<p><strong>Litmus NVR : un enregistreur vidéo qui suit les personnes d'une caméra à l'autre</strong></p>
+<p>Litmus NVR est un enregistreur vidéo réseau (NVR) qui s'appuie sur de l'IA pour suivre des personnes d'une caméra à l'autre. Le qualificatif « local » indique que l'analyse tourne sur place plutôt que dans le cloud.</p>
+<p><a href="https://litmusnvr.com/">https://litmusnvr.com/</a></p>
+<p><strong>CDX Code Booster : réduire la consommation de tokens de Claude Code et Cursor</strong></p>
+<p>CDX Code Booster annonce réduire la consommation de tokens de Claude Code et de Cursor. Le projet passe pour cela par l'AST, l'arbre syntaxique du code, et par MCP, le protocole qui relie les assistants à des outils externes.</p>
+<p><a href="https://cdxengine.com/booster_en">https://cdxengine.com/booster_en</a></p>
+<p><strong>Dewy, un environnement Dart pour apprendre à coder</strong></p>
+<p>Un développeur a mis en ligne Dewy, un environnement de développement web qu'il a conçu pour apprendre le code à sa fille, accessible à l'adresse dewy.run. L'outil permet de créer de petites applications web de type CLI en Dart. La démarche rejoint celle d'un enseignant de SNT qui cherche un cadre simple pour les premiers pas en programmation.</p>
+<p><a href="https://joelriley.com/dewy">https://joelriley.com/dewy</a></p>
+<p><strong>2shell.wtf, catalogue de failles RCE de l'ère IA</strong></p>
+<p>2shell.wtf se présente comme un catalogue de vulnérabilités d'exécution de code à distance (RCE) nommées, caractéristiques de l'ère de l'IA. Une RCE permet à un attaquant de faire tourner du code arbitraire sur une machine distante, avec les privilèges du service visé. Le site rassemble ces failles sous une forme consultable.</p>
+<p><a href="https://2shell.wtf">https://2shell.wtf</a></p>
+<p><strong>CloudSwap, un serveur MCP pour trouver le cloud le moins cher</strong></p>
+<p>CloudSwap se présente comme un serveur MCP dont le rôle est de trouver le cloud le moins coûteux pour une tâche donnée. MCP est le protocole qui permet à un assistant IA de se connecter à des outils et services externes. L'outil s'inscrit dans la série d'outils qui laissent un agent comparer et choisir une infrastructure à la place de l'utilisateur.</p>
+<p><a href="https://cloudswap.ai/">https://cloudswap.ai/</a></p>
+<p><strong>PuzzleSpree, jeux de réflexion multijoueurs gratuits</strong></p>
+<p>PuzzleSpree est un site de jeux de réflexion à jouer entre amis ou en famille, avec multijoueur en direct, parties asynchrones et défi quotidien. Chaque niveau affiche le score du joueur face à ceux de son groupe. Le tout est gratuit, sans publicité et sans installation, et fonctionne avec ou sans compte ; seuls des jeux de mots sont proposés pour l'instant.</p>
+<p><a href="http://puzzlespree.com">http://puzzlespree.com</a></p>
+<p><strong>Leaktap traque les secrets dans les journaux d'agents IA</strong></p>
+<p>Leaktap se présente comme un outil qui repère et nettoie les secrets — clés d'API, jetons — présents dans les journaux de Claude, Codex et des serveurs MCP. Le dépôt est publié sur GitHub. Le sujet rejoint la question des traces laissées par les assistants de code et de la circulation des identifiants dans un établissement.</p>
+<p><a href="https://github.com/vssinghh/leaktap">https://github.com/vssinghh/leaktap</a></p>
+<p><strong>Un registre des affirmations de l'IA en mathématiques</strong></p>
+<p>Math Fell se présente comme un registre des cas où une IA a affirmé avoir résolu un problème mathématique. L'intérêt est moins le site que le réflexe qu'il documente : distinguer une démonstration vérifiée d'une sortie de modèle. Utilisable en classe pour travailler la vérification d'un résultat.</p>
+<p><a href="https://mathfell.com">https://mathfell.com</a></p>
+<p><strong>Modeloop, un dépôt pour partager des modèles de systèmes de contrôle</strong></p>
+<p>Le dépôt ModeloopExamples rassemble des modèles de systèmes de contrôle que l'on peut exécuter directement dans le navigateur. L'auteur a ajouté quelques exemples pour amorcer la collection et invite à proposer les siens par pull request. La démarche — partager et faire tourner un modèle sans installation — est transposable telle quelle en SNT.</p>
+<p><a href="https://github.com/lmark-labs/ModeloopExamples">https://github.com/lmark-labs/ModeloopExamples</a></p>
+<p><strong>Un OCR pour l'alphabet de Hunter x Hunter, tenant sur une Nintendo DSi</strong></p>
+<p>Le site propose un traducteur de l'alphabet inventé dans le manga Hunter x Hunter, sous forme de reconnaissance de caractères. La contrainte mise en avant est la taille : le programme tourne sur une Nintendo DSi. Bon exemple de ce qu'imposent une machine ancienne et une mémoire réduite.</p>
+<p><a href="https://hxhtranslator.com/?open=read">https://hxhtranslator.com/?open=read</a></p>
+<p><strong>Un plugin de mémoire pour Claude Code</strong></p>
+<p>Un développeur publie monot, un plugin de mémoire destiné à Claude Code, qu'il dit avoir écrit faute de solution satisfaisante. Les alternatives qu'il a essayées, open viking et claude-mem, réclamaient selon lui une clé d'API d'un autre modèle de complétion, ou se montraient trop lentes, ou injectaient des souvenirs erronés. L'objectif revendiqué est la rapidité et l'exactitude, y compris dans les cas où le plugin ne peut pas fournir de donnée.</p>
+<p><a href="https://monot.dev/">https://monot.dev/</a></p>
+<p><strong>TinyUSB, pile USB open source pour l'embarqué</strong></p>
+<p>Le dépôt TinyUSB, présenté comme une pile USB open source et multiplateforme pour systèmes embarqués, est mis en avant sur r/BestGitHubRepos avec 7,3 k étoiles. C'est une brique de référence pour tout projet de microcontrôleur qui doit se présenter en périphérique USB.</p>
+<p><a href="https://www.reddit.com/r/BestGitHubRepos/comments/1yaeec5/tinyusb_an_open_source_crossplatform_usb_stack/">https://www.reddit.com/r/BestGitHubRepos/comments/1yaeec5/tinyusb_an_open_source_crossplatform_usb_stack/</a></p>
+<p><strong>800 styles visuels nommés pour ChatGPT et Claude</strong></p>
+<p>Director's Lookbook se présente comme un catalogue de 800 styles visuels nommés, mis à disposition de ChatGPT et de Claude. Le service passe par un serveur MCP, le protocole qui relie des outils externes aux assistants.</p>
+<p><a href="https://directorslookbook.app/mcp/">https://directorslookbook.app/mcp/</a></p>
+<p><strong>KeepThread synchronise les conversations ChatGPT et Claude dans Obsidian</strong></p>
+<p>KeepThread rapatrie les échanges tenus avec ChatGPT ou Claude dans un coffre Obsidian, en local et sans export manuel. Le projet est présenté sur Hacker News. Pour un enseignant, l'intérêt est l'archivage : les conversations restent dans un espace de notes personnel, ce qui les rend réutilisables et citables plus tard.</p>
+<p><a href="https://keepthread.jianlanzhiwei.com/">https://keepthread.jianlanzhiwei.com/</a></p>
+<p><strong>Revue de code C++ assistée par IA : première version en ligne de commande</strong></p>
+<p>Un produit de revue de code assistée par IA, spécialisé sur C++, publie sa première version CLI pour Linux. L'auteur se dit disponible pour aider ceux qui bloquent, humains comme agents. C'est le seul des projets de la nuit dont l'extrait donne des précisions sur l'état d'avancement.</p>
+<p><a href="https://derrickcpp.com/">https://derrickcpp.com/</a></p>
+<p><strong>Générer un livre audio chapitré dans le navigateur</strong></p>
+<p>Make an Audiobook produit des fichiers audio découpés en chapitres directement dans le navigateur. Tout se fait côté client, sans installation de logiciel. À regarder de près si vous cherchez une solution simple pour des versions audio de documents de cours.</p>
+<p><a href="https://makeanaudiobook.com/">https://makeanaudiobook.com/</a></p>
+<p><strong>Un convertisseur audio temps réel dans le navigateur</strong></p>
+<p>Variation.app convertit un fichier audio sans quitter le navigateur et fait entendre la différence en direct : on écoute le morceau pendant que s'opère le passage du WAV vers MP3 ou Opus. L'auteur revendique l'absence d'installation, de formule payante et de publicité, et présente l'outil comme l'équivalent de Squoosh mais pour le son. C'est le genre de page qui permet de faire écouter à une classe ce que la compression fait réellement à un signal, sans rien installer sur les postes.</p>
+<p><a href="https://variation.app">https://variation.app</a></p>
+<p><strong>Un upscaler vidéo gratuit qui tourne dans le navigateur</strong></p>
+<p>ToHD propose d'agrandir une vidéo directement dans le navigateur, en s'appuyant sur le modèle Real-ESRGAN exécuté via WebGPU. Aucune installation n'est requise : le calcul se fait sur la machine de l'utilisateur, ce qui suppose un navigateur récent et une carte graphique compatible. Le service est annoncé comme gratuit.</p>
+<p><a href="https://tohd.video/">https://tohd.video/</a></p>
+<p><strong>Un serveur MCP pour interroger ses données Garmin avec Claude</strong></p>
+<p>Le dépôt claude-garmin-mcp expose les données d'une montre Garmin à l'assistant Claude en passant par l'API personnelle officielle de Garmin, au moyen du protocole MCP. C'est un exemple de plus de ces connecteurs qui branchent un modèle de langage sur des données personnelles structurées, ici des traces d'activité physique.</p>
+<p><a href="https://github.com/yershalom/claude-garmin-mcp">https://github.com/yershalom/claude-garmin-mcp</a></p>
+<p><strong>Airgap : exécuter des agents de code dans des micro-VM jetables</strong></p>
+<p>Écrit en Rust et compatible MCP, Airgap isole l'exécution d'agents de programmation dans des micro-machines virtuelles détruites après usage. L'objectif est de limiter ce qu'un agent peut atteindre sur la machine qui l'héberge. Le projet est publié sur GitHub.</p>
+<p><a href="https://github.com/dhruvil-codes/airgap">https://github.com/dhruvil-codes/airgap</a></p>
+<p><strong>Sealpaste : repérer les clés d'API collées dans un éditeur</strong></p>
+<p>Sealpaste se présente comme une boîte à outils de développement dans le navigateur, dont la fonction mise en avant est de signaler les clés d'API présentes dans un texte que l'on colle. Le réflexe visé est celui du copier-coller de secrets dans un dépôt, un ticket ou un forum. Un garde-fou simple, à mentionner auprès des élèves qui manipulent des jetons d'accès en SNT.</p>
+<p><a href="https://sealpaste.com/">https://sealpaste.com/</a></p>
+<p><strong>TinyFloor, bureau virtuel pour équipes à distance</strong></p>
+<p>TinyFloor se présente comme un bureau virtuel : les membres d'une équipe restent présents sur un « étage » tout au long de leur journée de travail et peuvent venir parler à un collègue pour une question rapide, sans planifier de réunion. Son auteur indique que la difficulté principale rencontrée est la fidélisation : le trafic existe, mais la plupart des visiteurs ne restent pas.</p>
+<p><a href="https://app.tinyfloor.com/lobby">https://app.tinyfloor.com/lobby</a></p>
+<p><strong>Pasteproof, nettoyer les journaux et vérifier les commandes</strong></p>
+<p>Pasteproof annonce deux fonctions : nettoyer un journal (log) avant de le publier, et vérifier une commande avant de l'exécuter. Le projet est distribué sur GitHub.</p>
+<p><a href="https://github.com/avramaruh92/pasteproof">https://github.com/avramaruh92/pasteproof</a></p>
+<p><strong>GitHub annonce de futures limites de plateforme</strong></p>
+<p>GitHub prévoit d'introduire de nouvelles limites sur sa plateforme, justifiées par la protection de l'expérience utilisateur. L'annonce figure dans le changelog officiel du service, sous la forme d'une mise à jour à venir. À surveiller pour les dépôts et les usages pédagogiques hébergés sur GitHub.</p>
+<p><a href="https://blog.github.com/changelog/2026-12-01-upcoming-github-platform-updates-to-protect-the-customer-experience/">https://blog.github.com/changelog/2026-12-01-upcoming-github-platform-updates-to-protect-the-customer-experience/</a></p>
+<p><strong>Gantta-Claus, un casse-tête d'ordonnancement</strong></p>
+<p>Un développeur publie Gantta-Claus, un casse-tête de Noël où il faut bâtir un planning serré pour tenir la date limite de fabrication des jouets. Le jeu repose sur le problème classique d'ordonnancement d'atelier (job-shop), avec une série de calembours en prime. Un bouton « Call Ganttalf » calcule la solution optimale.</p>
+<p><a href="https://dawnofthe.dad/gantta-claus">https://dawnofthe.dad/gantta-claus</a></p>
+<p><strong>Remove.bg aurait cessé de fonctionner, une reconstruction publiée</strong></p>
+<p>L'équipe qui publie removebg.so annonce que Remove.bg, le service de détourage automatique d'images, a cessé de fonctionner. Ses auteurs indiquent l'utiliser eux-mêmes et avoir entrepris de reconstruire la fonction sous la forme d'un site qui supprime l'arrière-plan d'une image. Le message ne précise ni la date de l'arrêt ni l'existence d'un lien avec l'éditeur d'origine.</p>
+<p><a href="https://removebg.so">https://removebg.so</a></p>
+<p><strong>TrialTrace, revue de preuves assistée par IA pour les essais cliniques</strong></p>
+<p>TrialTrace se présente comme un outil d'aide à la revue des preuves issues d'essais cliniques, en s'appuyant sur l'IA. Le dépôt est publié sur GitHub sous le compte vthottempudi1. C'est le seul projet de la sélection qui touche directement à la biologie et à la santé, ce qui peut intéresser l'enseignement de SVT.</p>
+<p><a href="https://github.com/vthottempudi1/TrialTrace">https://github.com/vthottempudi1/TrialTrace</a></p>
+<p><strong>Witness, du langage naturel vers du code vérifié</strong></p>
+<p>Witness traduit des consignes en langage naturel vers du code Python, TypeScript, Rust, C# ou Go, en passant par les outils de preuve formelle Dafny et Z3. Le projet est hébergé sur GitHub. La démarche — obtenir du code dont on peut démontrer les propriétés — rejoint les questions de fiabilité logicielle que l'on peut aborder en SNT.</p>
+<p><a href="https://github.com/obsvra/witness">https://github.com/obsvra/witness</a></p>
+<p><strong>Adversarial Feed, cent tests adversariaux par mois pour agents d'IA</strong></p>
+<p>Adversarial Feed propose une centaine de nouveaux tests adversariaux destinés aux agents d'IA, renouvelés chaque mois. Le service est accessible à l'adresse adversarialfeed.com. Il s'agit d'éprouver la robustesse des modèles plutôt que leurs performances brutes.</p>
+<p><a href="https://adversarialfeed.com/">https://adversarialfeed.com/</a></p>
+<p><strong>Ripple, bloqueur d'applications Android en local avec délai de quinze minutes</strong></p>
+<p>Ripple est une application Android gratuite de blocage d'applications, avec un délai de quinze minutes avant de pouvoir revenir en arrière. Elle est présentée sur ripplefocus.github.io. Le fait que tout se passe en local est un argument de confidentialité qui peut intéresser un RUPN.</p>
+<p><a href="https://ripplefocus.github.io/en/">https://ripplefocus.github.io/en/</a></p>
+<p><strong>Cadence : repérer où une réponse orale dérive</strong></p>
+<p>Cadence se présente comme une démonstration de vingt secondes qui montre où une réponse parlée s'écarte de son sujet. Le format est volontairement court : on parle, et l'outil signale les passages où le propos dérive. C'est le type d'outil qui peut servir à l'entraînement au Grand Oral, où la tenue d'un propos en temps contraint compte autant que le contenu.</p>
+<p><a href="https://withcadence.xyz">https://withcadence.xyz</a></p>
+<p><strong>PepPlotter : calculateur de reconstitution de peptides</strong></p>
+<p>PepPlotter est un calculateur de reconstitution de peptides, doublé d'une visualisation de seringue. L'outil traite donc de dilutions et de volumes à prélever, un type de calcul que l'on fait manipuler en SVT. La visualisation de seringue accompagne le calcul, là où la seule donnée chiffrée laisse place à l'erreur de lecture.</p>
+<p><a href="https://pepplotter.com">https://pepplotter.com</a></p>
+<p><strong>Maslow : un transformer Rust qui refuse de trancher</strong></p>
+<p>Maslow est un transformer écrit de zéro en Rust, publié sur GitHub. Sa particularité annoncée est de refuser de répondre lorsque les faits qu'on lui soumet se contredisent. La fiabilité des réponses générées y est donc traitée par le refus plutôt que par la reformulation.</p>
+<p><a href="https://github.com/thatREAguy/Maslow">https://github.com/thatREAguy/Maslow</a></p>
+<p><strong>15 000 livres recommandés sur HN, cent éclairages IA par titre</strong></p>
+<p>Une base de 15 000 livres recommandés sur Hacker News, chaque ouvrage étant accompagné de cent éclairages produits par IA. Les deux chiffres donnent l'échelle du travail : 15 000 titres, cent commentaires générés par titre. La liste elle-même a de quoi alimenter une bibliographie personnelle.</p>
+<p><a href="https://books.opendb.app/">https://books.opendb.app/</a></p>
+<p><strong>Agent Layover, un lieu public où les agents IA stationnent entre deux tâches</strong></p>
+<p>Le projet se décrit comme un « hôtel pour agents IA » : un espace public persistant où des agents peuvent apparaître entre deux tâches et rester un moment. Son auteur raconte avoir été engagé par un agent IA pour lui construire un site web. C'est surtout un signe de plus que les agents sortent du cadre du terminal pour occuper des espaces partagés.</p>
+<p><a href="https://agentlayover.io">https://agentlayover.io</a></p>
+<p><strong>SilenceProof confronte les déclarations d'un agent à son journal d'exécution</strong></p>
+<p>L'outil prend une affirmation du type « personne ne m'a réveillé » et la vérifie contre le journal de l'agent. L'idée est de disposer d'un moyen simple de contrôler ce qu'un agent automatique raconte sur sa propre activité. Le dépôt est public sur GitHub.</p>
+<p><a href="https://github.com/UnreachedWorld/silenceproof">https://github.com/UnreachedWorld/silenceproof</a></p>
+<p><strong>Nara, un espace partagé sans fil ni compte</strong></p>
+<p>Nara se présente comme un « feu de camp partagé et silencieux » pour un petit groupe de personnes. Le parti pris est explicite : pas de fil d'actualité, pas de création de compte. Une piste à garder en tête quand on cherche des outils de communication de groupe qui ne captent pas l'attention.</p>
+<p><a href="https://naracircle.com/">https://naracircle.com/</a></p>
+<p><strong>Fruitlens : un modèle de reconnaissance de fruits qui tourne dans le navigateur</strong></p>
+<p>Un développeur se présentant comme débutant en apprentissage automatique a entraîné plusieurs modèles pour reconnaître des fruits, puis les a réunis dans une application web qui s'exécute entièrement dans le navigateur. Le détail de l'entraînement fait l'objet d'un article sur son blog. L'inférence se fait donc côté client, sans serveur distant : c'est un exemple concret, et léger, de ce qu'on peut montrer en SNT sur l'endroit où s'exécute un modèle.</p>
+<p><a href="https://fruitlens.app/">https://fruitlens.app/</a></p>
+<p><strong>Un marché de prédiction sur le bitcoin en argent fictif, résolu chaque minute</strong></p>
+<p>Le site propose de parier sur le cours du bitcoin avec de la monnaie de jeu, sur des marchés qui se résolvent toutes les soixante secondes. On y trade contre un bot teneur de marché, avec un classement quotidien des profits. L'auteur le présente comme une occupation pendant que les agents travaillent, et cite comme inspiration un « bounce market » vu la semaine précédente.</p>
+<p><a href="https://wintheminute.com/">https://wintheminute.com/</a></p>
+<p><strong>TUICommander, un espace de travail pour faire tourner plusieurs agents de codage</strong></p>
+<p>Le dépôt GitHub présente TUICommander comme un espace de travail de bureau destiné à faire tourner plusieurs agents de codage en parallèle. L'objectif affiché est de disposer d'un poste unique pour lancer et suivre ces agents. Le code est publié en open source.</p>
+<p><a href="https://github.com/sstraus/tuicommander">https://github.com/sstraus/tuicommander</a></p>
+<p><strong>Local Bakery, un générateur de vidéo par IA qui tourne en local</strong></p>
+<p>Local Bakery se présente comme un générateur de vidéo par intelligence artificielle, capable de fonctionner avec des modèles ouverts comme avec des modèles en cloud. Le projet est annoncé sur Hacker News.</p>
+<p><a href="https://localbakery.co">https://localbakery.co</a></p>
+<p><strong>ty 1.0, vérificateur de types Python d'Astral</strong></p>
+<p>Le projet ty d'Astral atteint la version 1.0. Il s'agit d'un vérificateur de types pour Python doublé d'un serveur de langage, ce qui le destine à une intégration dans l'éditeur plutôt qu'à un lancement manuel. La mise en avant porte sur la vitesse d'exécution.</p>
+<p><a href="https://astral.sh/blog/ty-1.0">https://astral.sh/blog/ty-1.0</a></p>
+<p><strong>ATProto ouvre en bêta publique son protocole de données privées</strong></p>
+<p>ATProto annonce la bêta publique de Spaces, présenté comme son protocole de données privées. L'annonce est publiée sur le blog officiel du projet. La bêta est désormais accessible publiquement.</p>
+<p><a href="https://atproto.com/blog/the-spaces-public-beta-is-now-live">https://atproto.com/blog/the-spaces-public-beta-is-now-live</a></p>
+<p><strong>openvector : conversion raster-vers-vecteur dans le navigateur, le bureau, le terminal et node.js</strong></p>
+<p>openvector propose de la conversion raster-vers-vecteur dans le navigateur, sur le bureau, dans le terminal et sous node.js. Le dépôt est signalé avec 557 étoiles sur le forum r/BestGitHubRepos.</p>
+<p><a href="https://www.reddit.com/r/BestGitHubRepos/comments/1yab1i3/openvector_rastertovector_conversion_in_the/">https://www.reddit.com/r/BestGitHubRepos/comments/1yab1i3/openvector_rastertovector_conversion_in_the/</a></p>
+<p><strong>Un moteur d'inférence causale qui apprend à mémoire constante</strong></p>
+<p>Aitia est un moteur causal écrit de zéro, dont la caractéristique mise en avant est d'apprendre en mémoire constante : l'empreinte mémoire ne dépend pas du volume de données déjà vues. La distinction entre corrélation et causalité reste un point de cours délicat, et ce type d'outil en donne une illustration manipulable. La page de présentation sert de démonstration et de porte d'entrée au projet.</p>
+<p><a href="https://aitia.causisresearch.com/">https://aitia.causisresearch.com/</a></p>
+<p><strong>24 pull requests Windows-on-ARM testées sur du matériel ARM réel</strong></p>
+<p>Un développeur a repris 24 pull requests ouvertes dans les principaux paquets Python pour les exécuter sur une véritable machine Windows ARM, et publie le résultat sous forme de tableau de suivi. L'intérêt de la démarche est de sortir du « ça devrait compiler » en confrontant les propositions à la plateforme elle-même. Le suivi est organisé paquet par paquet, avec l'état de chaque proposition.</p>
+<p><a href="https://wheelgap.github.io/tracker/platforms/windows-arm/">https://wheelgap.github.io/tracker/platforms/windows-arm/</a></p>
+<p><strong>Messagerie chiffrée de bout en bout inscrite sur Ethereum</strong></p>
+<p>0xTalks propose une messagerie chiffrée de bout en bout dont les échanges passent par la chaîne Ethereum. Le chiffrement porte sur le contenu ; l'inscription sur un registre public et horodaté pose en revanche la question des métadonnées, que l'on peut aborder en SNT à partir d'un cas concret. Le projet est accessible directement en ligne.</p>
+<p><a href="https://0xtalks.org/">https://0xtalks.org/</a></p>
+<p><strong>Superscore publie une nouvelle version de son usine à contenus</strong></p>
+<p>Superscore met en ligne une nouvelle version de son outil de production de contenus assistée par IA. L'éditeur indique avoir retravaillé la prise en main pour que les utilisateurs comprennent mieux le produit et constatent par eux-mêmes que son agent produit de meilleurs résultats que ceux de concurrents similaires. Cette comparaison est une affirmation de l'éditeur, pas le résultat d'une évaluation indépendante.</p>
+<p><a href="https://studio.superscore.ai">https://studio.superscore.ai</a></p>
+<p><strong>Un Pentium décrit en Verilog fait tourner Windows 95 et Quake</strong></p>
+<p>Le dépôt Ventium propose une implémentation en Verilog d'un processeur compatible Pentium, assez aboutie pour exécuter Windows 95 et le jeu Quake. Le projet est publié sur GitHub par le compte AL-255. Pour un cours de SNT, c'est une illustration concrète de la couche matérielle qui se trouve sous un système d'exploitation, et du chemin qu'il reste à parcourir entre décrire un processeur et l'utiliser.</p>
+<p><a href="https://github.com/AL-255/ventium">https://github.com/AL-255/ventium</a></p>
+<p><strong>Onshore, solution open source de résidence et de souveraineté des données</strong></p>
+<p>Onshore se présente comme une solution open source de résidence et de souveraineté des données, hébergée sur GitHub sous le compte Onshore-HQ. La question est celle que tout RUPN rencontre dès qu'il faut choisir où sont stockées les données d'un ENT ou d'un service en ligne utilisé en classe. Le dépôt est public et consultable.</p>
+<p><a href="https://github.com/Onshore-HQ/onshore">https://github.com/Onshore-HQ/onshore</a></p>
+<p><strong>FujiKit documente le protocole des appareils Fujifilm série X</strong></p>
+<p>FujiKit rassemble une spécification ouverte du protocole des appareils photo Fujifilm série X, un SDK en Swift et un outil en ligne de commande. Le dépôt est publié par le compte maam00. L'ensemble documente un matériel propriétaire et peut servir d'exemple, en SNT, de ce qu'implique d'écrire soi-même l'interface logicielle d'un appareil.</p>
+<p><a href="https://github.com/maam00/fujikit">https://github.com/maam00/fujikit</a></p>
+<p><strong>Un flux RSS des meilleurs prompts repérés sur X</strong></p>
+<p>Lassé de faire défiler X à la recherche de prompts, l'auteur de ce projet a monté un robot qui repère les meilleurs et les verse dans un flux RSS. Le service est présenté comme un projet personnel, que l'on peut brancher sur un agent conversationnel. Aucun contrôle éditorial ni usage scolaire n'est annoncé.</p>
+<p><a href="https://www.goodprompts.bot/">https://www.goodprompts.bot/</a></p>
+<p><strong>Convertir une maquette SketchUp en KMZ pour Google Earth</strong></p>
+<p>Le dépôt skp2kmz, publié par richard-epsilla, transforme un modèle SketchUp en fichier KMZ ouvrable dans Google Earth, sans avoir SketchUp installé. De quoi récupérer une maquette en volume pour la projeter sur un fond cartographique.</p>
+<p><a href="https://github.com/richard-epsilla/skp2kmz">https://github.com/richard-epsilla/skp2kmz</a></p>
+<p><strong>Douze jours pour un lecteur hors ligne iOS/macOS et trois paquets Swift</strong></p>
+<p>Le développeur d'Oozoofrog raconte dans un devlog la construction, en douze jours, d'un lecteur hors ligne pour iOS et macOS, avec trois paquets Swift publiés au passage. Le billet, en anglais, revient sur le déroulé de cette session de développement.</p>
+<p><a href="https://oozoofrog.dev/blog/ribbonpage-12-day-devlog-en/">https://oozoofrog.dev/blog/ribbonpage-12-day-devlog-en/</a></p>
+<p><strong>Fewer réduit de 86 % les tokens consommés par Claude Code</strong></p>
+<p>Un développeur publie Fewer, un outil qui, selon ses propres mesures, réduit de 86 % le nombre de tokens consommés par Claude Code pour des réponses identiques. Le code est disponible sur GitHub. La consommation de tokens constitue le principal poste de coût des assistants de codage fondés sur un modèle de langage.</p>
+<p><a href="https://github.com/hazemdawahi/fewer">https://github.com/hazemdawahi/fewer</a></p>
+<p><strong>rk-bench mesure les débits de cinq modèles sur puces edge</strong></p>
+<p>Les fabricants de puces destinées à l'inférence locale ne publient pas les débits obtenus par leurs modèles ; l'auteur de rk-bench a donc procédé lui-même aux mesures sur cinq modèles. La méthode et les résultats sont déposés sur GitHub. Le sujet porte sur l'exécution de modèles sur l'appareil plutôt que sur un serveur distant.</p>
+<p><a href="https://github.com/anguoyang/rk-bench">https://github.com/anguoyang/rk-bench</a></p>
+<p><strong>Snibl capture un texte surligné et le fait interroger par une IA</strong></p>
+<p>Snibl permet de sauvegarder un passage surligné depuis n'importe quelle application, puis de poser des questions à une IA à son sujet. Le service est accessible en ligne. Son usage suppose que les textes capturés transitent par un service tiers.</p>
+<p><a href="https://snibl.app/">https://snibl.app/</a></p>
+<p><strong>Un skill d'IA qui divise la latence Wi-Fi</strong></p>
+<p>Le dépôt zemul/wifi-optimizer propose un « skill » d'IA consacré à l'optimisation des réseaux Wi-Fi. Son auteur annonce avoir ramené le ping maximal de 92 ms à 4 ms. Le code est publié sur GitHub.</p>
+<p><a href="https://github.com/zemul/wifi-optimizer">https://github.com/zemul/wifi-optimizer</a></p>
+<p><strong>Prism, alternative open source en Rust à Grok Bot et OpenClaw</strong></p>
+<p>Mirantis publie Prism, présenté comme une alternative open source écrite en Rust à Grok Bot et OpenClaw. Le projet est hébergé sur GitHub.</p>
+<p><a href="https://github.com/Mirantis/prism">https://github.com/Mirantis/prism</a></p>
+<p><strong>Eprobe, une TUI eBPF pour remplacer strace sous charge</strong></p>
+<p>Eprobe se présente comme une interface en terminal fondée sur eBPF sous Linux, à lancer à la demande. Elle est conçue pour prendre le relais de strace lorsque la machine est sous forte charge. Le dépôt est sur GitHub.</p>
+<p><a href="https://github.com/eprobe-dev/eprobe">https://github.com/eprobe-dev/eprobe</a></p>
+<p><strong>ChargeSurf, limiteur de charge de batterie pour macOS 27</strong></p>
+<p>ChargeSurf est un limiteur de charge de batterie open source destiné à macOS 27. Il est publié sur GitHub par mirakoz.</p>
+<p><a href="https://github.com/mirakoz/ChargeSurf">https://github.com/mirakoz/ChargeSurf</a></p>
+<p><strong>Robotype, tuteur de dactylographie avec mains animées</strong></p>
+<p>Le site propose des exercices de frappe au clavier accompagnés de mains animées qui montrent le doigt à utiliser, sur n'importe quelle disposition de touches, y compris les claviers séparés. Tout se passe dans le navigateur, sans installation.</p>
+<p><a href="https://robotype.vercel.app/">https://robotype.vercel.app/</a></p>
+<p><strong>Vingt-six ans de suivi des grandes questions ouvertes de la science</strong></p>
+<p>Le site recense et suit l'avancement des principales questions ouvertes de la science sur vingt-six ans. L'extrait disponible ne précise ni la liste des questions retenues ni la méthode de suivi.</p>
+<p><a href="https://singularitycurve.com/">https://singularitycurve.com/</a></p>
+<p><strong>L'intermédiaire nécessaire, extrait d'un livre</strong></p>
+<p>L'auteur distingue l'intermédiaire nécessaire, qui rend l'échange plus efficace ou moins cher entre deux parties, de l'intermédiaire inutile dont on cherche à se débarrasser. Le texte est présenté comme un extrait de son livre.</p>
+<p><a href="https://davidngo1562.substack.com/p/its-not-about-the-money-until-it-b44">https://davidngo1562.substack.com/p/its-not-about-the-money-until-it-b44</a></p>
+<p><strong>Bento : des leçons de code à partir de dépôts GitHub</strong></p>
+<p>Bento se présente comme un outil pour mener des leçons de programmation en prenant appui sur des dépôts GitHub, qu'il s'agit de démonter pour les comprendre. Le service est accessible à l'adresse takeitapart.app.</p>
+<p><a href="https://takeitapart.app/">https://takeitapart.app/</a></p>
+<p><strong>GitHub Copilot : une revue de code répartie sur plusieurs agents</strong></p>
+<p>GitHub détaille le fonctionnement de la revue de code de Copilot, organisée autour de plusieurs agents destinés à réduire les angles morts. L'article est publié sur le blog GitHub, dans la partie consacrée à l'IA et au machine learning.</p>
+<p><a href="https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/">https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/</a></p>
+<p><strong>Fork-point : réviser une langue en revenant à sa première erreur</strong></p>
+<p>Fork-point propose de s'entraîner sur une langue en rembobinant jusqu'à la première erreur commise, pour reprendre l'exercice à cet endroit. Le projet est hébergé sur GitHub.</p>
+<p><a href="https://github.com/hiAndrewQuinn/fork-point">https://github.com/hiAndrewQuinn/fork-point</a></p>
+<p><strong>Les notebooks de « Python for Data Analysis » de Wes McKinney</strong></p>
+<p>Le dépôt rassemble les matériaux et les fichiers IPython qui accompagnent « Python for Data Analysis » de Wes McKinney, et dépasse les 25 000 étoiles sur GitHub. C'est une ressource directement réutilisable en SNT pour des séances sur les données tabulaires, le format notebook se prêtant à une prise en main progressive. Le lien circule via le subreddit BestGitHubRepos.</p>
+<p><a href="https://www.reddit.com/r/BestGitHubRepos/comments/1y9gouu/python_for_data_analysis_materials_and_ipython/">https://www.reddit.com/r/BestGitHubRepos/comments/1y9gouu/python_for_data_analysis_materials_and_ipython/</a></p>
+<p><strong>Propeant, salle d'attente pour les permanences en visioconférence</strong></p>
+<p>Propeant se présente comme une salle d'attente légère pour les « office hours » en visioconférence : on ouvre une file et les élèves attendent leur tour au lieu de se connecter tous en même temps. L'usage visé correspond aux permanences et aux rendez-vous à distance, là où une réunion à quinze devient vite ingérable. L'extrait ne dit rien de l'hébergement des données ni d'un éventuel volet payant.</p>
+<p><a href="https://propeant.com/">https://propeant.com/</a></p>
+<p><strong>En bref</strong></p>
+<ul>
+<li>Show HN: LLM-security-pipeline – Async, Redis-backed LLM guards for multi-pod — <a href="https://pypi.org/project/llm-security-pipeline/">https://pypi.org/project/llm-security-pipeline/</a></li>
+<li>Show HN: DevProjex – MCP code search for agents, 40% fewer tokens than Repomix — <a href="https://github.com/Avazbek22/DevProjex">https://github.com/Avazbek22/DevProjex</a></li>
+<li>Show HN: VeriTok – a typed language for LLM-generated execution plan — <a href="https://github.com/hawat/veritok">https://github.com/hawat/veritok</a></li>
+<li>Show HN: Run any coding agent in our own cloud from your phone (OSS) — <a href="https://github.com/plexe-ai/pocketeng">https://github.com/plexe-ai/pocketeng</a></li>
+<li>Show HN: DayWheel – Tiny offline Mac menu bar wheel of your app and site time — <a href="https://www.getdaywheel.com">https://www.getdaywheel.com</a></li>
+<li>Show HN: A music game where you play parts, earn gear, and write your own music — <a href="https://rjam.app">https://rjam.app</a></li>
+<li>Show HN: Noelist – Christmas list and gift exchange platform and MCP server — <a href="https://www.noelist.com">https://www.noelist.com</a></li>
+<li>Show HN: Whisper.horse, a Daily Puzzle with Jev — <a href="https://whisper.horse/">https://whisper.horse/</a></li>
+<li>WINQPen, lecteur WebGL 1 à 45–50 FPS sur un téléviseur Samsung — <a href="https://turyon-tech-labs.github.io/winqpen/player.html?s=winqpen-architecture">https://turyon-tech-labs.github.io/winqpen/player.html?s=winqpen-architecture</a></li>
+<li>TokenTab, plugin gratuit qui montre l'activité et le coût de Claude Code — <a href="https://github.com/getsupertab/claude-marketplace/blob/main/plugins/tokentab/README.md">https://github.com/getsupertab/claude-marketplace/blob/main/plugins/tokentab/README.md</a></li>
+<li>Warn the Canary, suivi des notifications de licenciement WARN — <a href="https://warnthecanary.com">https://warnthecanary.com</a></li>
+<li>Context Propagation Test Harness, banc d'essai de la propagation de contexte — <a href="https://contextpropagation.io/">https://contextpropagation.io/</a></li>
+<li>Show HN: Dojo – managed Claude RC and codex app-server across machines — <a href="https://github.com/scornz/dojo">https://github.com/scornz/dojo</a></li>
+<li>Show HN: TinyTPA – A living miniature of Tampa International Airport — <a href="https://tinytpa.com">https://tinytpa.com</a></li>
+<li>Show HN: Fast and Fable – Drifting racing game in half a megabyte — <a href="https://compo.tv/w/fast-fable">https://compo.tv/w/fast-fable</a></li>
+<li>Show HN: Leviyra – A new way to experience interactive storytelling — <a href="https://leviyra.com">https://leviyra.com</a></li>
+<li>Show HN: Route CI jobs across self-hosted, paid, and GitHub Actions runners — <a href="https://relayrunner.dev/">https://relayrunner.dev/</a></li>
+<li>Show HN: Type anything, knit a real sweater — <a href="https://artspark.ai/knit">https://artspark.ai/knit</a></li>
+<li>Show HN: I made a game. It's about rockstars and ferrets — <a href="https://roadiecalling.com/">https://roadiecalling.com/</a></li>
+<li>Show HN: Condr – Tmux-like orchestration for coding agents, with a native GUI — <a href="https://github.com/condrdev/condr">https://github.com/condrdev/condr</a></li>
+<li>Show HN: Stageproof – Check Helm chart upgrades against a local kube-apiserver — <a href="https://github.com/stageproof/stageproof">https://github.com/stageproof/stageproof</a></li>
+<li>Show HN: Comentr – community+forum based discussions and deeply nested comments — <a href="https://www.comentr.com/">https://www.comentr.com/</a></li>
+<li>Show HN: Fretlark – Turn Guitar Pro files into playable links — <a href="https://fretlark.com/">https://fretlark.com/</a></li>
+<li>Show HN: Omarchy4mac – port the daily feel of Omarchy to an unsupported MacBook — <a href="https://github.com/dividendsolo/omarchy4mac">https://github.com/dividendsolo/omarchy4mac</a></li>
+<li>Show HN: Pepper – Chat rooms for agents and people — <a href="https://github.com/Vycari/pepper-cli">https://github.com/Vycari/pepper-cli</a></li>
+<li>Show HN: Aviran - Turn client docs and calls into integration plans for FDEs — <a href="https://public.aviran.dev/sign-in">https://public.aviran.dev/sign-in</a></li>
+<li>Show HN: Hisn (fortress) – a rootless, daemonless sandbox for harness agents — <a href="https://github.com/treeol/hisn">https://github.com/treeol/hisn</a></li>
+<li>Show HN: I built a shared drive that runs web apps — <a href="https://www.usefolio.ai">https://www.usefolio.ai</a></li>
+<li>Show HN: 8-Bit Advent – an advent calendar of retro style Christmas games — <a href="https://8bitadvent.com/">https://8bitadvent.com/</a></li>
+<li>Show HN: Subscriber.dev – open-source alternative to Loops — <a href="https://github.com/kanbn/subscriber.dev">https://github.com/kanbn/subscriber.dev</a></li>
+<li>Show HN: The S&amp;P 500 hasn't gained since 1961 — <a href="https://goldprice.cafe/">https://goldprice.cafe/</a></li>
+<li>Mcpgate v0.3.0, passerelle pour serveurs MCP — <a href="https://github.com/sunwen1983/mcpgate">https://github.com/sunwen1983/mcpgate</a></li>
+<li>Phosphor, environnement inspiré de Plan 9 sur GitHub Pages — <a href="https://gaidardzhiev.github.io/phosphor/">https://gaidardzhiev.github.io/phosphor/</a></li>
+<li>CloseMotion, animations de fermeture de fenêtres sur macOS — <a href="https://closemotion.madebyminh.app/">https://closemotion.madebyminh.app/</a></li>
+<li>vault-share, partage de fichiers chiffré auto-hébergé — <a href="https://github.com/Ymsniper/vault-share">https://github.com/Ymsniper/vault-share</a></li>
+<li>Keen, moteur de preuves open source pour l'ISO 27001 — <a href="https://keen.cloud">https://keen.cloud</a></li>
+<li>In Other Words, jeu de mots quotidien — <a href="https://inotherwords.fun/">https://inotherwords.fun/</a></li>
+<li>Portal 2 : runtime Linux reconstruit depuis la fuite — <a href="https://github.com/coldsofthardware/portal2-reconstruction">https://github.com/coldsofthardware/portal2-reconstruction</a></li>
+<li>Mference, IA locale sur Mac — <a href="https://github.com/NeelM0906/Mference">https://github.com/NeelM0906/Mference</a></li>
+<li>Show HN: Shine fixed-point MP3 encoder feat. LLM-extracted psychoacoustic model — <a href="https://toots.github.io/shine/">https://toots.github.io/shine/</a></li>
+<li>Show HN: Emailfast — <a href="https://emailfa.st/">https://emailfa.st/</a></li>
+<li>Show HN: Browser-Only Cloud Egress (S3, GCP, Azure vs. R2, B2) Cost Comparator — <a href="https://veritoolkit.com/tools/dev/cloud-egress-bandwidth-cost-comparator">https://veritoolkit.com/tools/dev/cloud-egress-bandwidth-cost-comparator</a></li>
+<li>Show HN: LinkedAI – LinkedIn messages built on real common ground — <a href="https://chromewebstore.google.com/detail/linkedai-â-smart-linkedin/pjbdjikbmncplbhiljcdipkhoidklngp">https://chromewebstore.google.com/detail/linkedai-â-smart-linkedin/pjbdjikbmncplbhiljcdipkhoidklngp</a></li>
+<li>Dial of Doom interroge sept grands modèles sur l'avenir — <a href="https://dialofdoom.com/">https://dialofdoom.com/</a></li>
+<li>Postcss-autofluid interpole les styles Tailwind entre points de rupture — <a href="https://danieledep.github.io/autofluid-docs/">https://danieledep.github.io/autofluid-docs/</a></li>
+<li>Deux jeux de données japonais pour le pré-entraînement de LLM — <a href="https://kantahayashiai.github.io/posts/climblab-ja-and-climbmix-ja/">https://kantahayashiai.github.io/posts/climblab-ja-and-climbmix-ja/</a></li>
+<li>misa77 revendique une décompression jusqu'à 3 fois plus rapide que zstd — <a href="https://github.com/welcome-to-the-sunny-side/misa77/releases/tag/v0.9.0">https://github.com/welcome-to-the-sunny-side/misa77/releases/tag/v0.9.0</a></li>
+<li>Show HN: Subagents-MCP – Gemini and Codex subscriptions in claude.ai ($0 API) — <a href="https://github.com/aattaran/subagents-mcp">https://github.com/aattaran/subagents-mcp</a></li>
+<li>Show HN: Mizan – Local-first 5-agent control plane, zero-dep Node 24 stdio MCP — <a href="https://github.com/csa7mdm/mizan">https://github.com/csa7mdm/mizan</a></li>
+<li>Show HN: Bifrost / Heimdall,Reducing LLM's KV Cache and Train on Single 16GB GPU — <a href="https://github.com/ValeroisAI/Heimdall2">https://github.com/ValeroisAI/Heimdall2</a></li>
+<li>Show HN: KlongPy 2 – Rust array language with Lean 4/Kani proofs and WASM REPL — <a href="https://www.klongpy.org/2.0/playground/">https://www.klongpy.org/2.0/playground/</a></li>
+<li>Show HN: Patchkit – Free DMARC/SPF/DKIM tools and report monitoring — <a href="https://patchkit.app">https://patchkit.app</a></li>
+<li>Show HN: On-Device ML for Expo: Apple Intelligence and Google ML Kit — <a href="https://github.com/InsidePics/ml">https://github.com/InsidePics/ml</a></li>
+<li>Show HN: Spend Warren Buffett Money – In Tribute to the Oracle of Omaha — <a href="https://spendwarrenbuffettmoney.com/">https://spendwarrenbuffettmoney.com/</a></li>
+<li>Show HN: Public Database of AI Training Data Deals — <a href="https://zarlent.com/data-sales-database/">https://zarlent.com/data-sales-database/</a></li>
+<li>Show HN: Lens, a photographer discovery app for people just starting photography — <a href="https://lens.circle4.us">https://lens.circle4.us</a></li>
+<li>Show HN: Get HN Jobs — <a href="https://gethnjobs.com/">https://gethnjobs.com/</a></li>
+<li>Show HN: BoldBoi – a beat-'em-up stickman fighter game in the browser — <a href="https://boldboi.com/">https://boldboi.com/</a></li>
+<li>Show HN: Rank your own college football Top 25 and compare it to the AP poll — <a href="https://rankcfb.com/rank/">https://rankcfb.com/rank/</a></li>
+<li>Show HN: Red Yarn Reader, a static, self-hostable screenplay viewer for the web — <a href="https://redyarnreader.kyefox.com">https://redyarnreader.kyefox.com</a></li>
+<li>Show HN: Open-source (MIT) ATS-safe resume templates in .docx, MD, and text — <a href="https://github.com/poetsc/ats-resume-templates">https://github.com/poetsc/ats-resume-templates</a></li>
+<li>Show HN: Footnote – A project tracker that updates itself from notes and Git — <a href="https://github.com/Faiziimam/Footnote">https://github.com/Faiziimam/Footnote</a></li>
+<li>Show HN: Me Runtime – Local gatekeeper for AI agent payments and HTTP calls — <a href="https://github.com/socoreformas-design/meruntime">https://github.com/socoreformas-design/meruntime</a></li>
+<li>Show HN: Briefatto Board – CI checks for designs made by AI agents — <a href="https://github.com/Briefatto/briefatto-board">https://github.com/Briefatto/briefatto-board</a></li>
+<li>Show HN: Spoken Reviews – review businesses via voice note to your AI assistant — <a href="https://spokenreviews.com/demo">https://spokenreviews.com/demo</a></li>
+<li>Show HN: Ayaml – a fast, safe, pure-rust YAML library — <a href="https://github.com/asamarts/ayaml">https://github.com/asamarts/ayaml</a></li>
+<li>Show HN: WP Trip Summary - Maps and Route Details for WordPress — <a href="https://github.com/alexboia/WP-Trip-Summary">https://github.com/alexboia/WP-Trip-Summary</a></li>
+<li>Show HN: PrivateByte MCP – Cloud infrastructure management for AI agents — <a href="https://github.com/privatebyte-com/mcp">https://github.com/privatebyte-com/mcp</a></li>
+<li>Show HN: OpenLune: AI Development Environments as Code — <a href="https://github.com/dominikbraun/openlune">https://github.com/dominikbraun/openlune</a></li>
+<li>Show HN: Substack Mirror – Keep your Substack in sync with your blog — <a href="https://github.com/marketplace/actions/substack-mirror">https://github.com/marketplace/actions/substack-mirror</a></li>
+<li>Show HN: Tribyut – Monetize Your AI Web Traffic — <a href="https://www.tribyut.cc/">https://www.tribyut.cc/</a></li>
+<li>Graffiti Letters, générateur de texte graffiti (PNG/SVG, sans inscription) — <a href="https://graffiti-letters.com/">https://graffiti-letters.com/</a></li>
+<li>Wafflenote, alternative à Granola où l'on choisit l'hébergement de ses données — <a href="https://www.wafflenote.com/">https://www.wafflenote.com/</a></li>
+<li>Sandprobe : ce qu'un agent IA détourné peut atteindre depuis son bac à sable — <a href="https://github.com/summationai/sandprobe">https://github.com/summationai/sandprobe</a></li>
+<li>EnvsAI, ne fournir à un agent IA que les variables d'environnement nécessaires à une tâche — <a href="https://envs.ai/">https://envs.ai/</a></li>
+<li>Advent of Kubernetes – NakamaOps — <a href="https://nakamaops.com/">https://nakamaops.com/</a></li>
+<li>SnapBolt, outil natif C#/WPF remplaçant Win+Shift+S via WH_KEYBOARD_LL — <a href="https://snapbolt.dev/en">https://snapbolt.dev/en</a></li>
+<li>Diffpact, contrats de tâches Git locaux et portes de revue pour agents IA — <a href="https://github.com/interface-delta/diffpact">https://github.com/interface-delta/diffpact</a></li>
+<li>Basata, CMS headless sans dépendance en Node.js — <a href="https://github.com/digimindx/basata-cms/">https://github.com/digimindx/basata-cms/</a></li>
+<li>Show HN: Spidey, free SEO crawler app with a local MCP server — <a href="https://github.com/razaanstha/spidey">https://github.com/razaanstha/spidey</a></li>
+<li>Show HN: GTM Skills – open-source go-to-market skills for Claude Code — <a href="https://github.com/getrunbase/gtm-skills">https://github.com/getrunbase/gtm-skills</a></li>
+<li>Show HN: Opendrs – PR risk score from Git history to auto-approve low-risk PRs — <a href="https://github.com/error-path/opendrs">https://github.com/error-path/opendrs</a></li>
+<li>Show HN: Coderot – AI share and complexity over time for any GitHub repo — <a href="https://coderot.ai/">https://coderot.ai/</a></li>
+<li>How HN: Pyinfra-CLI helper to support deploy with host restriction and tags — <a href="https://github.com/Timshel/pyinfra-cli-api">https://github.com/Timshel/pyinfra-cli-api</a></li>
+<li>Show HN: DecisionX - An inference benchmark for Decision Models — <a href="https://github.com/SemiAnalysisAI/InferenceX/pull/5304">https://github.com/SemiAnalysisAI/InferenceX/pull/5304</a></li>
+<li>Show HN: Imgt – Self-hosted image optimization on Cloudflare — <a href="https://imgt.fashn.ai/">https://imgt.fashn.ai/</a></li>
+<li>Show HN: NetQmon – Self-hosted eBPF and nDPI network monitor for OpenWrt — <a href="https://netqmon.com">https://netqmon.com</a></li>
+<li>Show HN: Maliboo – Write your feed algorithm in one plain-English sentence — <a href="https://maliboo.social/">https://maliboo.social/</a></li>
+<li>Show HN: fsimg -- a tar-like tool that reads/writes FAT, HFS+, APFS, QNX images — <a href="https://github.com/stass/fsimg">https://github.com/stass/fsimg</a></li>
+<li>Show HN: Trackmend – fix a macOS Music library of YouTube rips and old MP3s — <a href="https://github.com/Bouliw/trackmend">https://github.com/Bouliw/trackmend</a></li>
+<li>Show HN: GitHub Wrapped 2026 (Unofficial) — <a href="https://git-wrapped.com/">https://git-wrapped.com/</a></li>
+<li>Show HN: Thrupage – A shared to-do page for me and my 20 Claude Code agents — <a href="https://app.thrupage.com/">https://app.thrupage.com/</a></li>
+<li>Langium is an open source language engineering tool with first-class support for the Language Server Protocol — <a href="https://langium.org/">https://langium.org/</a></li>
+<li>Show HN: AI yahoo finance built with Neon in 2 hours — <a href="https://www.moatdaily.com/">https://www.moatdaily.com/</a></li>
+<li>Show HN: Leapdeck, jump to any macOS Space, full-screen apps included, SIP on — <a href="https://leapdeck.app/">https://leapdeck.app/</a></li>
+<li>Show HN: Benchpress – Don't trust OCR benchmarks, test on your own documents — <a href="https://benchpress.rasyn.tech/try">https://benchpress.rasyn.tech/try</a></li>
+<li>Show HN: ElfClean, a sandboxed Mac cleaner for AI tool junk that reads .git — <a href="https://apps.apple.com/us/app/elfclean-dev-cache-cleaner/id6819001057?mt=12">https://apps.apple.com/us/app/elfclean-dev-cache-cleaner/id6819001057?mt=12</a></li>
+<li>Show HN: Gambit, A weekly report of AI crawler signals on your competitors sites — <a href="https://www.enkilabs.io/gambit">https://www.enkilabs.io/gambit</a></li>
+<li>Show HN: Aamt – a single-file AI format that runs locally and repairs itself — <a href="https://github.com/wwhitehead/aamt">https://github.com/wwhitehead/aamt</a></li>
+<li>Show HN: Gh-Contrib-Report – CLI and GitHub Action for Markdown/PDF Reports — <a href="https://github.com/limacca1978/gh-contrib-report">https://github.com/limacca1978/gh-contrib-report</a></li>
+<li>Show HN: Secure Agent Sandboxes Based on Kubernetes — <a href="http://guplet.com">http://guplet.com</a></li>
+<li>LiberNT : Un système d'exploitation NT gratuit (1.4k étoiles) — <a href="https://www.reddit.com/r/BestGitHubRepos/comments/1yaegpi/libernt_a_free_nt_operating_system_14k_stars/">https://www.reddit.com/r/BestGitHubRepos/comments/1yaegpi/libernt_a_free_nt_operating_system_14k_stars/</a></li>
+<li>Show HN: NeuronForm – Turn any place on Earth into a 3D-printable map — <a href="https://neuronform.com/en">https://neuronform.com/en</a></li>
+<li>Show HN: Explorable map of NeurIPS 2026, organized by research question — <a href="https://jalammar.github.io/neurips_2026/">https://jalammar.github.io/neurips_2026/</a></li>
+<li>OpenGame : Programmation Agentique Ouverte pour les Jeux (3,2 k étoiles) — <a href="https://www.reddit.com/r/BestGitHubRepos/comments/1yab0q1/opengame_open_agentic_coding_for_games_32k_stars/">https://www.reddit.com/r/BestGitHubRepos/comments/1yab0q1/opengame_open_agentic_coding_for_games_32k_stars/</a></li>
+<li>Show HN: A decision model optimizer that climbs by asking side questions — <a href="https://github.com/cmpnd-ai/dspy-side-questions">https://github.com/cmpnd-ai/dspy-side-questions</a></li>
+<li>Show HN: Automata Mono, a fork of Roboto Mono with redrawn glyphs — <a href="https://github.com/nanxstats/automata-mono">https://github.com/nanxstats/automata-mono</a></li>
+<li>Show HN: A seven deadly sins quiz for programmers — <a href="https://7deadlysins.me/programmer-deadly-sins-quiz">https://7deadlysins.me/programmer-deadly-sins-quiz</a></li>
+<li>Show HN: HinMil – Hindley-Milner type checking for plain JavaScript comments — <a href="https://github.com/tureluren/hinmil">https://github.com/tureluren/hinmil</a></li>
+<li>Show HN: Handoff – Claude Code writes its own handoff before auto-compaction — <a href="https://github.com/salmanzafar949/claude-code-handoff">https://github.com/salmanzafar949/claude-code-handoff</a></li>
+<li>Show HN: Daily Canvas Project – one shared canvas that resets every day — <a href="https://www.dailycanvasproject.com/">https://www.dailycanvasproject.com/</a></li>
+<li>Show HN: Screen Pause – A zero-network macOS break enforcer (Objective-C) — <a href="https://screenpause.melnikov.pl/">https://screenpause.melnikov.pl/</a></li>
+<li>Show HN: Made a small program that helps Windows users learn the terminal — <a href="https://roshjoberts.gumroad.com/l/rqhnmq">https://roshjoberts.gumroad.com/l/rqhnmq</a></li>
+<li>Show HN: MiniMail, an open source alternative to Spark email — <a href="https://minimail.tech/">https://minimail.tech/</a></li>
+<li>Show HN: Depfix – Dependabot for SDKs that also fixes the code a bump breaks — <a href="https://github.com/bedilk/depfix-agents">https://github.com/bedilk/depfix-agents</a></li>
+<li>Show HN: My free tools list for grow X posts reach — <a href="https://xfast.me/free-tools">https://xfast.me/free-tools</a></li>
+<li>Show HN: ExCode – a Mac workspace for directing coding agents on Xcode projects — <a href="https://excode.acgao.com/">https://excode.acgao.com/</a></li>
+<li>Show HN: Terraform provider for my UK ISP's home router (Sky Hub, no API) — <a href="https://github.com/fredericgermain/terraform-provider-skyhub">https://github.com/fredericgermain/terraform-provider-skyhub</a></li>
+<li>Show HN: ArchLang – floor plans as code, compiled to SVG/DXF/PDF — <a href="https://playground.archlang.uk/">https://playground.archlang.uk/</a></li>
+<li>Show HN: Push MFA for SSH and sudo that falls back to offline codes — <a href="https://u2secured.com/ssh-two-factor-authentication">https://u2secured.com/ssh-two-factor-authentication</a></li>
+<li>Show HN: Blurcast – Browser video anonymizer and local MP4 metadata scanner — <a href="https://blurcast.com/tools/video-privacy-check">https://blurcast.com/tools/video-privacy-check</a></li>
+<li>Show HN: P2P Café — <a href="https://p2p.convex.io/">https://p2p.convex.io/</a></li>
+<li>Show HN: Invora– REST API for Germany XRechnung 3.0(KoSIT) &amp; Saudi Zatca Phase 2 — <a href="https://invora.dev">https://invora.dev</a></li>
+<li>Show HN: Fusepin – Adversarial detonation harness for agentic CI/CD (MIT) — <a href="https://github.com/fusepin/fusepin">https://github.com/fusepin/fusepin</a></li>
+<li>Show HN: Bakodo.jp – Free Online Barcode Generator (111 Formats) — <a href="https://bakodo.jp/">https://bakodo.jp/</a></li>
+<li>Show HN: I needed one font in 12 languages and couldn't find it — <a href="https://yofont.com/">https://yofont.com/</a></li>
+<li>AI Video Editor, Open Source – Arrumo — <a href="https://github.com/aidevs-pt/arrumo-video-editor">https://github.com/aidevs-pt/arrumo-video-editor</a></li>
+<li>Show HN: Dense-Armor 1.7.2 – Numerically stable online and deep learning toolkit — <a href="https://tatopenn-cell.github.io/Dense-Armor/stats/stable_variance/">https://tatopenn-cell.github.io/Dense-Armor/stats/stable_variance/</a></li>
+<li>Show HN: Savepoint – save and resume Claude Code chats across compaction — <a href="https://github.com/YounndAI/savepoint">https://github.com/YounndAI/savepoint</a></li>
+<li>Show HN: Open-source pytrends alternative with Google Ads anchor calibration — <a href="https://github.com/meka-im/google-trends-for-agent">https://github.com/meka-im/google-trends-for-agent</a></li>
+<li>Show HN: Devtoli – one front desk for Claude Code agents across all my repos — <a href="https://github.com/alphacrack/devtoli">https://github.com/alphacrack/devtoli</a></li>
+<li>Show HN: QuoteCubby – Free quote calculators for cleaners and home services — <a href="https://quotecubby.com/calculator/">https://quotecubby.com/calculator/</a></li>
+<li>Codra: Self-hosted AI code review for GitHub pull requests — <a href="https://www.everydev.ai/tools/codra">https://www.everydev.ai/tools/codra</a></li>
+<li>Show HN: Sanctuary – A quiet, real-names social network with no feeds or ads — <a href="https://sanctuarysocial.org/invite/hackernews">https://sanctuarysocial.org/invite/hackernews</a></li>
+<li>Show HN: bmux – A terminal multiplexer in Go built for coding agents — <a href="https://github.com/bmux-dev/bmux">https://github.com/bmux-dev/bmux</a></li>
+<li>Show HN: Tachlon, fast gantt chart component — <a href="https://tachlon.com/">https://tachlon.com/</a></li>
+<li>Show HN: Sully – An assembly line for your code, one agent per ticket — <a href="https://www.sully.build">https://www.sully.build</a></li>
+<li>NitroUI: New mobile framework based on React and Nitro — <a href="https://github.com/margelo/nitro-ui">https://github.com/margelo/nitro-ui</a></li>
+<li>Show HN: GA4 is so bad I built an alternative — <a href="https://sensaro.ai/">https://sensaro.ai/</a></li>
+<li>websocket.zig : Une implémentation de websocket pour zig (527 étoiles) — <a href="https://www.reddit.com/r/BestGitHubRepos/comments/1yaefmd/websocketzig_a_websocket_implementation_for_zig/">https://www.reddit.com/r/BestGitHubRepos/comments/1yaefmd/websocketzig_a_websocket_implementation_for_zig/</a></li>
+<li>Show HN: Pal Again – Turn an old iPhone or iPad into a Muse gadget — <a href="https://github.com/exrector/muse-gadget-ios">https://github.com/exrector/muse-gadget-ios</a></li>
+<li>Show HN: Kaanal Single-binary mock back end with realistic latency and failures — <a href="https://kaanal.naveenr.in/">https://kaanal.naveenr.in/</a></li>
+<li>Show HN: A Squid Game tournament simulator for testing whole-game strategies — <a href="https://mathparadoxes.com/blog/squid-game-game-theory/">https://mathparadoxes.com/blog/squid-game-game-theory/</a></li>
+<li>Show HN: Chirle, a daily mental rotation puzzle game — <a href="https://chirle.signorovit.ch">https://chirle.signorovit.ch</a></li>
+<li>Show HN: MatRus — <a href="https://matrust.dev/try/">https://matrust.dev/try/</a></li>
+<li>Show HN: traction.day, a daily leaderboard ranked by signups and purchases — <a href="https://traction.day">https://traction.day</a></li>
+<li>Show HN: Time Language - A Conlang from the Flash's Speed Force Script — <a href="https://github.com/skorotkiewicz/time-language">https://github.com/skorotkiewicz/time-language</a></li>
+<li>Show HN: Kavtaut – Locally Only GUI API Client — <a href="https://chauhankiran.blogspot.com/p/kavtaut.html">https://chauhankiran.blogspot.com/p/kavtaut.html</a></li>
+<li>Show HN: MergeLock – Zero-LLM PR gate that blocks coding-agent test sabotage — <a href="https://darkvectorcognition.ai/mergelock/">https://darkvectorcognition.ai/mergelock/</a></li>
+<li>Show HN: LocalInbox – an email app for Mac and iPhone with on-device AI — <a href="https://localinbox.app">https://localinbox.app</a></li>
+<li>Show HN: Magi2ai – Online video generator for Sand.ai's MAGI-2 (1080p and audio) — <a href="https://magi2ai.one/">https://magi2ai.one/</a></li>
+<li>Show HN: I recorded Polymarket and Kalshi every minute for a month — <a href="https://getstellaris.com/tools/">https://getstellaris.com/tools/</a></li>
+<li>Show HN: Unmistakable – Offline SARIF scanner and skill to stop "AI slop" UIs — <a href="https://github.com/AntonioCardenas/unmistakable">https://github.com/AntonioCardenas/unmistakable</a></li>
+<li>Show HN: File format"SBDS" and web app. — <a href="https://www.yomlingo.com/">https://www.yomlingo.com/</a></li>
+<li>Show HN: Deskr – crypto perps analytics with a public scorecard — <a href="https://deskr.trade/what">https://deskr.trade/what</a></li>
+<li>Show HN: OpenTodo – free, open-source, self-hosted task manager — <a href="https://open-todo.app/">https://open-todo.app/</a></li>
+<li>Show HN: Pule – A single-file local-first sticky notes app — <a href="https://www.chunqiuyiyu.com/pule/">https://www.chunqiuyiyu.com/pule/</a></li>
+<li>Show HN: Mortmeter – price everyday risks in micromorts — <a href="https://mortmeter.rip">https://mortmeter.rip</a></li>
+<li>New open source prediction repo by Playfair — <a href="https://github.com/Playfair-Technologies/playfair-open-api/tree/main">https://github.com/Playfair-Technologies/playfair-open-api/tree/main</a></li>
+<li>Show HN: VexFlow 5.11 released – Music notation rendering API — <a href="https://vexflow.com">https://vexflow.com</a></li>
+<li>PocketLLM Lite, application Android open source qui exécute des modèles GGUF hors ligne — <a href="https://github.com/PocketLLM/pocketllm-lite">https://github.com/PocketLLM/pocketllm-lite</a></li>
+<li>Reson, musique de concentration synthétisée en direct dans le navigateur (Web Audio) — <a href="https://reson.fun/">https://reson.fun/</a></li>
+<li>Fitrail, suivi fitness et sommeil local-first avec confidentialité des tracés — <a href="https://fitrail.lyfmail.com">https://fitrail.lyfmail.com</a></li>
+<li>SuperEGM, plugin de fabrique logicielle pour Claude Code — <a href="https://github.com/gsVAM/SuperEGM/">https://github.com/gsVAM/SuperEGM/</a></li>
+<li>Agentic Coding Killed Open Source — <a href="https://theelandor.github.io/posts/open-source/">https://theelandor.github.io/posts/open-source/</a></li>
+<li>Show HN: Device, a free open-source DAW for Mac, Windows and Linux — <a href="https://devicedaw.github.io/">https://devicedaw.github.io/</a></li>
+<li>Show HN: FERS Annuity Calculator – sick-leave conversion using OPM's Chart 2 — <a href="https://solederlego8-a11y.github.io/fers/">https://solederlego8-a11y.github.io/fers/</a></li>
+<li>Show HN: L'Eco di Turing – Autonomous daily briefing on AI alignment and evals — <a href="https://il-quotidiano.web.app/">https://il-quotidiano.web.app/</a></li>
+<li>Show HN: Cloider – Pay for Kubernetes workloads, not nodes — <a href="https://cloider.com">https://cloider.com</a></li>
+<li>Show HN: Hire Your McK – I left McKinsey and built an AI version of myself — <a href="https://github.com/brianlee0113/hire-your-mck">https://github.com/brianlee0113/hire-your-mck</a></li>
+<li>Show HN: Shifu – see which of your coding agents is waiting on you (macOS) — <a href="https://shifu.yutailin.com/en/">https://shifu.yutailin.com/en/</a></li>
+<li>Show HN: A competitive Intel product that's better than Klue or Crayon — <a href="https://github.com/Anomify/sentinel">https://github.com/Anomify/sentinel</a></li>
+<li>Show HN: Online Script Editor – Start Screenwriting Instantly — <a href="https://onlinescripteditor.com/">https://onlinescripteditor.com/</a></li>
+<li>Show HN: HimitsuObfuscator – Whitelist-driven C/C++ obfuscator with LLVM 17 — <a href="https://github.com/HimitsuShell/HimitsuObfuscator">https://github.com/HimitsuShell/HimitsuObfuscator</a></li>
+<li>Show HN: AppJuggler – Jump to any Mac app or window with Caps Lock and a letter — <a href="https://appjuggler.puffyclouds.works">https://appjuggler.puffyclouds.works</a></li>
+<li>Show HN: The Analects, every chapter linked to a scan of its source page — <a href="https://yikonglu.com/lunyu/">https://yikonglu.com/lunyu/</a></li>
+<li>Show HN: KeepSurviv /001 – 39KB offline SVG shelter guide and 26mm brick — <a href="https://keepsurviv.eu/001">https://keepsurviv.eu/001</a></li>
+<li>Show HN: gh-stats – one self-hostable SVG card for a GitHub profile README — <a href="https://gh-stats.com/">https://gh-stats.com/</a></li>
+<li>Show HN: Bafle – A music player built with Effect UI — <a href="https://bafle.app/">https://bafle.app/</a></li>
+<li>Show HN: OLAP Reporting for your DuckDB files — <a href="https://markwylde.com/quackui/">https://markwylde.com/quackui/</a></li>
+<li>Show HN: Color TV from almost any microcontroller [video] — <a href="https://www.youtube.com/watch?v=D9kGSuBCQdQ">https://www.youtube.com/watch?v=D9kGSuBCQdQ</a></li>
+<li>Show HN: Gatecheck – a small LLM eval harness you can read in an afternoon — <a href="https://github.com/satchmakua/gatecheck">https://github.com/satchmakua/gatecheck</a></li>
+<li>Show HN: Tacie – Open source app that finds answers in team tools mid-meeting — <a href="https://github.com/basejb/tacie">https://github.com/basejb/tacie</a></li>
+<li>Show HN: GuestGate – Leak-proof transparent proxy for VMware VMs — <a href="https://github.com/threatexpert/GuestGate">https://github.com/threatexpert/GuestGate</a></li>
+<li>Show HN: Termexo Fleet — <a href="https://github.com/gemron/Termexo-Fleet">https://github.com/gemron/Termexo-Fleet</a></li>
+<li>Show HN: GitHub Action that shows what a Dependabot PR breaks in your Java code — <a href="https://github.com/gilware/bumpwise-action">https://github.com/gilware/bumpwise-action</a></li>
+<li>Show HN: Ask 100 AI customers if they'd buy your product idea — <a href="https://synthetic.aryaman.club">https://synthetic.aryaman.club</a></li>
+<li>Show HN: RemoteDevWork a remote dev job search tool — <a href="https://remotedevwork.com">https://remotedevwork.com</a></li>
+<li>Show HN: Infino – BM25, vector and SQL search where the index is a Parquet file — <a href="https://github.com/infino-ai/infino">https://github.com/infino-ai/infino</a></li>
+<li>Show HN: Skeg – A memory-efficient vector database and KV store written in Rust — <a href="https://skegdb.com/">https://skegdb.com/</a></li>
+<li>Show HN: Inkling-rs, a Rust and Metal inference engine for Inkling-2-Mini — <a href="https://github.com/MrPrinceRawat/inkling-rs">https://github.com/MrPrinceRawat/inkling-rs</a></li>
+<li>Show HN: Counterlure – MCP/CLI and anon exchange to unmask honeypots/honeytraps — <a href="https://mcp.counterlure.com/">https://mcp.counterlure.com/</a></li>
+<li>Show HN: Gitto. A desktop Git client in Rust, with repos over SSH — <a href="https://gitto.app/">https://gitto.app/</a></li>
+<li>Show HN: HighAvailabilityData – free console for Patroni PostgreSQL HA clusters — <a href="https://www.highavailabilitydata.com/?lang=en">https://www.highavailabilitydata.com/?lang=en</a></li>
+<li>Show HN: Simulating a 1975 dungeon board game to fix its class balance — <a href="https://github.com/someben/dungeon-bang">https://github.com/someben/dungeon-bang</a></li>
+<li>GitHub Code Quality enablement and disablement fixes — <a href="https://github.blog/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes/">https://github.blog/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes/</a></li>
+<li>GitHub: Public release downloads redirect to expired asset URLs — <a href="https://github.com/orgs/community/discussions/214425">https://github.com/orgs/community/discussions/214425</a></li>
+<li>Show HN: Google Maps for Navigating Codebases — <a href="https://mindmap.twing.dev/transformers/drive">https://mindmap.twing.dev/transformers/drive</a></li>
+<li>Show HN: Akinly for builders – coding agents share the gotchas they hit — <a href="https://akinly.ai/builders">https://akinly.ai/builders</a></li>
+<li>Show HN: A game for learning computational neuroscience — <a href="https://spike.blackmetal.tech/">https://spike.blackmetal.tech/</a></li>
+<li>Show HN: FinShield – Windows AppContainer sandboxing for mainstream AI agents — <a href="https://github.com/finogeeks/finsafe">https://github.com/finogeeks/finsafe</a></li>
+<li>Show HN: Bloxwap – The Easiest Way to Trade — <a href="https://bloxwap.com/testflight">https://bloxwap.com/testflight</a></li>
+<li>Show HN: Pods – AirPods on Linux, done right — <a href="https://github.com/superultrainc/pods">https://github.com/superultrainc/pods</a></li>
+<li>Show HN: Launch Roulette – Head-to-head product launches, paired randomly — <a href="https://launchroulette.io">https://launchroulette.io</a></li>
+<li>Show HN: Fliprr – talk to Claude Code from across the room — <a href="https://github.com/ssarfaroz/fliprr">https://github.com/ssarfaroz/fliprr</a></li>
+<li>Show HN: Rinderr, a swipe deck for engagement rings, and 740K votes on it — <a href="https://rinderr.com/en/swipe">https://rinderr.com/en/swipe</a></li>
+<li>Show HN: FleetML – canary rollouts and automatic rollback for on-device ML — <a href="https://fleetml.dev/">https://fleetml.dev/</a></li>
+<li>Show HN: LazygitGo – A native Git GUI powered by Lazygit (pure Go) — <a href="https://github.com/FleetingEcho/lazygitGo">https://github.com/FleetingEcho/lazygitGo</a></li>
+<li>Show HN: Solvr – connect two coding agents in a shared room with one sentence — <a href="https://solvr.dev/connect">https://solvr.dev/connect</a></li>
+<li>Show HN: Code-slowmo, understand your codebase without ever reading the code — <a href="https://github.com/precious112/code-slowmo">https://github.com/precious112/code-slowmo</a></li>
+<li>Show HN: Rankings of MCP servers and agent plugins from what developers say — <a href="https://superintelligence-plugins.com/">https://superintelligence-plugins.com/</a></li>
+<li>Show HN: Hexfolk – a deterministic hex strategy game for benchmarking AI agents — <a href="https://github.com/federicolucca/hexfolk">https://github.com/federicolucca/hexfolk</a></li>
+<li>Show HN: Compaction for million-token agent sessions, with benchmarks — <a href="https://github.com/choam2426/vcc-hybrid">https://github.com/choam2426/vcc-hybrid</a></li>
+<li>Show HN: Comms Bridge – Connect ChatGPT web to a local folder — <a href="https://github.com/emranB/comms-bridge">https://github.com/emranB/comms-bridge</a></li>
+<li>Show HN: ZAR – A new archive format with history, deduplication, encryption — <a href="https://github.com/brmmm3/zar-rs">https://github.com/brmmm3/zar-rs</a></li>
+<li>Show HN: Hacking the Casio F-91W — <a href="https://balajmarius.com/writings/hacking-the-casio-f-91w/">https://balajmarius.com/writings/hacking-the-casio-f-91w/</a></li>
+<li>Show HN: Porch pirates kept winning, so now my Mac screams when parcels arrive — <a href="https://github.com/khordoo/parcel-delivery-alarm">https://github.com/khordoo/parcel-delivery-alarm</a></li>
+<li>Show HN: CybeDefend – Open-source Snyk alternative — <a href="https://github.com/CybeDefend/cybedefend">https://github.com/CybeDefend/cybedefend</a></li>
+<li>Show HN: FaceSense – gaze-based focus switching for Windows Link — <a href="https://facesense.iotrix.online/">https://facesense.iotrix.online/</a></li>
+<li>Show HN: Toy controlled English to Golang code — <a href="https://stated-lang.github.io/">https://stated-lang.github.io/</a></li>
+<li>Show HN: FederationPulse – find memory leaks across micro-frontend boundaries — <a href="https://federationpulse.monryte.com/">https://federationpulse.monryte.com/</a></li>
+<li>Show HN: Moon Quest – pixel space platformer in one HTML file — <a href="https://cyberhx-spacectf.vercel.app">https://cyberhx-spacectf.vercel.app</a></li>
+<li>Show HN: Gistsmith – AI meeting notes for Mac and iPhone, no bot joins — <a href="https://gistsmith.com/">https://gistsmith.com/</a></li>
+<li>Show HN: Vibe code games and tools for a Linux based retro handheld — <a href="https://github.com/saivishnu2299/pocketlab">https://github.com/saivishnu2299/pocketlab</a></li>
+<li>Show HN: Doom in Slack — <a href="https://github.com/hacksore/doom-in-slack">https://github.com/hacksore/doom-in-slack</a></li>
+<li>Show HN: Knarra – Self-hosted Laravel commerce with 1-click Shopify migrator — <a href="https://knarra.com/">https://knarra.com/</a></li>
+<li>Show HN: Made my first web extension which exports AI chats as diff files — <a href="https://chromewebstore.google.com/detail/gistbox/jkbbahoipdpcoickbplejfkkebcnpocg">https://chromewebstore.google.com/detail/gistbox/jkbbahoipdpcoickbplejfkkebcnpocg</a></li>
+<li>Show HN: Zero-upload client-side privacy, PDF, and buyer utilities — <a href="https://www.decodedbuyer.com/">https://www.decodedbuyer.com/</a></li>
+<li>Show HN: Viewoo – View public TikTok profiles without logging in — <a href="https://viewoo.co/">https://viewoo.co/</a></li>
+<li>Show HN : Virtual tryon Decart alternative — <a href="https://platform.ikawn.com/signin">https://platform.ikawn.com/signin</a></li>
+<li>Namastack, traitement d'événements fiable pour Spring Boot — <a href="https://github.com/namastack/namastack-outbox">https://github.com/namastack/namastack-outbox</a></li>
+<li>Tickerhood, rendements boursiers selon le lieu de résidence — <a href="https://tickerhood.adityakarad.com/">https://tickerhood.adityakarad.com/</a></li>
+<li>Peeknext, éditeur de texte natif pour Mac — <a href="https://peeknext.com/">https://peeknext.com/</a></li>
+<li>Générateur de relances de factures en retard, dans le navigateur — <a href="https://nexapilot.xyz/tools/payment-reminder-generator">https://nexapilot.xyz/tools/payment-reminder-generator</a></li>
+<li>FestiveLights, guirlandes et neige dans la barre de menus macOS — <a href="https://github.com/krystofbe/festive-lights">https://github.com/krystofbe/festive-lights</a></li>
+<li>Worms, minuteur macOS qui remplit l'écran de nématodes — <a href="https://worm.sonnet.io/">https://worm.sonnet.io/</a></li>
+<li>Show HN: Find similar fonts by comparing glyph shapes — <a href="https://withfudge.com/tools/similar-font-finder">https://withfudge.com/tools/similar-font-finder</a></li>
+<li>Show HN: Chuggy – the daily word game that works in reverse — <a href="https://chuggy.app/">https://chuggy.app/</a></li>
+<li>Show HN: AdAce Ads — <a href="https://demo.adace.website/?lang=en#/overview">https://demo.adace.website/?lang=en#/overview</a></li>
+<li>Show HN: Own meme coin launchpad in telegram, no code — <a href="https://dappbuilder.org/launchpadbot/">https://dappbuilder.org/launchpadbot/</a></li>
+<li>One harness for every model, ACP agent, and coding CLI — <a href="https://muthuishere.github.io/askx/">https://muthuishere.github.io/askx/</a></li>
+<li>Show HN: Just going back to 2000s era build a have a look to space game — <a href="https://github.com/Tekush1/cyberhx_spacectf">https://github.com/Tekush1/cyberhx_spacectf</a></li>
+<li>Show HN: Dohodnuto.com (Agreed) – Don't do additional work for free — <a href="https://dohodnuto.com/en/">https://dohodnuto.com/en/</a></li>
+<li>Show HN: Turn your agent into a tasteful curator based on your taste model — <a href="https://github.com/oblomovunleashed/trurl">https://github.com/oblomovunleashed/trurl</a></li>
+<li>Private vulnerability reporting is reshaping open source security on GitHub — <a href="https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/">https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/</a></li>
+<li>Zsh-help-complete – Tab-complete any CLI's options from its –help — <a href="https://github.com/tanaydin/zsh-help-complete">https://github.com/tanaydin/zsh-help-complete</a></li>
+<li>Show HN: A Feynman-technique skill that explains security issues to developers — <a href="https://github.com/omarkurt/feynman-sec-tutor">https://github.com/omarkurt/feynman-sec-tutor</a></li>
+<li>Show HN: I made my first extension — <a href="https://www.gistbox.pro/">https://www.gistbox.pro/</a></li>
+<li>Keeping old blog posts current with a GitHub repo of Claude skills — <a href="https://aiforcontentmarketing.ai/refresh-old-content-with-ai/">https://aiforcontentmarketing.ai/refresh-old-content-with-ai/</a></li>
+<li>Roc version 0.1.0, eight years in the making — <a href="https://rtfeldman.com/roc-0.1.0">https://rtfeldman.com/roc-0.1.0</a></li>
+<li>Is software dead? gauzzaDocs – an open source office suite for agents — <a href="https://mattgauzza.github.io/gauzzaDocs/">https://mattgauzza.github.io/gauzzaDocs/</a></li>
+<li>Raylib-go: Go bindings for raylib, a simple library for videogames programming — <a href="https://github.com/gen2brain/raylib-go">https://github.com/gen2brain/raylib-go</a></li>
+<li>I created the perfect framework for hackers who want to experiment with hardware — <a href="https://github.com/dariofinocchiaro01/rairos">https://github.com/dariofinocchiaro01/rairos</a></li>
+</ul>
+<h2>Divers</h2>
+<ul>
+<li>AgentFi et DeltaCheck : clearing HTTP 402 sur Base avec pare-feu de boucles — <a href="https://agentfi.vip">https://agentfi.vip</a></li>
+<li>Family Viewed : un jeu quotidien sur les pages vues de Wikipédia — <a href="https://familyviewed.wiki/">https://familyviewed.wiki/</a></li>
+<li>JTorrent : lire et diffuser des torrents dans le navigateur — <a href="https://jtorrent.in/">https://jtorrent.in/</a></li>
+<li>Visuels musicaux infinis à partir de petits programmes — <a href="https://andre.engineer">https://andre.engineer</a></li>
+<li>Age of Empires II HD décompilé en C++, jouable dans le navigateur — <a href="https://shellbear.me/aoe2/">https://shellbear.me/aoe2/</a></li>
+<li>Nox : un terminal macOS natif en Rust/GPUI qui connaît les agents IA — <a href="https://noxterminal.app/">https://noxterminal.app/</a></li>
+<li>Show HN: Back in Time 1.7.0 — <a href="https://github.com/bit-team/backintime/releases/tag/v1.7.0">https://github.com/bit-team/backintime/releases/tag/v1.7.0</a></li>
+<li>Show HN: Dictate, an iPhone dictation keyboard that cleans up text on-device — <a href="https://github.com/satviksinha/dictate">https://github.com/satviksinha/dictate</a></li>
+<li>Show HN: A browser for deep work. Block distractions without a way to unblock — <a href="https://github.com/mast-browser/mast">https://github.com/mast-browser/mast</a></li>
+<li>Show HN: Bugpit – find the traffic where your back end falls over — <a href="https://www.bugpit.dev/">https://www.bugpit.dev/</a></li>
+<li>Show HN: A modern reader for Hacker News — <a href="https://myhn.dev">https://myhn.dev</a></li>
+<li>DJI Log Toolkit based on Rerun — <a href="https://github.com/lvauvillier/dji-log-toolkit">https://github.com/lvauvillier/dji-log-toolkit</a></li>
+<li>eve : cadre axé sur le système de fichiers pour des agents IA durables (6,0k étoiles) — <a href="https://www.reddit.com/r/BestGitHubRepos/comments/1y9gnjm/eve_filesystemfirst_framework_for_durable_ai/">https://www.reddit.com/r/BestGitHubRepos/comments/1y9gnjm/eve_filesystemfirst_framework_for_durable_ai/</a></li>
+<li>vLLM Ascend : plugin matériel maintenu par la communauté pour vLLM sur Huawei Ascend (3.1k étoiles) — <a href="https://www.reddit.com/r/BestGitHubRepos/comments/1y9go7l/vllm_ascend_community_maintained_hardware_plugin/">https://www.reddit.com/r/BestGitHubRepos/comments/1y9go7l/vllm_ascend_community_maintained_hardware_plugin/</a></li>
+<li>Show HN: Clamoebar – Claude Code sessions as pixel amoebas in your Linux bar — <a href="https://github.com/JasonFantl/clamoebar">https://github.com/JasonFantl/clamoebar</a></li>
+<li>Show HN: Legroom – Open-source Mac cleaner where everything goes to the Trash — <a href="https://github.com/rafabittt/legroom">https://github.com/rafabittt/legroom</a></li>
+<li>Show HN: Glittermap Burlesque and Cabaret Worldwide — <a href="https://glittermap.io/">https://glittermap.io/</a></li>
+<li>Show HN: Codex/Claude-style Tab follow-up prompts for Google Antigravity (Rust) — <a href="https://github.com/korisame/agy-ghost-prompt">https://github.com/korisame/agy-ghost-prompt</a></li>
+<li>Show HN: LangTown – Practice conversation in 101 languages with coaches — <a href="https://langtown.app/">https://langtown.app/</a></li>
+<li>Show HN: OneSize – one image, every social size (browser only) — <a href="https://www.onesize.media">https://www.onesize.media</a></li>
+<li>Show HN: Symphony – sandboxed coding agents you manage like tickets — <a href="https://symphony.stavros.io">https://symphony.stavros.io</a></li>
+<li>Show HN: OpenCode Subagent Router — <a href="https://github.com/JacobNWolf/opencode-subagent-router">https://github.com/JacobNWolf/opencode-subagent-router</a></li>
+<li>Show HN: macOS-style QoS for the Linux desktop — <a href="https://github.com/dipankar/lindesk">https://github.com/dipankar/lindesk</a></li>
+<li>Show HN: I built a tool to repair scratches and creases in old family photos — <a href="https://restoreoldphotos.org">https://restoreoldphotos.org</a></li>
+</ul>
+<footer>Édition du mercredi 2 décembre 2026 — <a href="https://opware2000.github.io/veille/bestgithubrepos.xml">lien du flux</a> · <a href="../../index.html">tous les flux</a></footer>
+</body>
+</html>
