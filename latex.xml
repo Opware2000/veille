@@ -6,9 +6,128 @@
 <description>Veille quotidienne du subreddit r/LaTeX — éditions rédigées pour Nicolas.</description>
 <language>fr-fr</language>
 <atom:link href="https://opware2000.github.io/veille/latex.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Wed, 02 Dec 2026 05:25:41 +0100</lastBuildDate>
+<lastBuildDate>Thu, 03 Dec 2026 07:25:19 +0100</lastBuildDate>
 <generator>Hermes Agent — veille_rss.py</generator>
 <ttl>15</ttl>
+<item>
+<title>r/LaTeX — jeudi 3 décembre 2026</title>
+<link>https://opware2000.github.io/veille/editions/latex/2026-12-03.html</link>
+<guid isPermaLink="false">latex-2026-12-03</guid>
+<pubDate>Thu, 03 Dec 2026 07:25:19 +0100</pubDate>
+<category>r/LaTeX</category>
+<description><![CDATA[<h1>r/LaTeX — jeudi 3 décembre 2026</h1>
+<h2>Essentiel</h2>
+<p><em>Deux nouveautés logicielles bâties sur Typst et une série de questions techniques LaTeX/TikZ composent l'essentiel du jour.</em></p>
+<p><strong>Snipst, application de snippets Typst pour macOS</strong></p>
+<p>Snipst est une application gratuite de snippets Typst, réservée à macOS, qui produit rapidement des images SVG, PNG ou PDF d'équations et de balisage. Elle tourne sur le même moteur qu'Edist et se met à jour en direct pendant la frappe. Son auteur, déjà développeur d'Edist, la présente comme fortement inspirée de LaTeXiT, qu'il utilisait jusqu'ici.</p>
+<p><a href="https://forum.typst.app/t/snipst-typst-snippets-for-macos/10328">https://forum.typst.app/t/snipst-typst-snippets-for-macos/10328</a></p>
+<p><strong>Inkwell, éditeur de livres WYSIWYG qui compose avec Typst</strong></p>
+<p>Inkwell est un éditeur de livres et d'articles dans le navigateur, en WYSIWYG : les auteurs ne voient jamais le balisage. Chaque page est composée par Typst, compilé en WebAssembly et exécuté dans le navigateur, avec un aperçu en direct à côté de l'éditeur. Il gère la co-édition en temps réel, le suivi de modifications et les commentaires, les citations Zotero ou Mendeley formatées en styles CSL, un index, des notes de bas de page et de fin, ainsi que des maths saisies par raccourcis LaTeX. Il embarque un agent IA interne, prend en charge MCP et exporte en PDF et EPUB depuis la même source.</p>
+<p><a href="https://forum.typst.app/t/inkwell-a-wysiwyg-book-editor-that-typesets-with-typst/10322">https://forum.typst.app/t/inkwell-a-wysiwyg-book-editor-that-typesets-with-typst/10322</a></p>
+<p><strong>Une erreur non identifiée avec tabularray</strong></p>
+<p>Un utilisateur de tabularray ne parvient pas à identifier l'erreur produite par son tableau. Son exemple minimal charge amsmath, array, xcolor et tabularray avec la bibliothèque booktabs, définit un type de colonne S en raggedright avec hangindent, puis construit un tableau à sept colonnes où les en-têtes « Previous studies » et « Frey et al. » sont fusionnés par \SetCell. Le code complet est reproduit dans la question.</p>
+<p><a href="https://tex.stackexchange.com/questions/770312/not-sure-what-is-the-error-im-using-tabularray">https://tex.stackexchange.com/questions/770312/not-sure-what-is-the-error-im-using-tabularray</a></p>
+<p><strong>Un chapitre importé casse toutes les citations du projet</strong></p>
+<p>Dans un projet volumineux où chaque chapitre est compilé séparément avant d'être rassemblé, l'inclusion d'un chapitre — et plus précisément d'une de ses sections — fait basculer toutes les citations en clés en gras et empêche la bibliographie d'être produite. La configuration est classique : un fichier de références global et biblatex chargé avec backend biber, style apa et natbib=true. Le même chapitre compilé seul fonctionne, et l'utilisateur signale en outre des compilations qui ne produisent que quelques pages, voire la seule page de titre, avant que la suivante ne donne le reste.</p>
+<p><a href="https://tex.stackexchange.com/questions/770303/importing-specific-chapter-into-main-document-breaks-all-citations-in-all-chapte">https://tex.stackexchange.com/questions/770303/importing-specific-chapter-into-main-document-breaks-all-citations-in-all-chapte</a></p>
+<p><strong>Des milliers de messages luaotfload « defines no feature »</strong></p>
+<p>Une compilation lualatex remplit le journal de milliers de messages du type « font no 124 (nil) defines no feature for script latn with language eng ». Le numéro de police change d'un message à l'autre et la police n'est jamais nommée, ce qui rend l'identification malaisée. L'exemple charge fontspec avec Alegreya, Montserrat et zcoN, mais le phénomène se reproduit avec d'autres polices et disparaît avec Computer Modern. L'utilisateur demande comment retrouver la police concernée et ce que signifie exactement ce message.</p>
+<p><a href="https://tex.stackexchange.com/questions/770344/luaotfload-font-defines-no-feature-error-message">https://tex.stackexchange.com/questions/770344/luaotfload-font-defines-no-feature-error-message</a></p>
+<p><strong>Récupérer les cibles des liens de notes avec \DocumentMetadata</strong></p>
+<p>Avec \DocumentMetadata et hyperref, les liens de notes de bas de page pointent vers footnote<em>.1, footnote</em>.3 et footnote*.5 dans l'exemple fourni. Le problème vient de \footnotetext, qui ne pose aucun ancrage : il faut le placer manuellement sur la bonne cible. L'utilisateur cherche donc un moyen d'extraire ces cibles automatiquement, la lecture manuelle du PDF n'étant pas envisageable pour un document long recompilé plusieurs fois.</p>
+<p><a href="https://tex.stackexchange.com/questions/770341/extracting-hyperlink-targets-of-footnotemarks-when-using-documentmetadata">https://tex.stackexchange.com/questions/770341/extracting-hyperlink-targets-of-footnotemarks-when-using-documentmetadata</a></p>
+<p><strong>TeXLoom, alternative open source à Overleaf</strong> <em>(suite du 2 décembre)</em></p>
+<p>Déjà évoqué le 2 décembre, TeXLoom revient avec les motivations de son auteur : lassé des limites de plus en plus strictes du plan gratuit d'Overleaf, il dit avoir passé les dernières semaines à le développer. Comme Overleaf, l'outil propose un éditeur collaboratif en temps réel dans le navigateur. Le projet est accessible à l'adresse texloom.org.</p>
+<p><a href="https://www.reddit.com/r/LaTeX/comments/1y9kdlw/texloom_an_open_source_overleaf_alternative_with/">https://www.reddit.com/r/LaTeX/comments/1y9kdlw/texloom_an_open_source_overleaf_alternative_with/</a></p>
+<p><strong>Catpad, carnet de notes pour la théorie des catégories</strong> <em>(suite du 2 décembre)</em></p>
+<p>Déjà signalé le 2 décembre, Catpad est un carnet de notes destiné à la théorie des catégories. Il s'appuie sur Lean, un agent IA, TikZ et JavaScript. Le dépôt est hébergé sur GitHub.</p>
+<p><a href="https://github.com/tlehman/catpad">https://github.com/tlehman/catpad</a></p>
+<p><strong>Un arbre généalogique de la mythologie grecque en LaTeX</strong> <em>(suite du 1 décembre)</em></p>
+<p>Déjà évoqué le 1er décembre, le projet d'arbre généalogique de la mythologie grecque se heurte au choix du package. L'auteur a essayé genealogytree et tikz, mais genealogytree ne permet pas de représenter le parent d'un frère et d'une sœur. Il poursuit par plaisir et pour apprendre la mythologie.</p>
+<p><a href="https://www.reddit.com/r/LaTeX/comments/1y9hzus/greek_mythology_genealogical_tree/">https://www.reddit.com/r/LaTeX/comments/1y9hzus/greek_mythology_genealogical_tree/</a></p>
+<p><strong>Un éditeur LaTeX qui affiche les modifications de Claude Code en Conservez/Annulez</strong></p>
+<p>Un développeur présente un éditeur LaTeX dans lequel les modifications proposées par Claude Code apparaissent directement dans le document, sous forme de changements à conserver ou à annuler. Le suivi des modifications est ainsi intégré à la relecture du texte.</p>
+<p><a href="https://www.reddit.com/r/LaTeX/comments/1yaiko2/i_built_a_latex_editor_where_claude_codes_edits/">https://www.reddit.com/r/LaTeX/comments/1yaiko2/i_built_a_latex_editor_where_claude_codes_edits/</a></p>
+<p><strong>μT, un studio LaTeX en ligne de commande avec aperçu en direct</strong> <em>(suite du 2 décembre)</em></p>
+<p>Après l'annonce d'hier, μT se présente comme un studio LaTeX qui s'utilise en ligne de commande, avec une page en direct et sans installation de TeX. Le sujet est relayé sur le forum r/LaTeX.</p>
+<p><a href="https://www.reddit.com/r/LaTeX/comments/1yb4yuh/%CE%BCt_a_terminal_latex_studio_with_a_live_page_and/">https://www.reddit.com/r/LaTeX/comments/1yb4yuh/%CE%BCt_a_terminal_latex_studio_with_a_live_page_and/</a></p>
+<p><strong>Typst Teams</strong> <em>(suite du 2 décembre)</em></p>
+<p>Après l'annonce d'hier, l'équipe de Typst publie sur son blog une nouveauté intitulée Teams. Le billet est accessible sur typst.app.</p>
+<p><a href="https://typst.app/blog/2026/typst-teams/">https://typst.app/blog/2026/typst-teams/</a></p>
+<p><strong>En bref</strong></p>
+<ul>
+<li>TikZ errors when defining a drawing inside a LaTeX .sty file — <a href="https://tex.stackexchange.com/questions/770345/tikz-errors-when-defining-a-drawing-inside-a-latex-sty-file">https://tex.stackexchange.com/questions/770345/tikz-errors-when-defining-a-drawing-inside-a-latex-sty-file</a></li>
+<li>Block diagram of electrical thises — <a href="https://tex.stackexchange.com/questions/770340/block-diagram-of-electrical-thises">https://tex.stackexchange.com/questions/770340/block-diagram-of-electrical-thises</a></li>
+<li>How to use bw ice, bw snow, and bw gas material styles in physketch? — <a href="https://tex.stackexchange.com/questions/770321/how-to-use-bw-ice-bw-snow-and-bw-gas-material-styles-in-physketch">https://tex.stackexchange.com/questions/770321/how-to-use-bw-ice-bw-snow-and-bw-gas-material-styles-in-physketch</a></li>
+<li>Drug diffusion particles and concentration gradients to a TikZ skin model — <a href="https://tex.stackexchange.com/questions/770317/drug-diffusion-particles-and-concentration-gradients-to-a-tikz-skin-model">https://tex.stackexchange.com/questions/770317/drug-diffusion-particles-and-concentration-gradients-to-a-tikz-skin-model</a></li>
+<li>Prevent piton to split when using tcolorbox — <a href="https://tex.stackexchange.com/questions/770339/prevent-piton-to-split-when-using-tcolorbox">https://tex.stackexchange.com/questions/770339/prevent-piton-to-split-when-using-tcolorbox</a></li>
+<li>Apply formatting within Piton and still represent line break — <a href="https://tex.stackexchange.com/questions/770332/apply-formatting-within-piton-and-still-represent-line-break">https://tex.stackexchange.com/questions/770332/apply-formatting-within-piton-and-still-represent-line-break</a></li>
+<li>Extra space if \caption is redefined into \marginnote — <a href="https://tex.stackexchange.com/questions/770305/extra-space-if-caption-is-redefined-into-marginnote">https://tex.stackexchange.com/questions/770305/extra-space-if-caption-is-redefined-into-marginnote</a></li>
+<li>ConTeXt: grouping of close footnotes with commas and dashes — <a href="https://tex.stackexchange.com/questions/770307/context-grouping-of-close-footnotes-with-commas-and-dashes">https://tex.stackexchange.com/questions/770307/context-grouping-of-close-footnotes-with-commas-and-dashes</a></li>
+<li>let ~ ALWAYS be no break space — <a href="https://tex.stackexchange.com/questions/770324/let-always-be-no-break-space">https://tex.stackexchange.com/questions/770324/let-always-be-no-break-space</a></li>
+<li>pgffor calculations off by a small amount in a simple case [duplicate] — <a href="https://tex.stackexchange.com/questions/770327/pgffor-calculations-off-by-a-small-amount-in-a-simple-case">https://tex.stackexchange.com/questions/770327/pgffor-calculations-off-by-a-small-amount-in-a-simple-case</a></li>
+<li>Liste des paquets LaTeX classés par leur fréquence d'inclusion dans les articles arXiv — <a href="https://www.reddit.com/r/LaTeX/comments/1yah694/list_of_latex_packages_ranked_by_how_often_they/">https://www.reddit.com/r/LaTeX/comments/1yah694/list_of_latex_packages_ranked_by_how_often_they/</a></li>
+<li>Une enquête sur les habitudes de saisie des mathématiques en LaTeX — <a href="https://www.reddit.com/r/LaTeX/comments/1yav3pp/a_survey_of_latex_math_typesetting_habits/">https://www.reddit.com/r/LaTeX/comments/1yav3pp/a_survey_of_latex_math_typesetting_habits/</a></li>
+<li>Code source en LaTeX — <a href="https://www.reddit.com/r/LaTeX/comments/1yal78o/c%C3%B3digo_fuente_el_latex/">https://www.reddit.com/r/LaTeX/comments/1yal78o/c%C3%B3digo_fuente_el_latex/</a></li>
+<li>Offre d'aide avec la mise en page LaTeX — <a href="https://www.reddit.com/r/LaTeX/comments/1yb5mqh/offering_help_with_latex_typesetting/">https://www.reddit.com/r/LaTeX/comments/1yb5mqh/offering_help_with_latex_typesetting/</a></li>
+</ul>]]></description>
+<content:encoded><![CDATA[<h1>r/LaTeX — jeudi 3 décembre 2026</h1>
+<h2>Essentiel</h2>
+<p><em>Deux nouveautés logicielles bâties sur Typst et une série de questions techniques LaTeX/TikZ composent l'essentiel du jour.</em></p>
+<p><strong>Snipst, application de snippets Typst pour macOS</strong></p>
+<p>Snipst est une application gratuite de snippets Typst, réservée à macOS, qui produit rapidement des images SVG, PNG ou PDF d'équations et de balisage. Elle tourne sur le même moteur qu'Edist et se met à jour en direct pendant la frappe. Son auteur, déjà développeur d'Edist, la présente comme fortement inspirée de LaTeXiT, qu'il utilisait jusqu'ici.</p>
+<p><a href="https://forum.typst.app/t/snipst-typst-snippets-for-macos/10328">https://forum.typst.app/t/snipst-typst-snippets-for-macos/10328</a></p>
+<p><strong>Inkwell, éditeur de livres WYSIWYG qui compose avec Typst</strong></p>
+<p>Inkwell est un éditeur de livres et d'articles dans le navigateur, en WYSIWYG : les auteurs ne voient jamais le balisage. Chaque page est composée par Typst, compilé en WebAssembly et exécuté dans le navigateur, avec un aperçu en direct à côté de l'éditeur. Il gère la co-édition en temps réel, le suivi de modifications et les commentaires, les citations Zotero ou Mendeley formatées en styles CSL, un index, des notes de bas de page et de fin, ainsi que des maths saisies par raccourcis LaTeX. Il embarque un agent IA interne, prend en charge MCP et exporte en PDF et EPUB depuis la même source.</p>
+<p><a href="https://forum.typst.app/t/inkwell-a-wysiwyg-book-editor-that-typesets-with-typst/10322">https://forum.typst.app/t/inkwell-a-wysiwyg-book-editor-that-typesets-with-typst/10322</a></p>
+<p><strong>Une erreur non identifiée avec tabularray</strong></p>
+<p>Un utilisateur de tabularray ne parvient pas à identifier l'erreur produite par son tableau. Son exemple minimal charge amsmath, array, xcolor et tabularray avec la bibliothèque booktabs, définit un type de colonne S en raggedright avec hangindent, puis construit un tableau à sept colonnes où les en-têtes « Previous studies » et « Frey et al. » sont fusionnés par \SetCell. Le code complet est reproduit dans la question.</p>
+<p><a href="https://tex.stackexchange.com/questions/770312/not-sure-what-is-the-error-im-using-tabularray">https://tex.stackexchange.com/questions/770312/not-sure-what-is-the-error-im-using-tabularray</a></p>
+<p><strong>Un chapitre importé casse toutes les citations du projet</strong></p>
+<p>Dans un projet volumineux où chaque chapitre est compilé séparément avant d'être rassemblé, l'inclusion d'un chapitre — et plus précisément d'une de ses sections — fait basculer toutes les citations en clés en gras et empêche la bibliographie d'être produite. La configuration est classique : un fichier de références global et biblatex chargé avec backend biber, style apa et natbib=true. Le même chapitre compilé seul fonctionne, et l'utilisateur signale en outre des compilations qui ne produisent que quelques pages, voire la seule page de titre, avant que la suivante ne donne le reste.</p>
+<p><a href="https://tex.stackexchange.com/questions/770303/importing-specific-chapter-into-main-document-breaks-all-citations-in-all-chapte">https://tex.stackexchange.com/questions/770303/importing-specific-chapter-into-main-document-breaks-all-citations-in-all-chapte</a></p>
+<p><strong>Des milliers de messages luaotfload « defines no feature »</strong></p>
+<p>Une compilation lualatex remplit le journal de milliers de messages du type « font no 124 (nil) defines no feature for script latn with language eng ». Le numéro de police change d'un message à l'autre et la police n'est jamais nommée, ce qui rend l'identification malaisée. L'exemple charge fontspec avec Alegreya, Montserrat et zcoN, mais le phénomène se reproduit avec d'autres polices et disparaît avec Computer Modern. L'utilisateur demande comment retrouver la police concernée et ce que signifie exactement ce message.</p>
+<p><a href="https://tex.stackexchange.com/questions/770344/luaotfload-font-defines-no-feature-error-message">https://tex.stackexchange.com/questions/770344/luaotfload-font-defines-no-feature-error-message</a></p>
+<p><strong>Récupérer les cibles des liens de notes avec \DocumentMetadata</strong></p>
+<p>Avec \DocumentMetadata et hyperref, les liens de notes de bas de page pointent vers footnote<em>.1, footnote</em>.3 et footnote*.5 dans l'exemple fourni. Le problème vient de \footnotetext, qui ne pose aucun ancrage : il faut le placer manuellement sur la bonne cible. L'utilisateur cherche donc un moyen d'extraire ces cibles automatiquement, la lecture manuelle du PDF n'étant pas envisageable pour un document long recompilé plusieurs fois.</p>
+<p><a href="https://tex.stackexchange.com/questions/770341/extracting-hyperlink-targets-of-footnotemarks-when-using-documentmetadata">https://tex.stackexchange.com/questions/770341/extracting-hyperlink-targets-of-footnotemarks-when-using-documentmetadata</a></p>
+<p><strong>TeXLoom, alternative open source à Overleaf</strong> <em>(suite du 2 décembre)</em></p>
+<p>Déjà évoqué le 2 décembre, TeXLoom revient avec les motivations de son auteur : lassé des limites de plus en plus strictes du plan gratuit d'Overleaf, il dit avoir passé les dernières semaines à le développer. Comme Overleaf, l'outil propose un éditeur collaboratif en temps réel dans le navigateur. Le projet est accessible à l'adresse texloom.org.</p>
+<p><a href="https://www.reddit.com/r/LaTeX/comments/1y9kdlw/texloom_an_open_source_overleaf_alternative_with/">https://www.reddit.com/r/LaTeX/comments/1y9kdlw/texloom_an_open_source_overleaf_alternative_with/</a></p>
+<p><strong>Catpad, carnet de notes pour la théorie des catégories</strong> <em>(suite du 2 décembre)</em></p>
+<p>Déjà signalé le 2 décembre, Catpad est un carnet de notes destiné à la théorie des catégories. Il s'appuie sur Lean, un agent IA, TikZ et JavaScript. Le dépôt est hébergé sur GitHub.</p>
+<p><a href="https://github.com/tlehman/catpad">https://github.com/tlehman/catpad</a></p>
+<p><strong>Un arbre généalogique de la mythologie grecque en LaTeX</strong> <em>(suite du 1 décembre)</em></p>
+<p>Déjà évoqué le 1er décembre, le projet d'arbre généalogique de la mythologie grecque se heurte au choix du package. L'auteur a essayé genealogytree et tikz, mais genealogytree ne permet pas de représenter le parent d'un frère et d'une sœur. Il poursuit par plaisir et pour apprendre la mythologie.</p>
+<p><a href="https://www.reddit.com/r/LaTeX/comments/1y9hzus/greek_mythology_genealogical_tree/">https://www.reddit.com/r/LaTeX/comments/1y9hzus/greek_mythology_genealogical_tree/</a></p>
+<p><strong>Un éditeur LaTeX qui affiche les modifications de Claude Code en Conservez/Annulez</strong></p>
+<p>Un développeur présente un éditeur LaTeX dans lequel les modifications proposées par Claude Code apparaissent directement dans le document, sous forme de changements à conserver ou à annuler. Le suivi des modifications est ainsi intégré à la relecture du texte.</p>
+<p><a href="https://www.reddit.com/r/LaTeX/comments/1yaiko2/i_built_a_latex_editor_where_claude_codes_edits/">https://www.reddit.com/r/LaTeX/comments/1yaiko2/i_built_a_latex_editor_where_claude_codes_edits/</a></p>
+<p><strong>μT, un studio LaTeX en ligne de commande avec aperçu en direct</strong> <em>(suite du 2 décembre)</em></p>
+<p>Après l'annonce d'hier, μT se présente comme un studio LaTeX qui s'utilise en ligne de commande, avec une page en direct et sans installation de TeX. Le sujet est relayé sur le forum r/LaTeX.</p>
+<p><a href="https://www.reddit.com/r/LaTeX/comments/1yb4yuh/%CE%BCt_a_terminal_latex_studio_with_a_live_page_and/">https://www.reddit.com/r/LaTeX/comments/1yb4yuh/%CE%BCt_a_terminal_latex_studio_with_a_live_page_and/</a></p>
+<p><strong>Typst Teams</strong> <em>(suite du 2 décembre)</em></p>
+<p>Après l'annonce d'hier, l'équipe de Typst publie sur son blog une nouveauté intitulée Teams. Le billet est accessible sur typst.app.</p>
+<p><a href="https://typst.app/blog/2026/typst-teams/">https://typst.app/blog/2026/typst-teams/</a></p>
+<p><strong>En bref</strong></p>
+<ul>
+<li>TikZ errors when defining a drawing inside a LaTeX .sty file — <a href="https://tex.stackexchange.com/questions/770345/tikz-errors-when-defining-a-drawing-inside-a-latex-sty-file">https://tex.stackexchange.com/questions/770345/tikz-errors-when-defining-a-drawing-inside-a-latex-sty-file</a></li>
+<li>Block diagram of electrical thises — <a href="https://tex.stackexchange.com/questions/770340/block-diagram-of-electrical-thises">https://tex.stackexchange.com/questions/770340/block-diagram-of-electrical-thises</a></li>
+<li>How to use bw ice, bw snow, and bw gas material styles in physketch? — <a href="https://tex.stackexchange.com/questions/770321/how-to-use-bw-ice-bw-snow-and-bw-gas-material-styles-in-physketch">https://tex.stackexchange.com/questions/770321/how-to-use-bw-ice-bw-snow-and-bw-gas-material-styles-in-physketch</a></li>
+<li>Drug diffusion particles and concentration gradients to a TikZ skin model — <a href="https://tex.stackexchange.com/questions/770317/drug-diffusion-particles-and-concentration-gradients-to-a-tikz-skin-model">https://tex.stackexchange.com/questions/770317/drug-diffusion-particles-and-concentration-gradients-to-a-tikz-skin-model</a></li>
+<li>Prevent piton to split when using tcolorbox — <a href="https://tex.stackexchange.com/questions/770339/prevent-piton-to-split-when-using-tcolorbox">https://tex.stackexchange.com/questions/770339/prevent-piton-to-split-when-using-tcolorbox</a></li>
+<li>Apply formatting within Piton and still represent line break — <a href="https://tex.stackexchange.com/questions/770332/apply-formatting-within-piton-and-still-represent-line-break">https://tex.stackexchange.com/questions/770332/apply-formatting-within-piton-and-still-represent-line-break</a></li>
+<li>Extra space if \caption is redefined into \marginnote — <a href="https://tex.stackexchange.com/questions/770305/extra-space-if-caption-is-redefined-into-marginnote">https://tex.stackexchange.com/questions/770305/extra-space-if-caption-is-redefined-into-marginnote</a></li>
+<li>ConTeXt: grouping of close footnotes with commas and dashes — <a href="https://tex.stackexchange.com/questions/770307/context-grouping-of-close-footnotes-with-commas-and-dashes">https://tex.stackexchange.com/questions/770307/context-grouping-of-close-footnotes-with-commas-and-dashes</a></li>
+<li>let ~ ALWAYS be no break space — <a href="https://tex.stackexchange.com/questions/770324/let-always-be-no-break-space">https://tex.stackexchange.com/questions/770324/let-always-be-no-break-space</a></li>
+<li>pgffor calculations off by a small amount in a simple case [duplicate] — <a href="https://tex.stackexchange.com/questions/770327/pgffor-calculations-off-by-a-small-amount-in-a-simple-case">https://tex.stackexchange.com/questions/770327/pgffor-calculations-off-by-a-small-amount-in-a-simple-case</a></li>
+<li>Liste des paquets LaTeX classés par leur fréquence d'inclusion dans les articles arXiv — <a href="https://www.reddit.com/r/LaTeX/comments/1yah694/list_of_latex_packages_ranked_by_how_often_they/">https://www.reddit.com/r/LaTeX/comments/1yah694/list_of_latex_packages_ranked_by_how_often_they/</a></li>
+<li>Une enquête sur les habitudes de saisie des mathématiques en LaTeX — <a href="https://www.reddit.com/r/LaTeX/comments/1yav3pp/a_survey_of_latex_math_typesetting_habits/">https://www.reddit.com/r/LaTeX/comments/1yav3pp/a_survey_of_latex_math_typesetting_habits/</a></li>
+<li>Code source en LaTeX — <a href="https://www.reddit.com/r/LaTeX/comments/1yal78o/c%C3%B3digo_fuente_el_latex/">https://www.reddit.com/r/LaTeX/comments/1yal78o/c%C3%B3digo_fuente_el_latex/</a></li>
+<li>Offre d'aide avec la mise en page LaTeX — <a href="https://www.reddit.com/r/LaTeX/comments/1yb5mqh/offering_help_with_latex_typesetting/">https://www.reddit.com/r/LaTeX/comments/1yb5mqh/offering_help_with_latex_typesetting/</a></li>
+</ul>]]></content:encoded>
+</item>
 <item>
 <title>r/LaTeX — mercredi 2 décembre 2026</title>
 <link>https://opware2000.github.io/veille/editions/latex/2026-12-02.html</link>

@@ -6,9 +6,248 @@
 <description>Veille quotidienne du subreddit r/opencode — éditions rédigées pour Nicolas.</description>
 <language>fr-fr</language>
 <atom:link href="https://opware2000.github.io/veille/opencode.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Wed, 02 Dec 2026 05:28:08 +0100</lastBuildDate>
+<lastBuildDate>Thu, 03 Dec 2026 07:26:35 +0100</lastBuildDate>
 <generator>Hermes Agent — veille_rss.py</generator>
 <ttl>15</ttl>
+<item>
+<title>r/opencode — jeudi 3 décembre 2026</title>
+<link>https://opware2000.github.io/veille/editions/opencode/2026-12-03.html</link>
+<guid isPermaLink="false">opencode-2026-12-03</guid>
+<pubDate>Thu, 03 Dec 2026 07:26:35 +0100</pubDate>
+<category>r/opencode</category>
+<description><![CDATA[<h1>r/opencode — jeudi 3 décembre 2026</h1>
+<h2>Essentiel</h2>
+<p><em>Peu de sujets directement scolaires ce matin : l'essentiel porte sur les modèles à poids ouverts, les protocoles de publication et l'outillage des serveurs MCP.</em></p>
+<p><strong>Cantainer empaquette les serveurs MCP avec leurs permissions</strong></p>
+<p>Cantainer, petit projet open source écrit en Rust, propose d'empaqueter chaque serveur MCP avec son runtime, ses dépendances et un manifeste de permissions dans un artefact OCI, un « can ». Les permissions sont appliquées à l'exécution par Landlock et seccomp, sans recourir à Docker ni à une machine virtuelle. Seize serveurs et intégrations sont déjà empaquetés, dont GitHub, Context7, Kubernetes et Terraform, avec des builds reproductibles. Le point de départ est le constat que l'on exécute un peu trop tranquillement du code tiers via npx ou uvx, avec les droits de l'utilisateur.</p>
+<p><a href="https://github.com/cantainer/cantainer">https://github.com/cantainer/cantainer</a></p>
+<p><strong>Amazon publie Ergo, un modèle à poids ouverts de 1 100 milliards de paramètres</strong></p>
+<p>Amazon a profité du quatrième jour de son re:Invent pour publier Ergo, un modèle à poids ouverts de 1 100 milliards de paramètres, dont 55 milliards activés par token, avec un contexte allant jusqu'à un million de tokens. Artificial Analysis lui attribue 38 sur son Intelligence Index, soit sept points de plus qu'Inkling 2 Small et le meilleur score des modèles américains à poids ouverts de sa comparaison, juste derrière Kimi K3.1 Pro. Ergo égale GPT-6.1 Terra en raisonnement moyen sur l'indice global.</p>
+<p><a href="https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/">https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/</a></p>
+<p><strong>AT Protocol ouvre Spaces en bêta publique</strong></p>
+<p>L'AT Protocol, le standard ouvert et le réseau utilisés par Bluesky, ouvre en bêta publique Spaces, un modèle de données privées et à partage sélectif. Jusqu'ici, tout ce qui était publié sur le protocole était public et largement répliqué sur le réseau. Spaces permet de construire des applications où l'on partage avec un groupe choisi, d'un journal personnel à une communauté de plusieurs milliers ou millions de personnes.</p>
+<p><a href="https://simonwillison.net/2026/Dec/1/at-protocol-spaces/">https://simonwillison.net/2026/Dec/1/at-protocol-spaces/</a></p>
+<p><strong>Datasette importe désormais des CSV de toute taille</strong></p>
+<p>Simon Willison publie tout au long de décembre un calendrier de l'avent en vidéos consacrées aux nouveautés de Datasette et de son écosystème de plugins. Le premier épisode porte sur l'import de gros fichiers CSV, une fonction arrivée quelques heures plus tôt dans Datasette 1.0a46 : on peut désormais charger des fichiers CSV ou TSV de n'importe quelle taille dans une table.</p>
+<p><a href="https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/">https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/</a></p>
+<p><strong>Le fonds Situational Awareness de Leopold Aschenbrenner</strong></p>
+<p>Le fonds SALP a été lancé le 1er novembre 2024 avec un peu plus de 100 M$, et a terminé novembre 2026 au-dessus de 10 Md$. Entre-temps, il est monté à plus de 45 Md$ avant un « blowup » très public cette année. Le fonds mise désormais sur 2027 et au-delà, avec comme pari central le RSI : de meilleurs modèles aidant les laboratoires à construire la génération suivante plus vite.</p>
+<p><a href="https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead/">https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead/</a></p>
+<p><strong>Constellation, un MCP à permissions minimales</strong></p>
+<p>Le projet permet de configurer un MCP pour un service en choisissant les endpoints accessibles à l'agent et en définissant les paramètres autorisés : à qui il peut écrire, combien il peut dépenser, quels calendriers il peut consulter. Après authentification auprès du service externe, l'agent ne détient jamais les clés : il transmet un jeton au MCP local, qui effectue les vérifications de paramètres et de chemins. L'objectif affiché est de laisser un agent travailler de façon autonome sans lui confier les MCP standards.</p>
+<p><a href="https://github.com/madelinecameron/constellation">https://github.com/madelinecameron/constellation</a></p>
+<p><strong>Cartographier un cerveau de mouche</strong></p>
+<p>L'épisode revient sur la carte du cerveau d'une mouche devenue virale, souvent prise pour un téléchargement de cerveau. Viren Jain, de Google Research, y explique comment son équipe cartographie neurones et synapses à partir de coupes de huit nanomètres, puis met ces cartes au travail. La reconstruction combine apprentissage automatique et relecture humaine, et l'échange porte notamment sur ce que ces schémas révèlent des synapses et des neurotransmetteurs.</p>
+<p><a href="https://latent.space/p/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research/">https://latent.space/p/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research/</a></p>
+<p><strong>Datasette Charts, un plugin de visualisation</strong></p>
+<p>Datasette Charts est un nouveau plugin pour Datasette qui propose automatiquement des graphiques selon la forme des données. Une démonstration vidéo explore des observations iNaturalist de pélicans bruns au moyen de cartes, courbes, barres, heatmaps calendaires et boîtes à moustaches.</p>
+<p><a href="https://simonwillison.net/2026/Dec/2/datasette-charts/">https://simonwillison.net/2026/Dec/2/datasette-charts/</a></p>
+<p><strong>Datasette 1.0a47 : les relations many-to-one affichées comme les many-to-many</strong> <em>(suite du 2 décembre)</em></p>
+<p>Datasette publie l'alpha 1.0a47, après la 1.0a46. Les lignes entrantes de type many-to-one sont désormais représentées sur la page de table de la même manière que les relations many-to-many introduites dans la version précédente. La branche reste en alpha.</p>
+<p><a href="https://simonwillison.net/2026/Dec/2/datasette/">https://simonwillison.net/2026/Dec/2/datasette/</a></p>
+<p><strong>Week Progress : suivre en pourcentage son quota Anthropic</strong></p>
+<p>Simon Willison met en ligne Week Progress, un outil qui traduit en pourcentage l'avancement dans son quota d'abonnement Anthropic, réinitialisé chaque mercredi à 11 h. Claude Code ne rend compte des quotas qu'en pourcentages, sans repère sur la semaine en cours ; l'auteur indiquait lundi à 14 h 30 en être à 72 %.</p>
+<p><a href="https://simonwillison.net/2026/Nov/30/week-progress/">https://simonwillison.net/2026/Nov/30/week-progress/</a></p>
+<p><strong>DevProjex : recherche de code pour agents, 40 % de tokens en moins que Repomix</strong> <em>(suite du 2 décembre)</em></p>
+<p>Après une première présentation le 2 décembre, l'auteur de DevProjex revient avec un serveur MCP local — décliné aussi en application de bureau, interface terminal et CLI sur le même moteur — destiné à Claude Code, Codex et Cursor. Le constat de départ : emballer un dépôt entier dans un fichier unique avait du sens pour le chat, moins pour un agent qui doit lire un codebase. Le gain annoncé est de 40 % de tokens en moins par rapport à Repomix.</p>
+<p><a href="https://github.com/Avazbek22/DevProjex">https://github.com/Avazbek22/DevProjex</a></p>
+<p><strong>Audit de 100 marques et 632 paquets : les serveurs MCP non déployés volontairement</strong></p>
+<p>Un travail de recensement passe au crible 100 marques et 632 paquets pour poser une base 2026 de l'exposition liée aux agents externes. L'angle retenu est celui des serveurs MCP qu'une organisation n'a pas forcément mis en service elle-même, et qui constituent pourtant sa surface exposée.</p>
+<p><a href="https://www.jonadas.com/writing/research/state-of-external-agentic-exposure-2026-baseline">https://www.jonadas.com/writing/research/state-of-external-agentic-exposure-2026-baseline</a></p>
+<p><strong>OpenCode Go : la mécanique des crédits supplémentaires en question</strong></p>
+<p>Un utilisateur de l'abonnement OpenCode Go à 10 $ s'interroge sur la suite du parcours : l'abonnement ouvrant droit à 100 $ de crédits, il demande si ajouter 10 $ une fois le quota épuisé ne permettrait d'accomplir qu'environ 10 % du travail obtenu avec les premiers 10 $. La question porte donc sur le rendement réel des crédits achetés en complément, une fois l'enveloppe d'abonnement consommée.</p>
+<p><a href="https://www.reddit.com/r/opencode/comments/1ya0zxd/extra_usage_and_credits/">https://www.reddit.com/r/opencode/comments/1ya0zxd/extra_usage_and_credits/</a></p>
+<p><strong>ty 1.0, le vérificateur de types Python d'Astral</strong> <em>(suite du 2 décembre)</em></p>
+<p>Le vérificateur de types Python d'Astral, ty, passe en version 1.0 et ses auteurs le recommandent désormais pour un usage en production. Il est devenu le vérificateur par défaut chez OpenAI, où il couvre plusieurs millions de lignes de code critique. Concrètement, l'outil repère les incohérences de types avant l'exécution du programme.</p>
+<p><a href="https://simonwillison.net/2026/Dec/1/ty/">https://simonwillison.net/2026/Dec/1/ty/</a></p>
+<p><strong>Trois serveurs MCP « lecture seule » ne l'étaient pas</strong></p>
+<p>Un audit recense dix vulnérabilités vérifiées dans des serveurs MCP, dont trois concernaient des modes annoncés comme « lecture seule » que le code n'appliquait pas réellement. Le constat est publié par le projet mcp-ship-check. Pour qui déploie des serveurs MCP, cela rappelle que la restriction annoncée doit être contrôlée dans le code, pas seulement dans la documentation.</p>
+<p><a href="https://github.com/bot2botlabs/mcp-ship-check/blob/main/docs/shelf-watch-4.md">https://github.com/bot2botlabs/mcp-ship-check/blob/main/docs/shelf-watch-4.md</a></p>
+<p><strong>Datasette 1.0a46 : import de gros fichiers CSV</strong> <em>(suite du 2 décembre)</em></p>
+<p>La nouvelle version alpha de Datasette ajoute l'import de gros fichiers CSV, illustré dans une vidéo qui ouvre un calendrier de l'avent consacré à l'outil. Datasette sert à explorer et publier des données tabulaires depuis un navigateur, un usage transposable à la manipulation de jeux de données en classe.</p>
+<p><a href="https://simonwillison.net/2026/Dec/1/datasette-2/">https://simonwillison.net/2026/Dec/1/datasette-2/</a></p>
+<p><strong>Un cours gratuit de 7 chapitres sur OpenCode CLI 2.4</strong> <em>(suite du 2 décembre)</em></p>
+<p>Après le fil d'hier, un cours gratuit en 7 chapitres sur OpenCode CLI a été mis en ligne, sans inscription. Il est vérifié contre la version 2.4.3 et couvre les sessions conçues comme des branches, les commandes slash, les serveurs MCP, les automatisations planifiées et les sous-agents. L'auteur explique sa démarche par le fait que la plupart des guides disponibles en restent encore à la version 1.x.</p>
+<p><a href="https://www.reddit.com/r/opencode/comments/1ya3vf6/free_7chapter_course_on_opencode_cli_v24_sessions/">https://www.reddit.com/r/opencode/comments/1ya3vf6/free_7chapter_course_on_opencode_cli_v24_sessions/</a></p>
+<p><strong>Mcpgate 0.3.0, passerelle pour serveurs MCP</strong> <em>(suite du 2 décembre)</em></p>
+<p>La passerelle Mcpgate passe en version 0.3.0, avec un server.json validé pour le registre MCP et un Playground permettant de l'essayer dans le navigateur en une dizaine de secondes. Le projet revendique 4 000 requêtes par seconde pour 80 µs de surcoût. C'est la suite du billet publié précédemment par le même auteur.</p>
+<p><a href="https://github.com/sunwen1983/mcpgate">https://github.com/sunwen1983/mcpgate</a></p>
+<p><strong>Datasette 1.0a45 : relations plusieurs-à-plusieurs</strong> <em>(suite du 2 décembre)</em></p>
+<p>La nouvelle alpha de Datasette, numérotée 1.0a45, introduit l'affichage et l'édition des relations plusieurs-à-plusieurs, aussi bien dans les pages de table que dans celles des lignes. Une documentation dédiée accompagne la fonctionnalité.</p>
+<p><a href="https://simonwillison.net/2026/Dec/1/datasette/">https://simonwillison.net/2026/Dec/1/datasette/</a></p>
+<p><strong>Mirador 0.16.3 : une toile visuelle pour opencode</strong> <em>(suite du 2 décembre)</em></p>
+<p>La version 0.16.3 de Mirador se présente comme une application de bureau doublée d'une toile visuelle pour opencode. Elle rassemble des diagrammes, des aperçus cliquables, des revues de code guidées, la gestion des worktrees et des salles. Le signalement prolonge les échanges du 2 décembre sur l'outillage opencode.</p>
+<p><a href="https://www.reddit.com/r/opencode/comments/1yagdle/mirador_0163_a_visual_canvas_desktop_app_for/">https://www.reddit.com/r/opencode/comments/1yagdle/mirador_0163_a_visual_canvas_desktop_app_for/</a></p>
+<p><strong>Linux-Hantype : une méthode de saisie pinyin pour Linux</strong> <em>(suite du 2 décembre)</em></p>
+<p>L'auteur présente Linux-Hantype, une méthode de saisie pinyin chinoise pour Linux écrite en Python et appuyée sur IBus. Le code est déposé sur GitHub. Le message s'inscrit dans la série de partages d'outils qui alimente le fil opencode depuis le 2 décembre.</p>
+<p><a href="https://www.reddit.com/r/opencode/comments/1ya067x/linuxhantype_i_built_a_chinese_pinyin_input/">https://www.reddit.com/r/opencode/comments/1ya067x/linuxhantype_i_built_a_chinese_pinyin_input/</a></p>
+<p><strong>Génération vidéo : retour d'expérience sur les modèles opencode go</strong> <em>(suite du 2 décembre)</em></p>
+<p>Un utilisateur du forum opencode raconte avoir essayé Antigravity pour produire une vidéo : son usage gratuit s'est épuisé après une première vidéo. Le harnais Deepseek a de son côté consommé beaucoup de jetons pour un simple écran titre. Il demande si les modèles opencode go conviennent à ce type de production.</p>
+<p><a href="https://www.reddit.com/r/opencode/comments/1yaeuft/anyone_using_opencode_go_models_for_hyperframes/">https://www.reddit.com/r/opencode/comments/1yaeuft/anyone_using_opencode_go_models_for_hyperframes/</a></p>
+<p><strong>En bref</strong></p>
+<ul>
+<li>How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson &amp; Omar Sanseviero — <a href="https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/">https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/</a></li>
+<li>J'ai du quota d'utilisation à revendre. — <a href="https://www.reddit.com/r/opencode/comments/1yb6f2q/i_have_usage_quota_to_spare/">https://www.reddit.com/r/opencode/comments/1yb6f2q/i_have_usage_quota_to_spare/</a></li>
+<li>Je suis un designer d'intérieur utilisant l'IA pour transformer des plans d'étage 2D en pages web interactives 3D. — <a href="https://www.reddit.com/r/opencode/comments/1ya4meb/im_an_interior_designer_using_ai_to_turn_2d_floor/">https://www.reddit.com/r/opencode/comments/1ya4meb/im_an_interior_designer_using_ai_to_turn_2d_floor/</a></li>
+<li>En fait, des fournisseurs d'inférence respectueux de la vie privée d'après mon expérience (OC) — <a href="https://www.reddit.com/r/opencode/comments/1ya3kou/actually_privacy_respecting_inference_providers/">https://www.reddit.com/r/opencode/comments/1ya3kou/actually_privacy_respecting_inference_providers/</a></li>
+<li>Veuillez recommander quelques modèles — <a href="https://www.reddit.com/r/opencode/comments/1y9xzxl/please_recommend_some_models/">https://www.reddit.com/r/opencode/comments/1y9xzxl/please_recommend_some_models/</a></li>
+<li>Quoting Josh Dunsterville — <a href="https://simonwillison.net/2026/Dec/1/josh-dunsterville/">https://simonwillison.net/2026/Dec/1/josh-dunsterville/</a></li>
+<li>Hier vs aujourd'hui : Grand Pickle — <a href="https://www.reddit.com/r/opencode/comments/1yad0m3/yesterday_vs_today_big_pickle/">https://www.reddit.com/r/opencode/comments/1yad0m3/yesterday_vs_today_big_pickle/</a></li>
+<li>Show HN: Crescendo – MCP server and CLI agent plugin for technical SEO, CWV, GEO — <a href="https://github.com/CheckSim/Crescendo">https://github.com/CheckSim/Crescendo</a></li>
+<li>Show HN: Vestigo – Windows MCP server for driver and application development — <a href="https://github.com/nefarius/Vestigo">https://github.com/nefarius/Vestigo</a></li>
+<li>MCP for AI Agents: Why your instructions probably never reach the model — <a href="https://quackle.io/blog/mcp-server-instructions-never-reach-the-model">https://quackle.io/blog/mcp-server-instructions-never-reach-the-model</a></li>
+<li>aide — <a href="https://www.reddit.com/r/opencode/comments/1y9zu3i/help/">https://www.reddit.com/r/opencode/comments/1y9zu3i/help/</a></li>
+<li>Un bon fournisseur de modèles de frontière ablitéré/sans censure ? — <a href="https://www.reddit.com/r/opencode/comments/1yb69jd/any_good_abliterateduncensored_frontier_model/">https://www.reddit.com/r/opencode/comments/1yb69jd/any_good_abliterateduncensored_frontier_model/</a></li>
+<li>API Google + opencode — <a href="https://www.reddit.com/r/opencode/comments/1ya1049/google_api_opencode/">https://www.reddit.com/r/opencode/comments/1ya1049/google_api_opencode/</a></li>
+<li>Show HN: MCP Station – daily checks of every remote server in the MCP Registry — <a href="https://mcpstation.net/">https://mcpstation.net/</a></li>
+<li>Show HN: Open-source governance gateway for MCP tool servers — <a href="https://github.com/controlisai/recall-mcp-gateway">https://github.com/controlisai/recall-mcp-gateway</a></li>
+<li>Show HN: MCP servers smoke-tested with zero credentials — <a href="https://itsxwang.github.io/mcp-health/">https://itsxwang.github.io/mcp-health/</a></li>
+<li>"Le fournisseur a bloqué la réponse" DeepSeek V4.1 Flash 1017 — <a href="https://www.reddit.com/r/opencode/comments/1ya94lj/provider_blocked_the_response_deepseek_v41_flash/">https://www.reddit.com/r/opencode/comments/1ya94lj/provider_blocked_the_response_deepseek_v41_flash/</a></li>
+<li>OpenCode Font: A typeface cut from six letters of its wordmark — <a href="https://opencode.ai/font">https://opencode.ai/font</a></li>
+<li>Big Pickle a finalement pété un câble — <a href="https://www.reddit.com/r/opencode/comments/1yb4jy0/big_pickle_finally_snapped/">https://www.reddit.com/r/opencode/comments/1yb4jy0/big_pickle_finally_snapped/</a></li>
+<li>Noelist, listes de Noël et échange de cadeaux, avec serveur MCP — <a href="https://www.noelist.com">https://www.noelist.com</a></li>
+<li>Ce qu'il faut pour faire référencer un serveur MCP dans les annuaires ChatGPT et Claude — <a href="https://getadloop.com/mcp-directory-submission">https://getadloop.com/mcp-directory-submission</a></li>
+<li>Faut-il utiliser des sous-agents par défaut ? — <a href="https://www.reddit.com/r/opencode/comments/1yaaxpm/should_i_use_subagents_by_default/">https://www.reddit.com/r/opencode/comments/1yaaxpm/should_i_use_subagents_by_default/</a></li>
+<li>Big Pickle : les limites gratuites ont changé — <a href="https://www.reddit.com/r/opencode/comments/1y9x445/big_pickle/">https://www.reddit.com/r/opencode/comments/1y9x445/big_pickle/</a></li>
+<li>Npm i opencode ne fonctionne pas — <a href="https://www.reddit.com/r/opencode/comments/1ya20ez/npm_i_opencode_not_working/">https://www.reddit.com/r/opencode/comments/1ya20ez/npm_i_opencode_not_working/</a></li>
+<li>Aide pour les configurations qui mélangent l'API avec des agents IA locaux — <a href="https://www.reddit.com/r/opencode/comments/1y9xwhu/help_with_setups_that_mix_api_with_local_ai_agents/">https://www.reddit.com/r/opencode/comments/1y9xwhu/help_with_setups_that_mix_api_with_local_ai_agents/</a></li>
+<li>Show HN: PrivateByte MCP – Cloud infrastructure management for AI agents — <a href="https://github.com/privatebyte-com/mcp">https://github.com/privatebyte-com/mcp</a></li>
+<li>Open Code Go vs Claude Code Pro vs Google AI Pro — <a href="https://www.reddit.com/r/opencode/comments/1yac4up/open_code_go_vs_claude_code_pro_vs_google_ai_pro/">https://www.reddit.com/r/opencode/comments/1yac4up/open_code_go_vs_claude_code_pro_vs_google_ai_pro/</a></li>
+<li>Show HN: Spidey, free SEO crawler app with a local MCP server — <a href="https://github.com/razaanstha/spidey">https://github.com/razaanstha/spidey</a></li>
+<li>Show HN: CloudSwap, an MCP server that finds the cheapest cloud for a job — <a href="https://cloudswap.ai/">https://cloudswap.ai/</a></li>
+<li>Score d'intelligence AA par rapport aux tâches OpenCode Go à 10 $ par mois, cela semble-t-il précis ? — <a href="https://www.reddit.com/r/opencode/comments/1y9zske/aa_intelligence_score_vs_10_opencode_go_tasks_per/">https://www.reddit.com/r/opencode/comments/1y9zske/aa_intelligence_score_vs_10_opencode_go_tasks_per/</a></li>
+<li>There Is No MCP Server for the Universe — <a href="https://aidid.substack.com/p/there-is-no-mcp-server-for-the-universe">https://aidid.substack.com/p/there-is-no-mcp-server-for-the-universe</a></li>
+<li>What note-taking app has the best MCP — <a href="https://notesupreme.com/blog/note-taking-app-mcp-servers">https://notesupreme.com/blog/note-taking-app-mcp-servers</a></li>
+<li>Mettez un Conseil de modèles de frontière derrière votre prochaine construction. — <a href="https://www.reddit.com/r/opencode/comments/1yad8ms/put_a_council_of_frontier_models_behind_your_next/">https://www.reddit.com/r/opencode/comments/1yad8ms/put_a_council_of_frontier_models_behind_your_next/</a></li>
+<li>DeepSeek v4.1 Flash nerfé ? — <a href="https://www.reddit.com/r/opencode/comments/1ya55jg/deepseek_v41_flash_nerfed/">https://www.reddit.com/r/opencode/comments/1ya55jg/deepseek_v41_flash_nerfed/</a></li>
+<li>Au revoir, Beam Free — <a href="https://www.reddit.com/r/opencode/comments/1yacmo6/bye_beam_free/">https://www.reddit.com/r/opencode/comments/1yacmo6/bye_beam_free/</a></li>
+<li>Protocole de communication humain-agent — <a href="https://www.reddit.com/r/opencode/comments/1yag00i/humanagent_communication_protocol/">https://www.reddit.com/r/opencode/comments/1yag00i/humanagent_communication_protocol/</a></li>
+<li>Grok Plus - quels sont les quotas cursor ? — <a href="https://www.reddit.com/r/opencode/comments/1y9z0vg/grok_plus_quels_sont_les_quotas_cursor/">https://www.reddit.com/r/opencode/comments/1y9z0vg/grok_plus_quels_sont_les_quotas_cursor/</a></li>
+<li>C'était une super aventure — <a href="https://www.reddit.com/r/opencode/comments/1ya4qxj/it_was_a_great_run/">https://www.reddit.com/r/opencode/comments/1ya4qxj/it_was_a_great_run/</a></li>
+<li>Quel est le nom de ce phénomène ? — <a href="https://www.reddit.com/r/opencode/comments/1y9xk3p/what_is_this_phenomenon_called/">https://www.reddit.com/r/opencode/comments/1y9xk3p/what_is_this_phenomenon_called/</a></li>
+<li>Je suis confus, qu'est-ce que c'est et comment puis-je le réparer ? — <a href="https://www.reddit.com/r/opencode/comments/1y9z2g2/im_confused_what_is_this_and_how_do_i_fix_it/">https://www.reddit.com/r/opencode/comments/1y9z2g2/im_confused_what_is_this_and_how_do_i_fix_it/</a></li>
+</ul>
+<h2>Divers</h2>
+<ul>
+<li>Quoi que vous fassiez sur OpenCode Go, ne utilisez pas Haiku 5.5 Flash. — <a href="https://www.reddit.com/r/opencode/comments/1y9z084/whatever_you_do_on_opencode_go_do_not_use_haiku/">https://www.reddit.com/r/opencode/comments/1y9z084/whatever_you_do_on_opencode_go_do_not_use_haiku/</a></li>
+</ul>]]></description>
+<content:encoded><![CDATA[<h1>r/opencode — jeudi 3 décembre 2026</h1>
+<h2>Essentiel</h2>
+<p><em>Peu de sujets directement scolaires ce matin : l'essentiel porte sur les modèles à poids ouverts, les protocoles de publication et l'outillage des serveurs MCP.</em></p>
+<p><strong>Cantainer empaquette les serveurs MCP avec leurs permissions</strong></p>
+<p>Cantainer, petit projet open source écrit en Rust, propose d'empaqueter chaque serveur MCP avec son runtime, ses dépendances et un manifeste de permissions dans un artefact OCI, un « can ». Les permissions sont appliquées à l'exécution par Landlock et seccomp, sans recourir à Docker ni à une machine virtuelle. Seize serveurs et intégrations sont déjà empaquetés, dont GitHub, Context7, Kubernetes et Terraform, avec des builds reproductibles. Le point de départ est le constat que l'on exécute un peu trop tranquillement du code tiers via npx ou uvx, avec les droits de l'utilisateur.</p>
+<p><a href="https://github.com/cantainer/cantainer">https://github.com/cantainer/cantainer</a></p>
+<p><strong>Amazon publie Ergo, un modèle à poids ouverts de 1 100 milliards de paramètres</strong></p>
+<p>Amazon a profité du quatrième jour de son re:Invent pour publier Ergo, un modèle à poids ouverts de 1 100 milliards de paramètres, dont 55 milliards activés par token, avec un contexte allant jusqu'à un million de tokens. Artificial Analysis lui attribue 38 sur son Intelligence Index, soit sept points de plus qu'Inkling 2 Small et le meilleur score des modèles américains à poids ouverts de sa comparaison, juste derrière Kimi K3.1 Pro. Ergo égale GPT-6.1 Terra en raisonnement moyen sur l'indice global.</p>
+<p><a href="https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/">https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/</a></p>
+<p><strong>AT Protocol ouvre Spaces en bêta publique</strong></p>
+<p>L'AT Protocol, le standard ouvert et le réseau utilisés par Bluesky, ouvre en bêta publique Spaces, un modèle de données privées et à partage sélectif. Jusqu'ici, tout ce qui était publié sur le protocole était public et largement répliqué sur le réseau. Spaces permet de construire des applications où l'on partage avec un groupe choisi, d'un journal personnel à une communauté de plusieurs milliers ou millions de personnes.</p>
+<p><a href="https://simonwillison.net/2026/Dec/1/at-protocol-spaces/">https://simonwillison.net/2026/Dec/1/at-protocol-spaces/</a></p>
+<p><strong>Datasette importe désormais des CSV de toute taille</strong></p>
+<p>Simon Willison publie tout au long de décembre un calendrier de l'avent en vidéos consacrées aux nouveautés de Datasette et de son écosystème de plugins. Le premier épisode porte sur l'import de gros fichiers CSV, une fonction arrivée quelques heures plus tôt dans Datasette 1.0a46 : on peut désormais charger des fichiers CSV ou TSV de n'importe quelle taille dans une table.</p>
+<p><a href="https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/">https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/</a></p>
+<p><strong>Le fonds Situational Awareness de Leopold Aschenbrenner</strong></p>
+<p>Le fonds SALP a été lancé le 1er novembre 2024 avec un peu plus de 100 M$, et a terminé novembre 2026 au-dessus de 10 Md$. Entre-temps, il est monté à plus de 45 Md$ avant un « blowup » très public cette année. Le fonds mise désormais sur 2027 et au-delà, avec comme pari central le RSI : de meilleurs modèles aidant les laboratoires à construire la génération suivante plus vite.</p>
+<p><a href="https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead/">https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead/</a></p>
+<p><strong>Constellation, un MCP à permissions minimales</strong></p>
+<p>Le projet permet de configurer un MCP pour un service en choisissant les endpoints accessibles à l'agent et en définissant les paramètres autorisés : à qui il peut écrire, combien il peut dépenser, quels calendriers il peut consulter. Après authentification auprès du service externe, l'agent ne détient jamais les clés : il transmet un jeton au MCP local, qui effectue les vérifications de paramètres et de chemins. L'objectif affiché est de laisser un agent travailler de façon autonome sans lui confier les MCP standards.</p>
+<p><a href="https://github.com/madelinecameron/constellation">https://github.com/madelinecameron/constellation</a></p>
+<p><strong>Cartographier un cerveau de mouche</strong></p>
+<p>L'épisode revient sur la carte du cerveau d'une mouche devenue virale, souvent prise pour un téléchargement de cerveau. Viren Jain, de Google Research, y explique comment son équipe cartographie neurones et synapses à partir de coupes de huit nanomètres, puis met ces cartes au travail. La reconstruction combine apprentissage automatique et relecture humaine, et l'échange porte notamment sur ce que ces schémas révèlent des synapses et des neurotransmetteurs.</p>
+<p><a href="https://latent.space/p/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research/">https://latent.space/p/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research/</a></p>
+<p><strong>Datasette Charts, un plugin de visualisation</strong></p>
+<p>Datasette Charts est un nouveau plugin pour Datasette qui propose automatiquement des graphiques selon la forme des données. Une démonstration vidéo explore des observations iNaturalist de pélicans bruns au moyen de cartes, courbes, barres, heatmaps calendaires et boîtes à moustaches.</p>
+<p><a href="https://simonwillison.net/2026/Dec/2/datasette-charts/">https://simonwillison.net/2026/Dec/2/datasette-charts/</a></p>
+<p><strong>Datasette 1.0a47 : les relations many-to-one affichées comme les many-to-many</strong> <em>(suite du 2 décembre)</em></p>
+<p>Datasette publie l'alpha 1.0a47, après la 1.0a46. Les lignes entrantes de type many-to-one sont désormais représentées sur la page de table de la même manière que les relations many-to-many introduites dans la version précédente. La branche reste en alpha.</p>
+<p><a href="https://simonwillison.net/2026/Dec/2/datasette/">https://simonwillison.net/2026/Dec/2/datasette/</a></p>
+<p><strong>Week Progress : suivre en pourcentage son quota Anthropic</strong></p>
+<p>Simon Willison met en ligne Week Progress, un outil qui traduit en pourcentage l'avancement dans son quota d'abonnement Anthropic, réinitialisé chaque mercredi à 11 h. Claude Code ne rend compte des quotas qu'en pourcentages, sans repère sur la semaine en cours ; l'auteur indiquait lundi à 14 h 30 en être à 72 %.</p>
+<p><a href="https://simonwillison.net/2026/Nov/30/week-progress/">https://simonwillison.net/2026/Nov/30/week-progress/</a></p>
+<p><strong>DevProjex : recherche de code pour agents, 40 % de tokens en moins que Repomix</strong> <em>(suite du 2 décembre)</em></p>
+<p>Après une première présentation le 2 décembre, l'auteur de DevProjex revient avec un serveur MCP local — décliné aussi en application de bureau, interface terminal et CLI sur le même moteur — destiné à Claude Code, Codex et Cursor. Le constat de départ : emballer un dépôt entier dans un fichier unique avait du sens pour le chat, moins pour un agent qui doit lire un codebase. Le gain annoncé est de 40 % de tokens en moins par rapport à Repomix.</p>
+<p><a href="https://github.com/Avazbek22/DevProjex">https://github.com/Avazbek22/DevProjex</a></p>
+<p><strong>Audit de 100 marques et 632 paquets : les serveurs MCP non déployés volontairement</strong></p>
+<p>Un travail de recensement passe au crible 100 marques et 632 paquets pour poser une base 2026 de l'exposition liée aux agents externes. L'angle retenu est celui des serveurs MCP qu'une organisation n'a pas forcément mis en service elle-même, et qui constituent pourtant sa surface exposée.</p>
+<p><a href="https://www.jonadas.com/writing/research/state-of-external-agentic-exposure-2026-baseline">https://www.jonadas.com/writing/research/state-of-external-agentic-exposure-2026-baseline</a></p>
+<p><strong>OpenCode Go : la mécanique des crédits supplémentaires en question</strong></p>
+<p>Un utilisateur de l'abonnement OpenCode Go à 10 $ s'interroge sur la suite du parcours : l'abonnement ouvrant droit à 100 $ de crédits, il demande si ajouter 10 $ une fois le quota épuisé ne permettrait d'accomplir qu'environ 10 % du travail obtenu avec les premiers 10 $. La question porte donc sur le rendement réel des crédits achetés en complément, une fois l'enveloppe d'abonnement consommée.</p>
+<p><a href="https://www.reddit.com/r/opencode/comments/1ya0zxd/extra_usage_and_credits/">https://www.reddit.com/r/opencode/comments/1ya0zxd/extra_usage_and_credits/</a></p>
+<p><strong>ty 1.0, le vérificateur de types Python d'Astral</strong> <em>(suite du 2 décembre)</em></p>
+<p>Le vérificateur de types Python d'Astral, ty, passe en version 1.0 et ses auteurs le recommandent désormais pour un usage en production. Il est devenu le vérificateur par défaut chez OpenAI, où il couvre plusieurs millions de lignes de code critique. Concrètement, l'outil repère les incohérences de types avant l'exécution du programme.</p>
+<p><a href="https://simonwillison.net/2026/Dec/1/ty/">https://simonwillison.net/2026/Dec/1/ty/</a></p>
+<p><strong>Trois serveurs MCP « lecture seule » ne l'étaient pas</strong></p>
+<p>Un audit recense dix vulnérabilités vérifiées dans des serveurs MCP, dont trois concernaient des modes annoncés comme « lecture seule » que le code n'appliquait pas réellement. Le constat est publié par le projet mcp-ship-check. Pour qui déploie des serveurs MCP, cela rappelle que la restriction annoncée doit être contrôlée dans le code, pas seulement dans la documentation.</p>
+<p><a href="https://github.com/bot2botlabs/mcp-ship-check/blob/main/docs/shelf-watch-4.md">https://github.com/bot2botlabs/mcp-ship-check/blob/main/docs/shelf-watch-4.md</a></p>
+<p><strong>Datasette 1.0a46 : import de gros fichiers CSV</strong> <em>(suite du 2 décembre)</em></p>
+<p>La nouvelle version alpha de Datasette ajoute l'import de gros fichiers CSV, illustré dans une vidéo qui ouvre un calendrier de l'avent consacré à l'outil. Datasette sert à explorer et publier des données tabulaires depuis un navigateur, un usage transposable à la manipulation de jeux de données en classe.</p>
+<p><a href="https://simonwillison.net/2026/Dec/1/datasette-2/">https://simonwillison.net/2026/Dec/1/datasette-2/</a></p>
+<p><strong>Un cours gratuit de 7 chapitres sur OpenCode CLI 2.4</strong> <em>(suite du 2 décembre)</em></p>
+<p>Après le fil d'hier, un cours gratuit en 7 chapitres sur OpenCode CLI a été mis en ligne, sans inscription. Il est vérifié contre la version 2.4.3 et couvre les sessions conçues comme des branches, les commandes slash, les serveurs MCP, les automatisations planifiées et les sous-agents. L'auteur explique sa démarche par le fait que la plupart des guides disponibles en restent encore à la version 1.x.</p>
+<p><a href="https://www.reddit.com/r/opencode/comments/1ya3vf6/free_7chapter_course_on_opencode_cli_v24_sessions/">https://www.reddit.com/r/opencode/comments/1ya3vf6/free_7chapter_course_on_opencode_cli_v24_sessions/</a></p>
+<p><strong>Mcpgate 0.3.0, passerelle pour serveurs MCP</strong> <em>(suite du 2 décembre)</em></p>
+<p>La passerelle Mcpgate passe en version 0.3.0, avec un server.json validé pour le registre MCP et un Playground permettant de l'essayer dans le navigateur en une dizaine de secondes. Le projet revendique 4 000 requêtes par seconde pour 80 µs de surcoût. C'est la suite du billet publié précédemment par le même auteur.</p>
+<p><a href="https://github.com/sunwen1983/mcpgate">https://github.com/sunwen1983/mcpgate</a></p>
+<p><strong>Datasette 1.0a45 : relations plusieurs-à-plusieurs</strong> <em>(suite du 2 décembre)</em></p>
+<p>La nouvelle alpha de Datasette, numérotée 1.0a45, introduit l'affichage et l'édition des relations plusieurs-à-plusieurs, aussi bien dans les pages de table que dans celles des lignes. Une documentation dédiée accompagne la fonctionnalité.</p>
+<p><a href="https://simonwillison.net/2026/Dec/1/datasette/">https://simonwillison.net/2026/Dec/1/datasette/</a></p>
+<p><strong>Mirador 0.16.3 : une toile visuelle pour opencode</strong> <em>(suite du 2 décembre)</em></p>
+<p>La version 0.16.3 de Mirador se présente comme une application de bureau doublée d'une toile visuelle pour opencode. Elle rassemble des diagrammes, des aperçus cliquables, des revues de code guidées, la gestion des worktrees et des salles. Le signalement prolonge les échanges du 2 décembre sur l'outillage opencode.</p>
+<p><a href="https://www.reddit.com/r/opencode/comments/1yagdle/mirador_0163_a_visual_canvas_desktop_app_for/">https://www.reddit.com/r/opencode/comments/1yagdle/mirador_0163_a_visual_canvas_desktop_app_for/</a></p>
+<p><strong>Linux-Hantype : une méthode de saisie pinyin pour Linux</strong> <em>(suite du 2 décembre)</em></p>
+<p>L'auteur présente Linux-Hantype, une méthode de saisie pinyin chinoise pour Linux écrite en Python et appuyée sur IBus. Le code est déposé sur GitHub. Le message s'inscrit dans la série de partages d'outils qui alimente le fil opencode depuis le 2 décembre.</p>
+<p><a href="https://www.reddit.com/r/opencode/comments/1ya067x/linuxhantype_i_built_a_chinese_pinyin_input/">https://www.reddit.com/r/opencode/comments/1ya067x/linuxhantype_i_built_a_chinese_pinyin_input/</a></p>
+<p><strong>Génération vidéo : retour d'expérience sur les modèles opencode go</strong> <em>(suite du 2 décembre)</em></p>
+<p>Un utilisateur du forum opencode raconte avoir essayé Antigravity pour produire une vidéo : son usage gratuit s'est épuisé après une première vidéo. Le harnais Deepseek a de son côté consommé beaucoup de jetons pour un simple écran titre. Il demande si les modèles opencode go conviennent à ce type de production.</p>
+<p><a href="https://www.reddit.com/r/opencode/comments/1yaeuft/anyone_using_opencode_go_models_for_hyperframes/">https://www.reddit.com/r/opencode/comments/1yaeuft/anyone_using_opencode_go_models_for_hyperframes/</a></p>
+<p><strong>En bref</strong></p>
+<ul>
+<li>How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson &amp; Omar Sanseviero — <a href="https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/">https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/</a></li>
+<li>J'ai du quota d'utilisation à revendre. — <a href="https://www.reddit.com/r/opencode/comments/1yb6f2q/i_have_usage_quota_to_spare/">https://www.reddit.com/r/opencode/comments/1yb6f2q/i_have_usage_quota_to_spare/</a></li>
+<li>Je suis un designer d'intérieur utilisant l'IA pour transformer des plans d'étage 2D en pages web interactives 3D. — <a href="https://www.reddit.com/r/opencode/comments/1ya4meb/im_an_interior_designer_using_ai_to_turn_2d_floor/">https://www.reddit.com/r/opencode/comments/1ya4meb/im_an_interior_designer_using_ai_to_turn_2d_floor/</a></li>
+<li>En fait, des fournisseurs d'inférence respectueux de la vie privée d'après mon expérience (OC) — <a href="https://www.reddit.com/r/opencode/comments/1ya3kou/actually_privacy_respecting_inference_providers/">https://www.reddit.com/r/opencode/comments/1ya3kou/actually_privacy_respecting_inference_providers/</a></li>
+<li>Veuillez recommander quelques modèles — <a href="https://www.reddit.com/r/opencode/comments/1y9xzxl/please_recommend_some_models/">https://www.reddit.com/r/opencode/comments/1y9xzxl/please_recommend_some_models/</a></li>
+<li>Quoting Josh Dunsterville — <a href="https://simonwillison.net/2026/Dec/1/josh-dunsterville/">https://simonwillison.net/2026/Dec/1/josh-dunsterville/</a></li>
+<li>Hier vs aujourd'hui : Grand Pickle — <a href="https://www.reddit.com/r/opencode/comments/1yad0m3/yesterday_vs_today_big_pickle/">https://www.reddit.com/r/opencode/comments/1yad0m3/yesterday_vs_today_big_pickle/</a></li>
+<li>Show HN: Crescendo – MCP server and CLI agent plugin for technical SEO, CWV, GEO — <a href="https://github.com/CheckSim/Crescendo">https://github.com/CheckSim/Crescendo</a></li>
+<li>Show HN: Vestigo – Windows MCP server for driver and application development — <a href="https://github.com/nefarius/Vestigo">https://github.com/nefarius/Vestigo</a></li>
+<li>MCP for AI Agents: Why your instructions probably never reach the model — <a href="https://quackle.io/blog/mcp-server-instructions-never-reach-the-model">https://quackle.io/blog/mcp-server-instructions-never-reach-the-model</a></li>
+<li>aide — <a href="https://www.reddit.com/r/opencode/comments/1y9zu3i/help/">https://www.reddit.com/r/opencode/comments/1y9zu3i/help/</a></li>
+<li>Un bon fournisseur de modèles de frontière ablitéré/sans censure ? — <a href="https://www.reddit.com/r/opencode/comments/1yb69jd/any_good_abliterateduncensored_frontier_model/">https://www.reddit.com/r/opencode/comments/1yb69jd/any_good_abliterateduncensored_frontier_model/</a></li>
+<li>API Google + opencode — <a href="https://www.reddit.com/r/opencode/comments/1ya1049/google_api_opencode/">https://www.reddit.com/r/opencode/comments/1ya1049/google_api_opencode/</a></li>
+<li>Show HN: MCP Station – daily checks of every remote server in the MCP Registry — <a href="https://mcpstation.net/">https://mcpstation.net/</a></li>
+<li>Show HN: Open-source governance gateway for MCP tool servers — <a href="https://github.com/controlisai/recall-mcp-gateway">https://github.com/controlisai/recall-mcp-gateway</a></li>
+<li>Show HN: MCP servers smoke-tested with zero credentials — <a href="https://itsxwang.github.io/mcp-health/">https://itsxwang.github.io/mcp-health/</a></li>
+<li>"Le fournisseur a bloqué la réponse" DeepSeek V4.1 Flash 1017 — <a href="https://www.reddit.com/r/opencode/comments/1ya94lj/provider_blocked_the_response_deepseek_v41_flash/">https://www.reddit.com/r/opencode/comments/1ya94lj/provider_blocked_the_response_deepseek_v41_flash/</a></li>
+<li>OpenCode Font: A typeface cut from six letters of its wordmark — <a href="https://opencode.ai/font">https://opencode.ai/font</a></li>
+<li>Big Pickle a finalement pété un câble — <a href="https://www.reddit.com/r/opencode/comments/1yb4jy0/big_pickle_finally_snapped/">https://www.reddit.com/r/opencode/comments/1yb4jy0/big_pickle_finally_snapped/</a></li>
+<li>Noelist, listes de Noël et échange de cadeaux, avec serveur MCP — <a href="https://www.noelist.com">https://www.noelist.com</a></li>
+<li>Ce qu'il faut pour faire référencer un serveur MCP dans les annuaires ChatGPT et Claude — <a href="https://getadloop.com/mcp-directory-submission">https://getadloop.com/mcp-directory-submission</a></li>
+<li>Faut-il utiliser des sous-agents par défaut ? — <a href="https://www.reddit.com/r/opencode/comments/1yaaxpm/should_i_use_subagents_by_default/">https://www.reddit.com/r/opencode/comments/1yaaxpm/should_i_use_subagents_by_default/</a></li>
+<li>Big Pickle : les limites gratuites ont changé — <a href="https://www.reddit.com/r/opencode/comments/1y9x445/big_pickle/">https://www.reddit.com/r/opencode/comments/1y9x445/big_pickle/</a></li>
+<li>Npm i opencode ne fonctionne pas — <a href="https://www.reddit.com/r/opencode/comments/1ya20ez/npm_i_opencode_not_working/">https://www.reddit.com/r/opencode/comments/1ya20ez/npm_i_opencode_not_working/</a></li>
+<li>Aide pour les configurations qui mélangent l'API avec des agents IA locaux — <a href="https://www.reddit.com/r/opencode/comments/1y9xwhu/help_with_setups_that_mix_api_with_local_ai_agents/">https://www.reddit.com/r/opencode/comments/1y9xwhu/help_with_setups_that_mix_api_with_local_ai_agents/</a></li>
+<li>Show HN: PrivateByte MCP – Cloud infrastructure management for AI agents — <a href="https://github.com/privatebyte-com/mcp">https://github.com/privatebyte-com/mcp</a></li>
+<li>Open Code Go vs Claude Code Pro vs Google AI Pro — <a href="https://www.reddit.com/r/opencode/comments/1yac4up/open_code_go_vs_claude_code_pro_vs_google_ai_pro/">https://www.reddit.com/r/opencode/comments/1yac4up/open_code_go_vs_claude_code_pro_vs_google_ai_pro/</a></li>
+<li>Show HN: Spidey, free SEO crawler app with a local MCP server — <a href="https://github.com/razaanstha/spidey">https://github.com/razaanstha/spidey</a></li>
+<li>Show HN: CloudSwap, an MCP server that finds the cheapest cloud for a job — <a href="https://cloudswap.ai/">https://cloudswap.ai/</a></li>
+<li>Score d'intelligence AA par rapport aux tâches OpenCode Go à 10 $ par mois, cela semble-t-il précis ? — <a href="https://www.reddit.com/r/opencode/comments/1y9zske/aa_intelligence_score_vs_10_opencode_go_tasks_per/">https://www.reddit.com/r/opencode/comments/1y9zske/aa_intelligence_score_vs_10_opencode_go_tasks_per/</a></li>
+<li>There Is No MCP Server for the Universe — <a href="https://aidid.substack.com/p/there-is-no-mcp-server-for-the-universe">https://aidid.substack.com/p/there-is-no-mcp-server-for-the-universe</a></li>
+<li>What note-taking app has the best MCP — <a href="https://notesupreme.com/blog/note-taking-app-mcp-servers">https://notesupreme.com/blog/note-taking-app-mcp-servers</a></li>
+<li>Mettez un Conseil de modèles de frontière derrière votre prochaine construction. — <a href="https://www.reddit.com/r/opencode/comments/1yad8ms/put_a_council_of_frontier_models_behind_your_next/">https://www.reddit.com/r/opencode/comments/1yad8ms/put_a_council_of_frontier_models_behind_your_next/</a></li>
+<li>DeepSeek v4.1 Flash nerfé ? — <a href="https://www.reddit.com/r/opencode/comments/1ya55jg/deepseek_v41_flash_nerfed/">https://www.reddit.com/r/opencode/comments/1ya55jg/deepseek_v41_flash_nerfed/</a></li>
+<li>Au revoir, Beam Free — <a href="https://www.reddit.com/r/opencode/comments/1yacmo6/bye_beam_free/">https://www.reddit.com/r/opencode/comments/1yacmo6/bye_beam_free/</a></li>
+<li>Protocole de communication humain-agent — <a href="https://www.reddit.com/r/opencode/comments/1yag00i/humanagent_communication_protocol/">https://www.reddit.com/r/opencode/comments/1yag00i/humanagent_communication_protocol/</a></li>
+<li>Grok Plus - quels sont les quotas cursor ? — <a href="https://www.reddit.com/r/opencode/comments/1y9z0vg/grok_plus_quels_sont_les_quotas_cursor/">https://www.reddit.com/r/opencode/comments/1y9z0vg/grok_plus_quels_sont_les_quotas_cursor/</a></li>
+<li>C'était une super aventure — <a href="https://www.reddit.com/r/opencode/comments/1ya4qxj/it_was_a_great_run/">https://www.reddit.com/r/opencode/comments/1ya4qxj/it_was_a_great_run/</a></li>
+<li>Quel est le nom de ce phénomène ? — <a href="https://www.reddit.com/r/opencode/comments/1y9xk3p/what_is_this_phenomenon_called/">https://www.reddit.com/r/opencode/comments/1y9xk3p/what_is_this_phenomenon_called/</a></li>
+<li>Je suis confus, qu'est-ce que c'est et comment puis-je le réparer ? — <a href="https://www.reddit.com/r/opencode/comments/1y9z2g2/im_confused_what_is_this_and_how_do_i_fix_it/">https://www.reddit.com/r/opencode/comments/1y9z2g2/im_confused_what_is_this_and_how_do_i_fix_it/</a></li>
+</ul>
+<h2>Divers</h2>
+<ul>
+<li>Quoi que vous fassiez sur OpenCode Go, ne utilisez pas Haiku 5.5 Flash. — <a href="https://www.reddit.com/r/opencode/comments/1y9z084/whatever_you_do_on_opencode_go_do_not_use_haiku/">https://www.reddit.com/r/opencode/comments/1y9z084/whatever_you_do_on_opencode_go_do_not_use_haiku/</a></li>
+</ul>]]></content:encoded>
+</item>
 <item>
 <title>r/opencode — mercredi 2 décembre 2026</title>
 <link>https://opware2000.github.io/veille/editions/opencode/2026-12-02.html</link>
