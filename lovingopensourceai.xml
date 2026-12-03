@@ -6,9 +6,998 @@
 <description>Veille quotidienne du subreddit r/LovingOpenSourceAI — éditions rédigées pour Nicolas.</description>
 <language>fr-fr</language>
 <atom:link href="https://opware2000.github.io/veille/lovingopensourceai.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Wed, 02 Dec 2026 05:08:47 +0100</lastBuildDate>
+<lastBuildDate>Thu, 03 Dec 2026 05:45:04 +0100</lastBuildDate>
 <generator>Hermes Agent — veille_rss.py</generator>
 <ttl>15</ttl>
+<item>
+<title>r/LovingOpenSourceAI — jeudi 3 décembre 2026</title>
+<link>https://opware2000.github.io/veille/editions/lovingopensourceai/2026-12-03.html</link>
+<guid isPermaLink="false">lovingopensourceai-2026-12-03</guid>
+<pubDate>Thu, 03 Dec 2026 05:45:04 +0100</pubDate>
+<category>r/LovingOpenSourceAI</category>
+<description><![CDATA[<h1>r/LovingOpenSourceAI — jeudi 3 décembre 2026</h1>
+<h2>Essentiel</h2>
+<p><em>Une édition où il est surtout question d'outils libres et de protocoles ouverts, du navigateur à la distribution Linux.</em></p>
+<p><strong>AT Protocol ouvre les espaces privés en bêta publique</strong></p>
+<p>Le protocole AT, sur lequel repose Bluesky, ouvre en bêta publique Spaces, un modèle de données privées et à partage sélectif. Jusqu'ici, tout ce qui était publié sur le réseau était public et largement répliqué ; Spaces permet de construire des applications où l'on partage des données avec un groupe choisi plutôt qu'avec tout l'internet. Un espace peut être aussi personnel qu'un journal ou réunir une communauté de milliers, voire de millions de personnes.</p>
+<p><a href="https://simonwillison.net/2026/Dec/1/at-protocol-spaces/">https://simonwillison.net/2026/Dec/1/at-protocol-spaces/</a></p>
+<p><strong>Snippai, un outil de capture qui restitue formules et tableaux</strong></p>
+<p>Snippai est un outil de capture d'écran open source qui envoie l'image à un modèle d'IA pour en identifier le contenu et en rendre la forme utile : LaTeX pour une formule, Markdown pour un tableau, code nettoyé pour du code. L'auteur le compare à l'option « Extraire le texte » de Spectacle sous Linux, qui s'arrête au texte brut et oblige à reprendre à la main tableaux, formules et extraits de code. L'outil vise donc précisément les captures qui contiennent autre chose que du texte courant.</p>
+<p><a href="https://feed.itsfoss.com/link/24361/17548379/snippai-review">https://feed.itsfoss.com/link/24361/17548379/snippai-review</a></p>
+<p><strong>Linux Mint a testé des éditions KDE et GNOME, restées au stade de prototype</strong></p>
+<p>Répondant à une question de lecteur sous l'annonce de la bêta de Linux Mint 27, le responsable du projet Clement Lefebvre indique que l'équipe a essayé les environnements KDE et GNOME pour cette version et qu'ils rendaient bien. Il a aussi travaillé sur une édition Wayland minimale et légère, qui n'a pas dépassé le stade du prototype, mais il se dit réellement intéressé par l'aboutissement de ce chantier. La suite est renvoyée à l'année prochaine, l'équipe devant alors juger les résultats avant de décider.</p>
+<p><a href="https://feed.itsfoss.com/link/24361/17547332/linux-mint-kde-gnome-prototypes">https://feed.itsfoss.com/link/24361/17547332/linux-mint-kde-gnome-prototypes</a></p>
+<p><strong>Local AI Weekly #12 : la saisie vocale locale en vedette</strong></p>
+<p>La douzième édition de la revue Local AI Weekly met en avant la saisie vocale assistée par IA. L'auteur y teste Quoth, une application de reconnaissance vocale hors ligne pour Linux, et signale l'arrivée de matériel dédié : le casque Tacit, dont chaque oreillette embarque de petits capteurs radio qui détectent les mouvements des lèvres, de la langue et de la mâchoire pour reconstituer la parole sans émettre de son. Il mentionne aussi SlashVibe, un appareil open source au profil plus bricolage.</p>
+<p><a href="https://feed.itsfoss.com/link/24361/17549316/local-ai-weekly-12">https://feed.itsfoss.com/link/24361/17549316/local-ai-weekly-12</a></p>
+<p><strong>Puter lance un constructeur de sites et d'applications par IA</strong></p>
+<p>Puter propose un constructeur d'applications et de sites web piloté par IA : quelques phrases décrivant le projet suffisent à l'agent pour le produire, sans compétence technique. L'outil s'inscrit dans la suite Puter, déjà présentée comme une alternative libre couvrant bureautique, productivité et logiciels métier.</p>
+<p><a href="https://feed.itsfoss.com/link/24361/17546789/puter-builder">https://feed.itsfoss.com/link/24361/17546789/puter-builder</a></p>
+<p><strong>Show HN: Kumoss – open-source AI assistant for day-2 OpenTofu and Terraform</strong></p>
+<p><a href="https://github.com/InditexTech/kumoss/tree/main">https://github.com/InditexTech/kumoss/tree/main</a></p>
+<p><strong>Immich : un contributeur demande de suspendre les recommandations</strong></p>
+<p>Sur le subreddit r/opensource, un contributeur appelle à arrêter temporairement de recommander Immich comme alternative à Google Photos. Il pointe deux problèmes : le fichier docker-compose.yml d'installation recommandé embarque encore PostgreSQL 14, déprécié depuis novembre 2026, alors qu'une image PostgreSQL 18 existe déjà ; et une instance de base de données personnelle se voit réclamer des permissions de niveau superutilisateur, sauf à effectuer des étapes manuelles.</p>
+<p><a href="https://www.reddit.com/r/opensource/comments/1yb0shg/i_think_we_should_temporarily_stop_recommending/">https://www.reddit.com/r/opensource/comments/1yb0shg/i_think_we_should_temporarily_stop_recommending/</a></p>
+<p><strong>GoModel, passerelle IA open source, atteint 145 000 téléchargements Docker</strong></p>
+<p>GoModel, passerelle IA open source lancée sur Hacker News en avril 2026, revendique 145 000 téléchargements Docker et plus de 45 contributeurs, avec des entreprises ayant migré depuis LiteLLM ou OmniRoute. L'outil centralise le trafic vers les fournisseurs de modèles, mesure les dépenses, applique budgets, limites de débit et garde-fous, et expose une API compatible OpenAI ou Anthropic. Depuis avril, le projet a ajouté un proxy MCP, des garde-fous et un système de plugins.</p>
+<p><a href="https://gomodel.enterpilot.io/">https://gomodel.enterpilot.io/</a></p>
+<p><strong>SwB, un commutateur open source entre agents IA</strong></p>
+<p>SwB est un « switchboard » open source qui fait dialoguer entre eux des agents IA issus d'applications différentes, pour éviter d'avoir à jouer soi-même le rôle de couche de communication. Il prend en charge 46 applications, dont Claude, ChatGPT, Grok, Muse, Claude Code, Codex, Antigravity CLI, des agents comme Devin, Factory, Conductor, Orca ou Rex, des messageries (Slack, Discord, Telegram, iMessage, Matrix) et GitHub.</p>
+<p><a href="https://swb.one">https://swb.one</a></p>
+<p><strong>Velorn, éditeur vidéo open source avec génération IA intégrée</strong></p>
+<p>Velorn est un éditeur vidéo de bureau open source pour Windows, Mac et Linux, développé par un professionnel des effets visuels et du montage publicitaire. Il s'appuie sur ComfyUI comme moteur de génération IA : tout ce que ComfyUI permet de faire est accessible dans l'application, avec une interface de montage professionnelle par-dessus. L'objectif affiché est de gérer et monter ses clips générés sans les laisser s'accumuler dans des dossiers de sortie.</p>
+<p><a href="https://github.com/VelornLabs/velorn">https://github.com/VelornLabs/velorn</a></p>
+<p><strong>[Open Source] MacAccent – Ajustez automatiquement la couleur d'accentuation de votre macOS pour qu'elle corresponde à votre fond d'écran</strong></p>
+<p><a href="https://www.reddit.com/r/opensource/comments/1yb4sk0/open_source_macaccent_automatically_match_your/">https://www.reddit.com/r/opensource/comments/1yb4sk0/open_source_macaccent_automatically_match_your/</a></p>
+<p><strong>Show HN: OrbTorrent – A VPN-aware, open-source BitTorrent client for macOS</strong></p>
+<p><a href="https://orbtorrent.com/">https://orbtorrent.com/</a></p>
+<p><strong>Raspberry Pi OS ne livre plus de navigateur par défaut</strong></p>
+<p>Les images de Raspberry Pi OS datées du 30 novembre et suivantes ne contiennent plus ni Chromium ni Firefox : qui veut naviguer sur un Pi doit désormais installer lui-même un navigateur. La fondation justifie ce choix en expliquant qu'une large part des exploits observés récemment provient de vulnérabilités de navigateurs. En parallèle, les images sont reconstruites chaque jour, alors qu'elles étaient publiées à quelques mois d'intervalle, pour éviter de diffuser des correctifs périmés. Les images « Full » font exception et restent sur leurs versions du 6 octobre.</p>
+<p><a href="https://feed.itsfoss.com/link/24361/17546564/raspberry-pi-os-browser-removal">https://feed.itsfoss.com/link/24361/17546564/raspberry-pi-os-browser-removal</a></p>
+<p><strong>Le noyau Linux resserre le traitement des rapports de sécurité</strong></p>
+<p>Un rapport de sécurité laissé sept jours sans réponse des mainteneurs est abandonné, et la documentation du noyau a été nettoyée en conséquence. Willy Tarreau explique qu'une partie des signalements reçus montraient que la procédure n'avait jamais été lue, plusieurs documents — la doc netdev et le guide de soumission de patchs — renvoyant encore vers l'ancienne liste. Ces deux références ont disparu dans un lot de 14 patchs fusionné par Linus Torvalds pour Linux 7.4-rc5.</p>
+<p><a href="https://feed.itsfoss.com/link/24361/17545809/linux-kernel-security-bug-reporting-rules">https://feed.itsfoss.com/link/24361/17545809/linux-kernel-security-bug-reporting-rules</a></p>
+<p><strong>Le pilote vme_user supprimé du noyau Linux</strong></p>
+<p>Greg Kroah-Hartman a fait fusionner un patch qui ne fait que supprimer du code : le pilote vme_user disparaît, soit 8 931 lignes retirées sur 16 fichiers et aucune ajoutée. Les deux plus gros fichiers concernés sont vme_tsi148.c (2 643 lignes) et vme.c (1 977), auxquels s'ajoute l'en-tête vme_tsi148.h (1 392 lignes). La raison invoquée est que des outils d'IA continuaient d'y signaler des « bogues », ce qui rendait la maintenance intenable.</p>
+<p><a href="https://feed.itsfoss.com/link/24361/17543502/linux-vme-user-driver-removal">https://feed.itsfoss.com/link/24361/17543502/linux-vme-user-driver-removal</a></p>
+<p><strong>Un développeur iOS indépendant suspendu par Apple depuis 69 jours</strong></p>
+<p>Un développeur indépendant raconte sur Hacker News que son compte Apple Developer Program a été suspendu le 22 septembre 2026, 44 minutes après la fin du traitement d'une mise à jour de son application. Le courriel d'Apple invoque un possible commerce d'actifs numériques et une localisation en Russie ou au Bélarus ; l'intéressé est citoyen argentin résidant en Argentine, et son application se contente d'afficher des taux de change publics pour des bureaux de change argentins. Son compte avait été ouvert des années plus tôt avec des documents russes, ce qu'il suppose avoir déclenché le filtrage automatique. Aucune réponse humaine depuis.</p>
+<p><a href="https://news.ycombinator.com/item?id=50697631">https://news.ycombinator.com/item?id=50697631</a></p>
+<p><strong>DriveCraft, client open source pour OneDrive, Dropbox, Mega et iCloud</strong></p>
+<p>Le projet se présente comme une surcouche écrite en Rust au-dessus de rclone, qui assure l'ensemble des transferts. Son auteur explique avoir voulu se débarrasser du client OneDrive propriétaire qu'il n'utilisait que pour sauvegarder quelques dossiers. Le code est publié sur GitHub.</p>
+<p><a href="https://github.com/fballiano/drivecraft">https://github.com/fballiano/drivecraft</a></p>
+<p><strong>Sim Flights Tracker passe en open source après cinq ans</strong></p>
+<p>Maintenu cinq ans comme projet secondaire, l'outil se décrit comme un « Flight Radar 24 » des vols virtuels sur les réseaux ATC VATSIM et IVAO. Son auteur l'ouvre désormais et cite Flutter, Java et NodeJS parmi les technologies employées.</p>
+<p><a href="https://www.reddit.com/r/opensource/comments/1y9js6x/sim_flights_tracker_after_5_years_of_maintaining/">https://www.reddit.com/r/opensource/comments/1y9js6x/sim_flights_tracker_after_5_years_of_maintaining/</a></p>
+<p><strong>Un utilitaire de gestion des ventilateurs PC pour Windows</strong></p>
+<p>L'outil revendique 40 Mo de RAM, moins de 1 % de CPU et la prise en charge native des touches de raccourci. Il est distribué en open source.</p>
+<p><a href="https://www.reddit.com/r/opensource/comments/1yb53ac/i_made_a_small_fast_pc_fan_management_utility_for/">https://www.reddit.com/r/opensource/comments/1yb53ac/i_made_a_small_fast_pc_fan_management_utility_for/</a></p>
+<p><strong>MolmoWeb 2 : un agent visuel du web ouvert entraîné par renforcement</strong></p>
+<p>Allen AI présente MolmoWeb 2, deuxième version de son agent visuel conçu pour naviguer sur le web ouvert, cette fois entraîné par apprentissage par renforcement. L'annonce est publiée sur le blog de Hugging Face, qui héberge la présentation du modèle.</p>
+<p><a href="https://huggingface.co/blog/allenai/molmoweb2">https://huggingface.co/blog/allenai/molmoweb2</a></p>
+<p><strong>AlsoBuilt, un radar open source des projets qui ressemblent au vôtre</strong></p>
+<p>Présenté sur Hacker News, AlsoBuilt se décrit comme un radar open source permettant de repérer qui travaille sur la même idée que soi. Le service est accessible à l'adresse alsobuilt.pages.dev.</p>
+<p><a href="https://alsobuilt.pages.dev/">https://alsobuilt.pages.dev/</a></p>
+<p><strong>Mary Ann Horton raconte l'informatique partagée d'avant le web</strong></p>
+<p>Mary Ann Horton consacre une conférence aux bang paths, à Usenet et à Vi, trois briques de l'informatique collective antérieure au web. La captation vidéo est en ligne sur YouTube.</p>
+<p><a href="https://www.youtube.com/watch?v=0B9opgQTWXQ">https://www.youtube.com/watch?v=0B9opgQTWXQ</a></p>
+<p><strong>SAFi, gouvernance à l'exécution et bac à sable système pour agents IA</strong></p>
+<p>SAFi se présente comme un projet open-source de gouvernance à l'exécution et de bac à sable au niveau du système d'exploitation pour les agents d'IA. L'objectif annoncé est d'encadrer ce que ces agents peuvent lancer sur la machine qui les héberge. Le dépôt est publié sur GitHub.</p>
+<p><a href="https://github.com/jnamaya/SAFi">https://github.com/jnamaya/SAFi</a></p>
+<p><strong>GTM Skills, des compétences go-to-market pour Claude Code</strong></p>
+<p>GTM Skills rassemble en open-source un jeu de compétences « go-to-market » destinées à Claude Code. Le dépôt est hébergé sur GitHub.</p>
+<p><a href="https://github.com/getrunbase/gtm-skills">https://github.com/getrunbase/gtm-skills</a></p>
+<p><strong>Un plugin open-source pour récupérer les tâches longues interrompues dans Google Antigravity</strong></p>
+<p>Un développeur a mis en ligne un petit plugin open-source qui permet de récupérer les tâches longues interrompues dans Google Antigravity. La présentation et la discussion se tiennent sur r/opensource.</p>
+<p><a href="https://www.reddit.com/r/opensource/comments/1yb07ab/built_a_small_opensource_plugin_to_recover/">https://www.reddit.com/r/opensource/comments/1yb07ab/built_a_small_opensource_plugin_to_recover/</a></p>
+<p><strong>Theo Notes, alternative open-source à Apple Notes et Obsidian</strong></p>
+<p>Theo Notes se présente comme une alternative open-source à Apple Notes et à Obsidian. Le projet est publié sur GitHub.</p>
+<p><a href="https://github.com/jankutschera/theonotes">https://github.com/jankutschera/theonotes</a></p>
+<p><strong>L'Iran menace des centres de données d'IA aux États-Unis</strong> <em>(suite du 2 décembre)</em></p>
+<p>Après l'alerte de la veille, la menace se précise : l'Iran vise des centres de données d'IA, et des résidents américains mécontents ont transmis les adresses de ces installations. Les sites cités se trouvent au Texas, en Arizona, dans l'Ohio et en Louisiane.</p>
+<p><a href="https://www.tomshardware.com/tech-industry/data-centers/iran-threatens-to-attack-ai-data-centers-disgruntled-us-residents-send-addresses-to-facilities-to-target-users-pitch-sites-in-texas-arizona-ohio-and-louisiana">https://www.tomshardware.com/tech-industry/data-centers/iran-threatens-to-attack-ai-data-centers-disgruntled-us-residents-send-addresses-to-facilities-to-target-users-pitch-sites-in-texas-arizona-ohio-and-louisiana</a></p>
+<p><strong>Datasette 1.0a46 : import de gros fichiers CSV</strong> <em>(suite du 1 décembre)</em></p>
+<p>Nouvelle alpha de Datasette, l'outil de Simon Willison pour publier et interroger des données. La fonctionnalité principale de cette 1.0a46 est l'import de fichiers CSV volumineux, qu'il démontre dans une première vidéo. Cette sortie inaugure un calendrier de l'avent consacré à Datasette.</p>
+<p><a href="https://simonwillison.net/2026/Dec/1/datasette-2/">https://simonwillison.net/2026/Dec/1/datasette-2/</a></p>
+<p><strong>Près de la moitié des États américains en défaut sur la protection du travail des enfants</strong> <em>(suite du 2 décembre)</em></p>
+<p>Un rapport conclut que près de la moitié des États américains ne remplissent pas leurs obligations en matière de protection des enfants au travail. Le sujet avait déjà été porté à l'attention ; cette publication en chiffre l'ampleur.</p>
+<p><a href="https://www.theguardian.com/us-news/2026/dec/02/us-child-labor-protections-report">https://www.theguardian.com/us-news/2026/dec/02/us-child-labor-protections-report</a></p>
+<p><strong>WireGuard travaille à une version post-quantique</strong> <em>(suite du 2 décembre)</em></p>
+<p>La liste de diffusion du projet WireGuard évoque une déclinaison post-quantique du protocole, une v2, ainsi que des découvertes en cours liées à l'IA. Le fil totalise 394 points et 90 commentaires sur Hacker News. Le sujet avait déjà été abordé le 2 décembre.</p>
+<p><a href="https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html">https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html</a></p>
+<p><strong>La NRC délivre la licence de la première usine commerciale d'enrichissement par laser</strong></p>
+<p>L'autorité américaine de sûreté nucléaire accorde une licence pour ce qui est présenté comme la première installation commerciale d'enrichissement d'uranium par laser. Le procédé franchit donc une étape vers l'exploitation industrielle, après une longue phase expérimentale.</p>
+<p><a href="https://world-nuclear-news.org/articles/nrc-issues-licence-for-worlds-first-commercial-laser-enrichment-plant">https://world-nuclear-news.org/articles/nrc-issues-licence-for-worlds-first-commercial-laser-enrichment-plant</a></p>
+<p><strong>Un étranglement TCP dissimulé dans le noyau Linux</strong></p>
+<p>Le blog de CDN77 raconte comment une contribution au noyau Linux a mis au jour un mécanisme d'étranglement TCP resté invisible. Le récit détaille le cheminement de débogage, depuis Nginx jusqu'au noyau.</p>
+<p><a href="https://www.cdn77.com/blog/debugging-nginx-linux-contribution">https://www.cdn77.com/blog/debugging-nginx-linux-contribution</a></p>
+<p><strong>Lancement de S3 Wormhole</strong> <em>(suite du 2 décembre)</em></p>
+<p>Le blog daemonology.net annonce la sortie de S3 Wormhole. Le billet, déjà signalé le 2 décembre, recueille 17 points sur Hacker News mais encore aucun commentaire.</p>
+<p><a href="https://www.daemonology.net/blog/2026-12-02-Launching-S3-Wormhole.html">https://www.daemonology.net/blog/2026-12-02-Launching-S3-Wormhole.html</a></p>
+<p><strong>Après un an de mise au point, l'usine de Steve Yegge tourne</strong> <em>(suite du 2 décembre)</em></p>
+<p>Steve Yegge annonce qu'après un an de bricolage, son « usine » fonctionne enfin correctement. Le message, qui fait suite à un point du 2 décembre, totalise 49 points et 76 commentaires sur Hacker News.</p>
+<p><a href="https://twitter.com/Steve_Yegge/status/2127977854944288923">https://twitter.com/Steve_Yegge/status/2127977854944288923</a></p>
+<p><strong>Ce qu'il faut retenir de l'avis de la NSA</strong> <em>(suite du 2 décembre)</em></p>
+<p>Le billet publié sur words.filippo.io prend de la hauteur sur l'avis de la NSA et sur la façon de l'interpréter. Le fil totalise 498 points et 148 commentaires sur Hacker News. Le sujet avait déjà été signalé le 2 décembre.</p>
+<p><a href="https://words.filippo.io/nsa-advisory/">https://words.filippo.io/nsa-advisory/</a></p>
+<p><strong>Ford rappelle plus de 700 000 voitures après deux décès</strong> <em>(suite du 2 décembre)</em></p>
+<p>Le Wall Street Journal rapporte que Ford rappelle plus de 700 000 véhicules après deux décès par intoxication au monoxyde de carbone. Le rappel porte sur un parc considérable, et la cause — un gaz inodore — renvoie à des notions de toxicologie et de ventilation. Déjà signalé le 2 décembre, le sujet a été repris sur Hacker News (55 points, 40 commentaires).</p>
+<p><a href="https://www.wsj.com/business/autos/ford-recall-carbon-monoxide-poisoning-6ae4f2b8">https://www.wsj.com/business/autos/ford-recall-carbon-monoxide-poisoning-6ae4f2b8</a></p>
+<p><strong>L'IA ne tuera pas l'open source, elle épuisera ses mainteneurs</strong></p>
+<p>La chronique du Register soutient que l'IA ne signera pas la fin de l'open source, mais qu'elle pèsera d'abord sur ceux qui le maintiennent. Le raisonnement porte donc moins sur la disparition des projets que sur la charge de travail de leurs mainteneurs.</p>
+<p><a href="https://www.theregister.com/columnists/2026/12/01/ai-wont-kill-open-source-itll-just-work-the-maintainers-into-the-ground/5313261">https://www.theregister.com/columnists/2026/12/01/ai-wont-kill-open-source-itll-just-work-the-maintainers-into-the-ground/5313261</a></p>
+<p><strong>Les objections à une « personnalité » des IA</strong> <em>(suite du 2 décembre)</em></p>
+<p>Le site therightsmonster.org rassemble les problèmes juridiques, éthiques et scientifiques que pose l'idée d'accorder une personnalité aux systèmes d'IA. Le fil compte 33 points et 33 commentaires sur Hacker News. Le sujet avait déjà été signalé le 2 décembre.</p>
+<p><a href="https://therightsmonster.org/">https://therightsmonster.org/</a></p>
+<p><strong>La NSA appelle à passer sans délai à la cryptographie post-quantique</strong> <em>(suite du 2 décembre)</em></p>
+<p>Déjà évoqué hier, le dossier revient avec un communiqué de la NSA qui appelle à une transition immédiate vers la cryptographie post-quantique pour protéger le pays. La publication a déclenché une forte réaction de la communauté technique, avec plus de 750 votes et près de 500 commentaires sur Hacker News.</p>
+<p><a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/">https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/</a></p>
+<p><strong>Le Congrès épingle la « cécité volontaire » de Jensen Huang</strong> <em>(suite du 2 décembre)</em></p>
+<p>Après l'annonce d'hier, des parlementaires américains ont décrit une « cécité volontaire » de Jensen Huang, le patron de Nvidia, sur les questions de sécurité nationale, lors d'auditions au Congrès. Le sujet, relayé par NPR, a été discuté 28 fois sur Hacker News.</p>
+<p><a href="https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings">https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings</a></p>
+<p><strong>Perquisition au Canada dans une « ferme d'ordinateurs » nord-coréenne</strong> <em>(suite du 2 décembre)</em></p>
+<p>Après l'annonce d'hier, la Gendarmerie royale du Canada a perquisitionné une maison de Colombie-Britannique soupçonnée d'héberger une « ferme d'ordinateurs portables » nord-coréenne. Le dossier illustre le phénomène des travailleurs à distance nord-coréens, et a suscité 83 votes et 82 commentaires sur Hacker News.</p>
+<p><a href="https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396">https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396</a></p>
+<p><strong>La Californie poursuit Kalshi pour jeu illégal</strong> <em>(suite du 2 décembre)</em></p>
+<p>Après l'annonce d'hier, la Californie qualifie Kalshi d'opération de jeu illégale dans une nouvelle plainte de l'État. La plateforme de marchés de prédiction est visée par cette action en justice, rapporte CoinDesk.</p>
+<p><a href="https://www.coindesk.com/policy/2026/12/02/california-calls-out-kalshi-as-illegal-gambling-operation-in-latest-state-lawsuit">https://www.coindesk.com/policy/2026/12/02/california-calls-out-kalshi-as-illegal-gambling-operation-in-latest-state-lawsuit</a></p>
+<p><strong>Dwarkesh Patel plaide pour la publication des modèles internes d'Anthropic et d'OpenAI</strong> <em>(suite du 2 décembre)</em></p>
+<p>Le billet publié sur le blog de Dwarkesh Patel défend l'idée que les deux laboratoires devraient rendre publics les modèles qu'ils gardent aujourd'hui en interne. Il a recueilli 485 points et 313 commentaires sur Hacker News, le volume d'échanges le plus élevé des huit sujets du jour. Le thème était déjà signalé le 2 décembre.</p>
+<p><a href="https://www.dwarkesh.com/p/no-internal-external-gap">https://www.dwarkesh.com/p/no-internal-external-gap</a></p>
+<p><strong>OpenSSH documente sa cryptographie post-quantique</strong> <em>(suite du 2 décembre)</em></p>
+<p>La page pq.html du site officiel d'OpenSSH, consacrée à la prise en charge de la cryptographie post-quantique, a été relevée sur Hacker News avec 173 points et 15 commentaires. Elle porte sur l'adaptation de la suite de connexion sécurisée aux algorithmes résistants aux ordinateurs quantiques. Sujet déjà signalé le 2 décembre.</p>
+<p><a href="https://www.openssh.org/pq.html">https://www.openssh.org/pq.html</a></p>
+<p><strong>GitHub signale un incident sur les webhooks et les Actions</strong> <em>(suite du 2 décembre)</em></p>
+<p>Une entrée de la page de statut de GitHub signale un incident affectant les webhooks et les Actions. L'extrait disponible ne précise ni la durée ni le périmètre de la panne. Le sujet fait suite à un signalement du 2 décembre.</p>
+<p><a href="https://www.githubstatus.com/incidents/121bhnw0ptrb">https://www.githubstatus.com/incidents/121bhnw0ptrb</a></p>
+<p><strong>Des sociétés de cybersécurité débordées refusent des victimes de piratage</strong> <em>(suite du 2 décembre)</em></p>
+<p>Des entreprises de cybersécurité, saturées, commencent à refuser de prendre en charge des victimes de piratage, alors que la vague d'attaques assistées par IA s'accentue. Le constat circule sur Hacker News, où le lien a recueilli 42 points. Le sujet avait déjà été signalé la veille.</p>
+<p><a href="https://www.msn.com/en-us/news/other/ar-AA2ixkub">https://www.msn.com/en-us/news/other/ar-AA2ixkub</a></p>
+<p><strong>Nvdriver, pilote Linux en Rust pour GPU Nvidia</strong></p>
+<p>Le projet Nvdriver se présente comme un pilote noyau Linux pour cartes Nvidia écrit en Rust et développé en clean-room, c'est-à-dire sans réutilisation de code propriétaire. Il est publié en open source sur GitHub. La démarche s'inscrit dans la montée du Rust dans le noyau Linux.</p>
+<p><a href="https://github.com/QuixiAI/nvdriver">https://github.com/QuixiAI/nvdriver</a></p>
+<p><strong>Un billet sur la « préparation » à l'IA à moyen terme</strong> <em>(suite du 2 décembre)</em></p>
+<p>Le billet « AI 'prepping' for the medium term » a réuni 106 points et 110 commentaires sur Hacker News, signe d'un intérêt soutenu pour la question. Il porte sur les mesures à envisager face à l'IA sur un horizon de quelques années. Le lien avait déjà été relevé la veille.</p>
+<p><a href="https://anil.recoil.org/notes/ai-prepping">https://anil.recoil.org/notes/ai-prepping</a></p>
+<p><strong>Un vaccin contre le VIH rendu envisageable par des « super anticorps »</strong> <em>(suite du 2 décembre)</em></p>
+<p>Après un premier signalement la veille, Nature revient sur les anticorps dits « super » qui rendraient enfin accessible un vaccin efficace contre le VIH. La piste circule également dans les discussions techniques, où elle a été relayée.</p>
+<p><a href="https://www.nature.com/articles/d41586-026-03718-4">https://www.nature.com/articles/d41586-026-03718-4</a></p>
+<p><strong>Le signalement privé de vulnérabilités transforme la sécurité de l'open source</strong></p>
+<p>GitHub publie un point d'étape sur le signalement privé de vulnérabilités, un dispositif qui modifie la manière dont les failles sont remontées dans les projets open source. Le billet décrit comment cette pratique s'installe dans les usages.</p>
+<p><a href="https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/">https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/</a></p>
+<p><strong>Olmicro : de petits modèles hybrides efficaces, construits en ouvert</strong></p>
+<p>Allen AI présente Olmicro, une famille de petits modèles hybrides développés ouvertement. La publication est hébergée sur le blog de Hugging Face.</p>
+<p><a href="https://huggingface.co/blog/allenai/olmicro">https://huggingface.co/blog/allenai/olmicro</a></p>
+<p><strong>Unlimited SVG : Baidu génère des SVG à partir d'images, trait par trait</strong> <em>(suite du 2 décembre)</em></p>
+<p>Après un premier signalement la veille, Baidu met en ligne Unlimited SVG, un modèle qui produit des images vectorielles en traçant les contours trait par trait. La démonstration est publiée sur Hugging Face.</p>
+<p><a href="https://huggingface.co/baidu/Unlimited-SVG">https://huggingface.co/baidu/Unlimited-SVG</a></p>
+<p><strong>Mort de Warren Buffett à 96 ans</strong></p>
+<p>Warren Buffett est décédé à l'âge de 96 ans, selon CNBC et NBC News, qui le présentent comme l'« oracle d'Omaha » ; un document a été mis en ligne sur le site de Berkshire Hathaway. La nouvelle domine l'actualité tech, avec plus de 760 points sur Hacker News.</p>
+<p><a href="https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html">https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html</a></p>
+<p><strong>Le dépôt Heretic repris par la nouvelle communauté officielle</strong> <em>(suite du 2 décembre)</em></p>
+<p>Après l'annonce d'hier, le dépôt GitHub Heretic est désormais maintenu par la nouvelle communauté officielle du projet. Le sujet a réuni 105 points et 12 commentaires sur Hacker News.</p>
+<p><a href="https://github.com/Vinay-Umrethe/heretic">https://github.com/Vinay-Umrethe/heretic</a></p>
+<p><strong>Des illustrations générées par code plutôt que par modèles d'images</strong></p>
+<p>Simon Willison soutient que des illustrations produites par du code sont plus utiles que celles issues de modèles d'images. Sa publication a recueilli 103 points et 64 commentaires sur Hacker News.</p>
+<p><a href="https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/">https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/</a></p>
+<p><strong>Un projet européen divulgué autoriserait l'analyse massive des messages privés</strong></p>
+<p>Selon Reclaim The Net, un projet de texte européen divulgué ouvrirait la voie à une analyse massive des messages privés. Le sujet n'a pour l'instant que 15 points et un commentaire sur Hacker News.</p>
+<p><a href="https://reclaimthenet.org/leaked-eu-draft-would-allow-mass-scanning-of-private-messages">https://reclaimthenet.org/leaked-eu-draft-would-allow-mass-scanning-of-private-messages</a></p>
+<p><strong>Google admet des suspensions de comptes erronées</strong> <em>(suite du 2 décembre)</em></p>
+<p>Google reconnaît avoir suspendu par erreur des comptes, touchant Gmail, Photos et Drive. Le PDG Sundar Pichai annonce un correctif fondé sur l'envoi d'un SMS, destiné à mettre fin aux blocages prolongés provoqués par de faux positifs. Pour les établissements qui s'appuient sur ces services, la question des accès de secours reste posée.</p>
+<p><a href="https://www.techradar.com/computing/google-admits-its-been-banning-accounts-by-mistake-ceo-sundar-pichai-says-sms-fix-will-stop-lengthy-false-positive-lockouts-for-gmail-photos-and-drive">https://www.techradar.com/computing/google-admits-its-been-banning-accounts-by-mistake-ceo-sundar-pichai-says-sms-fix-will-stop-lengthy-false-positive-lockouts-for-gmail-photos-and-drive</a></p>
+<p><strong>iOS 27.3 réduit fortement les quotas de Siri</strong> <em>(suite du 2 décembre)</em></p>
+<p>La mise à jour iOS 27.3 abaisse jusqu'à 94 % les limites d'usage quotidien de Siri, y compris pour les abonnés iCloud+. Les requêtes assistées par IA deviennent donc beaucoup plus rares avant blocage. À surveiller si des usages pédagogiques s'appuient sur l'assistant.</p>
+<p><a href="https://www.macobserver.com/news/ios-27-3-cuts-siri-ai-daily-usage-limits-by-up-to-94-even-with-icloud/">https://www.macobserver.com/news/ios-27-3-cuts-siri-ai-daily-usage-limits-by-up-to-94-even-with-icloud/</a></p>
+<p><strong>L'ICE veut surveiller « toute l'activité » sur les réseaux sociaux</strong> <em>(suite du 2 décembre)</em></p>
+<p>L'agence américaine chargée de l'immigration prévoit de monitorer l'ensemble de l'activité sur les réseaux sociaux des personnes qu'elle suit. Le projet, rapporté par le Christian Science Monitor, relance les questions sur la surveillance de masse et l'exploitation des données publiques.</p>
+<p><a href="https://www.csmonitor.com/USA/Justice/2026/1201/ice-social-media-monitoring-immigration">https://www.csmonitor.com/USA/Justice/2026/1201/ice-social-media-monitoring-immigration</a></p>
+<p><strong>Un téléphone d'infirmière saisi à la frontière, données psychiatriques exposées</strong> <em>(suite du 2 décembre)</em></p>
+<p>Des agents frontaliers américains ont saisi le téléphone d'une infirmière contenant des informations sur des patients suivis en psychiatrie. L'affaire, rapportée par Reason, rappelle les risques liés au stockage de données de santé sur un appareil personnel.</p>
+<p><a href="https://reason.com/2026/10/22/border-cops-seize-nurses-phone-filled-with-psychiatric-patient-information/">https://reason.com/2026/10/22/border-cops-seize-nurses-phone-filled-with-psychiatric-patient-information/</a></p>
+<p><strong>GTA 6 et l'usage du droit d'auteur comme arme</strong> <em>(suite du 2 décembre)</em></p>
+<p>Le billet le plus discuté de la sélection (186 points, 146 commentaires sur Hacker News) porte sur la manière dont le droit d'auteur est mobilisé autour de GTA 6. L'auteur y décrit une « weaponization » du copyright, c'est-à-dire un usage offensif des procédures plutôt qu'une simple protection des œuvres. Le thème recoupe les questions de propriété intellectuelle et de contenus produits par les communautés de joueurs.</p>
+<p><a href="https://blog.dera.page/posts/gta-6-weaponization-of-copyright/">https://blog.dera.page/posts/gta-6-weaponization-of-copyright/</a></p>
+<p><strong>Caveling-2-Mini, modèle affiné à partir d'Inkling-2-Mini</strong> <em>(suite du 2 décembre)</em></p>
+<p>Caveman annonce Caveling-2-Mini, présenté comme un modèle obtenu par post-entraînement et affinage d'Inkling-2-Mini. La publication recueille 65 points et 10 commentaires sur Hacker News, ce qui en fait le deuxième sujet le plus suivi de la sélection.</p>
+<p><a href="https://caveman.so/news/introducing-caveling-2-mini">https://caveman.so/news/introducing-caveling-2-mini</a></p>
+<p><strong>Amazon Ergo, modèle à poids ouverts, disponible sur Bedrock</strong> <em>(suite du 2 décembre)</em></p>
+<p>Amazon signale la disponibilité sur Bedrock de son modèle de fondation à poids ouverts Ergo. L'annonce, publiée dans les nouveautés d'AWS, totalise 24 points et 3 commentaires.</p>
+<p><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/">https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/</a></p>
+<p><strong>Des agents IA optimisent du code machine au-delà de -O3, preuve Lean4 à l'appui</strong> <em>(suite du 2 décembre)</em></p>
+<p>Après l'annonce d'hier, la discussion se poursuit sur des agents capables d'optimiser du code machine au-delà du niveau -O3, avec une preuve d'équivalence formelle écrite en Lean4. L'enjeu est de garantir mathématiquement que le programme optimisé se comporte comme l'original. Le fil reste peu suivi (10 points, 1 commentaire).</p>
+<p><a href="https://www.reddit.com/r/ClaudeCode/comments/1ya5w59/let_ai_optimize_machine_code_beyond_o3_with/">https://www.reddit.com/r/ClaudeCode/comments/1ya5w59/let_ai_optimize_machine_code_beyond_o3_with/</a></p>
+<p><strong>Amazon publie Ergo, son premier modèle à poids ouverts</strong> <em>(suite du 2 décembre)</em></p>
+<p>Après l'annonce d'hier, Amazon met en ligne Ergo, présenté par TechCrunch comme son premier modèle à poids ouverts. Les poids sont déposés dans une collection dédiée sur Hugging Face. C'est un changement de posture pour un acteur qui n'avait jusqu'ici pas ouvert ses modèles.</p>
+<p><a href="https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/">https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/</a></p>
+<p><strong>« Cognitive surrender » : déléguer son jugement aux outils</strong> <em>(suite du 2 décembre)</em></p>
+<p>Addy Osmani consacre un billet à ce qu'il nomme la capitulation cognitive, le fait de laisser un outil raisonner à notre place. Le thème recoupe directement les questions que se posent les équipes sur l'usage des IA génératives par les élèves.</p>
+<p><a href="https://addyosmani.com/blog/cognitive-surrender/">https://addyosmani.com/blog/cognitive-surrender/</a></p>
+<p><strong>Noyau Linux : un correctif Squashfs contre les « problèmes liés à l'IA »</strong> <em>(suite du 2 décembre)</em></p>
+<p>Un message sur la liste de diffusion du noyau Linux annonce un correctif pour Squashfs qui règle un grand nombre de problèmes, décrits comme des problèmes liés à l'IA et des problèmes de style liés à l'IA. Le libellé est inhabituel et dit assez bien comment la relecture de contributions assistées par IA s'installe dans les projets libres.</p>
+<p><a href="https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html">https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html</a></p>
+<p><strong>Retrouver les identifiants du routeur de son fournisseur d'accès</strong> <em>(suite du 2 décembre)</em></p>
+<p>Un billet explique comment retrouver les identifiants du routeur fourni par son opérateur. Le sujet touche à la sécurité des réseaux domestiques, qu'on peut exploiter en SNT.</p>
+<p><a href="https://xetera.dev/article/finding-your-isp-routers-credentials">https://xetera.dev/article/finding-your-isp-routers-credentials</a></p>
+<p><strong>L'ancien patron du fabricant de Pegasus s'enregistre comme lobbyiste au Canada</strong> <em>(suite du 2 décembre)</em></p>
+<p>Le Toronto Star rapporte que l'ancien dirigeant de la société israélienne à l'origine du logiciel espion Pegasus s'est enregistré comme lobbyiste au Canada et cherche à décrocher des contrats en Ontario pour sa nouvelle entreprise. Le fil est le plus commenté de la sélection côté sécurité, avec 133 points et 30 commentaires sur Hacker News. Après les discussions de la veille sur la surveillance, le dossier se déplace cette fois sur le terrain du lobbying et des marchés publics.</p>
+<p><a href="https://www.thespec.com/news/canada/former-ceo-of-israeli-spyware-company-seeking-ontario-contracts-for-his-new-firm/article_9586fdfa-0475-5008-b02c-4c14fbeec7d2.html">https://www.thespec.com/news/canada/former-ceo-of-israeli-spyware-company-seeking-ontario-contracts-for-his-new-firm/article_9586fdfa-0475-5008-b02c-4c14fbeec7d2.html</a></p>
+<p><strong>Bob's Company</strong> <em>(suite du 2 décembre)</em></p>
+<p>Le billet « Bob's Company », daté du 28 novembre sur le blog lucumr.pocoo.org, domine la sélection avec 207 points et 116 commentaires sur Hacker News. C'est le fil le plus animé de la journée, loin devant les autres liens. Il prolonge un texte paru fin novembre sur le même blog.</p>
+<p><a href="https://lucumr.pocoo.org/2026/11/28/bob/">https://lucumr.pocoo.org/2026/11/28/bob/</a></p>
+<p><strong>OpenMono : la police à chasse fixe en open source</strong> <em>(suite du 2 décembre)</em></p>
+<p>OpenMono se présente comme une police de caractères à chasse fixe open source, distribuée depuis openmono.com. Le lien cumule 87 points et 27 commentaires sur Hacker News. Ce type de fonte reste le format d'affichage courant pour lire du code à l'écran.</p>
+<p><a href="https://openmono.com/">https://openmono.com/</a></p>
+<p><strong>Déshumaniser les chatbots</strong> <em>(suite du 2 décembre)</em></p>
+<p>Sur machinesociety.ai, un texte porte sur la déshumanisation des chatbots. Le fil affiche un rapport inhabituel : 20 points seulement, mais 49 commentaires, ce qui signale plus de discussion que d'adhésion. Il s'inscrit dans la suite des échanges de la veille sur les interfaces conversationnelles.</p>
+<p><a href="https://www.machinesociety.ai/p/how-to-dehumanize-ai-chatbots">https://www.machinesociety.ai/p/how-to-dehumanize-ai-chatbots</a></p>
+<p><strong>La CIRG publie son évaluation des travaux d'Anthropic sur la cryptographie sur réseaux</strong> <em>(suite du 2 décembre)</em></p>
+<p>La CIRG met en ligne une première évaluation des conclusions d'Anthropic sur la cryptographie sur réseaux euclidiens. Déjà signalé le 2 décembre, le sujet reste le plus discuté de la sélection avec 213 points et 136 commentaires sur Hacker News. La cryptographie sur réseaux est la famille sur laquelle reposent les principaux candidats à une cryptographie résistante aux ordinateurs quantiques.</p>
+<p><a href="https://cirg.org/statements/1/?dedupe">https://cirg.org/statements/1/?dedupe</a></p>
+<p><strong>Écrire un article ne suffirait plus comme signal</strong> <em>(suite du 2 décembre)</em></p>
+<p>Le billet « Writing a paper is no longer a signal » soutient que la publication d'un article de recherche ne constitue plus un indicateur fiable. Il totalise 122 points et 122 commentaires sur Hacker News, ce qui en fait le deuxième sujet le plus discuté de la sélection. Le débat rejoint les questions d'évaluation de la recherche et de production scientifique.</p>
+<p><a href="https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/">https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/</a></p>
+<p><strong>Usb2shell : les droits root sous Linux par simple branchement USB</strong> <em>(suite du 2 décembre)</em></p>
+<p>Le site usb2shell.com documente une méthode d'obtention des droits root sous Linux déclenchée par le branchement d'un périphérique USB. Le lien cumule 93 points et 33 commentaires sur Hacker News. Le sujet touche à la sécurité matérielle, un angle exploitable en SNT.</p>
+<p><a href="https://usb2shell.com/">https://usb2shell.com/</a></p>
+<p><strong>Anthropic suspend la sortie de ses modèles avancés</strong> <em>(suite du 2 décembre)</em></p>
+<p>Anthropic suspend la mise en ligne de ses modèles d'IA avancés le temps d'en améliorer la sûreté, selon CNN, dans un article daté du 30 novembre. Déjà signalé le 2 décembre, le sujet a été repris sur Hacker News où il totalise 43 points et 60 commentaires. C'est la seule entrée de la sélection qui concerne directement un laboratoire d'IA, et non un outil tiers construit par-dessus.</p>
+<p><a href="https://www.cnn.com/2026/11/30/tech/anthropic-pause-ai-models-safety-concerns">https://www.cnn.com/2026/11/30/tech/anthropic-pause-ai-models-safety-concerns</a></p>
+<p><strong>Cryptopocalypse : le scénario de l'effondrement cryptographique</strong> <em>(suite du 2 décembre)</em></p>
+<p>Le billet intitulé Cryptopocalypse, publié sur argmin.net, est le plus commenté de la sélection avec 235 points et 115 commentaires sur Hacker News. Le mot désigne le scénario d'effondrement de la cryptographie à clé publique, celui que rendrait possible un ordinateur quantique suffisamment puissant. Déjà signalé le 2 décembre, le thème recoupe directement les questions de chiffrement et de certificats abordées en SNT.</p>
+<p><a href="https://www.argmin.net/p/cryptopocalypse">https://www.argmin.net/p/cryptopocalypse</a></p>
+<p><strong>Behringer ferme son centre de développement allemand</strong> <em>(suite du 2 décembre)</em></p>
+<p>Behringer ferme son centre de développement allemand après 37 ans d'activité, rapporte le site Synthanatomy. Déjà signalé le 2 décembre, le sujet totalise 208 points et 121 commentaires sur Hacker News. La fermeture d'un site de R&amp;D historique du fabricant de matériel audio s'ajoute aux délocalisations déjà observées dans le secteur.</p>
+<p><a href="https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html">https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html</a></p>
+<p><strong>CrowdGPT, un modèle entraîné collaborativement</strong> <em>(suite du 2 décembre)</em></p>
+<p>Le site crowdgpt.net présente CrowdGPT, un projet d'IA entraînée de manière collaborative. Déjà signalé le 2 décembre, le lien est l'un des plus votés de la nuit sur Hacker News avec 270 points et 106 commentaires. Le principe d'un entraînement ouvert à tous pose la question des données utilisées et de leur contrôle.</p>
+<p><a href="https://www.crowdgpt.net/">https://www.crowdgpt.net/</a></p>
+<p><strong>Des serpents filmés au ralenti en train de faire la roue</strong> <em>(suite du 2 décembre)</em></p>
+<p>Déjà signalé hier, le sujet revient avec de nouvelles images en ralenti montrant des serpents se déplacer en faisant la roue. La séquence, publiée par Science Focus, documente ce mode de locomotion chez les reptiles. Elle n'a guère retenu l'attention sur Hacker News (11 points, aucun commentaire), mais constitue une entrée utile pour illustrer la diversité des déplacements animaux.</p>
+<p><a href="https://www.sciencefocus.com/news/snakes-cartwheel-footage">https://www.sciencefocus.com/news/snakes-cartwheel-footage</a></p>
+<p><strong>Stack Overflow valorisé 50 M$ par Goldman Sachs, après un rachat à 1,8 Md$</strong> <em>(suite du 2 décembre)</em></p>
+<p>Goldman Sachs valorise Stack Overflow à 50 millions de dollars, alors que Prosus avait acquis la plateforme pour 1,8 milliard. L'écart entre les deux montants, relayé sur X, a nourri 104 commentaires et 92 points sur Hacker News. Le site de questions-réponses pour développeurs reste une référence documentaire pour l'enseignement de la programmation.</p>
+<p><a href="https://twitter.com/refsrc/status/2127426272737612080">https://twitter.com/refsrc/status/2127426272737612080</a></p>
+<p><strong>Un Waffle House de Géorgie réduit de 40 % l'énergie de sa climatisation</strong> <em>(suite du 2 décembre)</em></p>
+<p>Un restaurant Waffle House de Géorgie a réduit de 40 % sa consommation d'énergie de refroidissement grâce à un nouveau système de climatisation à base de sel. Le sujet, relayé par TechXplore, a réuni 139 points et 64 commentaires sur Hacker News. Il rejoint directement les thèmes d'énergie et de climat traités en SVT.</p>
+<p><a href="https://techxplore.com/news/2026-11-georgia-waffle-house-cooling-energy.html">https://techxplore.com/news/2026-11-georgia-waffle-house-cooling-energy.html</a></p>
+<p><strong>Jensen Huang attendu au Capitole</strong> <em>(suite du 2 décembre)</em></p>
+<p>Jensen Huang, le patron de Nvidia, doit être auditionné par le Congrès américain. The Verge détaille les six questions qui lui seront posées. Le nom de Trump apparaît dans l'adresse de l'article, ce qui situe l'audition dans un contexte politique chargé.</p>
+<p><a href="https://www.theverge.com/policy/1045815/jensen-huang-trump-capitol-hill">https://www.theverge.com/policy/1045815/jensen-huang-trump-capitol-hill</a></p>
+<p><strong>Un développeur suspendu par Anthropic en pleine période critique</strong> <em>(suite du 2 décembre)</em></p>
+<p>Un développeur raconte sur son blog avoir été suspendu par Anthropic au moment le plus critique de son année. Le billet a recueilli 236 points et 178 commentaires sur Hacker News, ce qui en fait le sujet le plus discuté de la sélection. La question des accès coupés sans préavis chez les fournisseurs de modèles concerne directement les usages pédagogiques de l'IA.</p>
+<p><a href="https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/">https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/</a></p>
+<p><strong>CellGemma : prédire la réponse des cellules pour accélérer la recherche sur le cancer</strong></p>
+<p>Google DeepMind publie CellGemma, un modèle présenté comme capable de prédire la réponse des cellules afin d'accélérer la recherche sur le cancer. L'annonce figure sur le blog Innovation and AI de Google. Sur Hacker News, le sujet ne totalise que 28 points et 3 commentaires. L'angle — un modèle prédictif au service de la biologie cellulaire — rejoint directement les programmes de SVT.</p>
+<p><a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/">https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/</a></p>
+<p><strong>Mythos 5.2 dans AWS GovCloud pour la cyberdéfense du secteur public américain</strong></p>
+<p>Anthropic annonce que les cyberdéfenseurs du secteur public américain peuvent rechercher des vulnérabilités avec Mythos 5.2 dans AWS GovCloud. Le sujet recueille 70 points et 34 commentaires sur Hacker News. C'est un cas d'usage concret de l'IA pour l'analyse de vulnérabilités, à rapprocher des questions de cybersécurité traitées en SNT.</p>
+<p><a href="https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud">https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud</a></p>
+<p><strong>JetBrains augmentera le prix de ses abonnements le 1er février 2027</strong></p>
+<p>L'éditeur JetBrains annonce une hausse du prix de ses abonnements à compter du 1er février 2027, dans une note datée du 30 novembre 2026. L'annonce suscite 38 points et 46 commentaires sur Hacker News. À surveiller pour les licences logicielles utilisées en établissement ou en classe.</p>
+<p><a href="https://blog.jetbrains.com/blog/2026/11/30/jetbrains-subscription-prices-will-increase-on-february-1-2027/">https://blog.jetbrains.com/blog/2026/11/30/jetbrains-subscription-prices-will-increase-on-february-1-2027/</a></p>
+<p><strong>Algorithmes quantiques quasi-polynomiaux pour les problèmes de réseaux</strong> <em>(suite du 2 décembre)</em></p>
+<p>Scott Aaronson consacre un billet de blog aux algorithmes quantiques quasi-polynomiaux appliqués aux problèmes de réseaux. Ces problèmes sous-tendent une partie de la cryptographie post-quantique, ce qui rend le résultat sensible au-delà du cercle des théoriciens. C'est l'entrée la plus remontée de la sélection.</p>
+<p><a href="https://scottaaronson.blog/?p=10405">https://scottaaronson.blog/?p=10405</a></p>
+<p><strong>Une mutation explique la résistance des roux aux anesthésiques</strong> <em>(suite du 2 décembre)</em></p>
+<p>La Cleveland Clinic détaille le lien entre cheveux roux et résistance aux anesthésiques : une mutation rendrait les porteurs plus difficiles à endormir, d'où des doses plus élevées. L'article date de 2024 et refait surface dans les discussions. Le cas illustre simplement l'association entre un variant génétique et la réponse à un médicament, un angle utilisable en génétique.</p>
+<p><a href="https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia">https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia</a></p>
+<p><strong>Advent of Code 2026</strong> <em>(suite du 2 décembre)</em></p>
+<p>L'édition 2026 du calendrier de puzzles de programmation est ouverte. Le principe ne change pas : un problème par jour jusqu'au 25 décembre, en deux parties, avec un classement international. Le format se prête à un club de code ou à un travail autonome en SNT et en NSI.</p>
+<p><a href="https://adventofcode.com/">https://adventofcode.com/</a></p>
+<p><strong>AWS lance Quick, sa suite bureautique dopée à l'IA</strong> <em>(suite du 2 décembre)</em></p>
+<p>AWS annonce Quick, une suite comprenant Docs, Sheets et Slides, avec de l'IA intégrée au travail bureautique. Amazon se place ainsi sur le terrain des assistants déjà installés chez Microsoft et Google. À suivre pour l'usage en établissement, où ces outils arrivent par les offres cloud.</p>
+<p><a href="https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work">https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work</a></p>
+<p><strong>Google promet de revoir les bannissements liés à Gemini</strong> <em>(suite du 2 décembre)</em></p>
+<p>Le PDG de Google s'est engagé à examiner les bannissements de comptes liés à l'usage de Gemini, après les cas déjà signalés. Les modalités et le calendrier de ce réexamen ne sont pas précisés. La portée exacte des suspensions concernées reste à établir.</p>
+<p><a href="https://twitter.com/sundarpichai/status/2127253022636130380">https://twitter.com/sundarpichai/status/2127253022636130380</a></p>
+<p><strong>Google Authenticator plante sur iOS 27</strong></p>
+<p>La mise à jour 5.2.2 de Google Authenticator provoque un plantage sur iOS 27, qui coupe l'accès aux codes de double authentification. Les connexions protégées par 2FA deviennent donc impossibles pour les utilisateurs touchés. À garder en tête pour les comptes qui en dépendent.</p>
+<p><a href="https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/">https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/</a></p>
+<p><strong>Un calendrier de l'avent de 25 énigmes logiques</strong></p>
+<p>Le site Advent of Puzzles propose un calendrier de l'avent composé de 25 énigmes logiques, à raison d'une par jour. Le principe reprend celui des calendriers de l'avent classiques appliqué à la résolution de puzzles. De quoi alimenter des activités de logique en classe.</p>
+<p><a href="https://adventofpuzzles.io/">https://adventofpuzzles.io/</a></p>
+<p><strong>D'une session Claude Code à une équipe d'agents</strong></p>
+<p>Un billet de blog décrit le passage d'une seule session Claude Code à une équipe d'agents travaillant de concert. L'auteur y détaille l'organisation de plusieurs agents pour mener une tâche. Une piste pour comprendre comment s'articulent ces outils d'IA générative.</p>
+<p><a href="https://rjcorwin.github.io/blog/from-one-claude-code-session-to-a-team-of-agents.html">https://rjcorwin.github.io/blog/from-one-claude-code-session-to-a-team-of-agents.html</a></p>
+<p><strong>Anthropic prépare une annonce sur la sécurité du chiffrement post-quantique</strong> <em>(suite du 2 décembre)</em></p>
+<p>Selon Reuters, qui cite des sources, Anthropic prévoit une annonce portant sur la sécurité du chiffrement post-quantique. Le sujet avait déjà été évoqué le 2 décembre : il s'agit pour l'instant d'une annonce à venir, sans contenu technique publié. Le fil de discussion reste modeste, avec une vingtaine de points et trois commentaires.</p>
+<p><a href="https://www.reuters.com/technology/anthropic-plans-announcement-around-security-post-quantum-encryption-sources-say-2026-11-30/">https://www.reuters.com/technology/anthropic-plans-announcement-around-security-post-quantum-encryption-sources-say-2026-11-30/</a></p>
+<p><strong>Une bactérie liée aux maladies inflammatoires de l'intestin identifiée grâce à des millions de joueurs</strong> <em>(suite du 2 décembre)</em></p>
+<p>L'université de Californie à San Diego annonce l'identification d'une bactérie associée aux maladies inflammatoires de l'intestin, obtenue avec l'aide de millions de joueurs. Le lien renvoie à Borderlands Science, le mini-jeu scientifique intégré à Borderlands chez 2K. Le dossier avait déjà été signalé le 2 décembre ; il illustre la science participative par le jeu vidéo, un angle utilisable aussi bien en SVT qu'en SNT.</p>
+<p><a href="https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers">https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers</a></p>
+<p><strong>Les tribunaux du comté de Cook passent au papier seul après un incident de cybersécurité</strong> <em>(suite du 2 décembre)</em></p>
+<p>Les tribunaux du comté de Cook, dans l'Illinois, basculent en fonctionnement papier seul à partir de lundi en raison d'un incident de cybersécurité, rapporte la chaîne WGN. Le retour à des procédures entièrement manuelles mesure la dépendance d'une juridiction de cette taille à ses systèmes numériques. Le sujet avait déjà été évoqué le 2 décembre.</p>
+<p><a href="https://wgntv.com/news/chicago-news/cook-county-courts-shift-to-paper-only-operations-monday-due-to-cybersecurity-incident/">https://wgntv.com/news/chicago-news/cook-county-courts-shift-to-paper-only-operations-monday-due-to-cybersecurity-incident/</a></p>
+<p><strong>Algorithmes quantiques quasi-polynomiaux pour les réseaux</strong> <em>(suite du 2 décembre)</em></p>
+<p>Un article hébergé dans le dépôt GitHub anthropics/formal-math porte sur des algorithmes quantiques quasi-polynomiaux appliqués aux réseaux entiers et modulaires. Le lien a été repris sur Hacker News, où il cumule 115 points et 43 commentaires, ce qui en fait le fil le plus discuté de la sélection. Il prolonge un sujet déjà abordé la veille.</p>
+<p><a href="https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf">https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf</a></p>
+<p><strong>Cloudflare : la cryptographie post-quantique reste sûre</strong> <em>(suite du 2 décembre)</em></p>
+<p>Cloudflare publie une mise au point intitulée « Post-quantum cryptography is still safe », qui défend la solidité des algorithmes post-quantiques. Le billet a rassemblé 87 points et 11 commentaires sur Hacker News. Le thème, déjà traité la veille, touche à la sécurisation des communications.</p>
+<p><a href="https://blog.cloudflare.com/pq-is-still-safe/">https://blog.cloudflare.com/pq-is-still-safe/</a></p>
+<p><strong>Le logiciel auto-améliorant jugé inévitable</strong> <em>(suite du 2 décembre)</em></p>
+<p>Un billet de blog soutient que les logiciels capables de s'améliorer eux-mêmes constituent une évolution inévitable. Il a recueilli 68 points et 67 commentaires sur Hacker News, un écart qui traduit un débat nourri. Le texte s'inscrit dans la suite des discussions de la veille.</p>
+<p><a href="https://boristane.com/blog/self-improving-software-is-inevitable/">https://boristane.com/blog/self-improving-software-is-inevitable/</a></p>
+<p><strong>IBM publie Granite Docling V2, modèles vision-langage compacts pour la conversion de documents</strong> <em>(suite du 1 décembre)</em></p>
+<p>IBM met en ligne sur Hugging Face la deuxième version de Granite Docling, une famille de modèles vision-langage compacts présentés comme capables de convertir des documents de bout en bout. L'enjeu est la transformation automatique de PDF et de pages scannées en formats exploitables, un besoin récurrent pour préparer des supports ou récupérer d'anciens polycopiés. La compacité revendiquée vise une exécution locale plutôt qu'un appel à une API distante. Le billet s'inscrit dans la suite d'une première mention le 1er décembre.</p>
+<p><a href="https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models">https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models</a></p>
+<p><strong>PocketLLM Lite, application Android open source pour modèles GGUF hors ligne</strong> <em>(suite du 2 décembre)</em></p>
+<p>PocketLLM Lite apparaît sur GitHub comme une application Android open source exécutant des modèles au format GGUF directement sur l'appareil, sans connexion réseau. Le format GGUF est celui des modèles quantifiés utilisés pour l'inférence locale, ce qui place le projet dans la lignée des clients mobiles fonctionnant hors ligne. Pour un établissement, l'argument est l'absence de données envoyées à un service tiers, avec les limites de puissance d'un téléphone. Le dépôt avait déjà été signalé le 2 décembre.</p>
+<p><a href="https://github.com/PocketLLM/pocketllm-lite">https://github.com/PocketLLM/pocketllm-lite</a></p>
+<p><strong>StreetReaderAI republié en open source après une reconstruction</strong> <em>(suite du 2 décembre)</em></p>
+<p>Le Makeability Lab de l'université de Washington annonce que StreetReaderAI, reconstruit, passe en open source. Le laboratoire travaille sur les technologies d'assistance, et la publication du code rend le projet réutilisable par d'autres équipes que la sienne. C'est la deuxième fois que le sujet revient, après un premier signalement le 2 décembre.</p>
+<p><a href="https://makeabilitylab.cs.washington.edu/news/rebuilt-streetreaderai-is-now-open-source/">https://makeabilitylab.cs.washington.edu/news/rebuilt-streetreaderai-is-now-open-source/</a></p>
+<p><strong>CybeDefend, alternative open source à Snyk</strong> <em>(suite du 2 décembre)</em></p>
+<p>Le projet CybeDefend se présente sur GitHub comme une alternative open source à Snyk, l'outil d'analyse des dépendances et des vulnérabilités d'un projet logiciel. Le terrain visé est celui de la sécurité de la chaîne de développement, qui concerne aussi les projets menés en établissement. Signalé une première fois le 2 décembre.</p>
+<p><a href="https://github.com/CybeDefend/cybedefend">https://github.com/CybeDefend/cybedefend</a></p>
+<p><strong>En bref</strong></p>
+<ul>
+<li>Media Catcher, extension Firefox et backend local pour capturer les flux HLS/DASH — <a href="https://www.reddit.com/r/opensource/comments/1yb49ye/i_built_an_opensource_firefox_extension_local/">https://www.reddit.com/r/opensource/comments/1yb49ye/i_built_an_opensource_firefox_extension_local/</a></li>
+<li>Mint-Dock, une extension Cinnamon pour ajouter un dock à Linux Mint — <a href="https://feed.itsfoss.com/link/24361/17548380/mint-dock-tool">https://feed.itsfoss.com/link/24361/17548380/mint-dock-tool</a></li>
+<li>Un simulateur de piscine écrit en 2022 pour enseigner programmation et mathématiques — <a href="https://www.reddit.com/r/opensource/comments/1yb4299/i_wrote_this_foss_pool_simulator_4_years_ago/">https://www.reddit.com/r/opensource/comments/1yb4299/i_wrote_this_foss_pool_simulator_4_years_ago/</a></li>
+<li>Datasette 1.0a46 : import de CSV volumineux, premier volet d'un calendrier de l'avent — <a href="https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/">https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/</a></li>
+<li>Reverb : téléchargeur de livres audio auto-hébergé sous licence MIT pour Audiobookshelf, un fichier Python — <a href="https://www.reddit.com/r/opensource/comments/1y9y2xf/reverb_mitlicensed_selfhosted_audiobook/">https://www.reddit.com/r/opensource/comments/1y9y2xf/reverb_mitlicensed_selfhosted_audiobook/</a></li>
+<li>We Tested This Lightweight, Self-Hosted Team Messenger With Video Calls — <a href="https://feed.itsfoss.com/link/24361/17543588/virola-review">https://feed.itsfoss.com/link/24361/17543588/virola-review</a></li>
+<li>Nouveau Projet en Vedette (Fil Hebdomadaire) — <a href="https://www.reddit.com/r/opensource/comments/1y92jq9/new_project_showcase_weekly_thread/">https://www.reddit.com/r/opensource/comments/1y92jq9/new_project_showcase_weekly_thread/</a></li>
+<li>Show HN: An exp Nvim fork with opt-in embedded Python and a config demo — <a href="https://github.com/mayurathavale18/neovim/tree/feat/python-native">https://github.com/mayurathavale18/neovim/tree/feat/python-native</a></li>
+<li>Manually Creating a ZFS Pool From Mismatched Drives — <a href="https://www.naturalborncoder.com/2024/07/manually-creating-a-zfs-pool-from-mismatched-drives/">https://www.naturalborncoder.com/2024/07/manually-creating-a-zfs-pool-from-mismatched-drives/</a></li>
+<li>Show HN: Nvidia Nemotron 3 Diarization on Apple Core AI (Open Source) — <a href="https://bjnortier.com/articles/nemotron-3-diarization/">https://bjnortier.com/articles/nemotron-3-diarization/</a></li>
+<li>Show HN: Hermoso – Open-source AI marketing platform (ads, posting, email, MCP) — <a href="https://github.com/hermoso-ai/hermoso">https://github.com/hermoso-ai/hermoso</a></li>
+<li>NERFBench: Open-Source Forensic Auditor for AI Coding Agents — <a href="https://github.com/nanogenomic/NERFBench">https://github.com/nanogenomic/NERFBench</a></li>
+<li>EVA-Bench Goes Multilingual: What English Scores Don't Tell You — <a href="https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual">https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual</a></li>
+<li>Jiffies : The Heartbeat of the Linux Operating System (2024) — <a href="https://blogs.oracle.com/linux/jiffies-the-heartbeat-of-the-linux-operating-system">https://blogs.oracle.com/linux/jiffies-the-heartbeat-of-the-linux-operating-system</a></li>
+<li>Continuwuity v26.11.0 — <a href="https://forgejo.ellis.link/continuwuation/continuwuity/releases/tag/v26.11.0">https://forgejo.ellis.link/continuwuation/continuwuity/releases/tag/v26.11.0</a></li>
+<li>Apple Notes me manquait sur Windows, alors j'en ai créé un gratuit et open-source — <a href="https://www.reddit.com/r/opensource/comments/1yb3a2k/i_missed_apple_notes_on_windows_so_i_made_a_free/">https://www.reddit.com/r/opensource/comments/1yb3a2k/i_missed_apple_notes_on_windows_so_i_made_a_free/</a></li>
+<li>Voice Code Bench joins the Open ASR Leaderboard — <a href="https://huggingface.co/blog/voice-code-bench">https://huggingface.co/blog/voice-code-bench</a></li>
+<li>TabPlayer (alternative gratuite à Guitar Pro 8) — <a href="https://www.reddit.com/r/opensource/comments/1yayuph/tabplayer_guitar_pro_8_free_alternative/">https://www.reddit.com/r/opensource/comments/1yayuph/tabplayer_guitar_pro_8_free_alternative/</a></li>
+<li>Application de budgétisation et de suivi financier qui calcule vos coûts mensuels avec des éléments variables ? — <a href="https://www.reddit.com/r/opensource/comments/1yat7mj/app_for_budgeting_and_finance_tracker_that/">https://www.reddit.com/r/opensource/comments/1yat7mj/app_for_budgeting_and_finance_tracker_that/</a></li>
+<li>Logiciel de finance personnelle open-source pour suivre les revenus, les économies et les actifs ? — <a href="https://www.reddit.com/r/opensource/comments/1y9scxe/opensource_personal_finance_software_for_tracking/">https://www.reddit.com/r/opensource/comments/1y9scxe/opensource_personal_finance_software_for_tracking/</a></li>
+<li>Show HN: Legroom – Open-source Mac cleaner where everything goes to the Trash — <a href="https://github.com/rafabittt/legroom">https://github.com/rafabittt/legroom</a></li>
+<li>Klicky - Sons de clavier mécanique pour votre clavier. — <a href="https://www.reddit.com/r/opensource/comments/1yb00ui/klicky_mechanical_keyboard_sounds_for_your/">https://www.reddit.com/r/opensource/comments/1yb00ui/klicky_mechanical_keyboard_sounds_for_your/</a></li>
+<li>Capture d'écran : outil PrtSc gratuit pour Windows et Linux (Rust, 1,3 Mo) — <a href="https://www.reddit.com/r/opensource/comments/1y9uxyf/screen_capture_free_prtsc_tool_for_windows_and/">https://www.reddit.com/r/opensource/comments/1y9uxyf/screen_capture_free_prtsc_tool_for_windows_and/</a></li>
+<li>Un scanner open source pour repérer les tokens LLM gaspillés dans un code — <a href="https://github.com/florijan12/llm-cost-audit">https://github.com/florijan12/llm-cost-audit</a></li>
+<li>DuiLib, bibliothèque d'interface C++ DirectUI libre pour Windows — <a href="https://github.com/duilib/duilib">https://github.com/duilib/duilib</a></li>
+<li>Automata Mono, fork de Roboto Mono aux glyphes redessinés — <a href="https://github.com/nanxstats/automata-mono">https://github.com/nanxstats/automata-mono</a></li>
+<li>Hare 0.26.3 publié — <a href="https://harelang.org/blog/2026-12-01-hare-0.26.3-released/">https://harelang.org/blog/2026-12-01-hare-0.26.3-released/</a></li>
+<li>Flightstead, application de blog iOS auto-hébergée et open source — <a href="https://flightstead.com">https://flightstead.com</a></li>
+<li>Arrumo, monteur vidéo IA open source — <a href="https://github.com/aidevs-pt/arrumo-video-editor">https://github.com/aidevs-pt/arrumo-video-editor</a></li>
+<li>Device, station audio numérique libre pour Mac, Windows et Linux — <a href="https://devicedaw.github.io/">https://devicedaw.github.io/</a></li>
+<li>Show HN: MiniMail, an open source alternative to Spark email — <a href="https://minimail.tech/">https://minimail.tech/</a></li>
+<li>Show HN: Open-source pytrends alternative with Google Ads anchor calibration — <a href="https://github.com/meka-im/google-trends-for-agent">https://github.com/meka-im/google-trends-for-agent</a></li>
+<li>Open Source Theater: How to Fake a Multinational on a Hobby Budget — <a href="https://jcoffey.dev/articles/open-source-theater/">https://jcoffey.dev/articles/open-source-theater/</a></li>
+<li>Russet is an open-source Rust FUSE server for plain and encrypted APFS on Linux — <a href="https://github.com/thatjuan/russet">https://github.com/thatjuan/russet</a></li>
+<li>Langium is an open source language engineering tool with first-class support for the Language Server Protocol — <a href="https://langium.org/">https://langium.org/</a></li>
+<li>How HN: Veilix – Open-source email aliases, no password, passkey recovery — <a href="https://github.com/VeilixHQ/Veilix">https://github.com/VeilixHQ/Veilix</a></li>
+<li>Collecte de fonds Kdenlive pour 2027 — <a href="https://www.reddit.com/r/opensource/comments/1yaf9be/kdenlive_fundraiser_for_2027/">https://www.reddit.com/r/opensource/comments/1yaf9be/kdenlive_fundraiser_for_2027/</a></li>
+<li>Ow HN: Envelock – Open-source PHP code protection, now supporting PHP 8.6 — <a href="https://github.com/miguelenred/envelock">https://github.com/miguelenred/envelock</a></li>
+<li>Project 7999, the open source origami PCB topping the "PCB Golf" competition — <a href="https://twitter.com/CapacitAnas/status/2127115374500196798">https://twitter.com/CapacitAnas/status/2127115374500196798</a></li>
+<li>GTA 6 et la militarisation des droits d'auteur — <a href="https://www.reddit.com/r/opensource/comments/1yafakm/gta_6_and_the_weaponization_of_copyright/">https://www.reddit.com/r/opensource/comments/1yafakm/gta_6_and_the_weaponization_of_copyright/</a></li>
+<li>Show HN: OpenTodo – free, open-source, self-hosted task manager — <a href="https://open-todo.app/">https://open-todo.app/</a></li>
+<li>State of Open Source on Hugging Face: Fall 2026 — <a href="https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026">https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026</a></li>
+<li>Cinematic RAW Studio - (CRAW) format vidéo RAW sans perte — <a href="https://www.reddit.com/r/opensource/comments/1y90nis/cinematic_raw_studio_craw_lossless_raw_video/">https://www.reddit.com/r/opensource/comments/1y90nis/cinematic_raw_studio_craw_lossless_raw_video/</a></li>
+<li>Agentic Coding Killed Open Source — <a href="https://theelandor.github.io/posts/open-source/">https://theelandor.github.io/posts/open-source/</a></li>
+<li>Why does Windows Explorer show a message about a software conflict with Roblox? — <a href="https://devblogs.microsoft.com/oldnewthing/20261201-00/?p=112909/">https://devblogs.microsoft.com/oldnewthing/20261201-00/?p=112909/</a></li>
+<li>Show HN: Onshore – open-source data residency and data sovereignty solution — <a href="https://github.com/Onshore-HQ/onshore">https://github.com/Onshore-HQ/onshore</a></li>
+<li>Show HN: Prism – open-source, Rust-based alternative for Grok Bot/OpenClaw — <a href="https://github.com/Mirantis/prism">https://github.com/Mirantis/prism</a></li>
+<li>Show HN: Tacie – Open source app that finds answers in team tools mid-meeting — <a href="https://github.com/basejb/tacie">https://github.com/basejb/tacie</a></li>
+<li>New open source prediction repo by Playfair — <a href="https://github.com/Playfair-Technologies/playfair-open-api/tree/main">https://github.com/Playfair-Technologies/playfair-open-api/tree/main</a></li>
+<li>Show HN: Open-source guitar practice studio with stem extraction and NAM rigs — <a href="https://guitarist.tools">https://guitarist.tools</a></li>
+<li>Show HN: Scene.p10node – A handbook of camera angles, shots and film technique — <a href="https://scene.p10node.org/en">https://scene.p10node.org/en</a></li>
+<li>Show HN: ChargeSurf, an open-source battery charge limiter for macOS 27 — <a href="https://github.com/mirakoz/ChargeSurf">https://github.com/mirakoz/ChargeSurf</a></li>
+<li>Kagi Us-East4 Outage — <a href="https://status.kagi.com/cmx6g51q90c2t1bp7gdhw9x95">https://status.kagi.com/cmx6g51q90c2t1bp7gdhw9x95</a></li>
+<li>ATProto's private data protocol is now in beta — <a href="https://atproto.com/blog/the-spaces-public-beta-is-now-live">https://atproto.com/blog/the-spaces-public-beta-is-now-live</a></li>
+<li>Open-source, GPU-first EM simulation and automated meshing for KiCad — <a href="https://github.com/0xSufi/fieldforge">https://github.com/0xSufi/fieldforge</a></li>
+<li>AutoFA: Towards Targeted AI Improvement — <a href="https://huggingface.co/blog/nvidia/autofa">https://huggingface.co/blog/nvidia/autofa</a></li>
+<li>Fortnite is now available on Linux through Proton — <a href="https://twitter.com/FortniteStatus/status/2128130519758234032">https://twitter.com/FortniteStatus/status/2128130519758234032</a></li>
+<li>Open source firmware for the Zoyi oscilloscope — <a href="https://www.eevblog.com/forum/testgear/openosc/">https://www.eevblog.com/forum/testgear/openosc/</a></li>
+<li>Open source extension to save AI chats locally or on Obsidian — <a href="https://github.com/mdrzn/getAnamne">https://github.com/mdrzn/getAnamne</a></li>
+<li>TangerineLinux — Convertisseur de fichiers radial hors ligne &amp; Actions rapides pour Linux — <a href="https://www.reddit.com/r/opensource/comments/1y9cci5/tangerinelinux_offline_radial_file_converter/">https://www.reddit.com/r/opensource/comments/1y9cci5/tangerinelinux_offline_radial_file_converter/</a></li>
+<li>Over 5000 games were released on Steam in November — <a href="https://www.reddit.com/r/Steam/comments/1yaduhb/over_5000_games_were_released_on_steam_in/">https://www.reddit.com/r/Steam/comments/1yaduhb/over_5000_games_were_released_on_steam_in/</a></li>
+<li>Subminute CI — <a href="https://engineering.moab.com/posts/subminute-ci/">https://engineering.moab.com/posts/subminute-ci/</a></li>
+<li>The Uberization of Software — <a href="https://lsrx.net/blog/the-uberization-of-software">https://lsrx.net/blog/the-uberization-of-software</a></li>
+<li>The Troll Toll — <a href="https://ajaychavda.com/blog/the-troll-toll">https://ajaychavda.com/blog/the-troll-toll</a></li>
+<li>RawLens - apporter un traitement RAW de prochaine génération à un appareil photo Android open-source — <a href="https://www.reddit.com/r/opensource/comments/1y90d1y/rawlens_bringing_nextgen_raw_processing_to_an/">https://www.reddit.com/r/opensource/comments/1y90d1y/rawlens_bringing_nextgen_raw_processing_to_an/</a></li>
+<li>J'ai construit un outil en ligne de commande pour un partage de fichiers simple via QUIC écrit en C++. — <a href="https://www.reddit.com/r/opensource/comments/1y9dlix/ive_built_cli_tool_for_simple_file_sharing_over/">https://www.reddit.com/r/opensource/comments/1y9dlix/ive_built_cli_tool_for_simple_file_sharing_over/</a></li>
+<li>Edge AI in wonderland — <a href="https://huggingface.co/blog/Arm/edge-ai-in-wonderland">https://huggingface.co/blog/Arm/edge-ai-in-wonderland</a></li>
+<li>Roc 0.1.0, huit ans de développement — <a href="https://rtfeldman.com/roc-0.1.0">https://rtfeldman.com/roc-0.1.0</a></li>
+<li>Un tribunal italien condamne Netflix pour une blague sur le David de Michel-Ange — <a href="https://www.theguardian.com/world/2026/nov/30/netflix-italian-court-michelangelo-joke">https://www.theguardian.com/world/2026/nov/30/netflix-italian-court-michelangelo-joke</a></li>
+<li>Laravel Rust — <a href="https://github.com/laravel/rust-framework">https://github.com/laravel/rust-framework</a></li>
+<li>Comment Figma sécurise sa plateforme d'agents multijoueurs — <a href="https://www.figma.com/blog/how-we-secure-figmas-multiplayer-agent-platform/">https://www.figma.com/blog/how-we-secure-figmas-multiplayer-agent-platform/</a></li>
+<li>TinyGo 0.45.0 Released — <a href="https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0">https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0</a></li>
+<li>Anthropic: A Commodity Priced as a Monopoly — <a href="https://seekingalpha.com/article/4972648-anthropic-a-commodity-priced-as-a-monopoly">https://seekingalpha.com/article/4972648-anthropic-a-commodity-priced-as-a-monopoly</a></li>
+<li>I built a open source firewall for AI agents because prompts aren't security — <a href="https://quaspar.com/technologies/charavyuha">https://quaspar.com/technologies/charavyuha</a></li>
+<li>Is software dead? gauzzaDocs – an open source office suite for agents — <a href="https://mattgauzza.github.io/gauzzaDocs/">https://mattgauzza.github.io/gauzzaDocs/</a></li>
+<li>Z2RAM Claims SRAM Memory Speeds at Much Greater Density — <a href="https://spectrum.ieee.org/sram-memory-z2ram">https://spectrum.ieee.org/sram-memory-z2ram</a></li>
+<li>Family trees are graphs. Why do we still draw them as trees? — <a href="https://orbyian.com/blog/a-family-tree-is-a-graph/">https://orbyian.com/blog/a-family-tree-is-a-graph/</a></li>
+<li>Show HN: Warpgate 0.31 – open-source SSH/RDP/K8s bastion/PAM, now with GitOps — <a href="https://warpgate.null.page/">https://warpgate.null.page/</a></li>
+<li>JetBrains at 26: Our Priorities — <a href="https://blog.jetbrains.com/blog/2026/12/01/jetbrains-at-26-our-priorities/">https://blog.jetbrains.com/blog/2026/12/01/jetbrains-at-26-our-priorities/</a></li>
+<li>Easl – Enhanced Abstraction Shader Language — <a href="https://easl-lang.org/">https://easl-lang.org/</a></li>
+<li>Does Silicon Valley Breed Criminal Power Couples? — <a href="https://www.rollingstone.com/culture/culture-features/altruists-sbf-silicon-valley-criminal-power-couples-1235666648/">https://www.rollingstone.com/culture/culture-features/altruists-sbf-silicon-valley-criminal-power-couples-1235666648/</a></li>
+<li>Michael Caine RIP — <a href="https://www.the-independent.com/arts-entertainment/films/news/michael-caine-death-age-cause-b2419560.html">https://www.the-independent.com/arts-entertainment/films/news/michael-caine-death-age-cause-b2419560.html</a></li>
+<li>J'ai créé un gestionnaire de téléchargement qui vous guide à travers tout le processus de téléchargement (liens courts, captchas, fichiers partiels, archives, etc.) — <a href="https://www.reddit.com/r/opensource/comments/1y9160w/i_made_a_download_manager_that_takes_you_through/">https://www.reddit.com/r/opensource/comments/1y9160w/i_made_a_download_manager_that_takes_you_through/</a></li>
+<li>Amazon Ergo — <a href="https://huggingface.co/collections/Amazon-FMR/amazon-ergo">https://huggingface.co/collections/Amazon-FMR/amazon-ergo</a></li>
+<li>Unnatural Maths — <a href="https://www.lrb.co.uk/blog/2026/december/unnatural-maths">https://www.lrb.co.uk/blog/2026/december/unnatural-maths</a></li>
+<li>Software Ate the World. Now It's Starving to Death — <a href="https://x.com/awilkinson/article/2127434438682542350">https://x.com/awilkinson/article/2127434438682542350</a></li>
+<li>I'm tired of being around smokers — <a href="https://xetera.dev/article/tired-of-smokers">https://xetera.dev/article/tired-of-smokers</a></li>
+<li>Show HN: Marmalade – open-source AEO / GEO tool — <a href="https://github.com/AlexjComeau/marmalade">https://github.com/AlexjComeau/marmalade</a></li>
+<li>Get in losers, we're building AI — <a href="https://geohot.github.io//blog/jekyll/update/2026/12/01/get-in-losers-were-building-ai.html">https://geohot.github.io//blog/jekyll/update/2026/12/01/get-in-losers-were-building-ai.html</a></li>
+<li>Show HN: A GUI for polishing the text your coding agent writes — <a href="https://draftmux.raine.dev/">https://draftmux.raine.dev/</a></li>
+<li>Jovial J73 Compiler — <a href="https://github.com/Zaneham/jovial-compiler">https://github.com/Zaneham/jovial-compiler</a></li>
+<li>Physicist Discovers a Wormhole Model That Lets Humans Survive Time Travel Trip — <a href="https://www.gadgetreview.com/physicist-discovers-a-wormhole-model-that-lets-humans-survive-time-travel-trip-building-one-is-another-matter">https://www.gadgetreview.com/physicist-discovers-a-wormhole-model-that-lets-humans-survive-time-travel-trip-building-one-is-another-matter</a></li>
+<li>Why Subaru Boxer Engines End Up in Homebuilt Planes — <a href="https://www.thetruthaboutcars.com/cars/news-blog/why-subaru-boxer-engines-end-up-in-homebuilt-planes-45137263">https://www.thetruthaboutcars.com/cars/news-blog/why-subaru-boxer-engines-end-up-in-homebuilt-planes-45137263</a></li>
+<li>L3Harris Updated Statement Related to the Nov. 13 Ground Stop — <a href="https://www.l3harris.com/newsroom/press-release/2026/11/l3harris-updated-statement-related-nov-13-ground-stop">https://www.l3harris.com/newsroom/press-release/2026/11/l3harris-updated-statement-related-nov-13-ground-stop</a></li>
+<li>Philipp Emanuel Weidmann (P-E-W): Our Era's Aaron Swartz — <a href="https://gist.github.com/Hellisotherpeople/b6554c0e03c7bb9ab9b0829b9062ff09">https://gist.github.com/Hellisotherpeople/b6554c0e03c7bb9ab9b0829b9062ff09</a></li>
+<li>RIP, Kovacs — <a href="https://aphyr.com/posts/432-rip-kovacs">https://aphyr.com/posts/432-rip-kovacs</a></li>
+<li>No WiFi on British Airways today cause their SSL certificate expired 4 days ago — <a href="https://twitter.com/andrewjscott/status/2127358922671497266">https://twitter.com/andrewjscott/status/2127358922671497266</a></li>
+<li>C++ Needs to Catch Up, and Fast — <a href="https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast">https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast</a></li>
+<li>Artex, go hack yourself: How we got RCE in ARTEX — <a href="https://baldur.dk/blog/artex-go-hack-yourself/">https://baldur.dk/blog/artex-go-hack-yourself/</a></li>
+<li>Heretic LLM Abliteration tool author found dead — <a href="https://www.reddit.com/r/LocalLLaMA/comments/1y9gv9p/creator_of_ai_uncensoring_tool_heretic_dound_dead/">https://www.reddit.com/r/LocalLLaMA/comments/1y9gv9p/creator_of_ai_uncensoring_tool_heretic_dound_dead/</a></li>
+<li>Cryptanalytic result from Anthropic: paper title leaked — <a href="https://twitter.com/justalexoki/status/2127397764250456277">https://twitter.com/justalexoki/status/2127397764250456277</a></li>
+<li>The TV Mahjong Game: Straight and to the Point — <a href="https://nicole.express/2026/girlfriend-mode-activated.html">https://nicole.express/2026/girlfriend-mode-activated.html</a></li>
+<li>Show HN: Local Bakery: Local AI video generator for open and cloud AI models — <a href="https://localbakery.co">https://localbakery.co</a></li>
+<li>Cryptography Incident Review Group — <a href="https://cirgrg.org/">https://cirgrg.org/</a></li>
+<li>'Slopaganda' named Oxford word of the year 2026 — <a href="https://www.bbc.com/news/articles/c6rrgeevnw8lo">https://www.bbc.com/news/articles/c6rrgeevnw8lo</a></li>
+<li>Jensen Huang's Return Is a Disgrace to the Tech Industry — <a href="https://nelson.cloud/jensen-huangs-return-is-a-disgrace-to-the-tech-industry/">https://nelson.cloud/jensen-huangs-return-is-a-disgrace-to-the-tech-industry/</a></li>
+<li>Americans Don't Like Being Told What to Think — <a href="https://www.wakeuptopolitics.com/p/americans-dont-like-being-told-what">https://www.wakeuptopolitics.com/p/americans-dont-like-being-told-what</a></li>
+<li>Why is pop culture dying? — <a href="https://worksinprogress.co/issue/why-is-pop-culture-dying/">https://worksinprogress.co/issue/why-is-pop-culture-dying/</a></li>
+<li>datasette 1.0a45 — <a href="https://simonwillison.net/2026/Dec/1/datasette/">https://simonwillison.net/2026/Dec/1/datasette/</a></li>
+<li>Tech Lost Its Dream Job Status — <a href="https://exaltitude.substack.com/p/why-fun-tech-jobs-went-extinct">https://exaltitude.substack.com/p/why-fun-tech-jobs-went-extinct</a></li>
+<li>People report Claude sabotages any ML-related projects/tasks — <a href="https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/">https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/</a></li>
+<li>Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second — <a href="https://bel.belfortlabs.com/">https://bel.belfortlabs.com/</a></li>
+<li>It seems a Gemini ban might not be limited to just Gemini — <a href="https://flaviocopes.com/google-ai-account-bans/">https://flaviocopes.com/google-ai-account-bans/</a></li>
+<li>Baggins End — <a href="https://www.bagginsend.net/">https://www.bagginsend.net/</a></li>
+<li>Goals don't work. Rely on your values — <a href="https://adam.ci/train/goals-do-not-work/">https://adam.ci/train/goals-do-not-work/</a></li>
+<li>'You try not to look at the face' — <a href="https://kyivindependent.com/never-look-at-the-face-killing-russian-soldiers-from-behind-a-screen/">https://kyivindependent.com/never-look-at-the-face-killing-russian-soldiers-from-behind-a-screen/</a></li>
+<li>Opus 5.5 is the most condescending model — <a href="https://micjm.com/blog/opus-5.5-most-condescending/">https://micjm.com/blog/opus-5.5-most-condescending/</a></li>
+<li>Anthropic Papers on Lattice Attacks — <a href="https://github.com/anthropics/formal-math/tree/main/lattices">https://github.com/anthropics/formal-math/tree/main/lattices</a></li>
+<li>Show HN: Dictate, an iPhone dictation keyboard that cleans up text on-device — <a href="https://github.com/satviksinha/dictate">https://github.com/satviksinha/dictate</a></li>
+<li>Best Buy will officially sell physical media in stores again — <a href="https://media4k.pages.dev/best-buy-will-officially-sell-physical-media-in-stores-again/">https://media4k.pages.dev/best-buy-will-officially-sell-physical-media-in-stores-again/</a></li>
+<li>Compare AI models side by side in a spreadsheet format — <a href="https://gentable.ai/">https://gentable.ai/</a></li>
+<li>The Open Source AI Definition — <a href="https://opensource.org/ai/open-source-ai-definition">https://opensource.org/ai/open-source-ai-definition</a></li>
+<li>Judge advances bulk of claims in WhatsApp whistleblower suit — <a href="https://www.courthousenews.com/judge-advances-bulk-of-claims-in-whatsapp-whistleblower-suit/">https://www.courthousenews.com/judge-advances-bulk-of-claims-in-whatsapp-whistleblower-suit/</a></li>
+<li>Amazon S3 now supports reading parts of multipart uploads in progress — <a href="https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-supports-reading-parts-multipart-uploads/">https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-supports-reading-parts-multipart-uploads/</a></li>
+<li>Show HN: Call Santa – open-source real-time video calls with an AI Santa — <a href="https://callsantaclaus.app/">https://callsantaclaus.app/</a></li>
+<li>ItaliaCiv — <a href="https://italiaciv.it/">https://italiaciv.it/</a></li>
+<li>Open Source May Be More Important — <a href="https://blog.almaer.com/open-source-may-be-more-important-than-ever/">https://blog.almaer.com/open-source-may-be-more-important-than-ever/</a></li>
+<li>Amazon Ergo Open Source — <a href="https://twitter.com/jeffbezos/status/2127828099622695164">https://twitter.com/jeffbezos/status/2127828099622695164</a></li>
+<li>Polytoria Goes Open Source — <a href="https://blog.polytoria.com/polytoria-goes-open-source/">https://blog.polytoria.com/polytoria-goes-open-source/</a></li>
+<li>AI made open source fun again — <a href="https://ben.balter.com/2026/11/15/ai-made-open-source-fun-again/">https://ben.balter.com/2026/11/15/ai-made-open-source-fun-again/</a></li>
+</ul>
+<h2>Divers</h2>
+<ul>
+<li>ApkStart International — Projet Open Source Windows Android Runtime — <a href="https://www.reddit.com/r/opensource/comments/1y9usdk/apkstart_international_open_source_windows/">https://www.reddit.com/r/opensource/comments/1y9usdk/apkstart_international_open_source_windows/</a></li>
+<li>Quoting Josh Dunsterville — <a href="https://simonwillison.net/2026/Dec/1/josh-dunsterville/">https://simonwillison.net/2026/Dec/1/josh-dunsterville/</a></li>
+<li>Show HN: Open-Source Shadcn Chart Generator — <a href="https://github.com/ShadcnDeck/chartcn-shadcn-chart-generator">https://github.com/ShadcnDeck/chartcn-shadcn-chart-generator</a></li>
+<li>Show HN: Sample-incident-response-agent, open-source AI agent from AWS CIRT — <a href="https://github.com/aws-samples/sample-incident-response-agent">https://github.com/aws-samples/sample-incident-response-agent</a></li>
+<li>Mastodon 5.0 — <a href="https://blog.joinmastodon.org/2026/12/mastodon-5.0/">https://blog.joinmastodon.org/2026/12/mastodon-5.0/</a></li>
+<li>Show HN: Leaderboard of the most popular open-source developers and projects — <a href="https://git-star-ranking.com/">https://git-star-ranking.com/</a></li>
+<li>British government plans to require TV licence to watch Netflix, Disney+ — <a href="https://petition.parliament.uk/petitions/769762">https://petition.parliament.uk/petitions/769762</a></li>
+<li>The end of freelance web development — <a href="https://marcarea.com/weblog/2026/11/04/ai-and-me">https://marcarea.com/weblog/2026/11/04/ai-and-me</a></li>
+<li>A counterexample to the invariant subspace problem [pdf] — <a href="https://github.com/anthropics/formal-math/blob/main/isp-hilbert-spaces/paper.pdf">https://github.com/anthropics/formal-math/blob/main/isp-hilbert-spaces/paper.pdf</a></li>
+<li>German company sets its sights on super heavy rocket after historic launch — <a href="https://arstechnica.com/space/2026/12/germanys-isar-aerospace-unveils-plan-for-europes-first-super-heavy-rocket/">https://arstechnica.com/space/2026/12/germanys-isar-aerospace-unveils-plan-for-europes-first-super-heavy-rocket/</a></li>
+<li>Finding faster quantum algorithms with agents and formal verification — <a href="https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/">https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/</a></li>
+<li>Linux 7.5 To Introduce An In-Kernel QUIC Implementation — <a href="https://www.phoronix.com/news/Linux-7.5-Networking-QUIC">https://www.phoronix.com/news/Linux-7.5-Networking-QUIC</a></li>
+<li>Minimal dark mode styles for Hacker News — <a href="https://antonz.org/hn-dark-mode/">https://antonz.org/hn-dark-mode/</a></li>
+<li>Philip Emanuel Weidmann, author of Heretic, was found dead — <a href="https://twitter.com/intcyberdigest/status/2127476165279387681">https://twitter.com/intcyberdigest/status/2127476165279387681</a></li>
+<li>The cost of a story, and how it's gone since we removed the paywall — <a href="https://www.sltrib.com/annual-report-2026/">https://www.sltrib.com/annual-report-2026/</a></li>
+<li>Antigravity updates its Terms of Service — <a href="https://twitter.com/_mohansolo/status/2127598572006744189">https://twitter.com/_mohansolo/status/2127598572006744189</a></li>
+<li>The Moat Is Sinking — <a href="https://sharamp.com/personal/moat/">https://sharamp.com/personal/moat/</a></li>
+<li>Why is the keyboard and telephone numbers in a different order? (2020) — <a href="https://retrocomputing.stackexchange.com/questions/15611">https://retrocomputing.stackexchange.com/questions/15611</a></li>
+<li>Meta, TikTok, EU sponsoring AI tools to detect anti-Israel speech — <a href="https://thegrayzone.com/2026/11/28/meta-tiktok-eu-sponsoring-ai-tools-to-detect-anti-israel-speech/">https://thegrayzone.com/2026/11/28/meta-tiktok-eu-sponsoring-ai-tools-to-detect-anti-israel-speech/</a></li>
+<li>Stripe payment links that charge a buyer and deliver nothing — <a href="https://github.com/derbaroser-eng/stripe-delivery-audit">https://github.com/derbaroser-eng/stripe-delivery-audit</a></li>
+<li>Forbes 30 Under 30 Hall Of Shame — <a href="https://www.forbes.com/sites/alexyork/2026/11/29/30-under-30-hall-of-shame/">https://www.forbes.com/sites/alexyork/2026/11/29/30-under-30-hall-of-shame/</a></li>
+<li>Troupekit: Open-Source Rust Framework for LLM Agents That Resume After a Crash — <a href="https://troupekit.org">https://troupekit.org</a></li>
+<li>Show HN: Rotabell – Open-source, single-container on-call and alert escalation — <a href="https://github.com/hermes-lekkas/rotabell-oss">https://github.com/hermes-lekkas/rotabell-oss</a></li>
+<li>Show HN: Open-source governance gateway for MCP tool servers — <a href="https://github.com/controlisai/recall-mcp-gateway">https://github.com/controlisai/recall-mcp-gateway</a></li>
+<li>Scalaxy: Open-source distributed KV db in Common Lisp — <a href="https://github.com/scalaxy/scalaxy">https://github.com/scalaxy/scalaxy</a></li>
+<li>DDD-3.5.0 - Debugger GUI released — <a href="https://sourceware.org/pipermail/gdb/2026-December/052392.html">https://sourceware.org/pipermail/gdb/2026-December/052392.html</a></li>
+<li>Show HN: DevCatz – open-source local dev environment for Mac, Windows and Linux — <a href="https://github.com/catzoidhub/DevCatz">https://github.com/catzoidhub/DevCatz</a></li>
+<li>Show HN: Open-source (MIT) ATS-safe resume templates in .docx, MD, and text — <a href="https://github.com/poetsc/ats-resume-templates">https://github.com/poetsc/ats-resume-templates</a></li>
+<li>Show HN: Svrljig Auto Theft – an open-source browser game of my hometown — <a href="https://github.com/comanjoni/svrljig-auto-theft">https://github.com/comanjoni/svrljig-auto-theft</a></li>
+<li>Neural Lock Immersion System: Open-source architecture for biometric feedback lps — <a href="https://github.com/Ren23447/neural-lock-immersion-system">https://github.com/Ren23447/neural-lock-immersion-system</a></li>
+<li>Open-source time tracker for agencies, with a Harvest-compatible API — <a href="https://github.com/web-shredder/time-tracker">https://github.com/web-shredder/time-tracker</a></li>
+<li>Berkshire Hathaway confirme la disparition de Warren E. Buffett — <a href="https://www.businesswire.com/news/home/20261201817704/en/Berkshire-Hathaway-Announces-the-Passing-of-Warren-E.-Buffett-its-Chairman-Emeritus">https://www.businesswire.com/news/home/20261201817704/en/Berkshire-Hathaway-Announces-the-Passing-of-Warren-E.-Buffett-its-Chairman-Emeritus</a></li>
+<li>Laravel Go — <a href="https://github.com/laravel/go">https://github.com/laravel/go</a></li>
+<li>Aide à la théorie musicale pour les accords et les gammes — <a href="https://www.reddit.com/r/opensource/comments/1y9apz4/music_theory_helper_for_chord_and_scale/">https://www.reddit.com/r/opensource/comments/1y9apz4/music_theory_helper_for_chord_and_scale/</a></li>
+<li>Claude silently prevents security camera code from describing ethnicity, age — <a href="https://twitter.com/anorthwall/status/2127113022972088758">https://twitter.com/anorthwall/status/2127113022972088758</a></li>
+<li>Flipper One to ship with half the advertised RAM — <a href="https://www.reddit.com/r/flipperone/comments/1y9i0h1/flipper_one_8gb_shown_everywhere_4gb_delivered_im/">https://www.reddit.com/r/flipperone/comments/1y9i0h1/flipper_one_8gb_shown_everywhere_4gb_delivered_im/</a></li>
+<li>Take care redacting WebP images — <a href="https://octet-stream.net/b/scb/2026-11-29-take-care-redacting-webp-images.html">https://octet-stream.net/b/scb/2026-11-29-take-care-redacting-webp-images.html</a></li>
+<li>Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments — <a href="https://huggingface.co/blog/allenai/dr-tulu2">https://huggingface.co/blog/allenai/dr-tulu2</a></li>
+<li>FujiKit – Open-source Fujifilm X-series protocol spec, Swift SDK, and CLI — <a href="https://github.com/maam00/fujikit">https://github.com/maam00/fujikit</a></li>
+<li>Fluxer is a free, open-source Discord alternative — <a href="https://fluxer.com">https://fluxer.com</a></li>
+</ul>]]></description>
+<content:encoded><![CDATA[<h1>r/LovingOpenSourceAI — jeudi 3 décembre 2026</h1>
+<h2>Essentiel</h2>
+<p><em>Une édition où il est surtout question d'outils libres et de protocoles ouverts, du navigateur à la distribution Linux.</em></p>
+<p><strong>AT Protocol ouvre les espaces privés en bêta publique</strong></p>
+<p>Le protocole AT, sur lequel repose Bluesky, ouvre en bêta publique Spaces, un modèle de données privées et à partage sélectif. Jusqu'ici, tout ce qui était publié sur le réseau était public et largement répliqué ; Spaces permet de construire des applications où l'on partage des données avec un groupe choisi plutôt qu'avec tout l'internet. Un espace peut être aussi personnel qu'un journal ou réunir une communauté de milliers, voire de millions de personnes.</p>
+<p><a href="https://simonwillison.net/2026/Dec/1/at-protocol-spaces/">https://simonwillison.net/2026/Dec/1/at-protocol-spaces/</a></p>
+<p><strong>Snippai, un outil de capture qui restitue formules et tableaux</strong></p>
+<p>Snippai est un outil de capture d'écran open source qui envoie l'image à un modèle d'IA pour en identifier le contenu et en rendre la forme utile : LaTeX pour une formule, Markdown pour un tableau, code nettoyé pour du code. L'auteur le compare à l'option « Extraire le texte » de Spectacle sous Linux, qui s'arrête au texte brut et oblige à reprendre à la main tableaux, formules et extraits de code. L'outil vise donc précisément les captures qui contiennent autre chose que du texte courant.</p>
+<p><a href="https://feed.itsfoss.com/link/24361/17548379/snippai-review">https://feed.itsfoss.com/link/24361/17548379/snippai-review</a></p>
+<p><strong>Linux Mint a testé des éditions KDE et GNOME, restées au stade de prototype</strong></p>
+<p>Répondant à une question de lecteur sous l'annonce de la bêta de Linux Mint 27, le responsable du projet Clement Lefebvre indique que l'équipe a essayé les environnements KDE et GNOME pour cette version et qu'ils rendaient bien. Il a aussi travaillé sur une édition Wayland minimale et légère, qui n'a pas dépassé le stade du prototype, mais il se dit réellement intéressé par l'aboutissement de ce chantier. La suite est renvoyée à l'année prochaine, l'équipe devant alors juger les résultats avant de décider.</p>
+<p><a href="https://feed.itsfoss.com/link/24361/17547332/linux-mint-kde-gnome-prototypes">https://feed.itsfoss.com/link/24361/17547332/linux-mint-kde-gnome-prototypes</a></p>
+<p><strong>Local AI Weekly #12 : la saisie vocale locale en vedette</strong></p>
+<p>La douzième édition de la revue Local AI Weekly met en avant la saisie vocale assistée par IA. L'auteur y teste Quoth, une application de reconnaissance vocale hors ligne pour Linux, et signale l'arrivée de matériel dédié : le casque Tacit, dont chaque oreillette embarque de petits capteurs radio qui détectent les mouvements des lèvres, de la langue et de la mâchoire pour reconstituer la parole sans émettre de son. Il mentionne aussi SlashVibe, un appareil open source au profil plus bricolage.</p>
+<p><a href="https://feed.itsfoss.com/link/24361/17549316/local-ai-weekly-12">https://feed.itsfoss.com/link/24361/17549316/local-ai-weekly-12</a></p>
+<p><strong>Puter lance un constructeur de sites et d'applications par IA</strong></p>
+<p>Puter propose un constructeur d'applications et de sites web piloté par IA : quelques phrases décrivant le projet suffisent à l'agent pour le produire, sans compétence technique. L'outil s'inscrit dans la suite Puter, déjà présentée comme une alternative libre couvrant bureautique, productivité et logiciels métier.</p>
+<p><a href="https://feed.itsfoss.com/link/24361/17546789/puter-builder">https://feed.itsfoss.com/link/24361/17546789/puter-builder</a></p>
+<p><strong>Show HN: Kumoss – open-source AI assistant for day-2 OpenTofu and Terraform</strong></p>
+<p><a href="https://github.com/InditexTech/kumoss/tree/main">https://github.com/InditexTech/kumoss/tree/main</a></p>
+<p><strong>Immich : un contributeur demande de suspendre les recommandations</strong></p>
+<p>Sur le subreddit r/opensource, un contributeur appelle à arrêter temporairement de recommander Immich comme alternative à Google Photos. Il pointe deux problèmes : le fichier docker-compose.yml d'installation recommandé embarque encore PostgreSQL 14, déprécié depuis novembre 2026, alors qu'une image PostgreSQL 18 existe déjà ; et une instance de base de données personnelle se voit réclamer des permissions de niveau superutilisateur, sauf à effectuer des étapes manuelles.</p>
+<p><a href="https://www.reddit.com/r/opensource/comments/1yb0shg/i_think_we_should_temporarily_stop_recommending/">https://www.reddit.com/r/opensource/comments/1yb0shg/i_think_we_should_temporarily_stop_recommending/</a></p>
+<p><strong>GoModel, passerelle IA open source, atteint 145 000 téléchargements Docker</strong></p>
+<p>GoModel, passerelle IA open source lancée sur Hacker News en avril 2026, revendique 145 000 téléchargements Docker et plus de 45 contributeurs, avec des entreprises ayant migré depuis LiteLLM ou OmniRoute. L'outil centralise le trafic vers les fournisseurs de modèles, mesure les dépenses, applique budgets, limites de débit et garde-fous, et expose une API compatible OpenAI ou Anthropic. Depuis avril, le projet a ajouté un proxy MCP, des garde-fous et un système de plugins.</p>
+<p><a href="https://gomodel.enterpilot.io/">https://gomodel.enterpilot.io/</a></p>
+<p><strong>SwB, un commutateur open source entre agents IA</strong></p>
+<p>SwB est un « switchboard » open source qui fait dialoguer entre eux des agents IA issus d'applications différentes, pour éviter d'avoir à jouer soi-même le rôle de couche de communication. Il prend en charge 46 applications, dont Claude, ChatGPT, Grok, Muse, Claude Code, Codex, Antigravity CLI, des agents comme Devin, Factory, Conductor, Orca ou Rex, des messageries (Slack, Discord, Telegram, iMessage, Matrix) et GitHub.</p>
+<p><a href="https://swb.one">https://swb.one</a></p>
+<p><strong>Velorn, éditeur vidéo open source avec génération IA intégrée</strong></p>
+<p>Velorn est un éditeur vidéo de bureau open source pour Windows, Mac et Linux, développé par un professionnel des effets visuels et du montage publicitaire. Il s'appuie sur ComfyUI comme moteur de génération IA : tout ce que ComfyUI permet de faire est accessible dans l'application, avec une interface de montage professionnelle par-dessus. L'objectif affiché est de gérer et monter ses clips générés sans les laisser s'accumuler dans des dossiers de sortie.</p>
+<p><a href="https://github.com/VelornLabs/velorn">https://github.com/VelornLabs/velorn</a></p>
+<p><strong>[Open Source] MacAccent – Ajustez automatiquement la couleur d'accentuation de votre macOS pour qu'elle corresponde à votre fond d'écran</strong></p>
+<p><a href="https://www.reddit.com/r/opensource/comments/1yb4sk0/open_source_macaccent_automatically_match_your/">https://www.reddit.com/r/opensource/comments/1yb4sk0/open_source_macaccent_automatically_match_your/</a></p>
+<p><strong>Show HN: OrbTorrent – A VPN-aware, open-source BitTorrent client for macOS</strong></p>
+<p><a href="https://orbtorrent.com/">https://orbtorrent.com/</a></p>
+<p><strong>Raspberry Pi OS ne livre plus de navigateur par défaut</strong></p>
+<p>Les images de Raspberry Pi OS datées du 30 novembre et suivantes ne contiennent plus ni Chromium ni Firefox : qui veut naviguer sur un Pi doit désormais installer lui-même un navigateur. La fondation justifie ce choix en expliquant qu'une large part des exploits observés récemment provient de vulnérabilités de navigateurs. En parallèle, les images sont reconstruites chaque jour, alors qu'elles étaient publiées à quelques mois d'intervalle, pour éviter de diffuser des correctifs périmés. Les images « Full » font exception et restent sur leurs versions du 6 octobre.</p>
+<p><a href="https://feed.itsfoss.com/link/24361/17546564/raspberry-pi-os-browser-removal">https://feed.itsfoss.com/link/24361/17546564/raspberry-pi-os-browser-removal</a></p>
+<p><strong>Le noyau Linux resserre le traitement des rapports de sécurité</strong></p>
+<p>Un rapport de sécurité laissé sept jours sans réponse des mainteneurs est abandonné, et la documentation du noyau a été nettoyée en conséquence. Willy Tarreau explique qu'une partie des signalements reçus montraient que la procédure n'avait jamais été lue, plusieurs documents — la doc netdev et le guide de soumission de patchs — renvoyant encore vers l'ancienne liste. Ces deux références ont disparu dans un lot de 14 patchs fusionné par Linus Torvalds pour Linux 7.4-rc5.</p>
+<p><a href="https://feed.itsfoss.com/link/24361/17545809/linux-kernel-security-bug-reporting-rules">https://feed.itsfoss.com/link/24361/17545809/linux-kernel-security-bug-reporting-rules</a></p>
+<p><strong>Le pilote vme_user supprimé du noyau Linux</strong></p>
+<p>Greg Kroah-Hartman a fait fusionner un patch qui ne fait que supprimer du code : le pilote vme_user disparaît, soit 8 931 lignes retirées sur 16 fichiers et aucune ajoutée. Les deux plus gros fichiers concernés sont vme_tsi148.c (2 643 lignes) et vme.c (1 977), auxquels s'ajoute l'en-tête vme_tsi148.h (1 392 lignes). La raison invoquée est que des outils d'IA continuaient d'y signaler des « bogues », ce qui rendait la maintenance intenable.</p>
+<p><a href="https://feed.itsfoss.com/link/24361/17543502/linux-vme-user-driver-removal">https://feed.itsfoss.com/link/24361/17543502/linux-vme-user-driver-removal</a></p>
+<p><strong>Un développeur iOS indépendant suspendu par Apple depuis 69 jours</strong></p>
+<p>Un développeur indépendant raconte sur Hacker News que son compte Apple Developer Program a été suspendu le 22 septembre 2026, 44 minutes après la fin du traitement d'une mise à jour de son application. Le courriel d'Apple invoque un possible commerce d'actifs numériques et une localisation en Russie ou au Bélarus ; l'intéressé est citoyen argentin résidant en Argentine, et son application se contente d'afficher des taux de change publics pour des bureaux de change argentins. Son compte avait été ouvert des années plus tôt avec des documents russes, ce qu'il suppose avoir déclenché le filtrage automatique. Aucune réponse humaine depuis.</p>
+<p><a href="https://news.ycombinator.com/item?id=50697631">https://news.ycombinator.com/item?id=50697631</a></p>
+<p><strong>DriveCraft, client open source pour OneDrive, Dropbox, Mega et iCloud</strong></p>
+<p>Le projet se présente comme une surcouche écrite en Rust au-dessus de rclone, qui assure l'ensemble des transferts. Son auteur explique avoir voulu se débarrasser du client OneDrive propriétaire qu'il n'utilisait que pour sauvegarder quelques dossiers. Le code est publié sur GitHub.</p>
+<p><a href="https://github.com/fballiano/drivecraft">https://github.com/fballiano/drivecraft</a></p>
+<p><strong>Sim Flights Tracker passe en open source après cinq ans</strong></p>
+<p>Maintenu cinq ans comme projet secondaire, l'outil se décrit comme un « Flight Radar 24 » des vols virtuels sur les réseaux ATC VATSIM et IVAO. Son auteur l'ouvre désormais et cite Flutter, Java et NodeJS parmi les technologies employées.</p>
+<p><a href="https://www.reddit.com/r/opensource/comments/1y9js6x/sim_flights_tracker_after_5_years_of_maintaining/">https://www.reddit.com/r/opensource/comments/1y9js6x/sim_flights_tracker_after_5_years_of_maintaining/</a></p>
+<p><strong>Un utilitaire de gestion des ventilateurs PC pour Windows</strong></p>
+<p>L'outil revendique 40 Mo de RAM, moins de 1 % de CPU et la prise en charge native des touches de raccourci. Il est distribué en open source.</p>
+<p><a href="https://www.reddit.com/r/opensource/comments/1yb53ac/i_made_a_small_fast_pc_fan_management_utility_for/">https://www.reddit.com/r/opensource/comments/1yb53ac/i_made_a_small_fast_pc_fan_management_utility_for/</a></p>
+<p><strong>MolmoWeb 2 : un agent visuel du web ouvert entraîné par renforcement</strong></p>
+<p>Allen AI présente MolmoWeb 2, deuxième version de son agent visuel conçu pour naviguer sur le web ouvert, cette fois entraîné par apprentissage par renforcement. L'annonce est publiée sur le blog de Hugging Face, qui héberge la présentation du modèle.</p>
+<p><a href="https://huggingface.co/blog/allenai/molmoweb2">https://huggingface.co/blog/allenai/molmoweb2</a></p>
+<p><strong>AlsoBuilt, un radar open source des projets qui ressemblent au vôtre</strong></p>
+<p>Présenté sur Hacker News, AlsoBuilt se décrit comme un radar open source permettant de repérer qui travaille sur la même idée que soi. Le service est accessible à l'adresse alsobuilt.pages.dev.</p>
+<p><a href="https://alsobuilt.pages.dev/">https://alsobuilt.pages.dev/</a></p>
+<p><strong>Mary Ann Horton raconte l'informatique partagée d'avant le web</strong></p>
+<p>Mary Ann Horton consacre une conférence aux bang paths, à Usenet et à Vi, trois briques de l'informatique collective antérieure au web. La captation vidéo est en ligne sur YouTube.</p>
+<p><a href="https://www.youtube.com/watch?v=0B9opgQTWXQ">https://www.youtube.com/watch?v=0B9opgQTWXQ</a></p>
+<p><strong>SAFi, gouvernance à l'exécution et bac à sable système pour agents IA</strong></p>
+<p>SAFi se présente comme un projet open-source de gouvernance à l'exécution et de bac à sable au niveau du système d'exploitation pour les agents d'IA. L'objectif annoncé est d'encadrer ce que ces agents peuvent lancer sur la machine qui les héberge. Le dépôt est publié sur GitHub.</p>
+<p><a href="https://github.com/jnamaya/SAFi">https://github.com/jnamaya/SAFi</a></p>
+<p><strong>GTM Skills, des compétences go-to-market pour Claude Code</strong></p>
+<p>GTM Skills rassemble en open-source un jeu de compétences « go-to-market » destinées à Claude Code. Le dépôt est hébergé sur GitHub.</p>
+<p><a href="https://github.com/getrunbase/gtm-skills">https://github.com/getrunbase/gtm-skills</a></p>
+<p><strong>Un plugin open-source pour récupérer les tâches longues interrompues dans Google Antigravity</strong></p>
+<p>Un développeur a mis en ligne un petit plugin open-source qui permet de récupérer les tâches longues interrompues dans Google Antigravity. La présentation et la discussion se tiennent sur r/opensource.</p>
+<p><a href="https://www.reddit.com/r/opensource/comments/1yb07ab/built_a_small_opensource_plugin_to_recover/">https://www.reddit.com/r/opensource/comments/1yb07ab/built_a_small_opensource_plugin_to_recover/</a></p>
+<p><strong>Theo Notes, alternative open-source à Apple Notes et Obsidian</strong></p>
+<p>Theo Notes se présente comme une alternative open-source à Apple Notes et à Obsidian. Le projet est publié sur GitHub.</p>
+<p><a href="https://github.com/jankutschera/theonotes">https://github.com/jankutschera/theonotes</a></p>
+<p><strong>L'Iran menace des centres de données d'IA aux États-Unis</strong> <em>(suite du 2 décembre)</em></p>
+<p>Après l'alerte de la veille, la menace se précise : l'Iran vise des centres de données d'IA, et des résidents américains mécontents ont transmis les adresses de ces installations. Les sites cités se trouvent au Texas, en Arizona, dans l'Ohio et en Louisiane.</p>
+<p><a href="https://www.tomshardware.com/tech-industry/data-centers/iran-threatens-to-attack-ai-data-centers-disgruntled-us-residents-send-addresses-to-facilities-to-target-users-pitch-sites-in-texas-arizona-ohio-and-louisiana">https://www.tomshardware.com/tech-industry/data-centers/iran-threatens-to-attack-ai-data-centers-disgruntled-us-residents-send-addresses-to-facilities-to-target-users-pitch-sites-in-texas-arizona-ohio-and-louisiana</a></p>
+<p><strong>Datasette 1.0a46 : import de gros fichiers CSV</strong> <em>(suite du 1 décembre)</em></p>
+<p>Nouvelle alpha de Datasette, l'outil de Simon Willison pour publier et interroger des données. La fonctionnalité principale de cette 1.0a46 est l'import de fichiers CSV volumineux, qu'il démontre dans une première vidéo. Cette sortie inaugure un calendrier de l'avent consacré à Datasette.</p>
+<p><a href="https://simonwillison.net/2026/Dec/1/datasette-2/">https://simonwillison.net/2026/Dec/1/datasette-2/</a></p>
+<p><strong>Près de la moitié des États américains en défaut sur la protection du travail des enfants</strong> <em>(suite du 2 décembre)</em></p>
+<p>Un rapport conclut que près de la moitié des États américains ne remplissent pas leurs obligations en matière de protection des enfants au travail. Le sujet avait déjà été porté à l'attention ; cette publication en chiffre l'ampleur.</p>
+<p><a href="https://www.theguardian.com/us-news/2026/dec/02/us-child-labor-protections-report">https://www.theguardian.com/us-news/2026/dec/02/us-child-labor-protections-report</a></p>
+<p><strong>WireGuard travaille à une version post-quantique</strong> <em>(suite du 2 décembre)</em></p>
+<p>La liste de diffusion du projet WireGuard évoque une déclinaison post-quantique du protocole, une v2, ainsi que des découvertes en cours liées à l'IA. Le fil totalise 394 points et 90 commentaires sur Hacker News. Le sujet avait déjà été abordé le 2 décembre.</p>
+<p><a href="https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html">https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html</a></p>
+<p><strong>La NRC délivre la licence de la première usine commerciale d'enrichissement par laser</strong></p>
+<p>L'autorité américaine de sûreté nucléaire accorde une licence pour ce qui est présenté comme la première installation commerciale d'enrichissement d'uranium par laser. Le procédé franchit donc une étape vers l'exploitation industrielle, après une longue phase expérimentale.</p>
+<p><a href="https://world-nuclear-news.org/articles/nrc-issues-licence-for-worlds-first-commercial-laser-enrichment-plant">https://world-nuclear-news.org/articles/nrc-issues-licence-for-worlds-first-commercial-laser-enrichment-plant</a></p>
+<p><strong>Un étranglement TCP dissimulé dans le noyau Linux</strong></p>
+<p>Le blog de CDN77 raconte comment une contribution au noyau Linux a mis au jour un mécanisme d'étranglement TCP resté invisible. Le récit détaille le cheminement de débogage, depuis Nginx jusqu'au noyau.</p>
+<p><a href="https://www.cdn77.com/blog/debugging-nginx-linux-contribution">https://www.cdn77.com/blog/debugging-nginx-linux-contribution</a></p>
+<p><strong>Lancement de S3 Wormhole</strong> <em>(suite du 2 décembre)</em></p>
+<p>Le blog daemonology.net annonce la sortie de S3 Wormhole. Le billet, déjà signalé le 2 décembre, recueille 17 points sur Hacker News mais encore aucun commentaire.</p>
+<p><a href="https://www.daemonology.net/blog/2026-12-02-Launching-S3-Wormhole.html">https://www.daemonology.net/blog/2026-12-02-Launching-S3-Wormhole.html</a></p>
+<p><strong>Après un an de mise au point, l'usine de Steve Yegge tourne</strong> <em>(suite du 2 décembre)</em></p>
+<p>Steve Yegge annonce qu'après un an de bricolage, son « usine » fonctionne enfin correctement. Le message, qui fait suite à un point du 2 décembre, totalise 49 points et 76 commentaires sur Hacker News.</p>
+<p><a href="https://twitter.com/Steve_Yegge/status/2127977854944288923">https://twitter.com/Steve_Yegge/status/2127977854944288923</a></p>
+<p><strong>Ce qu'il faut retenir de l'avis de la NSA</strong> <em>(suite du 2 décembre)</em></p>
+<p>Le billet publié sur words.filippo.io prend de la hauteur sur l'avis de la NSA et sur la façon de l'interpréter. Le fil totalise 498 points et 148 commentaires sur Hacker News. Le sujet avait déjà été signalé le 2 décembre.</p>
+<p><a href="https://words.filippo.io/nsa-advisory/">https://words.filippo.io/nsa-advisory/</a></p>
+<p><strong>Ford rappelle plus de 700 000 voitures après deux décès</strong> <em>(suite du 2 décembre)</em></p>
+<p>Le Wall Street Journal rapporte que Ford rappelle plus de 700 000 véhicules après deux décès par intoxication au monoxyde de carbone. Le rappel porte sur un parc considérable, et la cause — un gaz inodore — renvoie à des notions de toxicologie et de ventilation. Déjà signalé le 2 décembre, le sujet a été repris sur Hacker News (55 points, 40 commentaires).</p>
+<p><a href="https://www.wsj.com/business/autos/ford-recall-carbon-monoxide-poisoning-6ae4f2b8">https://www.wsj.com/business/autos/ford-recall-carbon-monoxide-poisoning-6ae4f2b8</a></p>
+<p><strong>L'IA ne tuera pas l'open source, elle épuisera ses mainteneurs</strong></p>
+<p>La chronique du Register soutient que l'IA ne signera pas la fin de l'open source, mais qu'elle pèsera d'abord sur ceux qui le maintiennent. Le raisonnement porte donc moins sur la disparition des projets que sur la charge de travail de leurs mainteneurs.</p>
+<p><a href="https://www.theregister.com/columnists/2026/12/01/ai-wont-kill-open-source-itll-just-work-the-maintainers-into-the-ground/5313261">https://www.theregister.com/columnists/2026/12/01/ai-wont-kill-open-source-itll-just-work-the-maintainers-into-the-ground/5313261</a></p>
+<p><strong>Les objections à une « personnalité » des IA</strong> <em>(suite du 2 décembre)</em></p>
+<p>Le site therightsmonster.org rassemble les problèmes juridiques, éthiques et scientifiques que pose l'idée d'accorder une personnalité aux systèmes d'IA. Le fil compte 33 points et 33 commentaires sur Hacker News. Le sujet avait déjà été signalé le 2 décembre.</p>
+<p><a href="https://therightsmonster.org/">https://therightsmonster.org/</a></p>
+<p><strong>La NSA appelle à passer sans délai à la cryptographie post-quantique</strong> <em>(suite du 2 décembre)</em></p>
+<p>Déjà évoqué hier, le dossier revient avec un communiqué de la NSA qui appelle à une transition immédiate vers la cryptographie post-quantique pour protéger le pays. La publication a déclenché une forte réaction de la communauté technique, avec plus de 750 votes et près de 500 commentaires sur Hacker News.</p>
+<p><a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/">https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/</a></p>
+<p><strong>Le Congrès épingle la « cécité volontaire » de Jensen Huang</strong> <em>(suite du 2 décembre)</em></p>
+<p>Après l'annonce d'hier, des parlementaires américains ont décrit une « cécité volontaire » de Jensen Huang, le patron de Nvidia, sur les questions de sécurité nationale, lors d'auditions au Congrès. Le sujet, relayé par NPR, a été discuté 28 fois sur Hacker News.</p>
+<p><a href="https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings">https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings</a></p>
+<p><strong>Perquisition au Canada dans une « ferme d'ordinateurs » nord-coréenne</strong> <em>(suite du 2 décembre)</em></p>
+<p>Après l'annonce d'hier, la Gendarmerie royale du Canada a perquisitionné une maison de Colombie-Britannique soupçonnée d'héberger une « ferme d'ordinateurs portables » nord-coréenne. Le dossier illustre le phénomène des travailleurs à distance nord-coréens, et a suscité 83 votes et 82 commentaires sur Hacker News.</p>
+<p><a href="https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396">https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396</a></p>
+<p><strong>La Californie poursuit Kalshi pour jeu illégal</strong> <em>(suite du 2 décembre)</em></p>
+<p>Après l'annonce d'hier, la Californie qualifie Kalshi d'opération de jeu illégale dans une nouvelle plainte de l'État. La plateforme de marchés de prédiction est visée par cette action en justice, rapporte CoinDesk.</p>
+<p><a href="https://www.coindesk.com/policy/2026/12/02/california-calls-out-kalshi-as-illegal-gambling-operation-in-latest-state-lawsuit">https://www.coindesk.com/policy/2026/12/02/california-calls-out-kalshi-as-illegal-gambling-operation-in-latest-state-lawsuit</a></p>
+<p><strong>Dwarkesh Patel plaide pour la publication des modèles internes d'Anthropic et d'OpenAI</strong> <em>(suite du 2 décembre)</em></p>
+<p>Le billet publié sur le blog de Dwarkesh Patel défend l'idée que les deux laboratoires devraient rendre publics les modèles qu'ils gardent aujourd'hui en interne. Il a recueilli 485 points et 313 commentaires sur Hacker News, le volume d'échanges le plus élevé des huit sujets du jour. Le thème était déjà signalé le 2 décembre.</p>
+<p><a href="https://www.dwarkesh.com/p/no-internal-external-gap">https://www.dwarkesh.com/p/no-internal-external-gap</a></p>
+<p><strong>OpenSSH documente sa cryptographie post-quantique</strong> <em>(suite du 2 décembre)</em></p>
+<p>La page pq.html du site officiel d'OpenSSH, consacrée à la prise en charge de la cryptographie post-quantique, a été relevée sur Hacker News avec 173 points et 15 commentaires. Elle porte sur l'adaptation de la suite de connexion sécurisée aux algorithmes résistants aux ordinateurs quantiques. Sujet déjà signalé le 2 décembre.</p>
+<p><a href="https://www.openssh.org/pq.html">https://www.openssh.org/pq.html</a></p>
+<p><strong>GitHub signale un incident sur les webhooks et les Actions</strong> <em>(suite du 2 décembre)</em></p>
+<p>Une entrée de la page de statut de GitHub signale un incident affectant les webhooks et les Actions. L'extrait disponible ne précise ni la durée ni le périmètre de la panne. Le sujet fait suite à un signalement du 2 décembre.</p>
+<p><a href="https://www.githubstatus.com/incidents/121bhnw0ptrb">https://www.githubstatus.com/incidents/121bhnw0ptrb</a></p>
+<p><strong>Des sociétés de cybersécurité débordées refusent des victimes de piratage</strong> <em>(suite du 2 décembre)</em></p>
+<p>Des entreprises de cybersécurité, saturées, commencent à refuser de prendre en charge des victimes de piratage, alors que la vague d'attaques assistées par IA s'accentue. Le constat circule sur Hacker News, où le lien a recueilli 42 points. Le sujet avait déjà été signalé la veille.</p>
+<p><a href="https://www.msn.com/en-us/news/other/ar-AA2ixkub">https://www.msn.com/en-us/news/other/ar-AA2ixkub</a></p>
+<p><strong>Nvdriver, pilote Linux en Rust pour GPU Nvidia</strong></p>
+<p>Le projet Nvdriver se présente comme un pilote noyau Linux pour cartes Nvidia écrit en Rust et développé en clean-room, c'est-à-dire sans réutilisation de code propriétaire. Il est publié en open source sur GitHub. La démarche s'inscrit dans la montée du Rust dans le noyau Linux.</p>
+<p><a href="https://github.com/QuixiAI/nvdriver">https://github.com/QuixiAI/nvdriver</a></p>
+<p><strong>Un billet sur la « préparation » à l'IA à moyen terme</strong> <em>(suite du 2 décembre)</em></p>
+<p>Le billet « AI 'prepping' for the medium term » a réuni 106 points et 110 commentaires sur Hacker News, signe d'un intérêt soutenu pour la question. Il porte sur les mesures à envisager face à l'IA sur un horizon de quelques années. Le lien avait déjà été relevé la veille.</p>
+<p><a href="https://anil.recoil.org/notes/ai-prepping">https://anil.recoil.org/notes/ai-prepping</a></p>
+<p><strong>Un vaccin contre le VIH rendu envisageable par des « super anticorps »</strong> <em>(suite du 2 décembre)</em></p>
+<p>Après un premier signalement la veille, Nature revient sur les anticorps dits « super » qui rendraient enfin accessible un vaccin efficace contre le VIH. La piste circule également dans les discussions techniques, où elle a été relayée.</p>
+<p><a href="https://www.nature.com/articles/d41586-026-03718-4">https://www.nature.com/articles/d41586-026-03718-4</a></p>
+<p><strong>Le signalement privé de vulnérabilités transforme la sécurité de l'open source</strong></p>
+<p>GitHub publie un point d'étape sur le signalement privé de vulnérabilités, un dispositif qui modifie la manière dont les failles sont remontées dans les projets open source. Le billet décrit comment cette pratique s'installe dans les usages.</p>
+<p><a href="https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/">https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/</a></p>
+<p><strong>Olmicro : de petits modèles hybrides efficaces, construits en ouvert</strong></p>
+<p>Allen AI présente Olmicro, une famille de petits modèles hybrides développés ouvertement. La publication est hébergée sur le blog de Hugging Face.</p>
+<p><a href="https://huggingface.co/blog/allenai/olmicro">https://huggingface.co/blog/allenai/olmicro</a></p>
+<p><strong>Unlimited SVG : Baidu génère des SVG à partir d'images, trait par trait</strong> <em>(suite du 2 décembre)</em></p>
+<p>Après un premier signalement la veille, Baidu met en ligne Unlimited SVG, un modèle qui produit des images vectorielles en traçant les contours trait par trait. La démonstration est publiée sur Hugging Face.</p>
+<p><a href="https://huggingface.co/baidu/Unlimited-SVG">https://huggingface.co/baidu/Unlimited-SVG</a></p>
+<p><strong>Mort de Warren Buffett à 96 ans</strong></p>
+<p>Warren Buffett est décédé à l'âge de 96 ans, selon CNBC et NBC News, qui le présentent comme l'« oracle d'Omaha » ; un document a été mis en ligne sur le site de Berkshire Hathaway. La nouvelle domine l'actualité tech, avec plus de 760 points sur Hacker News.</p>
+<p><a href="https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html">https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html</a></p>
+<p><strong>Le dépôt Heretic repris par la nouvelle communauté officielle</strong> <em>(suite du 2 décembre)</em></p>
+<p>Après l'annonce d'hier, le dépôt GitHub Heretic est désormais maintenu par la nouvelle communauté officielle du projet. Le sujet a réuni 105 points et 12 commentaires sur Hacker News.</p>
+<p><a href="https://github.com/Vinay-Umrethe/heretic">https://github.com/Vinay-Umrethe/heretic</a></p>
+<p><strong>Des illustrations générées par code plutôt que par modèles d'images</strong></p>
+<p>Simon Willison soutient que des illustrations produites par du code sont plus utiles que celles issues de modèles d'images. Sa publication a recueilli 103 points et 64 commentaires sur Hacker News.</p>
+<p><a href="https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/">https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/</a></p>
+<p><strong>Un projet européen divulgué autoriserait l'analyse massive des messages privés</strong></p>
+<p>Selon Reclaim The Net, un projet de texte européen divulgué ouvrirait la voie à une analyse massive des messages privés. Le sujet n'a pour l'instant que 15 points et un commentaire sur Hacker News.</p>
+<p><a href="https://reclaimthenet.org/leaked-eu-draft-would-allow-mass-scanning-of-private-messages">https://reclaimthenet.org/leaked-eu-draft-would-allow-mass-scanning-of-private-messages</a></p>
+<p><strong>Google admet des suspensions de comptes erronées</strong> <em>(suite du 2 décembre)</em></p>
+<p>Google reconnaît avoir suspendu par erreur des comptes, touchant Gmail, Photos et Drive. Le PDG Sundar Pichai annonce un correctif fondé sur l'envoi d'un SMS, destiné à mettre fin aux blocages prolongés provoqués par de faux positifs. Pour les établissements qui s'appuient sur ces services, la question des accès de secours reste posée.</p>
+<p><a href="https://www.techradar.com/computing/google-admits-its-been-banning-accounts-by-mistake-ceo-sundar-pichai-says-sms-fix-will-stop-lengthy-false-positive-lockouts-for-gmail-photos-and-drive">https://www.techradar.com/computing/google-admits-its-been-banning-accounts-by-mistake-ceo-sundar-pichai-says-sms-fix-will-stop-lengthy-false-positive-lockouts-for-gmail-photos-and-drive</a></p>
+<p><strong>iOS 27.3 réduit fortement les quotas de Siri</strong> <em>(suite du 2 décembre)</em></p>
+<p>La mise à jour iOS 27.3 abaisse jusqu'à 94 % les limites d'usage quotidien de Siri, y compris pour les abonnés iCloud+. Les requêtes assistées par IA deviennent donc beaucoup plus rares avant blocage. À surveiller si des usages pédagogiques s'appuient sur l'assistant.</p>
+<p><a href="https://www.macobserver.com/news/ios-27-3-cuts-siri-ai-daily-usage-limits-by-up-to-94-even-with-icloud/">https://www.macobserver.com/news/ios-27-3-cuts-siri-ai-daily-usage-limits-by-up-to-94-even-with-icloud/</a></p>
+<p><strong>L'ICE veut surveiller « toute l'activité » sur les réseaux sociaux</strong> <em>(suite du 2 décembre)</em></p>
+<p>L'agence américaine chargée de l'immigration prévoit de monitorer l'ensemble de l'activité sur les réseaux sociaux des personnes qu'elle suit. Le projet, rapporté par le Christian Science Monitor, relance les questions sur la surveillance de masse et l'exploitation des données publiques.</p>
+<p><a href="https://www.csmonitor.com/USA/Justice/2026/1201/ice-social-media-monitoring-immigration">https://www.csmonitor.com/USA/Justice/2026/1201/ice-social-media-monitoring-immigration</a></p>
+<p><strong>Un téléphone d'infirmière saisi à la frontière, données psychiatriques exposées</strong> <em>(suite du 2 décembre)</em></p>
+<p>Des agents frontaliers américains ont saisi le téléphone d'une infirmière contenant des informations sur des patients suivis en psychiatrie. L'affaire, rapportée par Reason, rappelle les risques liés au stockage de données de santé sur un appareil personnel.</p>
+<p><a href="https://reason.com/2026/10/22/border-cops-seize-nurses-phone-filled-with-psychiatric-patient-information/">https://reason.com/2026/10/22/border-cops-seize-nurses-phone-filled-with-psychiatric-patient-information/</a></p>
+<p><strong>GTA 6 et l'usage du droit d'auteur comme arme</strong> <em>(suite du 2 décembre)</em></p>
+<p>Le billet le plus discuté de la sélection (186 points, 146 commentaires sur Hacker News) porte sur la manière dont le droit d'auteur est mobilisé autour de GTA 6. L'auteur y décrit une « weaponization » du copyright, c'est-à-dire un usage offensif des procédures plutôt qu'une simple protection des œuvres. Le thème recoupe les questions de propriété intellectuelle et de contenus produits par les communautés de joueurs.</p>
+<p><a href="https://blog.dera.page/posts/gta-6-weaponization-of-copyright/">https://blog.dera.page/posts/gta-6-weaponization-of-copyright/</a></p>
+<p><strong>Caveling-2-Mini, modèle affiné à partir d'Inkling-2-Mini</strong> <em>(suite du 2 décembre)</em></p>
+<p>Caveman annonce Caveling-2-Mini, présenté comme un modèle obtenu par post-entraînement et affinage d'Inkling-2-Mini. La publication recueille 65 points et 10 commentaires sur Hacker News, ce qui en fait le deuxième sujet le plus suivi de la sélection.</p>
+<p><a href="https://caveman.so/news/introducing-caveling-2-mini">https://caveman.so/news/introducing-caveling-2-mini</a></p>
+<p><strong>Amazon Ergo, modèle à poids ouverts, disponible sur Bedrock</strong> <em>(suite du 2 décembre)</em></p>
+<p>Amazon signale la disponibilité sur Bedrock de son modèle de fondation à poids ouverts Ergo. L'annonce, publiée dans les nouveautés d'AWS, totalise 24 points et 3 commentaires.</p>
+<p><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/">https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/</a></p>
+<p><strong>Des agents IA optimisent du code machine au-delà de -O3, preuve Lean4 à l'appui</strong> <em>(suite du 2 décembre)</em></p>
+<p>Après l'annonce d'hier, la discussion se poursuit sur des agents capables d'optimiser du code machine au-delà du niveau -O3, avec une preuve d'équivalence formelle écrite en Lean4. L'enjeu est de garantir mathématiquement que le programme optimisé se comporte comme l'original. Le fil reste peu suivi (10 points, 1 commentaire).</p>
+<p><a href="https://www.reddit.com/r/ClaudeCode/comments/1ya5w59/let_ai_optimize_machine_code_beyond_o3_with/">https://www.reddit.com/r/ClaudeCode/comments/1ya5w59/let_ai_optimize_machine_code_beyond_o3_with/</a></p>
+<p><strong>Amazon publie Ergo, son premier modèle à poids ouverts</strong> <em>(suite du 2 décembre)</em></p>
+<p>Après l'annonce d'hier, Amazon met en ligne Ergo, présenté par TechCrunch comme son premier modèle à poids ouverts. Les poids sont déposés dans une collection dédiée sur Hugging Face. C'est un changement de posture pour un acteur qui n'avait jusqu'ici pas ouvert ses modèles.</p>
+<p><a href="https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/">https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/</a></p>
+<p><strong>« Cognitive surrender » : déléguer son jugement aux outils</strong> <em>(suite du 2 décembre)</em></p>
+<p>Addy Osmani consacre un billet à ce qu'il nomme la capitulation cognitive, le fait de laisser un outil raisonner à notre place. Le thème recoupe directement les questions que se posent les équipes sur l'usage des IA génératives par les élèves.</p>
+<p><a href="https://addyosmani.com/blog/cognitive-surrender/">https://addyosmani.com/blog/cognitive-surrender/</a></p>
+<p><strong>Noyau Linux : un correctif Squashfs contre les « problèmes liés à l'IA »</strong> <em>(suite du 2 décembre)</em></p>
+<p>Un message sur la liste de diffusion du noyau Linux annonce un correctif pour Squashfs qui règle un grand nombre de problèmes, décrits comme des problèmes liés à l'IA et des problèmes de style liés à l'IA. Le libellé est inhabituel et dit assez bien comment la relecture de contributions assistées par IA s'installe dans les projets libres.</p>
+<p><a href="https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html">https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html</a></p>
+<p><strong>Retrouver les identifiants du routeur de son fournisseur d'accès</strong> <em>(suite du 2 décembre)</em></p>
+<p>Un billet explique comment retrouver les identifiants du routeur fourni par son opérateur. Le sujet touche à la sécurité des réseaux domestiques, qu'on peut exploiter en SNT.</p>
+<p><a href="https://xetera.dev/article/finding-your-isp-routers-credentials">https://xetera.dev/article/finding-your-isp-routers-credentials</a></p>
+<p><strong>L'ancien patron du fabricant de Pegasus s'enregistre comme lobbyiste au Canada</strong> <em>(suite du 2 décembre)</em></p>
+<p>Le Toronto Star rapporte que l'ancien dirigeant de la société israélienne à l'origine du logiciel espion Pegasus s'est enregistré comme lobbyiste au Canada et cherche à décrocher des contrats en Ontario pour sa nouvelle entreprise. Le fil est le plus commenté de la sélection côté sécurité, avec 133 points et 30 commentaires sur Hacker News. Après les discussions de la veille sur la surveillance, le dossier se déplace cette fois sur le terrain du lobbying et des marchés publics.</p>
+<p><a href="https://www.thespec.com/news/canada/former-ceo-of-israeli-spyware-company-seeking-ontario-contracts-for-his-new-firm/article_9586fdfa-0475-5008-b02c-4c14fbeec7d2.html">https://www.thespec.com/news/canada/former-ceo-of-israeli-spyware-company-seeking-ontario-contracts-for-his-new-firm/article_9586fdfa-0475-5008-b02c-4c14fbeec7d2.html</a></p>
+<p><strong>Bob's Company</strong> <em>(suite du 2 décembre)</em></p>
+<p>Le billet « Bob's Company », daté du 28 novembre sur le blog lucumr.pocoo.org, domine la sélection avec 207 points et 116 commentaires sur Hacker News. C'est le fil le plus animé de la journée, loin devant les autres liens. Il prolonge un texte paru fin novembre sur le même blog.</p>
+<p><a href="https://lucumr.pocoo.org/2026/11/28/bob/">https://lucumr.pocoo.org/2026/11/28/bob/</a></p>
+<p><strong>OpenMono : la police à chasse fixe en open source</strong> <em>(suite du 2 décembre)</em></p>
+<p>OpenMono se présente comme une police de caractères à chasse fixe open source, distribuée depuis openmono.com. Le lien cumule 87 points et 27 commentaires sur Hacker News. Ce type de fonte reste le format d'affichage courant pour lire du code à l'écran.</p>
+<p><a href="https://openmono.com/">https://openmono.com/</a></p>
+<p><strong>Déshumaniser les chatbots</strong> <em>(suite du 2 décembre)</em></p>
+<p>Sur machinesociety.ai, un texte porte sur la déshumanisation des chatbots. Le fil affiche un rapport inhabituel : 20 points seulement, mais 49 commentaires, ce qui signale plus de discussion que d'adhésion. Il s'inscrit dans la suite des échanges de la veille sur les interfaces conversationnelles.</p>
+<p><a href="https://www.machinesociety.ai/p/how-to-dehumanize-ai-chatbots">https://www.machinesociety.ai/p/how-to-dehumanize-ai-chatbots</a></p>
+<p><strong>La CIRG publie son évaluation des travaux d'Anthropic sur la cryptographie sur réseaux</strong> <em>(suite du 2 décembre)</em></p>
+<p>La CIRG met en ligne une première évaluation des conclusions d'Anthropic sur la cryptographie sur réseaux euclidiens. Déjà signalé le 2 décembre, le sujet reste le plus discuté de la sélection avec 213 points et 136 commentaires sur Hacker News. La cryptographie sur réseaux est la famille sur laquelle reposent les principaux candidats à une cryptographie résistante aux ordinateurs quantiques.</p>
+<p><a href="https://cirg.org/statements/1/?dedupe">https://cirg.org/statements/1/?dedupe</a></p>
+<p><strong>Écrire un article ne suffirait plus comme signal</strong> <em>(suite du 2 décembre)</em></p>
+<p>Le billet « Writing a paper is no longer a signal » soutient que la publication d'un article de recherche ne constitue plus un indicateur fiable. Il totalise 122 points et 122 commentaires sur Hacker News, ce qui en fait le deuxième sujet le plus discuté de la sélection. Le débat rejoint les questions d'évaluation de la recherche et de production scientifique.</p>
+<p><a href="https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/">https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/</a></p>
+<p><strong>Usb2shell : les droits root sous Linux par simple branchement USB</strong> <em>(suite du 2 décembre)</em></p>
+<p>Le site usb2shell.com documente une méthode d'obtention des droits root sous Linux déclenchée par le branchement d'un périphérique USB. Le lien cumule 93 points et 33 commentaires sur Hacker News. Le sujet touche à la sécurité matérielle, un angle exploitable en SNT.</p>
+<p><a href="https://usb2shell.com/">https://usb2shell.com/</a></p>
+<p><strong>Anthropic suspend la sortie de ses modèles avancés</strong> <em>(suite du 2 décembre)</em></p>
+<p>Anthropic suspend la mise en ligne de ses modèles d'IA avancés le temps d'en améliorer la sûreté, selon CNN, dans un article daté du 30 novembre. Déjà signalé le 2 décembre, le sujet a été repris sur Hacker News où il totalise 43 points et 60 commentaires. C'est la seule entrée de la sélection qui concerne directement un laboratoire d'IA, et non un outil tiers construit par-dessus.</p>
+<p><a href="https://www.cnn.com/2026/11/30/tech/anthropic-pause-ai-models-safety-concerns">https://www.cnn.com/2026/11/30/tech/anthropic-pause-ai-models-safety-concerns</a></p>
+<p><strong>Cryptopocalypse : le scénario de l'effondrement cryptographique</strong> <em>(suite du 2 décembre)</em></p>
+<p>Le billet intitulé Cryptopocalypse, publié sur argmin.net, est le plus commenté de la sélection avec 235 points et 115 commentaires sur Hacker News. Le mot désigne le scénario d'effondrement de la cryptographie à clé publique, celui que rendrait possible un ordinateur quantique suffisamment puissant. Déjà signalé le 2 décembre, le thème recoupe directement les questions de chiffrement et de certificats abordées en SNT.</p>
+<p><a href="https://www.argmin.net/p/cryptopocalypse">https://www.argmin.net/p/cryptopocalypse</a></p>
+<p><strong>Behringer ferme son centre de développement allemand</strong> <em>(suite du 2 décembre)</em></p>
+<p>Behringer ferme son centre de développement allemand après 37 ans d'activité, rapporte le site Synthanatomy. Déjà signalé le 2 décembre, le sujet totalise 208 points et 121 commentaires sur Hacker News. La fermeture d'un site de R&amp;D historique du fabricant de matériel audio s'ajoute aux délocalisations déjà observées dans le secteur.</p>
+<p><a href="https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html">https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html</a></p>
+<p><strong>CrowdGPT, un modèle entraîné collaborativement</strong> <em>(suite du 2 décembre)</em></p>
+<p>Le site crowdgpt.net présente CrowdGPT, un projet d'IA entraînée de manière collaborative. Déjà signalé le 2 décembre, le lien est l'un des plus votés de la nuit sur Hacker News avec 270 points et 106 commentaires. Le principe d'un entraînement ouvert à tous pose la question des données utilisées et de leur contrôle.</p>
+<p><a href="https://www.crowdgpt.net/">https://www.crowdgpt.net/</a></p>
+<p><strong>Des serpents filmés au ralenti en train de faire la roue</strong> <em>(suite du 2 décembre)</em></p>
+<p>Déjà signalé hier, le sujet revient avec de nouvelles images en ralenti montrant des serpents se déplacer en faisant la roue. La séquence, publiée par Science Focus, documente ce mode de locomotion chez les reptiles. Elle n'a guère retenu l'attention sur Hacker News (11 points, aucun commentaire), mais constitue une entrée utile pour illustrer la diversité des déplacements animaux.</p>
+<p><a href="https://www.sciencefocus.com/news/snakes-cartwheel-footage">https://www.sciencefocus.com/news/snakes-cartwheel-footage</a></p>
+<p><strong>Stack Overflow valorisé 50 M$ par Goldman Sachs, après un rachat à 1,8 Md$</strong> <em>(suite du 2 décembre)</em></p>
+<p>Goldman Sachs valorise Stack Overflow à 50 millions de dollars, alors que Prosus avait acquis la plateforme pour 1,8 milliard. L'écart entre les deux montants, relayé sur X, a nourri 104 commentaires et 92 points sur Hacker News. Le site de questions-réponses pour développeurs reste une référence documentaire pour l'enseignement de la programmation.</p>
+<p><a href="https://twitter.com/refsrc/status/2127426272737612080">https://twitter.com/refsrc/status/2127426272737612080</a></p>
+<p><strong>Un Waffle House de Géorgie réduit de 40 % l'énergie de sa climatisation</strong> <em>(suite du 2 décembre)</em></p>
+<p>Un restaurant Waffle House de Géorgie a réduit de 40 % sa consommation d'énergie de refroidissement grâce à un nouveau système de climatisation à base de sel. Le sujet, relayé par TechXplore, a réuni 139 points et 64 commentaires sur Hacker News. Il rejoint directement les thèmes d'énergie et de climat traités en SVT.</p>
+<p><a href="https://techxplore.com/news/2026-11-georgia-waffle-house-cooling-energy.html">https://techxplore.com/news/2026-11-georgia-waffle-house-cooling-energy.html</a></p>
+<p><strong>Jensen Huang attendu au Capitole</strong> <em>(suite du 2 décembre)</em></p>
+<p>Jensen Huang, le patron de Nvidia, doit être auditionné par le Congrès américain. The Verge détaille les six questions qui lui seront posées. Le nom de Trump apparaît dans l'adresse de l'article, ce qui situe l'audition dans un contexte politique chargé.</p>
+<p><a href="https://www.theverge.com/policy/1045815/jensen-huang-trump-capitol-hill">https://www.theverge.com/policy/1045815/jensen-huang-trump-capitol-hill</a></p>
+<p><strong>Un développeur suspendu par Anthropic en pleine période critique</strong> <em>(suite du 2 décembre)</em></p>
+<p>Un développeur raconte sur son blog avoir été suspendu par Anthropic au moment le plus critique de son année. Le billet a recueilli 236 points et 178 commentaires sur Hacker News, ce qui en fait le sujet le plus discuté de la sélection. La question des accès coupés sans préavis chez les fournisseurs de modèles concerne directement les usages pédagogiques de l'IA.</p>
+<p><a href="https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/">https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/</a></p>
+<p><strong>CellGemma : prédire la réponse des cellules pour accélérer la recherche sur le cancer</strong></p>
+<p>Google DeepMind publie CellGemma, un modèle présenté comme capable de prédire la réponse des cellules afin d'accélérer la recherche sur le cancer. L'annonce figure sur le blog Innovation and AI de Google. Sur Hacker News, le sujet ne totalise que 28 points et 3 commentaires. L'angle — un modèle prédictif au service de la biologie cellulaire — rejoint directement les programmes de SVT.</p>
+<p><a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/">https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/</a></p>
+<p><strong>Mythos 5.2 dans AWS GovCloud pour la cyberdéfense du secteur public américain</strong></p>
+<p>Anthropic annonce que les cyberdéfenseurs du secteur public américain peuvent rechercher des vulnérabilités avec Mythos 5.2 dans AWS GovCloud. Le sujet recueille 70 points et 34 commentaires sur Hacker News. C'est un cas d'usage concret de l'IA pour l'analyse de vulnérabilités, à rapprocher des questions de cybersécurité traitées en SNT.</p>
+<p><a href="https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud">https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud</a></p>
+<p><strong>JetBrains augmentera le prix de ses abonnements le 1er février 2027</strong></p>
+<p>L'éditeur JetBrains annonce une hausse du prix de ses abonnements à compter du 1er février 2027, dans une note datée du 30 novembre 2026. L'annonce suscite 38 points et 46 commentaires sur Hacker News. À surveiller pour les licences logicielles utilisées en établissement ou en classe.</p>
+<p><a href="https://blog.jetbrains.com/blog/2026/11/30/jetbrains-subscription-prices-will-increase-on-february-1-2027/">https://blog.jetbrains.com/blog/2026/11/30/jetbrains-subscription-prices-will-increase-on-february-1-2027/</a></p>
+<p><strong>Algorithmes quantiques quasi-polynomiaux pour les problèmes de réseaux</strong> <em>(suite du 2 décembre)</em></p>
+<p>Scott Aaronson consacre un billet de blog aux algorithmes quantiques quasi-polynomiaux appliqués aux problèmes de réseaux. Ces problèmes sous-tendent une partie de la cryptographie post-quantique, ce qui rend le résultat sensible au-delà du cercle des théoriciens. C'est l'entrée la plus remontée de la sélection.</p>
+<p><a href="https://scottaaronson.blog/?p=10405">https://scottaaronson.blog/?p=10405</a></p>
+<p><strong>Une mutation explique la résistance des roux aux anesthésiques</strong> <em>(suite du 2 décembre)</em></p>
+<p>La Cleveland Clinic détaille le lien entre cheveux roux et résistance aux anesthésiques : une mutation rendrait les porteurs plus difficiles à endormir, d'où des doses plus élevées. L'article date de 2024 et refait surface dans les discussions. Le cas illustre simplement l'association entre un variant génétique et la réponse à un médicament, un angle utilisable en génétique.</p>
+<p><a href="https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia">https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia</a></p>
+<p><strong>Advent of Code 2026</strong> <em>(suite du 2 décembre)</em></p>
+<p>L'édition 2026 du calendrier de puzzles de programmation est ouverte. Le principe ne change pas : un problème par jour jusqu'au 25 décembre, en deux parties, avec un classement international. Le format se prête à un club de code ou à un travail autonome en SNT et en NSI.</p>
+<p><a href="https://adventofcode.com/">https://adventofcode.com/</a></p>
+<p><strong>AWS lance Quick, sa suite bureautique dopée à l'IA</strong> <em>(suite du 2 décembre)</em></p>
+<p>AWS annonce Quick, une suite comprenant Docs, Sheets et Slides, avec de l'IA intégrée au travail bureautique. Amazon se place ainsi sur le terrain des assistants déjà installés chez Microsoft et Google. À suivre pour l'usage en établissement, où ces outils arrivent par les offres cloud.</p>
+<p><a href="https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work">https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work</a></p>
+<p><strong>Google promet de revoir les bannissements liés à Gemini</strong> <em>(suite du 2 décembre)</em></p>
+<p>Le PDG de Google s'est engagé à examiner les bannissements de comptes liés à l'usage de Gemini, après les cas déjà signalés. Les modalités et le calendrier de ce réexamen ne sont pas précisés. La portée exacte des suspensions concernées reste à établir.</p>
+<p><a href="https://twitter.com/sundarpichai/status/2127253022636130380">https://twitter.com/sundarpichai/status/2127253022636130380</a></p>
+<p><strong>Google Authenticator plante sur iOS 27</strong></p>
+<p>La mise à jour 5.2.2 de Google Authenticator provoque un plantage sur iOS 27, qui coupe l'accès aux codes de double authentification. Les connexions protégées par 2FA deviennent donc impossibles pour les utilisateurs touchés. À garder en tête pour les comptes qui en dépendent.</p>
+<p><a href="https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/">https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/</a></p>
+<p><strong>Un calendrier de l'avent de 25 énigmes logiques</strong></p>
+<p>Le site Advent of Puzzles propose un calendrier de l'avent composé de 25 énigmes logiques, à raison d'une par jour. Le principe reprend celui des calendriers de l'avent classiques appliqué à la résolution de puzzles. De quoi alimenter des activités de logique en classe.</p>
+<p><a href="https://adventofpuzzles.io/">https://adventofpuzzles.io/</a></p>
+<p><strong>D'une session Claude Code à une équipe d'agents</strong></p>
+<p>Un billet de blog décrit le passage d'une seule session Claude Code à une équipe d'agents travaillant de concert. L'auteur y détaille l'organisation de plusieurs agents pour mener une tâche. Une piste pour comprendre comment s'articulent ces outils d'IA générative.</p>
+<p><a href="https://rjcorwin.github.io/blog/from-one-claude-code-session-to-a-team-of-agents.html">https://rjcorwin.github.io/blog/from-one-claude-code-session-to-a-team-of-agents.html</a></p>
+<p><strong>Anthropic prépare une annonce sur la sécurité du chiffrement post-quantique</strong> <em>(suite du 2 décembre)</em></p>
+<p>Selon Reuters, qui cite des sources, Anthropic prévoit une annonce portant sur la sécurité du chiffrement post-quantique. Le sujet avait déjà été évoqué le 2 décembre : il s'agit pour l'instant d'une annonce à venir, sans contenu technique publié. Le fil de discussion reste modeste, avec une vingtaine de points et trois commentaires.</p>
+<p><a href="https://www.reuters.com/technology/anthropic-plans-announcement-around-security-post-quantum-encryption-sources-say-2026-11-30/">https://www.reuters.com/technology/anthropic-plans-announcement-around-security-post-quantum-encryption-sources-say-2026-11-30/</a></p>
+<p><strong>Une bactérie liée aux maladies inflammatoires de l'intestin identifiée grâce à des millions de joueurs</strong> <em>(suite du 2 décembre)</em></p>
+<p>L'université de Californie à San Diego annonce l'identification d'une bactérie associée aux maladies inflammatoires de l'intestin, obtenue avec l'aide de millions de joueurs. Le lien renvoie à Borderlands Science, le mini-jeu scientifique intégré à Borderlands chez 2K. Le dossier avait déjà été signalé le 2 décembre ; il illustre la science participative par le jeu vidéo, un angle utilisable aussi bien en SVT qu'en SNT.</p>
+<p><a href="https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers">https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers</a></p>
+<p><strong>Les tribunaux du comté de Cook passent au papier seul après un incident de cybersécurité</strong> <em>(suite du 2 décembre)</em></p>
+<p>Les tribunaux du comté de Cook, dans l'Illinois, basculent en fonctionnement papier seul à partir de lundi en raison d'un incident de cybersécurité, rapporte la chaîne WGN. Le retour à des procédures entièrement manuelles mesure la dépendance d'une juridiction de cette taille à ses systèmes numériques. Le sujet avait déjà été évoqué le 2 décembre.</p>
+<p><a href="https://wgntv.com/news/chicago-news/cook-county-courts-shift-to-paper-only-operations-monday-due-to-cybersecurity-incident/">https://wgntv.com/news/chicago-news/cook-county-courts-shift-to-paper-only-operations-monday-due-to-cybersecurity-incident/</a></p>
+<p><strong>Algorithmes quantiques quasi-polynomiaux pour les réseaux</strong> <em>(suite du 2 décembre)</em></p>
+<p>Un article hébergé dans le dépôt GitHub anthropics/formal-math porte sur des algorithmes quantiques quasi-polynomiaux appliqués aux réseaux entiers et modulaires. Le lien a été repris sur Hacker News, où il cumule 115 points et 43 commentaires, ce qui en fait le fil le plus discuté de la sélection. Il prolonge un sujet déjà abordé la veille.</p>
+<p><a href="https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf">https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf</a></p>
+<p><strong>Cloudflare : la cryptographie post-quantique reste sûre</strong> <em>(suite du 2 décembre)</em></p>
+<p>Cloudflare publie une mise au point intitulée « Post-quantum cryptography is still safe », qui défend la solidité des algorithmes post-quantiques. Le billet a rassemblé 87 points et 11 commentaires sur Hacker News. Le thème, déjà traité la veille, touche à la sécurisation des communications.</p>
+<p><a href="https://blog.cloudflare.com/pq-is-still-safe/">https://blog.cloudflare.com/pq-is-still-safe/</a></p>
+<p><strong>Le logiciel auto-améliorant jugé inévitable</strong> <em>(suite du 2 décembre)</em></p>
+<p>Un billet de blog soutient que les logiciels capables de s'améliorer eux-mêmes constituent une évolution inévitable. Il a recueilli 68 points et 67 commentaires sur Hacker News, un écart qui traduit un débat nourri. Le texte s'inscrit dans la suite des discussions de la veille.</p>
+<p><a href="https://boristane.com/blog/self-improving-software-is-inevitable/">https://boristane.com/blog/self-improving-software-is-inevitable/</a></p>
+<p><strong>IBM publie Granite Docling V2, modèles vision-langage compacts pour la conversion de documents</strong> <em>(suite du 1 décembre)</em></p>
+<p>IBM met en ligne sur Hugging Face la deuxième version de Granite Docling, une famille de modèles vision-langage compacts présentés comme capables de convertir des documents de bout en bout. L'enjeu est la transformation automatique de PDF et de pages scannées en formats exploitables, un besoin récurrent pour préparer des supports ou récupérer d'anciens polycopiés. La compacité revendiquée vise une exécution locale plutôt qu'un appel à une API distante. Le billet s'inscrit dans la suite d'une première mention le 1er décembre.</p>
+<p><a href="https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models">https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models</a></p>
+<p><strong>PocketLLM Lite, application Android open source pour modèles GGUF hors ligne</strong> <em>(suite du 2 décembre)</em></p>
+<p>PocketLLM Lite apparaît sur GitHub comme une application Android open source exécutant des modèles au format GGUF directement sur l'appareil, sans connexion réseau. Le format GGUF est celui des modèles quantifiés utilisés pour l'inférence locale, ce qui place le projet dans la lignée des clients mobiles fonctionnant hors ligne. Pour un établissement, l'argument est l'absence de données envoyées à un service tiers, avec les limites de puissance d'un téléphone. Le dépôt avait déjà été signalé le 2 décembre.</p>
+<p><a href="https://github.com/PocketLLM/pocketllm-lite">https://github.com/PocketLLM/pocketllm-lite</a></p>
+<p><strong>StreetReaderAI republié en open source après une reconstruction</strong> <em>(suite du 2 décembre)</em></p>
+<p>Le Makeability Lab de l'université de Washington annonce que StreetReaderAI, reconstruit, passe en open source. Le laboratoire travaille sur les technologies d'assistance, et la publication du code rend le projet réutilisable par d'autres équipes que la sienne. C'est la deuxième fois que le sujet revient, après un premier signalement le 2 décembre.</p>
+<p><a href="https://makeabilitylab.cs.washington.edu/news/rebuilt-streetreaderai-is-now-open-source/">https://makeabilitylab.cs.washington.edu/news/rebuilt-streetreaderai-is-now-open-source/</a></p>
+<p><strong>CybeDefend, alternative open source à Snyk</strong> <em>(suite du 2 décembre)</em></p>
+<p>Le projet CybeDefend se présente sur GitHub comme une alternative open source à Snyk, l'outil d'analyse des dépendances et des vulnérabilités d'un projet logiciel. Le terrain visé est celui de la sécurité de la chaîne de développement, qui concerne aussi les projets menés en établissement. Signalé une première fois le 2 décembre.</p>
+<p><a href="https://github.com/CybeDefend/cybedefend">https://github.com/CybeDefend/cybedefend</a></p>
+<p><strong>En bref</strong></p>
+<ul>
+<li>Media Catcher, extension Firefox et backend local pour capturer les flux HLS/DASH — <a href="https://www.reddit.com/r/opensource/comments/1yb49ye/i_built_an_opensource_firefox_extension_local/">https://www.reddit.com/r/opensource/comments/1yb49ye/i_built_an_opensource_firefox_extension_local/</a></li>
+<li>Mint-Dock, une extension Cinnamon pour ajouter un dock à Linux Mint — <a href="https://feed.itsfoss.com/link/24361/17548380/mint-dock-tool">https://feed.itsfoss.com/link/24361/17548380/mint-dock-tool</a></li>
+<li>Un simulateur de piscine écrit en 2022 pour enseigner programmation et mathématiques — <a href="https://www.reddit.com/r/opensource/comments/1yb4299/i_wrote_this_foss_pool_simulator_4_years_ago/">https://www.reddit.com/r/opensource/comments/1yb4299/i_wrote_this_foss_pool_simulator_4_years_ago/</a></li>
+<li>Datasette 1.0a46 : import de CSV volumineux, premier volet d'un calendrier de l'avent — <a href="https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/">https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/</a></li>
+<li>Reverb : téléchargeur de livres audio auto-hébergé sous licence MIT pour Audiobookshelf, un fichier Python — <a href="https://www.reddit.com/r/opensource/comments/1y9y2xf/reverb_mitlicensed_selfhosted_audiobook/">https://www.reddit.com/r/opensource/comments/1y9y2xf/reverb_mitlicensed_selfhosted_audiobook/</a></li>
+<li>We Tested This Lightweight, Self-Hosted Team Messenger With Video Calls — <a href="https://feed.itsfoss.com/link/24361/17543588/virola-review">https://feed.itsfoss.com/link/24361/17543588/virola-review</a></li>
+<li>Nouveau Projet en Vedette (Fil Hebdomadaire) — <a href="https://www.reddit.com/r/opensource/comments/1y92jq9/new_project_showcase_weekly_thread/">https://www.reddit.com/r/opensource/comments/1y92jq9/new_project_showcase_weekly_thread/</a></li>
+<li>Show HN: An exp Nvim fork with opt-in embedded Python and a config demo — <a href="https://github.com/mayurathavale18/neovim/tree/feat/python-native">https://github.com/mayurathavale18/neovim/tree/feat/python-native</a></li>
+<li>Manually Creating a ZFS Pool From Mismatched Drives — <a href="https://www.naturalborncoder.com/2024/07/manually-creating-a-zfs-pool-from-mismatched-drives/">https://www.naturalborncoder.com/2024/07/manually-creating-a-zfs-pool-from-mismatched-drives/</a></li>
+<li>Show HN: Nvidia Nemotron 3 Diarization on Apple Core AI (Open Source) — <a href="https://bjnortier.com/articles/nemotron-3-diarization/">https://bjnortier.com/articles/nemotron-3-diarization/</a></li>
+<li>Show HN: Hermoso – Open-source AI marketing platform (ads, posting, email, MCP) — <a href="https://github.com/hermoso-ai/hermoso">https://github.com/hermoso-ai/hermoso</a></li>
+<li>NERFBench: Open-Source Forensic Auditor for AI Coding Agents — <a href="https://github.com/nanogenomic/NERFBench">https://github.com/nanogenomic/NERFBench</a></li>
+<li>EVA-Bench Goes Multilingual: What English Scores Don't Tell You — <a href="https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual">https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual</a></li>
+<li>Jiffies : The Heartbeat of the Linux Operating System (2024) — <a href="https://blogs.oracle.com/linux/jiffies-the-heartbeat-of-the-linux-operating-system">https://blogs.oracle.com/linux/jiffies-the-heartbeat-of-the-linux-operating-system</a></li>
+<li>Continuwuity v26.11.0 — <a href="https://forgejo.ellis.link/continuwuation/continuwuity/releases/tag/v26.11.0">https://forgejo.ellis.link/continuwuation/continuwuity/releases/tag/v26.11.0</a></li>
+<li>Apple Notes me manquait sur Windows, alors j'en ai créé un gratuit et open-source — <a href="https://www.reddit.com/r/opensource/comments/1yb3a2k/i_missed_apple_notes_on_windows_so_i_made_a_free/">https://www.reddit.com/r/opensource/comments/1yb3a2k/i_missed_apple_notes_on_windows_so_i_made_a_free/</a></li>
+<li>Voice Code Bench joins the Open ASR Leaderboard — <a href="https://huggingface.co/blog/voice-code-bench">https://huggingface.co/blog/voice-code-bench</a></li>
+<li>TabPlayer (alternative gratuite à Guitar Pro 8) — <a href="https://www.reddit.com/r/opensource/comments/1yayuph/tabplayer_guitar_pro_8_free_alternative/">https://www.reddit.com/r/opensource/comments/1yayuph/tabplayer_guitar_pro_8_free_alternative/</a></li>
+<li>Application de budgétisation et de suivi financier qui calcule vos coûts mensuels avec des éléments variables ? — <a href="https://www.reddit.com/r/opensource/comments/1yat7mj/app_for_budgeting_and_finance_tracker_that/">https://www.reddit.com/r/opensource/comments/1yat7mj/app_for_budgeting_and_finance_tracker_that/</a></li>
+<li>Logiciel de finance personnelle open-source pour suivre les revenus, les économies et les actifs ? — <a href="https://www.reddit.com/r/opensource/comments/1y9scxe/opensource_personal_finance_software_for_tracking/">https://www.reddit.com/r/opensource/comments/1y9scxe/opensource_personal_finance_software_for_tracking/</a></li>
+<li>Show HN: Legroom – Open-source Mac cleaner where everything goes to the Trash — <a href="https://github.com/rafabittt/legroom">https://github.com/rafabittt/legroom</a></li>
+<li>Klicky - Sons de clavier mécanique pour votre clavier. — <a href="https://www.reddit.com/r/opensource/comments/1yb00ui/klicky_mechanical_keyboard_sounds_for_your/">https://www.reddit.com/r/opensource/comments/1yb00ui/klicky_mechanical_keyboard_sounds_for_your/</a></li>
+<li>Capture d'écran : outil PrtSc gratuit pour Windows et Linux (Rust, 1,3 Mo) — <a href="https://www.reddit.com/r/opensource/comments/1y9uxyf/screen_capture_free_prtsc_tool_for_windows_and/">https://www.reddit.com/r/opensource/comments/1y9uxyf/screen_capture_free_prtsc_tool_for_windows_and/</a></li>
+<li>Un scanner open source pour repérer les tokens LLM gaspillés dans un code — <a href="https://github.com/florijan12/llm-cost-audit">https://github.com/florijan12/llm-cost-audit</a></li>
+<li>DuiLib, bibliothèque d'interface C++ DirectUI libre pour Windows — <a href="https://github.com/duilib/duilib">https://github.com/duilib/duilib</a></li>
+<li>Automata Mono, fork de Roboto Mono aux glyphes redessinés — <a href="https://github.com/nanxstats/automata-mono">https://github.com/nanxstats/automata-mono</a></li>
+<li>Hare 0.26.3 publié — <a href="https://harelang.org/blog/2026-12-01-hare-0.26.3-released/">https://harelang.org/blog/2026-12-01-hare-0.26.3-released/</a></li>
+<li>Flightstead, application de blog iOS auto-hébergée et open source — <a href="https://flightstead.com">https://flightstead.com</a></li>
+<li>Arrumo, monteur vidéo IA open source — <a href="https://github.com/aidevs-pt/arrumo-video-editor">https://github.com/aidevs-pt/arrumo-video-editor</a></li>
+<li>Device, station audio numérique libre pour Mac, Windows et Linux — <a href="https://devicedaw.github.io/">https://devicedaw.github.io/</a></li>
+<li>Show HN: MiniMail, an open source alternative to Spark email — <a href="https://minimail.tech/">https://minimail.tech/</a></li>
+<li>Show HN: Open-source pytrends alternative with Google Ads anchor calibration — <a href="https://github.com/meka-im/google-trends-for-agent">https://github.com/meka-im/google-trends-for-agent</a></li>
+<li>Open Source Theater: How to Fake a Multinational on a Hobby Budget — <a href="https://jcoffey.dev/articles/open-source-theater/">https://jcoffey.dev/articles/open-source-theater/</a></li>
+<li>Russet is an open-source Rust FUSE server for plain and encrypted APFS on Linux — <a href="https://github.com/thatjuan/russet">https://github.com/thatjuan/russet</a></li>
+<li>Langium is an open source language engineering tool with first-class support for the Language Server Protocol — <a href="https://langium.org/">https://langium.org/</a></li>
+<li>How HN: Veilix – Open-source email aliases, no password, passkey recovery — <a href="https://github.com/VeilixHQ/Veilix">https://github.com/VeilixHQ/Veilix</a></li>
+<li>Collecte de fonds Kdenlive pour 2027 — <a href="https://www.reddit.com/r/opensource/comments/1yaf9be/kdenlive_fundraiser_for_2027/">https://www.reddit.com/r/opensource/comments/1yaf9be/kdenlive_fundraiser_for_2027/</a></li>
+<li>Ow HN: Envelock – Open-source PHP code protection, now supporting PHP 8.6 — <a href="https://github.com/miguelenred/envelock">https://github.com/miguelenred/envelock</a></li>
+<li>Project 7999, the open source origami PCB topping the "PCB Golf" competition — <a href="https://twitter.com/CapacitAnas/status/2127115374500196798">https://twitter.com/CapacitAnas/status/2127115374500196798</a></li>
+<li>GTA 6 et la militarisation des droits d'auteur — <a href="https://www.reddit.com/r/opensource/comments/1yafakm/gta_6_and_the_weaponization_of_copyright/">https://www.reddit.com/r/opensource/comments/1yafakm/gta_6_and_the_weaponization_of_copyright/</a></li>
+<li>Show HN: OpenTodo – free, open-source, self-hosted task manager — <a href="https://open-todo.app/">https://open-todo.app/</a></li>
+<li>State of Open Source on Hugging Face: Fall 2026 — <a href="https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026">https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026</a></li>
+<li>Cinematic RAW Studio - (CRAW) format vidéo RAW sans perte — <a href="https://www.reddit.com/r/opensource/comments/1y90nis/cinematic_raw_studio_craw_lossless_raw_video/">https://www.reddit.com/r/opensource/comments/1y90nis/cinematic_raw_studio_craw_lossless_raw_video/</a></li>
+<li>Agentic Coding Killed Open Source — <a href="https://theelandor.github.io/posts/open-source/">https://theelandor.github.io/posts/open-source/</a></li>
+<li>Why does Windows Explorer show a message about a software conflict with Roblox? — <a href="https://devblogs.microsoft.com/oldnewthing/20261201-00/?p=112909/">https://devblogs.microsoft.com/oldnewthing/20261201-00/?p=112909/</a></li>
+<li>Show HN: Onshore – open-source data residency and data sovereignty solution — <a href="https://github.com/Onshore-HQ/onshore">https://github.com/Onshore-HQ/onshore</a></li>
+<li>Show HN: Prism – open-source, Rust-based alternative for Grok Bot/OpenClaw — <a href="https://github.com/Mirantis/prism">https://github.com/Mirantis/prism</a></li>
+<li>Show HN: Tacie – Open source app that finds answers in team tools mid-meeting — <a href="https://github.com/basejb/tacie">https://github.com/basejb/tacie</a></li>
+<li>New open source prediction repo by Playfair — <a href="https://github.com/Playfair-Technologies/playfair-open-api/tree/main">https://github.com/Playfair-Technologies/playfair-open-api/tree/main</a></li>
+<li>Show HN: Open-source guitar practice studio with stem extraction and NAM rigs — <a href="https://guitarist.tools">https://guitarist.tools</a></li>
+<li>Show HN: Scene.p10node – A handbook of camera angles, shots and film technique — <a href="https://scene.p10node.org/en">https://scene.p10node.org/en</a></li>
+<li>Show HN: ChargeSurf, an open-source battery charge limiter for macOS 27 — <a href="https://github.com/mirakoz/ChargeSurf">https://github.com/mirakoz/ChargeSurf</a></li>
+<li>Kagi Us-East4 Outage — <a href="https://status.kagi.com/cmx6g51q90c2t1bp7gdhw9x95">https://status.kagi.com/cmx6g51q90c2t1bp7gdhw9x95</a></li>
+<li>ATProto's private data protocol is now in beta — <a href="https://atproto.com/blog/the-spaces-public-beta-is-now-live">https://atproto.com/blog/the-spaces-public-beta-is-now-live</a></li>
+<li>Open-source, GPU-first EM simulation and automated meshing for KiCad — <a href="https://github.com/0xSufi/fieldforge">https://github.com/0xSufi/fieldforge</a></li>
+<li>AutoFA: Towards Targeted AI Improvement — <a href="https://huggingface.co/blog/nvidia/autofa">https://huggingface.co/blog/nvidia/autofa</a></li>
+<li>Fortnite is now available on Linux through Proton — <a href="https://twitter.com/FortniteStatus/status/2128130519758234032">https://twitter.com/FortniteStatus/status/2128130519758234032</a></li>
+<li>Open source firmware for the Zoyi oscilloscope — <a href="https://www.eevblog.com/forum/testgear/openosc/">https://www.eevblog.com/forum/testgear/openosc/</a></li>
+<li>Open source extension to save AI chats locally or on Obsidian — <a href="https://github.com/mdrzn/getAnamne">https://github.com/mdrzn/getAnamne</a></li>
+<li>TangerineLinux — Convertisseur de fichiers radial hors ligne &amp; Actions rapides pour Linux — <a href="https://www.reddit.com/r/opensource/comments/1y9cci5/tangerinelinux_offline_radial_file_converter/">https://www.reddit.com/r/opensource/comments/1y9cci5/tangerinelinux_offline_radial_file_converter/</a></li>
+<li>Over 5000 games were released on Steam in November — <a href="https://www.reddit.com/r/Steam/comments/1yaduhb/over_5000_games_were_released_on_steam_in/">https://www.reddit.com/r/Steam/comments/1yaduhb/over_5000_games_were_released_on_steam_in/</a></li>
+<li>Subminute CI — <a href="https://engineering.moab.com/posts/subminute-ci/">https://engineering.moab.com/posts/subminute-ci/</a></li>
+<li>The Uberization of Software — <a href="https://lsrx.net/blog/the-uberization-of-software">https://lsrx.net/blog/the-uberization-of-software</a></li>
+<li>The Troll Toll — <a href="https://ajaychavda.com/blog/the-troll-toll">https://ajaychavda.com/blog/the-troll-toll</a></li>
+<li>RawLens - apporter un traitement RAW de prochaine génération à un appareil photo Android open-source — <a href="https://www.reddit.com/r/opensource/comments/1y90d1y/rawlens_bringing_nextgen_raw_processing_to_an/">https://www.reddit.com/r/opensource/comments/1y90d1y/rawlens_bringing_nextgen_raw_processing_to_an/</a></li>
+<li>J'ai construit un outil en ligne de commande pour un partage de fichiers simple via QUIC écrit en C++. — <a href="https://www.reddit.com/r/opensource/comments/1y9dlix/ive_built_cli_tool_for_simple_file_sharing_over/">https://www.reddit.com/r/opensource/comments/1y9dlix/ive_built_cli_tool_for_simple_file_sharing_over/</a></li>
+<li>Edge AI in wonderland — <a href="https://huggingface.co/blog/Arm/edge-ai-in-wonderland">https://huggingface.co/blog/Arm/edge-ai-in-wonderland</a></li>
+<li>Roc 0.1.0, huit ans de développement — <a href="https://rtfeldman.com/roc-0.1.0">https://rtfeldman.com/roc-0.1.0</a></li>
+<li>Un tribunal italien condamne Netflix pour une blague sur le David de Michel-Ange — <a href="https://www.theguardian.com/world/2026/nov/30/netflix-italian-court-michelangelo-joke">https://www.theguardian.com/world/2026/nov/30/netflix-italian-court-michelangelo-joke</a></li>
+<li>Laravel Rust — <a href="https://github.com/laravel/rust-framework">https://github.com/laravel/rust-framework</a></li>
+<li>Comment Figma sécurise sa plateforme d'agents multijoueurs — <a href="https://www.figma.com/blog/how-we-secure-figmas-multiplayer-agent-platform/">https://www.figma.com/blog/how-we-secure-figmas-multiplayer-agent-platform/</a></li>
+<li>TinyGo 0.45.0 Released — <a href="https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0">https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0</a></li>
+<li>Anthropic: A Commodity Priced as a Monopoly — <a href="https://seekingalpha.com/article/4972648-anthropic-a-commodity-priced-as-a-monopoly">https://seekingalpha.com/article/4972648-anthropic-a-commodity-priced-as-a-monopoly</a></li>
+<li>I built a open source firewall for AI agents because prompts aren't security — <a href="https://quaspar.com/technologies/charavyuha">https://quaspar.com/technologies/charavyuha</a></li>
+<li>Is software dead? gauzzaDocs – an open source office suite for agents — <a href="https://mattgauzza.github.io/gauzzaDocs/">https://mattgauzza.github.io/gauzzaDocs/</a></li>
+<li>Z2RAM Claims SRAM Memory Speeds at Much Greater Density — <a href="https://spectrum.ieee.org/sram-memory-z2ram">https://spectrum.ieee.org/sram-memory-z2ram</a></li>
+<li>Family trees are graphs. Why do we still draw them as trees? — <a href="https://orbyian.com/blog/a-family-tree-is-a-graph/">https://orbyian.com/blog/a-family-tree-is-a-graph/</a></li>
+<li>Show HN: Warpgate 0.31 – open-source SSH/RDP/K8s bastion/PAM, now with GitOps — <a href="https://warpgate.null.page/">https://warpgate.null.page/</a></li>
+<li>JetBrains at 26: Our Priorities — <a href="https://blog.jetbrains.com/blog/2026/12/01/jetbrains-at-26-our-priorities/">https://blog.jetbrains.com/blog/2026/12/01/jetbrains-at-26-our-priorities/</a></li>
+<li>Easl – Enhanced Abstraction Shader Language — <a href="https://easl-lang.org/">https://easl-lang.org/</a></li>
+<li>Does Silicon Valley Breed Criminal Power Couples? — <a href="https://www.rollingstone.com/culture/culture-features/altruists-sbf-silicon-valley-criminal-power-couples-1235666648/">https://www.rollingstone.com/culture/culture-features/altruists-sbf-silicon-valley-criminal-power-couples-1235666648/</a></li>
+<li>Michael Caine RIP — <a href="https://www.the-independent.com/arts-entertainment/films/news/michael-caine-death-age-cause-b2419560.html">https://www.the-independent.com/arts-entertainment/films/news/michael-caine-death-age-cause-b2419560.html</a></li>
+<li>J'ai créé un gestionnaire de téléchargement qui vous guide à travers tout le processus de téléchargement (liens courts, captchas, fichiers partiels, archives, etc.) — <a href="https://www.reddit.com/r/opensource/comments/1y9160w/i_made_a_download_manager_that_takes_you_through/">https://www.reddit.com/r/opensource/comments/1y9160w/i_made_a_download_manager_that_takes_you_through/</a></li>
+<li>Amazon Ergo — <a href="https://huggingface.co/collections/Amazon-FMR/amazon-ergo">https://huggingface.co/collections/Amazon-FMR/amazon-ergo</a></li>
+<li>Unnatural Maths — <a href="https://www.lrb.co.uk/blog/2026/december/unnatural-maths">https://www.lrb.co.uk/blog/2026/december/unnatural-maths</a></li>
+<li>Software Ate the World. Now It's Starving to Death — <a href="https://x.com/awilkinson/article/2127434438682542350">https://x.com/awilkinson/article/2127434438682542350</a></li>
+<li>I'm tired of being around smokers — <a href="https://xetera.dev/article/tired-of-smokers">https://xetera.dev/article/tired-of-smokers</a></li>
+<li>Show HN: Marmalade – open-source AEO / GEO tool — <a href="https://github.com/AlexjComeau/marmalade">https://github.com/AlexjComeau/marmalade</a></li>
+<li>Get in losers, we're building AI — <a href="https://geohot.github.io//blog/jekyll/update/2026/12/01/get-in-losers-were-building-ai.html">https://geohot.github.io//blog/jekyll/update/2026/12/01/get-in-losers-were-building-ai.html</a></li>
+<li>Show HN: A GUI for polishing the text your coding agent writes — <a href="https://draftmux.raine.dev/">https://draftmux.raine.dev/</a></li>
+<li>Jovial J73 Compiler — <a href="https://github.com/Zaneham/jovial-compiler">https://github.com/Zaneham/jovial-compiler</a></li>
+<li>Physicist Discovers a Wormhole Model That Lets Humans Survive Time Travel Trip — <a href="https://www.gadgetreview.com/physicist-discovers-a-wormhole-model-that-lets-humans-survive-time-travel-trip-building-one-is-another-matter">https://www.gadgetreview.com/physicist-discovers-a-wormhole-model-that-lets-humans-survive-time-travel-trip-building-one-is-another-matter</a></li>
+<li>Why Subaru Boxer Engines End Up in Homebuilt Planes — <a href="https://www.thetruthaboutcars.com/cars/news-blog/why-subaru-boxer-engines-end-up-in-homebuilt-planes-45137263">https://www.thetruthaboutcars.com/cars/news-blog/why-subaru-boxer-engines-end-up-in-homebuilt-planes-45137263</a></li>
+<li>L3Harris Updated Statement Related to the Nov. 13 Ground Stop — <a href="https://www.l3harris.com/newsroom/press-release/2026/11/l3harris-updated-statement-related-nov-13-ground-stop">https://www.l3harris.com/newsroom/press-release/2026/11/l3harris-updated-statement-related-nov-13-ground-stop</a></li>
+<li>Philipp Emanuel Weidmann (P-E-W): Our Era's Aaron Swartz — <a href="https://gist.github.com/Hellisotherpeople/b6554c0e03c7bb9ab9b0829b9062ff09">https://gist.github.com/Hellisotherpeople/b6554c0e03c7bb9ab9b0829b9062ff09</a></li>
+<li>RIP, Kovacs — <a href="https://aphyr.com/posts/432-rip-kovacs">https://aphyr.com/posts/432-rip-kovacs</a></li>
+<li>No WiFi on British Airways today cause their SSL certificate expired 4 days ago — <a href="https://twitter.com/andrewjscott/status/2127358922671497266">https://twitter.com/andrewjscott/status/2127358922671497266</a></li>
+<li>C++ Needs to Catch Up, and Fast — <a href="https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast">https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast</a></li>
+<li>Artex, go hack yourself: How we got RCE in ARTEX — <a href="https://baldur.dk/blog/artex-go-hack-yourself/">https://baldur.dk/blog/artex-go-hack-yourself/</a></li>
+<li>Heretic LLM Abliteration tool author found dead — <a href="https://www.reddit.com/r/LocalLLaMA/comments/1y9gv9p/creator_of_ai_uncensoring_tool_heretic_dound_dead/">https://www.reddit.com/r/LocalLLaMA/comments/1y9gv9p/creator_of_ai_uncensoring_tool_heretic_dound_dead/</a></li>
+<li>Cryptanalytic result from Anthropic: paper title leaked — <a href="https://twitter.com/justalexoki/status/2127397764250456277">https://twitter.com/justalexoki/status/2127397764250456277</a></li>
+<li>The TV Mahjong Game: Straight and to the Point — <a href="https://nicole.express/2026/girlfriend-mode-activated.html">https://nicole.express/2026/girlfriend-mode-activated.html</a></li>
+<li>Show HN: Local Bakery: Local AI video generator for open and cloud AI models — <a href="https://localbakery.co">https://localbakery.co</a></li>
+<li>Cryptography Incident Review Group — <a href="https://cirgrg.org/">https://cirgrg.org/</a></li>
+<li>'Slopaganda' named Oxford word of the year 2026 — <a href="https://www.bbc.com/news/articles/c6rrgeevnw8lo">https://www.bbc.com/news/articles/c6rrgeevnw8lo</a></li>
+<li>Jensen Huang's Return Is a Disgrace to the Tech Industry — <a href="https://nelson.cloud/jensen-huangs-return-is-a-disgrace-to-the-tech-industry/">https://nelson.cloud/jensen-huangs-return-is-a-disgrace-to-the-tech-industry/</a></li>
+<li>Americans Don't Like Being Told What to Think — <a href="https://www.wakeuptopolitics.com/p/americans-dont-like-being-told-what">https://www.wakeuptopolitics.com/p/americans-dont-like-being-told-what</a></li>
+<li>Why is pop culture dying? — <a href="https://worksinprogress.co/issue/why-is-pop-culture-dying/">https://worksinprogress.co/issue/why-is-pop-culture-dying/</a></li>
+<li>datasette 1.0a45 — <a href="https://simonwillison.net/2026/Dec/1/datasette/">https://simonwillison.net/2026/Dec/1/datasette/</a></li>
+<li>Tech Lost Its Dream Job Status — <a href="https://exaltitude.substack.com/p/why-fun-tech-jobs-went-extinct">https://exaltitude.substack.com/p/why-fun-tech-jobs-went-extinct</a></li>
+<li>People report Claude sabotages any ML-related projects/tasks — <a href="https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/">https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/</a></li>
+<li>Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second — <a href="https://bel.belfortlabs.com/">https://bel.belfortlabs.com/</a></li>
+<li>It seems a Gemini ban might not be limited to just Gemini — <a href="https://flaviocopes.com/google-ai-account-bans/">https://flaviocopes.com/google-ai-account-bans/</a></li>
+<li>Baggins End — <a href="https://www.bagginsend.net/">https://www.bagginsend.net/</a></li>
+<li>Goals don't work. Rely on your values — <a href="https://adam.ci/train/goals-do-not-work/">https://adam.ci/train/goals-do-not-work/</a></li>
+<li>'You try not to look at the face' — <a href="https://kyivindependent.com/never-look-at-the-face-killing-russian-soldiers-from-behind-a-screen/">https://kyivindependent.com/never-look-at-the-face-killing-russian-soldiers-from-behind-a-screen/</a></li>
+<li>Opus 5.5 is the most condescending model — <a href="https://micjm.com/blog/opus-5.5-most-condescending/">https://micjm.com/blog/opus-5.5-most-condescending/</a></li>
+<li>Anthropic Papers on Lattice Attacks — <a href="https://github.com/anthropics/formal-math/tree/main/lattices">https://github.com/anthropics/formal-math/tree/main/lattices</a></li>
+<li>Show HN: Dictate, an iPhone dictation keyboard that cleans up text on-device — <a href="https://github.com/satviksinha/dictate">https://github.com/satviksinha/dictate</a></li>
+<li>Best Buy will officially sell physical media in stores again — <a href="https://media4k.pages.dev/best-buy-will-officially-sell-physical-media-in-stores-again/">https://media4k.pages.dev/best-buy-will-officially-sell-physical-media-in-stores-again/</a></li>
+<li>Compare AI models side by side in a spreadsheet format — <a href="https://gentable.ai/">https://gentable.ai/</a></li>
+<li>The Open Source AI Definition — <a href="https://opensource.org/ai/open-source-ai-definition">https://opensource.org/ai/open-source-ai-definition</a></li>
+<li>Judge advances bulk of claims in WhatsApp whistleblower suit — <a href="https://www.courthousenews.com/judge-advances-bulk-of-claims-in-whatsapp-whistleblower-suit/">https://www.courthousenews.com/judge-advances-bulk-of-claims-in-whatsapp-whistleblower-suit/</a></li>
+<li>Amazon S3 now supports reading parts of multipart uploads in progress — <a href="https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-supports-reading-parts-multipart-uploads/">https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-supports-reading-parts-multipart-uploads/</a></li>
+<li>Show HN: Call Santa – open-source real-time video calls with an AI Santa — <a href="https://callsantaclaus.app/">https://callsantaclaus.app/</a></li>
+<li>ItaliaCiv — <a href="https://italiaciv.it/">https://italiaciv.it/</a></li>
+<li>Open Source May Be More Important — <a href="https://blog.almaer.com/open-source-may-be-more-important-than-ever/">https://blog.almaer.com/open-source-may-be-more-important-than-ever/</a></li>
+<li>Amazon Ergo Open Source — <a href="https://twitter.com/jeffbezos/status/2127828099622695164">https://twitter.com/jeffbezos/status/2127828099622695164</a></li>
+<li>Polytoria Goes Open Source — <a href="https://blog.polytoria.com/polytoria-goes-open-source/">https://blog.polytoria.com/polytoria-goes-open-source/</a></li>
+<li>AI made open source fun again — <a href="https://ben.balter.com/2026/11/15/ai-made-open-source-fun-again/">https://ben.balter.com/2026/11/15/ai-made-open-source-fun-again/</a></li>
+</ul>
+<h2>Divers</h2>
+<ul>
+<li>ApkStart International — Projet Open Source Windows Android Runtime — <a href="https://www.reddit.com/r/opensource/comments/1y9usdk/apkstart_international_open_source_windows/">https://www.reddit.com/r/opensource/comments/1y9usdk/apkstart_international_open_source_windows/</a></li>
+<li>Quoting Josh Dunsterville — <a href="https://simonwillison.net/2026/Dec/1/josh-dunsterville/">https://simonwillison.net/2026/Dec/1/josh-dunsterville/</a></li>
+<li>Show HN: Open-Source Shadcn Chart Generator — <a href="https://github.com/ShadcnDeck/chartcn-shadcn-chart-generator">https://github.com/ShadcnDeck/chartcn-shadcn-chart-generator</a></li>
+<li>Show HN: Sample-incident-response-agent, open-source AI agent from AWS CIRT — <a href="https://github.com/aws-samples/sample-incident-response-agent">https://github.com/aws-samples/sample-incident-response-agent</a></li>
+<li>Mastodon 5.0 — <a href="https://blog.joinmastodon.org/2026/12/mastodon-5.0/">https://blog.joinmastodon.org/2026/12/mastodon-5.0/</a></li>
+<li>Show HN: Leaderboard of the most popular open-source developers and projects — <a href="https://git-star-ranking.com/">https://git-star-ranking.com/</a></li>
+<li>British government plans to require TV licence to watch Netflix, Disney+ — <a href="https://petition.parliament.uk/petitions/769762">https://petition.parliament.uk/petitions/769762</a></li>
+<li>The end of freelance web development — <a href="https://marcarea.com/weblog/2026/11/04/ai-and-me">https://marcarea.com/weblog/2026/11/04/ai-and-me</a></li>
+<li>A counterexample to the invariant subspace problem [pdf] — <a href="https://github.com/anthropics/formal-math/blob/main/isp-hilbert-spaces/paper.pdf">https://github.com/anthropics/formal-math/blob/main/isp-hilbert-spaces/paper.pdf</a></li>
+<li>German company sets its sights on super heavy rocket after historic launch — <a href="https://arstechnica.com/space/2026/12/germanys-isar-aerospace-unveils-plan-for-europes-first-super-heavy-rocket/">https://arstechnica.com/space/2026/12/germanys-isar-aerospace-unveils-plan-for-europes-first-super-heavy-rocket/</a></li>
+<li>Finding faster quantum algorithms with agents and formal verification — <a href="https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/">https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/</a></li>
+<li>Linux 7.5 To Introduce An In-Kernel QUIC Implementation — <a href="https://www.phoronix.com/news/Linux-7.5-Networking-QUIC">https://www.phoronix.com/news/Linux-7.5-Networking-QUIC</a></li>
+<li>Minimal dark mode styles for Hacker News — <a href="https://antonz.org/hn-dark-mode/">https://antonz.org/hn-dark-mode/</a></li>
+<li>Philip Emanuel Weidmann, author of Heretic, was found dead — <a href="https://twitter.com/intcyberdigest/status/2127476165279387681">https://twitter.com/intcyberdigest/status/2127476165279387681</a></li>
+<li>The cost of a story, and how it's gone since we removed the paywall — <a href="https://www.sltrib.com/annual-report-2026/">https://www.sltrib.com/annual-report-2026/</a></li>
+<li>Antigravity updates its Terms of Service — <a href="https://twitter.com/_mohansolo/status/2127598572006744189">https://twitter.com/_mohansolo/status/2127598572006744189</a></li>
+<li>The Moat Is Sinking — <a href="https://sharamp.com/personal/moat/">https://sharamp.com/personal/moat/</a></li>
+<li>Why is the keyboard and telephone numbers in a different order? (2020) — <a href="https://retrocomputing.stackexchange.com/questions/15611">https://retrocomputing.stackexchange.com/questions/15611</a></li>
+<li>Meta, TikTok, EU sponsoring AI tools to detect anti-Israel speech — <a href="https://thegrayzone.com/2026/11/28/meta-tiktok-eu-sponsoring-ai-tools-to-detect-anti-israel-speech/">https://thegrayzone.com/2026/11/28/meta-tiktok-eu-sponsoring-ai-tools-to-detect-anti-israel-speech/</a></li>
+<li>Stripe payment links that charge a buyer and deliver nothing — <a href="https://github.com/derbaroser-eng/stripe-delivery-audit">https://github.com/derbaroser-eng/stripe-delivery-audit</a></li>
+<li>Forbes 30 Under 30 Hall Of Shame — <a href="https://www.forbes.com/sites/alexyork/2026/11/29/30-under-30-hall-of-shame/">https://www.forbes.com/sites/alexyork/2026/11/29/30-under-30-hall-of-shame/</a></li>
+<li>Troupekit: Open-Source Rust Framework for LLM Agents That Resume After a Crash — <a href="https://troupekit.org">https://troupekit.org</a></li>
+<li>Show HN: Rotabell – Open-source, single-container on-call and alert escalation — <a href="https://github.com/hermes-lekkas/rotabell-oss">https://github.com/hermes-lekkas/rotabell-oss</a></li>
+<li>Show HN: Open-source governance gateway for MCP tool servers — <a href="https://github.com/controlisai/recall-mcp-gateway">https://github.com/controlisai/recall-mcp-gateway</a></li>
+<li>Scalaxy: Open-source distributed KV db in Common Lisp — <a href="https://github.com/scalaxy/scalaxy">https://github.com/scalaxy/scalaxy</a></li>
+<li>DDD-3.5.0 - Debugger GUI released — <a href="https://sourceware.org/pipermail/gdb/2026-December/052392.html">https://sourceware.org/pipermail/gdb/2026-December/052392.html</a></li>
+<li>Show HN: DevCatz – open-source local dev environment for Mac, Windows and Linux — <a href="https://github.com/catzoidhub/DevCatz">https://github.com/catzoidhub/DevCatz</a></li>
+<li>Show HN: Open-source (MIT) ATS-safe resume templates in .docx, MD, and text — <a href="https://github.com/poetsc/ats-resume-templates">https://github.com/poetsc/ats-resume-templates</a></li>
+<li>Show HN: Svrljig Auto Theft – an open-source browser game of my hometown — <a href="https://github.com/comanjoni/svrljig-auto-theft">https://github.com/comanjoni/svrljig-auto-theft</a></li>
+<li>Neural Lock Immersion System: Open-source architecture for biometric feedback lps — <a href="https://github.com/Ren23447/neural-lock-immersion-system">https://github.com/Ren23447/neural-lock-immersion-system</a></li>
+<li>Open-source time tracker for agencies, with a Harvest-compatible API — <a href="https://github.com/web-shredder/time-tracker">https://github.com/web-shredder/time-tracker</a></li>
+<li>Berkshire Hathaway confirme la disparition de Warren E. Buffett — <a href="https://www.businesswire.com/news/home/20261201817704/en/Berkshire-Hathaway-Announces-the-Passing-of-Warren-E.-Buffett-its-Chairman-Emeritus">https://www.businesswire.com/news/home/20261201817704/en/Berkshire-Hathaway-Announces-the-Passing-of-Warren-E.-Buffett-its-Chairman-Emeritus</a></li>
+<li>Laravel Go — <a href="https://github.com/laravel/go">https://github.com/laravel/go</a></li>
+<li>Aide à la théorie musicale pour les accords et les gammes — <a href="https://www.reddit.com/r/opensource/comments/1y9apz4/music_theory_helper_for_chord_and_scale/">https://www.reddit.com/r/opensource/comments/1y9apz4/music_theory_helper_for_chord_and_scale/</a></li>
+<li>Claude silently prevents security camera code from describing ethnicity, age — <a href="https://twitter.com/anorthwall/status/2127113022972088758">https://twitter.com/anorthwall/status/2127113022972088758</a></li>
+<li>Flipper One to ship with half the advertised RAM — <a href="https://www.reddit.com/r/flipperone/comments/1y9i0h1/flipper_one_8gb_shown_everywhere_4gb_delivered_im/">https://www.reddit.com/r/flipperone/comments/1y9i0h1/flipper_one_8gb_shown_everywhere_4gb_delivered_im/</a></li>
+<li>Take care redacting WebP images — <a href="https://octet-stream.net/b/scb/2026-11-29-take-care-redacting-webp-images.html">https://octet-stream.net/b/scb/2026-11-29-take-care-redacting-webp-images.html</a></li>
+<li>Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments — <a href="https://huggingface.co/blog/allenai/dr-tulu2">https://huggingface.co/blog/allenai/dr-tulu2</a></li>
+<li>FujiKit – Open-source Fujifilm X-series protocol spec, Swift SDK, and CLI — <a href="https://github.com/maam00/fujikit">https://github.com/maam00/fujikit</a></li>
+<li>Fluxer is a free, open-source Discord alternative — <a href="https://fluxer.com">https://fluxer.com</a></li>
+</ul>]]></content:encoded>
+</item>
 <item>
 <title>r/LovingOpenSourceAI — mercredi 2 décembre 2026</title>
 <link>https://opware2000.github.io/veille/editions/lovingopensourceai/2026-12-02.html</link>
