@@ -5,50 +5,7 @@
     <link>https://opware2000.github.io/veille/index.html</link>
     <description>Toutes les veilles de Nicolas réunies : Reddit, logiciel libre, IA, LaTeX, forge des communs numériques, éducation.</description>
     <language>fr</language>
-    <lastBuildDate>Thu, 03 Dec 2026 04:00:27 +0000</lastBuildDate>
-<item xmlns:ns0="http://purl.org/rss/1.0/modules/content/">
-<title>Veille r/LaTeX — dimanche 29 novembre 2026</title>
-<link>https://opware2000.github.io/veille/editions/latex/2026-11-29.html</link>
-<guid isPermaLink="false">latex-2026-11-29</guid>
-<pubDate>Sun, 29 Nov 2026 05:00:00 +0100</pubDate>
-<category>r/LaTeX</category>
-<description>&lt;h1&gt;Veille r/LaTeX — dimanche 29 novembre 2026&lt;/h1&gt;
-&lt;h2&gt;En bref&lt;/h2&gt;
-&lt;p&gt;Un débat sur la suffisance sémantique du balisage dans Typst soulève des questions de fond sur le rapport entre contenu et mise en forme. Le moteur zref-vario affiche une incompatibilité de référence avec TeX Live 2026 qu'il convient de surveiller si vous faites la montée. Aucun fil significatif n'est venu du subreddit r/LaTeX ni d'Overleaf aujourd'hui.&lt;/p&gt;
-&lt;h2&gt;Outils et applications nouveaux&lt;/h2&gt;
-&lt;p&gt;&lt;strong&gt;Lefko — Bloc-notes natif macOS pour le travail en bibliothèque de fichiers &lt;code&gt;.typ&lt;/code&gt;&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Lefko est une application macOS native présentée par l'utilisateur zacharyvixx sur le forum Typst. Elle vise un usage quotidien de type base de connaissances personnelles, où chaque note est un fichier texte brut au format Typst rangé dans un dossier, synchronisable par iCloud Drive ou Git. L'application s'appuie sur un noyau Rust embarqué qui invoque Typst en process interne — aucun appel CLI externe, aucune architecture Electron — ce qui assure une compilation incrémentale rapide.&lt;/p&gt;
-&lt;p&gt;Les points saillants concernent la navigation (&lt;code&gt;⌘P&lt;/code&gt;, palette de commandes &lt;code&gt;⇧⌘P&lt;/code&gt;), la conversion LaTeX-to-Typst en ligne lors de la frappe, un éditeur visuel de tableaux, ainsi que l'intégration Zotero / Better BibTeX pour la gestion bibliographique. La prévisualisation SVG incrémentale s'actualise bloc par bloc, et les liens entre notes survivent jusqu'à l'export PDF via le schéma &lt;code&gt;lefko://&lt;/code&gt;.&lt;/p&gt;
-&lt;p&gt;L'application est payante (aucun détail public sur le prix dans la présentation). Dépôt et informations : &lt;a href="https://forum.typst.app/t/lefko-a-native-macos-personal-knowledge-base-notes-app-built-on-typst/10316"&gt;forum.typst.app/t/10316&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Typst-xlatory — Flux de traduction sans perte entre Typst et les outils CAT&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;L'outil typst-xlatory, développé par MarcG et publié sous licence open source sur GitHub, propose un workflow de traduction aller-retour complet pour les projets multilingues rédigés en Typst. Il sépare le contenu de la mise en page et interconnecte Typst avec des outils professionnels de traduction assistée (OmegaT, Weblate, Crowdin).&lt;/p&gt;
-&lt;p&gt;Le processus se décline en trois étapes : extraction depuis les fichiers &lt;code&gt;.typ&lt;/code&gt; vers des fichiers Java &lt;code&gt;.properties&lt;/code&gt; conservant les étiquettes Typst comme clés stables, traduction dans l'environnement familier de l'outil CAT, puis reconstruction générant automatiquement les fichiers compilables pour toutes les langues cibles. Un fichier &lt;code&gt;docs.yaml&lt;/code&gt; permet de gérer les fonctions de mise en forme ignorées ou configurées. Des binaires précompilés pour Linux, Windows et macOS sont disponibles.&lt;/p&gt;
-&lt;p&gt;Dépôt GitHub : &lt;a href="https://github.com/marcwiki/typst-xlatory"&gt;github.com/marcwiki/typst-xlatory&lt;/a&gt; — Forum Typst : &lt;a href="https://forum.typst.app/t/typst-xlatory-lossless-round-trip-translation-workflow-for-typst-cat-tools-omegat-weblate-crowdin/10313"&gt;topic-10313&lt;/a&gt;&lt;/p&gt;
-&lt;h2&gt;Nouveautés et mises à jour&lt;/h2&gt;
-&lt;p&gt;Aucune annonce de version majeure de paquet, de distribution ou de moteur au cours de cette période.&lt;/p&gt;
-&lt;h2&gt;Astuces et gabarits réutilisables&lt;/h2&gt;
-&lt;p&gt;Aucune astuce nouvelle ce jour. Plusieurs discussions sur TeX — graphiques en hyperbole avec LuaDraw, diagrammes arborescents Forest, étiquetage pgfplots — posent des cas concrets mais leur traitement reste spécialisé et dépendant du contexte ; aucune solution généralisée n'a été retenue.&lt;/p&gt;
-&lt;h2&gt;Volume&lt;/h2&gt;
-&lt;p&gt;11 éléments lus dans les sources complémentaires (8 TeX Stack Exchange, 3 forum Typst), 3 retenus, 8 écartés, taux de rétention 27 %.&lt;/p&gt;</description>
-<ns0:encoded>&lt;h1&gt;Veille r/LaTeX — dimanche 29 novembre 2026&lt;/h1&gt;
-&lt;h2&gt;En bref&lt;/h2&gt;
-&lt;p&gt;Un débat sur la suffisance sémantique du balisage dans Typst soulève des questions de fond sur le rapport entre contenu et mise en forme. Le moteur zref-vario affiche une incompatibilité de référence avec TeX Live 2026 qu'il convient de surveiller si vous faites la montée. Aucun fil significatif n'est venu du subreddit r/LaTeX ni d'Overleaf aujourd'hui.&lt;/p&gt;
-&lt;h2&gt;Outils et applications nouveaux&lt;/h2&gt;
-&lt;p&gt;&lt;strong&gt;Lefko — Bloc-notes natif macOS pour le travail en bibliothèque de fichiers &lt;code&gt;.typ&lt;/code&gt;&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Lefko est une application macOS native présentée par l'utilisateur zacharyvixx sur le forum Typst. Elle vise un usage quotidien de type base de connaissances personnelles, où chaque note est un fichier texte brut au format Typst rangé dans un dossier, synchronisable par iCloud Drive ou Git. L'application s'appuie sur un noyau Rust embarqué qui invoque Typst en process interne — aucun appel CLI externe, aucune architecture Electron — ce qui assure une compilation incrémentale rapide.&lt;/p&gt;
-&lt;p&gt;Les points saillants concernent la navigation (&lt;code&gt;⌘P&lt;/code&gt;, palette de commandes &lt;code&gt;⇧⌘P&lt;/code&gt;), la conversion LaTeX-to-Typst en ligne lors de la frappe, un éditeur visuel de tableaux, ainsi que l'intégration Zotero / Better BibTeX pour la gestion bibliographique. La prévisualisation SVG incrémentale s'actualise bloc par bloc, et les liens entre notes survivent jusqu'à l'export PDF via le schéma &lt;code&gt;lefko://&lt;/code&gt;.&lt;/p&gt;
-&lt;p&gt;L'application est payante (aucun détail public sur le prix dans la présentation). Dépôt et informations : &lt;a href="https://forum.typst.app/t/lefko-a-native-macos-personal-knowledge-base-notes-app-built-on-typst/10316"&gt;forum.typst.app/t/10316&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Typst-xlatory — Flux de traduction sans perte entre Typst et les outils CAT&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;L'outil typst-xlatory, développé par MarcG et publié sous licence open source sur GitHub, propose un workflow de traduction aller-retour complet pour les projets multilingues rédigés en Typst. Il sépare le contenu de la mise en page et interconnecte Typst avec des outils professionnels de traduction assistée (OmegaT, Weblate, Crowdin).&lt;/p&gt;
-&lt;p&gt;Le processus se décline en trois étapes : extraction depuis les fichiers &lt;code&gt;.typ&lt;/code&gt; vers des fichiers Java &lt;code&gt;.properties&lt;/code&gt; conservant les étiquettes Typst comme clés stables, traduction dans l'environnement familier de l'outil CAT, puis reconstruction générant automatiquement les fichiers compilables pour toutes les langues cibles. Un fichier &lt;code&gt;docs.yaml&lt;/code&gt; permet de gérer les fonctions de mise en forme ignorées ou configurées. Des binaires précompilés pour Linux, Windows et macOS sont disponibles.&lt;/p&gt;
-&lt;p&gt;Dépôt GitHub : &lt;a href="https://github.com/marcwiki/typst-xlatory"&gt;github.com/marcwiki/typst-xlatory&lt;/a&gt; — Forum Typst : &lt;a href="https://forum.typst.app/t/typst-xlatory-lossless-round-trip-translation-workflow-for-typst-cat-tools-omegat-weblate-crowdin/10313"&gt;topic-10313&lt;/a&gt;&lt;/p&gt;
-&lt;h2&gt;Nouveautés et mises à jour&lt;/h2&gt;
-&lt;p&gt;Aucune annonce de version majeure de paquet, de distribution ou de moteur au cours de cette période.&lt;/p&gt;
-&lt;h2&gt;Astuces et gabarits réutilisables&lt;/h2&gt;
-&lt;p&gt;Aucune astuce nouvelle ce jour. Plusieurs discussions sur TeX — graphiques en hyperbole avec LuaDraw, diagrammes arborescents Forest, étiquetage pgfplots — posent des cas concrets mais leur traitement reste spécialisé et dépendant du contexte ; aucune solution généralisée n'a été retenue.&lt;/p&gt;
-&lt;h2&gt;Volume&lt;/h2&gt;
-&lt;p&gt;11 éléments lus dans les sources complémentaires (8 TeX Stack Exchange, 3 forum Typst), 3 retenus, 8 écartés, taux de rétention 27 %.&lt;/p&gt;</ns0:encoded>
-</item>
+    <lastBuildDate>Thu, 03 Dec 2026 04:20:26 +0000</lastBuildDate>
 <item xmlns:ns0="http://purl.org/rss/1.0/modules/content/">
 <title>Veille r/LovingOpenSourceAI — dimanche 29 novembre 2026</title>
 <link>https://opware2000.github.io/veille/editions/lovingopensourceai/2026-11-29.html</link>
@@ -9937,6 +9894,97 @@ Pack de calculatrices scientifiques, tableurs et logiciels mathématiques utilis
 &lt;p&gt;&lt;strong&gt;Un calendrier de l'Avent 2026 consacré à la cybersécurité&lt;/strong&gt; &lt;em&gt;(suite du 30 novembre)&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;Après l'annonce d'hier, la DRANE Bourgogne-Franche-Comté met en ligne son calendrier de l'Avent 2026, cette fois dédié à la cybersécurité. Chaque jour de décembre, il propose une ressource, un conseil ou une bonne pratique pour naviguer en toute sécurité sur le web. Le calendrier est consultable en pleine page depuis le site de la DRANE.&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://drne.region-academique-bourgogne-franche-comte.fr/calendrier-de-lavent-2026-special-cybersecurite/"&gt;https://drne.region-academique-bourgogne-franche-comte.fr/calendrier-de-lavent-2026-special-cybersecurite/&lt;/a&gt;&lt;/p&gt;</ns0:encoded>
+</item>
+<item xmlns:ns0="http://purl.org/rss/1.0/modules/content/">
+<title>r/ArtCraftAI — jeudi 3 décembre 2026</title>
+<link>https://opware2000.github.io/veille/editions/artcraft/2026-12-03.html</link>
+<guid isPermaLink="false">artcraft-2026-12-03</guid>
+<pubDate>Thu, 03 Dec 2026 05:02:09 +0100</pubDate>
+<category>r/ArtCraftAI</category>
+<description>&lt;h1&gt;r/ArtCraftAI — jeudi 3 décembre 2026&lt;/h1&gt;
+&lt;h2&gt;Essentiel&lt;/h2&gt;
+&lt;p&gt;&lt;em&gt;L'essentiel de cette édition porte sur le projet ArtCraft, sa suite logicielle et les échanges de sa communauté.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;VectorCraft perturbé après la refactorisation&lt;/strong&gt; &lt;em&gt;(suite du 2 décembre)&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;Un utilisateur se demande s'il faut ouvrir un ticket par bogue ou tout regrouper, après la mise à jour de refactorisation qui a cassé plusieurs fonctions de VectorCraft. Il cite notamment la touche « X », censée échanger la couleur de trait actif et de remplissage, qui ne répond plus. Le fil sert aussi de rappel sur la procédure de signalement à privilégier.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.reddit.com/r/ArtCraftAI/comments/1ya8spc/how_do_i_report_multiple_issues/"&gt;https://www.reddit.com/r/ArtCraftAI/comments/1ya8spc/how_do_i_report_multiple_issues/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Feather 3D, une demande de portage&lt;/strong&gt; &lt;em&gt;(suite du 2 décembre)&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;L'application iOS Feather 3D, qui permet de dessiner en 2D dans un espace 3D, suscite l'envie d'un équivalent dans la suite ArtCraft. Son auteur la juge « magique » mais regrette qu'elle soit réservée à iOS et demande un « FeatherCraft ».&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.reddit.com/r/ArtCraftAI/comments/1y9g8p2/feather_3d_vibecoded/"&gt;https://www.reddit.com/r/ArtCraftAI/comments/1y9g8p2/feather_3d_vibecoded/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Les logos, suite du fil de la veille&lt;/strong&gt; &lt;em&gt;(suite du 2 décembre)&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;Après le post de la veille sur des logos générés par IA et la place des animaux dans les icônes, un utilisateur relaie des inspirations pour qui voudrait proposer de nouvelles icônes aux créateurs.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.reddit.com/r/ArtCraftAI/comments/1y9b8mk/so_that_post_about_the_logos_yesterday_i_show_an/"&gt;https://www.reddit.com/r/ArtCraftAI/comments/1y9b8mk/so_that_post_about_the_logos_yesterday_i_show_an/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Directory Opus, une version gratuite réclamée&lt;/strong&gt; &lt;em&gt;(suite du 2 décembre)&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;Sur le forum, un utilisateur souhaite voir arriver une version gratuite de Directory Opus, qu'il présente comme le meilleur gestionnaire de fichiers pour Windows.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.reddit.com/r/ArtCraftAI/comments/1ya5wil/dopus/"&gt;https://www.reddit.com/r/ArtCraftAI/comments/1ya5wil/dopus/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;En bref&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Pas de bouton « installer » pour les versions nocturnes dans le lanceur (Windows) — &lt;a href="https://www.reddit.com/r/ArtCraftAI/comments/1yagtqe/no_install_button_for_nightly_builds_in_launcher/"&gt;https://www.reddit.com/r/ArtCraftAI/comments/1yagtqe/no_install_button_for_nightly_builds_in_launcher/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Juste un grand merci, ArtCraft. — &lt;a href="https://www.reddit.com/r/ArtCraftAI/comments/1ya7lj0/apenas_um_muito_obridado_artcraft/"&gt;https://www.reddit.com/r/ArtCraftAI/comments/1ya7lj0/apenas_um_muito_obridado_artcraft/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Craft Anything : ça serait tellement intéressant d'avoir une version Android de cette application, connecté à un agent sur son système android. — &lt;a href="https://www.reddit.com/r/ArtCraftAI/comments/1y9wxf8/craft_anything_%C3%A7a_serait_tellement_int%C3%A9ressant/"&gt;https://www.reddit.com/r/ArtCraftAI/comments/1y9wxf8/craft_anything_%C3%A7a_serait_tellement_int%C3%A9ressant/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Pourquoi FilmCraft ne prend-il pas en charge le sous-titrage automatique sur l'appareil comme Concat ? — &lt;a href="https://www.reddit.com/r/ArtCraftAI/comments/1y9k4za/why_doesnt_filmcraft_support_ondevice/"&gt;https://www.reddit.com/r/ArtCraftAI/comments/1y9k4za/why_doesnt_filmcraft_support_ondevice/&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Divers&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Y a-t-il des versions alternatives de Sketchup ? — &lt;a href="https://www.reddit.com/r/ArtCraftAI/comments/1ya01ct/is_there_any_alternative_versions_of_sketchup/"&gt;https://www.reddit.com/r/ArtCraftAI/comments/1ya01ct/is_there_any_alternative_versions_of_sketchup/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Plugins dans Artcraft — &lt;a href="https://www.reddit.com/r/ArtCraftAI/comments/1yabf1m/plugins_no_artcraft/"&gt;https://www.reddit.com/r/ArtCraftAI/comments/1yabf1m/plugins_no_artcraft/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Et Altium alors ? L'application de mise en page de PCB ? — &lt;a href="https://www.reddit.com/r/ArtCraftAI/comments/1y9sjud/what_about_altium_the_pcb_layout_application/"&gt;https://www.reddit.com/r/ArtCraftAI/comments/1y9sjud/what_about_altium_the_pcb_layout_application/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Visual Pour Pro Craft — &lt;a href="https://www.reddit.com/r/ArtCraftAI/comments/1y9zvbg/visual_for_pro_craft/"&gt;https://www.reddit.com/r/ArtCraftAI/comments/1y9zvbg/visual_for_pro_craft/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Changer la police dans les applications — &lt;a href="https://www.reddit.com/r/ArtCraftAI/comments/1ya9wp6/change_font_in_apps/"&gt;https://www.reddit.com/r/ArtCraftAI/comments/1ya9wp6/change_font_in_apps/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Peut-on avoir une alternative à Goodnotes... s'il vous plaît — &lt;a href="https://www.reddit.com/r/ArtCraftAI/comments/1ya9gzl/can_we_have_goodnotes_alternativepls/"&gt;https://www.reddit.com/r/ArtCraftAI/comments/1ya9gzl/can_we_have_goodnotes_alternativepls/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Pourquoi les effets de copie ne sont pas en cours de traitement / planifiés ? — &lt;a href="https://www.reddit.com/r/ArtCraftAI/comments/1ya9ywq/why_copying_effects_is_not_getting_worked/"&gt;https://www.reddit.com/r/ArtCraftAI/comments/1ya9ywq/why_copying_effects_is_not_getting_worked/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;IDE de programmation — &lt;a href="https://www.reddit.com/r/ArtCraftAI/comments/1y9ezkg/programmer_ide/"&gt;https://www.reddit.com/r/ArtCraftAI/comments/1y9ezkg/programmer_ide/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;😲 — &lt;a href="https://www.reddit.com/r/ArtCraftAI/comments/1y9e83m/_/"&gt;https://www.reddit.com/r/ArtCraftAI/comments/1y9e83m/_/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Anicraft : pas de version web — &lt;a href="https://www.reddit.com/r/ArtCraftAI/comments/1y91kmh/anicraft_no_web_version/"&gt;https://www.reddit.com/r/ArtCraftAI/comments/1y91kmh/anicraft_no_web_version/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Le lien dynamique entre les applications ArtCraft est-il quelque chose que d'autres aimeraient voir ? — &lt;a href="https://www.reddit.com/r/ArtCraftAI/comments/1y928el/is_dynamic_linking_between_artcraft_apps/"&gt;https://www.reddit.com/r/ArtCraftAI/comments/1y928el/is_dynamic_linking_between_artcraft_apps/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Les applications Artcraft ont disparu de mon PC — &lt;a href="https://www.reddit.com/r/ArtCraftAI/comments/1y93xfc/artcraft_apps_disappeared_from_my_pc/"&gt;https://www.reddit.com/r/ArtCraftAI/comments/1y93xfc/artcraft_apps_disappeared_from_my_pc/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;[EFFECT CRAFT PLUGINS ] Je veux juste partager mes plugins de simulation de gravité et de typeflow — &lt;a href="https://www.reddit.com/r/ArtCraftAI/comments/1yab12p/effect_craft_plugins_i_just_wanna_drop_my_gravity/"&gt;https://www.reddit.com/r/ArtCraftAI/comments/1yab12p/effect_craft_plugins_i_just_wanna_drop_my_gravity/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;j'ai ce problème dans craft anything. savez-vous quel est le problème ? — &lt;a href="https://www.reddit.com/r/ArtCraftAI/comments/1y8ytyu/tengo_este_problema_en_craft_anything_saben_cual/"&gt;https://www.reddit.com/r/ArtCraftAI/comments/1y8ytyu/tengo_este_problema_en_craft_anything_saben_cual/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;DriveCraft: un client open source OneDrive/Dropbox/iCloud inspiré par les applications Craft — &lt;a href="https://www.reddit.com/r/ArtCraftAI/comments/1y9aywo/drivecraft_an_open_source_onedrivedropboxicloud/"&gt;https://www.reddit.com/r/ArtCraftAI/comments/1y9aywo/drivecraft_an_open_source_onedrivedropboxicloud/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;que diriez-vous de CUDA ? — &lt;a href="https://www.reddit.com/r/ArtCraftAI/comments/1y9fetv/how_about_cuda/"&gt;https://www.reddit.com/r/ArtCraftAI/comments/1y9fetv/how_about_cuda/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Quand Logic Pro sera-t-il open source sur Linux ? 🎶 — &lt;a href="https://www.reddit.com/r/ArtCraftAI/comments/1y97d94/when_logic_pro_open_source_on_linux/"&gt;https://www.reddit.com/r/ArtCraftAI/comments/1y97d94/when_logic_pro_open_source_on_linux/&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+<ns0:encoded>&lt;h1&gt;r/ArtCraftAI — jeudi 3 décembre 2026&lt;/h1&gt;
+&lt;h2&gt;Essentiel&lt;/h2&gt;
+&lt;p&gt;&lt;em&gt;L'essentiel de cette édition porte sur le projet ArtCraft, sa suite logicielle et les échanges de sa communauté.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;VectorCraft perturbé après la refactorisation&lt;/strong&gt; &lt;em&gt;(suite du 2 décembre)&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;Un utilisateur se demande s'il faut ouvrir un ticket par bogue ou tout regrouper, après la mise à jour de refactorisation qui a cassé plusieurs fonctions de VectorCraft. Il cite notamment la touche « X », censée échanger la couleur de trait actif et de remplissage, qui ne répond plus. Le fil sert aussi de rappel sur la procédure de signalement à privilégier.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.reddit.com/r/ArtCraftAI/comments/1ya8spc/how_do_i_report_multiple_issues/"&gt;https://www.reddit.com/r/ArtCraftAI/comments/1ya8spc/how_do_i_report_multiple_issues/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Feather 3D, une demande de portage&lt;/strong&gt; &lt;em&gt;(suite du 2 décembre)&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;L'application iOS Feather 3D, qui permet de dessiner en 2D dans un espace 3D, suscite l'envie d'un équivalent dans la suite ArtCraft. Son auteur la juge « magique » mais regrette qu'elle soit réservée à iOS et demande un « FeatherCraft ».&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.reddit.com/r/ArtCraftAI/comments/1y9g8p2/feather_3d_vibecoded/"&gt;https://www.reddit.com/r/ArtCraftAI/comments/1y9g8p2/feather_3d_vibecoded/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Les logos, suite du fil de la veille&lt;/strong&gt; &lt;em&gt;(suite du 2 décembre)&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;Après le post de la veille sur des logos générés par IA et la place des animaux dans les icônes, un utilisateur relaie des inspirations pour qui voudrait proposer de nouvelles icônes aux créateurs.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.reddit.com/r/ArtCraftAI/comments/1y9b8mk/so_that_post_about_the_logos_yesterday_i_show_an/"&gt;https://www.reddit.com/r/ArtCraftAI/comments/1y9b8mk/so_that_post_about_the_logos_yesterday_i_show_an/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Directory Opus, une version gratuite réclamée&lt;/strong&gt; &lt;em&gt;(suite du 2 décembre)&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;Sur le forum, un utilisateur souhaite voir arriver une version gratuite de Directory Opus, qu'il présente comme le meilleur gestionnaire de fichiers pour Windows.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.reddit.com/r/ArtCraftAI/comments/1ya5wil/dopus/"&gt;https://www.reddit.com/r/ArtCraftAI/comments/1ya5wil/dopus/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;En bref&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Pas de bouton « installer » pour les versions nocturnes dans le lanceur (Windows) — &lt;a href="https://www.reddit.com/r/ArtCraftAI/comments/1yagtqe/no_install_button_for_nightly_builds_in_launcher/"&gt;https://www.reddit.com/r/ArtCraftAI/comments/1yagtqe/no_install_button_for_nightly_builds_in_launcher/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Juste un grand merci, ArtCraft. — &lt;a href="https://www.reddit.com/r/ArtCraftAI/comments/1ya7lj0/apenas_um_muito_obridado_artcraft/"&gt;https://www.reddit.com/r/ArtCraftAI/comments/1ya7lj0/apenas_um_muito_obridado_artcraft/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Craft Anything : ça serait tellement intéressant d'avoir une version Android de cette application, connecté à un agent sur son système android. — &lt;a href="https://www.reddit.com/r/ArtCraftAI/comments/1y9wxf8/craft_anything_%C3%A7a_serait_tellement_int%C3%A9ressant/"&gt;https://www.reddit.com/r/ArtCraftAI/comments/1y9wxf8/craft_anything_%C3%A7a_serait_tellement_int%C3%A9ressant/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Pourquoi FilmCraft ne prend-il pas en charge le sous-titrage automatique sur l'appareil comme Concat ? — &lt;a href="https://www.reddit.com/r/ArtCraftAI/comments/1y9k4za/why_doesnt_filmcraft_support_ondevice/"&gt;https://www.reddit.com/r/ArtCraftAI/comments/1y9k4za/why_doesnt_filmcraft_support_ondevice/&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Divers&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Y a-t-il des versions alternatives de Sketchup ? — &lt;a href="https://www.reddit.com/r/ArtCraftAI/comments/1ya01ct/is_there_any_alternative_versions_of_sketchup/"&gt;https://www.reddit.com/r/ArtCraftAI/comments/1ya01ct/is_there_any_alternative_versions_of_sketchup/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Plugins dans Artcraft — &lt;a href="https://www.reddit.com/r/ArtCraftAI/comments/1yabf1m/plugins_no_artcraft/"&gt;https://www.reddit.com/r/ArtCraftAI/comments/1yabf1m/plugins_no_artcraft/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Et Altium alors ? L'application de mise en page de PCB ? — &lt;a href="https://www.reddit.com/r/ArtCraftAI/comments/1y9sjud/what_about_altium_the_pcb_layout_application/"&gt;https://www.reddit.com/r/ArtCraftAI/comments/1y9sjud/what_about_altium_the_pcb_layout_application/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Visual Pour Pro Craft — &lt;a href="https://www.reddit.com/r/ArtCraftAI/comments/1y9zvbg/visual_for_pro_craft/"&gt;https://www.reddit.com/r/ArtCraftAI/comments/1y9zvbg/visual_for_pro_craft/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Changer la police dans les applications — &lt;a href="https://www.reddit.com/r/ArtCraftAI/comments/1ya9wp6/change_font_in_apps/"&gt;https://www.reddit.com/r/ArtCraftAI/comments/1ya9wp6/change_font_in_apps/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Peut-on avoir une alternative à Goodnotes... s'il vous plaît — &lt;a href="https://www.reddit.com/r/ArtCraftAI/comments/1ya9gzl/can_we_have_goodnotes_alternativepls/"&gt;https://www.reddit.com/r/ArtCraftAI/comments/1ya9gzl/can_we_have_goodnotes_alternativepls/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Pourquoi les effets de copie ne sont pas en cours de traitement / planifiés ? — &lt;a href="https://www.reddit.com/r/ArtCraftAI/comments/1ya9ywq/why_copying_effects_is_not_getting_worked/"&gt;https://www.reddit.com/r/ArtCraftAI/comments/1ya9ywq/why_copying_effects_is_not_getting_worked/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;IDE de programmation — &lt;a href="https://www.reddit.com/r/ArtCraftAI/comments/1y9ezkg/programmer_ide/"&gt;https://www.reddit.com/r/ArtCraftAI/comments/1y9ezkg/programmer_ide/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;😲 — &lt;a href="https://www.reddit.com/r/ArtCraftAI/comments/1y9e83m/_/"&gt;https://www.reddit.com/r/ArtCraftAI/comments/1y9e83m/_/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Anicraft : pas de version web — &lt;a href="https://www.reddit.com/r/ArtCraftAI/comments/1y91kmh/anicraft_no_web_version/"&gt;https://www.reddit.com/r/ArtCraftAI/comments/1y91kmh/anicraft_no_web_version/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Le lien dynamique entre les applications ArtCraft est-il quelque chose que d'autres aimeraient voir ? — &lt;a href="https://www.reddit.com/r/ArtCraftAI/comments/1y928el/is_dynamic_linking_between_artcraft_apps/"&gt;https://www.reddit.com/r/ArtCraftAI/comments/1y928el/is_dynamic_linking_between_artcraft_apps/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Les applications Artcraft ont disparu de mon PC — &lt;a href="https://www.reddit.com/r/ArtCraftAI/comments/1y93xfc/artcraft_apps_disappeared_from_my_pc/"&gt;https://www.reddit.com/r/ArtCraftAI/comments/1y93xfc/artcraft_apps_disappeared_from_my_pc/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;[EFFECT CRAFT PLUGINS ] Je veux juste partager mes plugins de simulation de gravité et de typeflow — &lt;a href="https://www.reddit.com/r/ArtCraftAI/comments/1yab12p/effect_craft_plugins_i_just_wanna_drop_my_gravity/"&gt;https://www.reddit.com/r/ArtCraftAI/comments/1yab12p/effect_craft_plugins_i_just_wanna_drop_my_gravity/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;j'ai ce problème dans craft anything. savez-vous quel est le problème ? — &lt;a href="https://www.reddit.com/r/ArtCraftAI/comments/1y8ytyu/tengo_este_problema_en_craft_anything_saben_cual/"&gt;https://www.reddit.com/r/ArtCraftAI/comments/1y8ytyu/tengo_este_problema_en_craft_anything_saben_cual/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;DriveCraft: un client open source OneDrive/Dropbox/iCloud inspiré par les applications Craft — &lt;a href="https://www.reddit.com/r/ArtCraftAI/comments/1y9aywo/drivecraft_an_open_source_onedrivedropboxicloud/"&gt;https://www.reddit.com/r/ArtCraftAI/comments/1y9aywo/drivecraft_an_open_source_onedrivedropboxicloud/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;que diriez-vous de CUDA ? — &lt;a href="https://www.reddit.com/r/ArtCraftAI/comments/1y9fetv/how_about_cuda/"&gt;https://www.reddit.com/r/ArtCraftAI/comments/1y9fetv/how_about_cuda/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Quand Logic Pro sera-t-il open source sur Linux ? 🎶 — &lt;a href="https://www.reddit.com/r/ArtCraftAI/comments/1y97d94/when_logic_pro_open_source_on_linux/"&gt;https://www.reddit.com/r/ArtCraftAI/comments/1y97d94/when_logic_pro_open_source_on_linux/&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</ns0:encoded>
 </item>
   </channel>
 </rss>
