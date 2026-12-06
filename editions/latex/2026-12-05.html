@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Veille LaTeX — 5 décembre 2026</title>
+<style>
+body{max-width:46rem;margin:2rem auto;padding:0 1rem;font:1.05rem/1.6 system-ui,-apple-system,sans-serif;color:#222}
+h1{font-size:1.8rem;line-height:1.2;margin-bottom:.3rem}
+.meta{color:#666;font-size:.9rem}
+h2{margin-top:2.2rem;border-bottom:1px solid #ddd;padding-bottom:.3rem}
+h3{font-size:1.15rem;margin-bottom:.2rem}
+article{margin:1.3rem 0}
+.source{color:#666;font-size:.85rem;font-style:italic;margin-top:.3rem}
+ul.breves li{margin:.25rem 0}
+a{color:#0b57d0;text-decoration:none}
+a:hover{text-decoration:underline}
+</style>
+</head>
+<body>
+<h1>Veille LaTeX — 5 décembre 2026</h1>
+<p class="meta">Fenêtre du 3 décembre 2026 au 5 décembre 2026 · 73 éléments, dont 5 développés.</p>
+<section>
+<h2>À la une</h2>
+<article>
+<h3><a href="https://github.com/weavon/weavon">Show HN : Weavon, 99,93 % de Pandoc en 9,3 Mo de Rust, 15 à 50 fois plus rapide, PDF sans TeX</a></h3>
+<p>Un développeur publie Weavon, un remplaçant direct de Pandoc 3.13 écrit en Rust sûr. Là où Pandoc pèse 195 Mo et réclame TeX Live pour produire un PDF, Weavon tient dans un binaire unique de 9,3 Mo, sans dépendance au-delà de libSystem. Il prend en charge les 52 formats d&#x27;entrée et 77 formats de sortie de Pandoc 3.13, Lua 5.4.8, LPeg, citeproc et 194 langages de coloration, et retrouve 65 891 des 65 937 tests de référence (99,93 %), les 46 écarts restants étant volontaires. Sur des tests de 1 Mo, il est 15,3 à 49,7 fois plus rapide avec une mémoire 5,6 à 19,2 fois plus faible. La version 0.2.0 ajoute un moteur PDF pur Rust (sous-ensembles de polices Unicode, mathématiques TeX, SVG, PDF/A et PDF/UA), des aller-retours DOCX et PPTX sans perte, des filtres WebAssembly, des serveurs LSP et MCP et un aperçu en direct.</p>
+<p class="source">Source : r/LaTeX</p>
+</article>
+<article>
+<h3><a href="https://tex.stackexchange.com/questions/66737/how-to-make-rowfont-from-tabu-package-overlay-specification-aware-in-beamer">Rendre \rowfont (paquet tabu) sensible aux spécifications d&#x27;overlay dans beamer</a></h3>
+<p>Dans une présentation beamer, un utilisateur veut mettre en évidence des lignes de tableau successivement, et pas forcément dans l&#x27;ordre des lignes, à l&#x27;aide des spécifications d&#x27;overlay. Il emploie un environnement tabu avec des colonnes de type dcolumn et la commande \rowfont pour colorer toute une ligne sans répéter la couleur dans chaque cellule. En suivant la section 9.6.1 du guide beamer, il tente de rendre \rowfont{\dcolcolor{...}} sensible aux overlays sans obtenir le résultat voulu, et même \rowfont{...} seul provoque une erreur.</p>
+<p class="source">Source : TeX StackExchange</p>
+</article>
+<article>
+<h3><a href="https://forum.typst.app/t/snippet-latex-cancelto-for-typst/10336">Extrait : \cancelto de LaTeX pour Typst</a></h3>
+<p>Un extrait reproduit dans Typst la commande \cancelto de LaTeX, qui barre une expression et place la valeur de remplacement au-dessus de la flèche. La fonction cancelto expose plusieurs paramètres (fill, stroke, head-size, label-offset, label-gap, label-scale, block, extra-pad) et s&#x27;appuie sur context et measure pour positionner l&#x27;étiquette. Elle fonctionne par défaut dans les équations en bloc ; en mode en ligne, il faut passer block: #false en présence d&#x27;une fraction, d&#x27;une limite ou d&#x27;une somme. L&#x27;auteur signale aussi l&#x27;option extra-pad: #false.</p>
+<p class="source">Source : Forum Typst</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/LaTeX/comments/1ybynjm/moonlitflow_visual_latex_writing_platform_with_ai/">MoonlitFlow, plateforme d&#x27;écriture LaTeX visuelle avec IA, Overleaf + IA</a></h3>
+<p>MoonlitFlow se présente comme un espace de travail unique réunissant édition visuelle de LaTeX, aperçu PDF en direct, outils de recherche et rédaction académique assistée par IA. Le constat de départ : passer sans cesse d&#x27;un éditeur LaTeX à l&#x27;aperçu, à la recherche bibliographique, aux gestionnaires de références et aux outils d&#x27;IA interrompt le travail et rend difficile de voir l&#x27;effet d&#x27;une modification dans le manuscrit final. La plateforme vise aussi les chercheurs qui découvrent LaTeX et les collaborateurs souhaitant corriger une page mise en forme sans apprendre la source, avec contrôle grammatical et corrections en un clic. L&#x27;édition visuelle dite Wordex conserve la source LaTeX accessible sous le document formaté.</p>
+<p class="source">Source : r/LaTeX</p>
+</article>
+</section>
+<section>
+<h2>LaTeX</h2>
+<article>
+<h3><a href="https://tex.stackexchange.com/questions/770389/biblatex-chicago-removing-unnecessary-commas">biblatex-chicago : supprimer des virgules superflues</a></h3>
+<p>Un exemple minimal avec biblatex-chicago en mode authordate et backend biber produit, dans la bibliographie, deux virgules que l&#x27;auteur juge inutiles. La première suit le nom du dernier auteur de la première référence et apparaît dans toutes les entrées ; la seconde précède le « and » lorsqu&#x27;une entrée compte deux auteurs, comme dans la dernière référence de l&#x27;exemple. La question demande comment les supprimer.</p>
+<p class="source">Source : TeX StackExchange</p>
+</article>
+<article>
+<h3><a href="https://tex.stackexchange.com/questions/770373/tikz-diagram-for-ficks-first-law-anisotropic-diffusion">Diagramme TikZ pour la première loi de Fick (diffusion anisotrope)</a></h3>
+<p>Un utilisateur cherche à illustrer en TikZ l&#x27;interprétation géométrique de la première loi de Fick dans un milieu anisotrope, q = −D∇c. Le diagramme doit montrer le gradient de concentration orthogonal aux surfaces isoconcentration et le flux diffusif, orienté vers les concentrations faibles, dévié de −∇c par l&#x27;anisotropie du tenseur de diffusion.</p>
+<p class="source">Source : TeX StackExchange</p>
+</article>
+<article>
+<h3><a href="https://www.ctan.org/ctan-ann/id/53b0769e-166f-6b26-6e66-7514a2cec7e0@ctan.org">Nouveau sur CTAN : transcript</a></h3>
+<p>Jürgen Spitzmüller publie transcript 1.0 sous licence LPPL 1.3, pour composer des transcriptions de conversations telles qu&#x27;elles sont utilisées en analyse conversationnelle et en linguistique interactionnelle. Le paquet fournit un environnement et des macros d&#x27;aide, avec une interface proche de tabbing pour aligner les tours de parole.</p>
+<p class="source">Source : CTAN</p>
+</article>
+<article>
+<h3><a href="https://www.ctan.org/ctan-ann/id/axRFSYNKIL7CHNdh@prptp">Mise à jour CTAN : dfg-crc</a></h3>
+<p>Lukas C. Bossert publie dfg-crc 0.5.0 (4 décembre 2026, LPPL 1.3c), consacré aux propositions et CV des centres de recherche collaborative de la DFG. La version ajoute un arrondi optionnel à la centaine d&#x27;euros par entrée de financement ou sur le total, permet de fixer les tarifs d&#x27;hébergement animal par entrée et distingue les valeurs manquantes des zéros dans les effectifs et les coûts.</p>
+<p class="source">Source : CTAN</p>
+</article>
+<article>
+<h3><a href="https://www.ctan.org/ctan-ann/id/b3e4508e-9a90-035f-6afa-ac95a113cc64@ctan.org">Mise à jour CTAN : mtp2otf</a></h3>
+<p>mtp2otf 2.0 (licence 0BSD), de Mizuki Sato, convertit les polices MathTime Professional 2 en polices OpenType MATH natives et abandonne les crénages GPOS par paire. Les crénages des fichiers TFM d&#x27;origine sont désormais intégrés aux largeurs et aux approches des glyphes, pour un espacement identique dans tous les moteurs, XeLaTeX et Typst compris.</p>
+<p class="source">Source : CTAN</p>
+</article>
+<article>
+<h3><a href="https://www.ctan.org/ctan-ann/id/0c022567-fef7-435a-1798-a3fd1a6aa079@ctan.org">Nouveau sur CTAN : media9nf</a></h3>
+<p>Gonçalo Pena publie media9nf 0.2.0 (4 décembre 2026, LPPL 1.3c), pour intégrer de la vidéo et de l&#x27;audio dans un PDF sans Flash. Le paquet conserve les commandes et la plupart des options de media9, mais embarque les médias directement dans le fichier.</p>
+<p class="source">Source : CTAN</p>
+</article>
+<article>
+<h3><a href="https://www.ctan.org/ctan-ann/id/axQ3UGVpZhj5NNuP@prptp">Mise à jour CTAN : tcolorbox</a></h3>
+<p>Thomas F. Sturm publie tcolorbox 6.11.0 (4 décembre 2026, LPPL 1.3), pour les cadres colorés et les exemples ou théorèmes. La bibliothèque breakable ajoute le support de XeTeX à use color stack, via les spéciaux de pile de couleurs de xdvipdfmx.</p>
+<p class="source">Source : CTAN</p>
+</article>
+<article>
+<h3><a href="https://tex.stackexchange.com/questions/601620/consistent-biblatex-citation-numbering-when-using-subfiles">Numérotation des citations biblatex cohérente avec subfiles</a></h3>
+<p>Un utilisateur découpe son projet avec subfiles et souhaite une bibliographie unique, avec des numéros de citation identiques qu&#x27;il compile le document entier ou seulement une partie. Son fichier principal combine subfiles, biblatex en sorting=none et \printbibliography, mais la numérotation varie selon la compilation.</p>
+<p class="source">Source : TeX StackExchange</p>
+</article>
+<article>
+<h3><a href="https://www.ctan.org/ctan-ann/id/5e9b0a3a-dd9c-41a8-b69c-234795b546f9@ctan.org">Mise à jour CTAN : lisnoti</a></h3>
+<p>Tim Gordon publie lisnoti 2.008 (licence OFL), une police sans empattement pour le texte et les mathématiques, contre 2.006 pour la version CTAN précédente.</p>
+<p class="source">Source : CTAN</p>
+</article>
+<article>
+<h3><a href="https://www.ctan.org/ctan-ann/id/a20f4fb59d13a2b4@hogwart">Mise à jour CTAN : gyoudori</a></h3>
+<p>Yuwsuke Kieda publie gyoudori 20261204.0 (licence MIT), pour le placement sur la grille de lignes des titres, des mathématiques hors texte et des flottants en composition japonaise. La nouvelle option displaymathbreak coupe les mathématiques hors texte à leurs retours à la ligne et place chaque ligne par gyou-dori, de sorte que colonnes et pages peuvent se couper entre les lignes tout en restant sur la grille ; un hook gyoudori/place permet de combiner le paquet avec d&#x27;autres.</p>
+<p class="source">Source : CTAN</p>
+</article>
+<article>
+<h3><a href="https://www.ctan.org/ctan-ann/id/axQ3kR-qU_wlFSOa@prptp">Mise à jour CTAN : UniPersian</a></h3>
+<p>Amer Amikhteh publie UniPersian 1.0.0 (4 décembre 2026, LPPL 1.3c), première version stable et évolution majeure de la 0.3.0. Le paquet compose le persan avec LaTeX, LuaLaTeX et XeLaTeX via BabelBidi.</p>
+<p class="source">Source : CTAN</p>
+</article>
+<article>
+<h3><a href="https://tex.stackexchange.com/questions/770364/whats-the-final-consensus-on-ai-generated-latex-tools-which-one-should-i-use">Quel consensus final sur les outils LaTeX générés par IA, et lequel utiliser ?</a></h3>
+<p>L&#x27;auteur d&#x27;une question sur TeX Stack Exchange s&#x27;agace de la multiplication des messages présentant des outils LaTeX « clairement générés par IA », sur r/latex comme sur le site, au rythme d&#x27;un nouveau par semaine. Son principal reproche n&#x27;est pas l&#x27;usage de l&#x27;IA mais l&#x27;ignorance des besoins de la communauté et de l&#x27;écosystème TeX/LaTeX actuel, qui conduit à proposer des outils absurdes ; il estime que ces messages ne devraient pas être autorisés.</p>
+<p class="source">Source : TeX StackExchange</p>
+</article>
+<article>
+<h3><a href="https://www.ctan.org/ctan-ann/id/a20f4fbfb055fd02@hogwart">Mise à jour CTAN : ncolumn</a></h3>
+<p>Munehiro Yamamoto publie ncolumn 0.4 (4 décembre 2026, LPPL 1.3c), qui gère N colonnes à la manière de twocolumn avec du matériel sur toute la largeur. La version règle l&#x27;usage de tcbpagefootnote dans les deux ordres de chargement, pour que les notes d&#x27;un cadre placé dans un flottant ou un autre élément pleine largeur fonctionnent avec \tcbset{page footnote}.</p>
+<p class="source">Source : CTAN</p>
+</article>
+<article>
+<h3><a href="https://www.ctan.org/ctan-ann/id/a20f4fc8eb20b4df@hogwart">Mise à jour CTAN : BabelBidi</a></h3>
+<p>Amer Amikhteh publie BabelBidi 1.3.2 (4 décembre 2026, LPPL 1.3c), extension du support bidirectionnel de babel. La version corrige la mise à l&#x27;échelle des petits éléments de texte dans les logos des moteurs TeX, afin de préserver leurs proportions aux différentes tailles de police.</p>
+<p class="source">Source : CTAN</p>
+</article>
+<article>
+<h3><a href="https://www.ctan.org/ctan-ann/id/a20f4fba1c1f73b6@hogwart">Mise à jour CTAN : tcbpagefootnote</a></h3>
+<p>Munehiro Yamamoto publie tcbpagefootnote 1.8 (4 décembre 2026, LPPL 1.3c), pour les notes de bas de page depuis l&#x27;intérieur d&#x27;un tcolorbox. La version traite les flottants et les cadres imbriqués : un cadre dont le texte de note ne peut atteindre la page reçoit alors les notes du cadre, comme avec « page footnote=false ».</p>
+<p class="source">Source : CTAN</p>
+</article>
+<article>
+<h3><a href="https://www.ctan.org/ctan-ann/id/axPh5Kn6ZGuY6JQB@prptp">Mise à jour CTAN : hawkdraw</a></h3>
+<p>Jasper Habicht publie hawkdraw 0.12.0 (3 décembre 2026, LPPL 1.3c), pour dessiner des graphiques vectoriels avec l3draw dans une syntaxe simple. La version ajoute une option pour détokeniser le contenu des nœuds et prend en charge la syntaxe += dans les options.</p>
+<p class="source">Source : CTAN</p>
+</article>
+<article>
+<h3><a href="https://tex.stackexchange.com/questions/770345/tikz-errors-when-defining-a-drawing-inside-a-latex-sty-file">Erreurs TikZ en définissant un dessin dans un fichier .sty</a></h3>
+<p>Un utilisateur modifie le paquet mahjonggame pour changer l&#x27;aspect des tuiles : il dessine les nouvelles tuiles dans un document LaTeX séparé avec TikZ, puis copie les commandes dans le fichier .sty du paquet. Charger le .sty modifié dans un autre document provoque des erreurs, par exemple pour une tuile définie avec \cs_new_protected:cpn et un \draw à coins arrondis.</p>
+<p class="source">Source : TeX StackExchange</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/LaTeX/comments/1ybyjga/latex_paper_writing_with_ai_word_writing/">Écriture d&#x27;article LaTeX avec IA, expérience d&#x27;écriture façon Word</a></h3>
+<p>Ce message présente une écriture d&#x27;article LaTeX assistée par IA avec une expérience d&#x27;écriture proche de Word. Il reprend le constat courant : l&#x27;aller-retour permanent entre éditeur LaTeX, aperçu PDF, recherche littéraire, gestionnaires de références et outils d&#x27;IA interrompt le travail et masque l&#x27;effet des modifications, tandis que les débutants comme les collaborateurs peuvent vouloir éditer une page mise en forme sans toucher au code.</p>
+<p class="source">Source : r/LaTeX</p>
+</article>
+<article>
+<h3><a href="https://www.ctan.org/ctan-ann/id/a20f4fb01aef429e@hogwart">Mise à jour CTAN : TikZducks</a></h3>
+<p>samcarter publie TikZducks 2.3 (3 décembre 2026, LPPL 1.3c), le petit paquet ludique de canards en caoutchouc pour TikZ. La version ajoute de nouveaux accessoires, dont des roues, avec les remerciements à Jasper Habicht.</p>
+<p class="source">Source : CTAN</p>
+</article>
+<article>
+<h3><a href="https://tex.stackexchange.com/questions/204621/matrix-in-latex">Matrice en LaTeX</a></h3>
+<p>Un débutant en LaTeX cherche à composer une matrice dont les éléments portent des indices, du type x_{11} à x_{dn}, avec des points de suspension pour les lignes et colonnes omises. Sa tentative avec bmatrix et des points saisis un par un produit des erreurs, et il demande la bonne méthode, y compris pour les points de suspension.</p>
+<p class="source">Source : TeX StackExchange</p>
+</article>
+<article>
+<h3><a href="https://tex.stackexchange.com/questions/761024/what-are-the-meaningful-differences-between-cloud-latex-editors-in-2026-especia">Quelles différences réelles entre éditeurs LaTeX en ligne en 2026, surtout pour l&#x27;écriture assistée par IA ?</a></h3>
+<p>Un doctorant évalue des éditeurs LaTeX en ligne pour rédiger une thèse de 200 pages et compare Overleaf, qu&#x27;il juge familier mais peu fiable et lent à compiler sur de gros documents, OpenAI Prism, Papeeria et Bibby AI. Il constate le renouvellement des éditeurs revendiquant des fonctions d&#x27;IA et cherche quelles différences comptent réellement pour un long manuscrit.</p>
+<p class="source">Source : TeX StackExchange</p>
+</article>
+</section>
+<section>
+<h2>Typst</h2>
+<article>
+<h3><a href="https://forum.typst.app/t/a-chronicle-of-typst-documentation-translations/10330">Chronique des traductions de la documentation Typst</a></h3>
+<p>Un message retrace l&#x27;histoire des traductions de la documentation Typst, également disponible en chinois. L&#x27;argument : l&#x27;anglais reste la lingua franca mais les non-anglophones sont majoritaires, et la localisation compte particulièrement pour Typst, car les langues et systèmes d&#x27;écriture ont des conventions typographiques différentes que la documentation officielle en anglais ne peut couvrir.</p>
+<p class="source">Source : Forum Typst</p>
+</article>
+<article>
+<h3><a href="https://forum.typst.app/t/typlens-v2-pro-released-native-idiomatic-typst-formula-ocr-in-the-browser/10333">TypLens V2-Pro : OCR de formules vers Typst idiomatique, dans le navigateur</a></h3>
+<p>TypLens V2-Pro (v2.0) est une réécriture complète de TypLens, à essayer sur typstpad.com. L&#x27;outil convertit des captures de formules mathématiques imprimées — expressions en ligne courtes, équations larges, matrices, cas par morceaux, dérivations multi-lignes — en code Typst propre et idiomatique, directement dans le navigateur.</p>
+<p class="source">Source : Forum Typst</p>
+</article>
+</section>
+<section>
+<h2>En bref</h2>
+<ul class="breves">
+<li><a href="https://forum.typst.app/t/custom-numbering-function-with-total-number-of-pages-breaks-the-numbering/10339">Une fonction de numérotation personnalisée avec le nombre total de pages casse la numérotation</a> — Source : Forum Typst</li>
+<li><a href="https://tex.stackexchange.com/questions/573215/circle-table-cell-in-beamer">Cellule de tableau circulaire dans beamer</a> — Source : TeX StackExchange</li>
+<li><a href="https://forum.typst.app/t/ocg-pdf-layers-with-typst/10332">OCG (calques PDF) avec Typst</a> — Source : Forum Typst</li>
+<li><a href="https://www.ctan.org/ctan-ann/id/axL8X2Lnn04trU91@prptp">Nouveau sur CTAN : cubedraw</a> — Source : CTAN</li>
+<li><a href="https://tex.stackexchange.com/questions/251501/columncolor-overwrites-table-lines">\columncolor écrase les filets du tableau</a> — Source : TeX StackExchange</li>
+<li><a href="https://tex.stackexchange.com/questions/660608/apacite-change-bibliography-webpage-url-and-lastvisited-elements-print-order">apacite : changer l&#x27;ordre d&#x27;impression de l&#x27;url et de lastvisited dans la bibliographie</a> — Source : TeX StackExchange</li>
+<li><a href="https://tex.stackexchange.com/questions/770375/fully-expanding-a-macro-with-optional-keys-inside-another-macro-in-expl3">Développer complètement une macro à clés optionnelles dans une autre macro (expl3)</a> — Source : TeX StackExchange</li>
+<li><a href="https://tex.stackexchange.com/questions/770380/error-since-i-inserted-a-bib-file">Erreur depuis l&#x27;insertion d&#x27;un fichier .bib</a> — Source : TeX StackExchange</li>
+<li><a href="https://tex.stackexchange.com/questions/770385/left-and-right-not-working-for-curly-brackets-in-overleaf">\left et \right sans effet sur les accolades dans Overleaf</a> — Source : TeX StackExchange</li>
+<li><a href="https://tex.stackexchange.com/questions/480358/selectively-load-a-certain-font">Charger sélectivement une police donnée</a> — Source : TeX StackExchange</li>
+<li><a href="https://forum.typst.app/t/procrustes-flushbottom-for-typst/10335">Procrustes : flushbottom pour Typst</a> — Source : Forum Typst</li>
+<li><a href="https://www.ctan.org/ctan-ann/id/axKKtMWkiccHB3BW@prptp">Nouveau sur CTAN : LuaTufte</a> — Source : CTAN</li>
+<li><a href="https://tex.stackexchange.com/questions/1319/showcase-of-beautiful-typography-done-in-tex-friends">Galerie de typographie soignée réalisée avec TeX et ses amis</a> — Source : TeX StackExchange</li>
+<li><a href="https://tex.stackexchange.com/questions/166306/can-i-use-the-changes-package-to-highlight-added-environments-say-itemize">Peut-on utiliser le paquet changes pour surligner des environnements ajoutés, par exemple itemize ?</a> — Source : TeX StackExchange</li>
+<li><a href="https://tex.stackexchange.com/questions/770370/re-defining-to-be-narrow-nobreak-space">Redéfinir ~ en espace insécable étroit</a> — Source : TeX StackExchange</li>
+<li><a href="https://tex.stackexchange.com/questions/770382/does-kaobook-no-longer-work-in-tex-live-2016">kaobook ne fonctionne-t-il plus avec TeX Live 2016 ?</a> — Source : TeX StackExchange</li>
+<li><a href="https://forum.typst.app/t/include-the-current-git-hash-in-your-typst-document/10329">Inclure le hash Git courant dans un document Typst</a> — Source : Forum Typst</li>
+<li><a href="https://tex.stackexchange.com/questions/729603/compact-casette-cover">Pochette de cassette compacte</a> — Source : TeX StackExchange</li>
+<li><a href="https://tex.stackexchange.com/questions/747247/reduce-block-header-size-in-tikzposter">Réduire la taille de l&#x27;en-tête de bloc dans tikzposter</a> — Source : TeX StackExchange</li>
+<li><a href="https://www.ctan.org/ctan-ann/id/axGcqw3-Q9oQ_1lA@prptp">Mise à jour CTAN : cancel</a> — Source : CTAN</li>
+<li><a href="https://tex.stackexchange.com/questions/729308/tikz-externalization-with-luacode">Externalisation TikZ avec luacode</a> — Source : TeX StackExchange</li>
+<li><a href="https://tex.stackexchange.com/questions/765047/tikz-and-pgf-not-framed">tikz et pgf sans cadre</a> — Source : TeX StackExchange</li>
+<li><a href="https://tex.stackexchange.com/questions/51972/how-to-use-tex-ini-tex-fmt-initex-and-fmtutil">Comment utiliser tex -ini, tex -fmt, initex et fmtutil ?</a> — Source : TeX StackExchange</li>
+<li><a href="https://forum.typst.app/t/typbase-wysiwyg-local-first-knowledge-base/10331">Typbase : base de connaissances WYSIWYG locale d&#x27;abord</a> — Source : Forum Typst</li>
+<li><a href="https://www.reddit.com/r/LaTeX/comments/1yc4xvw/how_to_organize_best_my_projects/">Comment organiser au mieux mes projets ?</a> — Source : r/LaTeX</li>
+<li><a href="https://tex.stackexchange.com/questions/3/compiling-documents-online">Compiler des documents en ligne</a> — Source : TeX StackExchange</li>
+<li><a href="https://tex.stackexchange.com/questions/619426/texstudio-commands-comment-alert-and-add">Commandes TeXstudio \comment, \alert et \add</a> — Source : TeX StackExchange</li>
+<li><a href="https://www.ctan.org/ctan-ann/id/a20f4f60140a8dc4@hogwart">Mise à jour CTAN : tenkana</a> — Source : CTAN</li>
+<li><a href="https://tex.stackexchange.com/questions/731156/the-bottom-margin-of-bibliography-frame-is-too-narrow">La marge inférieure du cadre de bibliographie est trop étroite</a> — Source : TeX StackExchange</li>
+<li><a href="https://tex.stackexchange.com/questions/770344/luaotfload-font-defines-no-feature-error-message">Message d&#x27;erreur luaotfload « font...defines no feature »</a> — Source : TeX StackExchange</li>
+<li><a href="https://www.ctan.org/ctan-ann/id/a20f4f6515fe7b66@hogwart">Mise à jour CTAN : l3kernel-dev</a> — Source : CTAN</li>
+<li><a href="https://www.ctan.org/ctan-ann/id/a20f4f675788d795@hogwart">Mise à jour CTAN : siunitx</a> — Source : CTAN</li>
+<li><a href="https://tex.stackexchange.com/questions/770348/how-to-solve-the-error-dim-eval-end-tabularray">Comment résoudre l&#x27;erreur \__dim_eval_end avec tabularray [doublon]</a> — Source : TeX StackExchange</li>
+<li><a href="https://tex.stackexchange.com/questions/770369/synctex-gz-is-not-recognized-by-sumatra-in-windows-11">Synctex.gz non reconnu par Sumatra sous Windows 11</a> — Source : TeX StackExchange</li>
+<li><a href="https://forum.typst.app/t/snipst-typst-snippets-for-macos/10328">Snipst : extraits Typst pour macOS</a> — Source : Forum Typst</li>
+<li><a href="https://www.ctan.org/ctan-ann/id/a20f4f563e4b0f9b@hogwart">Mise à jour CTAN : hyperref</a> — Source : CTAN</li>
+<li><a href="https://www.ctan.org/ctan-ann/id/a20f4f50c0faa1c8@hogwart">Mise à jour CTAN : texlogfilter</a> — Source : CTAN</li>
+<li><a href="https://tex.stackexchange.com/questions/770347/why-is-iftrue-not-working-inside-a-beamer-tikzpicture-around-a-scope-environmen">Pourquoi \iftrue ne fonctionne-t-il pas dans un tikzpicture beamer autour d&#x27;un environnement scope ?</a> — Source : TeX StackExchange</li>
+<li><a href="https://www.ctan.org/ctan-ann/id/a20f4f587f073b5f@hogwart">Mise à jour CTAN : RPG Icons</a> — Source : CTAN</li>
+<li><a href="https://www.ctan.org/ctan-ann/id/a20f4f5aaa905513@hogwart">Mise à jour CTAN : CTeX</a> — Source : CTAN</li>
+<li><a href="https://tex.stackexchange.com/questions/770358/how-do-i-change-what-the-document-automatically-puts-for-my-preamble">Comment changer ce que le document insère automatiquement dans le préambule ?</a> — Source : TeX StackExchange</li>
+<li><a href="https://tex.stackexchange.com/questions/138756/why-does-adding-color-to-a-table-row-increase-the-height">Pourquoi colorer une ligne de tableau augmente-t-il sa hauteur ?</a> — Source : TeX StackExchange</li>
+<li><a href="https://tex.stackexchange.com/questions/663317/how-to-add-horizontal-offset-to-centered-objects-using-figure-environment">Comment décaler horizontalement des objets centrés avec l&#x27;environnement figure ?</a> — Source : TeX StackExchange</li>
+<li><a href="https://www.reddit.com/r/LaTeX/comments/1ybhbzq/is_texstudio_website_down/">Le site de TeXstudio est-il en panne ?</a> — Source : r/LaTeX</li>
+<li><a href="https://tex.stackexchange.com/questions/770353/how-can-i-make-mathfrakk-more-distinguishable-from-mathfrakt">Comment rendre \mathfrak{k} plus distinct de \mathfrak{t} ?</a> — Source : TeX StackExchange</li>
+<li><a href="https://tex.stackexchange.com/questions/770341/extracting-hyperlink-targets-of-footnotemarks-when-using-documentmetadata">Extraire les cibles de liens des appels de note avec \DocumentMetadata</a> — Source : TeX StackExchange</li>
+</ul>
+</section>
+</body>
+</html>
