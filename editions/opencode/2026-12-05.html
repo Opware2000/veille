@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Veille OpenCode — 5 décembre 2026</title>
+<style>
+body{max-width:46rem;margin:2rem auto;padding:0 1rem;font:1.05rem/1.6 system-ui,-apple-system,sans-serif;color:#222}
+h1{font-size:1.8rem;line-height:1.2;margin-bottom:.3rem}
+.meta{color:#666;font-size:.9rem}
+h2{margin-top:2.2rem;border-bottom:1px solid #ddd;padding-bottom:.3rem}
+h3{font-size:1.15rem;margin-bottom:.2rem}
+article{margin:1.3rem 0}
+.source{color:#666;font-size:.85rem;font-style:italic;margin-top:.3rem}
+ul.breves li{margin:.25rem 0}
+a{color:#0b57d0;text-decoration:none}
+a:hover{text-decoration:underline}
+</style>
+</head>
+<body>
+<h1>Veille OpenCode — 5 décembre 2026</h1>
+<p class="meta">Fenêtre du 4 décembre 2026 au 5 décembre 2026 · 42 éléments, dont 0 développés.</p>
+<section>
+<h2>À la une</h2>
+<article>
+<h3><a href="https://www.reddit.com/r/opencode/comments/1ybssqh/open_code_con_opencode_go_aiuto/">Un utilisateur hésite à s&#x27;abonner à opencode go pour accéder à plusieurs modèles</a></h3>
+<p>Un utilisateur sur le point de s&#x27;abonner à opencode go demande des retours. Après Claude Code via OpenRouter, Kilocode puis freebuff, il cherche un abonnement multi-modèles, notamment pour utiliser DeepSeek 1017, décrit comme multimodal avec un quota de requêtes élevé.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/opencode/comments/1ybsksi/network_security_dns_pinning_on_ocx_opencode/">Sécurité réseau : DNS pinning dans OCX (OpenCode eXtended)</a></h3>
+<p>Le travail sur OCX met en lumière l&#x27;écart entre la validation d&#x27;une destination réseau et la connexion réelle. Un nom d&#x27;hôte peut résoudre vers une adresse validée, puis vers une autre à l&#x27;ouverture de la connexion, ce qui ouvre un risque de DNS rebinding. L&#x27;auteur décrit une approche de réseau épinglé dans « safeFetch » : résoudre et valider l&#x27;adresse, puis s&#x27;y connecter directement.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/opencode/comments/1yc0v1w/prefixwise_see_why_opencodes_prompt_cache_misses/">Prefixwise : comprendre les échecs du cache de prompts d&#x27;opencode et leur coût</a></h3>
+<p>Le cache de prompts pèse lourd dans le coût d&#x27;un agent : quand le début du prompt est identique au dernier appel, le fournisseur facture environ un dixième du prix. Si un élément proche du sommet change, le tarif plein revient sans que rien n&#x27;explique pourquoi. Prefixwise s&#x27;intercale entre opencode et l&#x27;API comme proxy local et indique, à chaque appel, la part lue dans le cache et la raison d&#x27;un échec.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/opencode/comments/1ycq8rl/best_free_models_on_opencode_so_far_for_coding_in/">Les meilleurs modèles gratuits d&#x27;opencode pour coder, selon un utilisateur</a></h3>
+<p>Un utilisateur classe DeepSeek 4.1 premier pour les tâches les plus difficiles, un peu moins censuré que GLM mais trop verbeux dans son raisonnement. GLM 5.3 arrive deuxième : plus efficace et plus télégraphique, mais plus censuré. Big Pickle, parfait la semaine précédente avec beaucoup de jetons gratuits, serait désormais un modèle plus petit et plus concis dans sa réflexion.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+</section>
+<section>
+<h2>Agents et outils</h2>
+<article>
+<h3><a href="https://www.reddit.com/r/opencode/comments/1ybwqd4/securing_agents/">Isoler opencode en VM pour empêcher le modèle d&#x27;atteindre les répertoires de l&#x27;utilisateur</a></h3>
+<p>Un utilisateur fait tourner opencode dans une VM accessible en SSH et veut cloisonner le système. Il souhaite que le modèle n&#x27;accède pas aux répertoires ouverts à l&#x27;utilisateur Linux d&#x27;opencode : un test a montré un modèle tentant d&#x27;atteindre directement la base de données depuis l&#x27;application. Il demande des idées au-delà des réglages JSON.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/opencode/comments/1ycn3z4/plugin_ocbudget_now_shows_your_claude_limits/">[Plugin] oc-budget affiche les limites de Claude sans entamer le quota de jetons</a></h3>
+<p>Le plugin oc-budget affiche désormais les limites de Claude sans toucher au jeton, selon son annonce.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/opencode/comments/1ycoi1x/shipped_v032_of_cachesurgeon_opensource_proxy_for/">CacheSurgeon v0.3.2 : proxy open source contre les rug-pulls MCP, le cache de schéma et les appels d&#x27;outils</a></h3>
+<p>La version 0.3.2 de CacheSurgeon est publiée, toujours comme proxy open source. Elle apporte la protection contre les rug-pulls MCP, des corrections de cache liées au schéma et un filtrage des appels d&#x27;outils.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/opencode/comments/1ycqonh/featherless_or_nanogpt/">Featherless ou NanoGPT pour remplacer Claude Pro ?</a></h3>
+<p>Abonné à Claude Pro depuis mars 2026 pour 21 € par mois, un utilisateur n&#x27;épuise jamais son crédit hebdomadaire mais se heurte à des refus de tâches. Il cherche des LLM moins censurés, facturés à la consommation et compatibles avec opencode via API, sur un PC peu puissant. Il demande si le coût dépasserait 21 € par mois.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/opencode/comments/1yco7si/vuln_hunting/">Quel modèle et quelle API gratuite pour la chasse aux vulnérabilités ?</a></h3>
+<p>Un utilisateur veut chercher des vulnérabilités et tenter d&#x27;écrire un exploit, et demande quel modèle utiliser ainsi qu&#x27;une API gratuite pour éviter d&#x27;écrire un script pendant un mois. Il évoque un possible jailbreak de GPT pour contourner le message signalant un risque en cybersécurité, qui renvoie vers un accès Daybreak.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/opencode/comments/1ybvqel/its_rather_strange_to_see_as_of_late_2026_that/">opencode.ai toujours dépourvu d&#x27;authentification à deux facteurs fin 2026</a></h3>
+<p>Un utilisateur s&#x27;étonne de l&#x27;absence de 2FA sur le site d&#x27;opencode.ai à la fin 2026. Au vu des piratages rapportés, il estime que l&#x27;authentification à deux facteurs devrait être une fonctionnalité de base.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/opencode/comments/1yc6pun/i_wanted_use_the_ai_not_to_be_used_by_the_ai/">dev-rover : un workflow autour d&#x27;OpenCode pour reprendre la main sur les agents</a></h3>
+<p>Lassé de gérer plusieurs agents de code en parallèle, un utilisateur a construit dev-rover. Entre demandes d&#x27;exception, échecs de CI à signaler et refontes non demandées, le travail multi-agents devenait une suite d&#x27;interruptions et de changements de contexte. Le workflow s&#x27;appuie sur OpenCode pour replacer l&#x27;utilisateur aux commandes.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+</section>
+<section>
+<h2>Modèles</h2>
+<article>
+<h3><a href="https://www.reddit.com/r/opencode/comments/1ycjmik/minimax_m4_any_good_for_software_development_or/">MiniMax M4 est-il bon pour le développement logiciel ?</a></h3>
+<p>Face à une vague de nouveaux modèles (Longcat 2.5, GLM 5.4, Qwen 4, Hy 4, MiniMax M4), un utilisateur demande lequel est le meilleur pour le développement. Il juge Hy 3 bon pour son prix et attend mieux de Hy 4, et dit avoir préféré le rendu de Longcat 2.5 à Qwen 4 sans avoir testé la qualité en profondeur.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/opencode/comments/1ycj983/changes_to_deepseek_chinese_responses_and_not/">DeepSeek : réponses en chinois et sessions qui n&#x27;exécutent plus les tâches</a></h3>
+<p>Sur un même projet sans souci depuis une semaine, un utilisateur voit DeepSeek annoncer qu&#x27;il va s&#x27;en occuper sans le faire, ou répondre qu&#x27;il est en mode plan alors qu&#x27;il était en mode construction. Plus gênant, le modèle répond en chinois malgré une consigne d&#x27;anglais. Il se demande si le comportement de DeepSeek a changé.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+</section>
+<section>
+<h2>Développement</h2>
+<article>
+<h3><a href="https://www.reddit.com/r/opencode/comments/1ycu1l2/so_you_can_get_beam_for_almost_free1_dollar_in/">Beam accessible pour environ 1 dollar via un code de commande</a></h3>
+<p>Pour ceux qui manquaient de crédits gratuits, un code de commande donnerait accès à Beam dans le plan à 1 dollar, selon un utilisateur qui invite à vérifier l&#x27;offre soi-même avant d&#x27;acheter.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+</section>
+<section>
+<h2>En bref</h2>
+<ul class="breves">
+<li><a href="https://www.reddit.com/r/opencode/comments/1ybv8bz/any_openchamber_users_want_a_design_extension/">OpenChamber : qui veut une extension de design ?</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1yc7muh/i_am_confused_ollama_opencode_local_model_should/">Ollama + opencode + modèle local devraient être gratuits, non ?</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1ycp152/what_reasoning_effort_for_ds/">Quel effort de raisonnement choisir pour DeepSeek ?</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1ybrit9/suggestion_instead_of_this_gibberish_its_better/">[suggestion] Montrer la progression de l&#x27;agent plutôt que du charabia</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1ybs7nf/opencode_fusion_an_ide_extention_to_bring/">Opencode Fusion : une extension IDE pour emporter opencode dans les éditeurs basés sur VS Code</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1ybv5j3/minimax_m4_early_access_is_out_opencode_when/">L&#x27;accès anticipé de MiniMax M4 est sorti ; et pour OpenCode ?</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1yc6fqw/is_it_just_me_or_has_mimo_become_more_expensive/">Mimo est-il devenu plus cher, ou opencode prend-il plus de marge ?</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1ycdoty/i_made_glados_narrate_my_opencode_sessions/">Faire narrer ses sessions OpenCode par GLaDOS, sarcasme inclus</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1yco979/has_anyone_found_a_diagramvisualization_skill/">Quelqu&#x27;un a-t-il trouvé une compétence de diagramme ou de visualisation convaincante ?</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1yco5fi/free_100_million_glm_54_tokens/">100 millions de jetons GLM 5.4 gratuits</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1ycq4k0/iceman_is_a_gem/">Iceman est une perle</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1ycpxpp/iceman_contributor_free/">Iceman, contributeur gratuit</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1ycl5uf/minimax_m4_singlefile_webgpu_ocean_test/">Test WebGPU d&#x27;un océan en fichier unique avec MiniMax M4</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1ycmv3n/slow_deepseek_v41_flash_1017opencode_go/">DeepSeek V4.1 Flash lent sur OpenCode Go</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1ycrbwg/share_your_experience_with_qwen435b_without/">Partagez votre expérience de qwen4-35b sans parler de tok/s</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1ycrglp/i_built_design_master_a_free_opensource_router/">Design Master : un routeur open source gratuit avec plus de 30 collections de compétences de design (~345 compétences)</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1ycscdr/are_there_any_alternatives_to_openrouter/">Existe-t-il des alternatives à OpenRouter ?</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1ybqk6k/hy4_flash_free_unlimited_may_have_been_extended/">Hy4 Flash Free illimité aurait peut-être été prolongé</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1yc518s/i_really_need_help_for_this/">J&#x27;ai vraiment besoin d&#x27;aide sur ce point</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1yc57fs/isolated_environments/">Environnements isolés ?</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1ybzjb8/add_play_hours_because_why_not/">Ajouter « Play hours », parce que pourquoi pas</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1ybskln/anyone_following_minimaxm78/">Quelqu&#x27;un suit-il MiniMax-M78 ?</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1ybyy52/new_official_step_5_flagship_model_released_on/">Nouveau modèle phare officiel Step 5 sorti le 1er décembre — l&#x27;avez-vous essayé ?</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1yc2s25/stradaos_v244_mi_econ%C3%B3mica_unidad_principal_china/">StradaOS v2.44 affiche l&#x27;écran du téléphone sur l&#x27;unité principale, sans câble ni données mobiles</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1yc37zz/goober_swarm/">Essaim Goober</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1ycb872/_/">Sujet non identifiable (titre composé de points d&#x27;interrogation)</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1yccrv7/help_with_nvidia_nim/">Aide avec NVIDIA NIM</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1ycgd0c/let_this_be_a_warning_i_just_oneshotted_my_5our/">Avertissement : un seul appel à Argon a épuisé la fenêtre de jetons de 5 heures</a> — Source : r/opencode</li>
+</ul>
+</section>
+</body>
+</html>
