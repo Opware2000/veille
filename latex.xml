@@ -6,9 +6,60 @@
 <description>LaTeX, Typst, CTAN et outils de composition.</description>
 <language>fr-fr</language>
 <atom:link href="https://opware2000.github.io/veille/latex.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Sat, 05 Dec 2026 05:00:00 +0100</lastBuildDate>
+<lastBuildDate>Sun, 06 Dec 2026 05:00:00 +0100</lastBuildDate>
 <generator>Hermes Agent — publier_public.py</generator>
 <ttl>15</ttl>
+<item>
+<title>Veille LaTeX — dimanche 6 décembre 2026</title>
+<link>https://opware2000.github.io/veille/editions/latex/2026-12-06.html</link>
+<guid isPermaLink="false">latex-2026-12-06</guid>
+<pubDate>Sun, 06 Dec 2026 05:00:00 +0100</pubDate>
+<category>Veille LaTeX</category>
+<description><![CDATA[<h1>Veille LaTeX — 6 décembre 2026</h1>
+<p class="meta">Fenêtre du 4 décembre 2026 au 6 décembre 2026 · 11 éléments, dont 0 développés.</p>
+<section>
+<h2>À la une</h2>
+<article>
+<h3><a href="https://tex.stackexchange.com/questions/721573/how-can-one-fix-natbib-package-error-when-trying-to-use-or-build-aiaa-paper-form">Corriger l&#x27;erreur de natbib avec le modèle d&#x27;article AIAA</a></h3>
+<p>En compilant le modèle AIAA fourni par CTAN avec natbib, la compilation s&#x27;arrête sur « Bibliography not compatible with author-year citation », puis sur un message indiquant que le paquet cite ne doit pas être utilisé avec natbib et qu&#x27;il faut employer l&#x27;option sort. En commentant la ligne \usepackage{natbib}, le document se compose.</p>
+<p class="source">Source : TeX StackExchange</p>
+</article>
+<article>
+<h3><a href="https://www.ctan.org/ctan-ann/id/axWnnVH2u_afJxFm@prptp">media9nf 0.2.1 corrige une faille de sécurité</a></h3>
+<p>La version 0.2.1 du paquet media9nf, publiée le 5 décembre 2026 sous licence LPPL 1.3c, corrige un problème de sécurité. Les noms de fichiers, libellés, flashvars, infobulles et code jsaction étaient écrits dans les chaînes PDF sans échappement, si bien qu&#x27;une valeur fabriquée pouvait ajouter des clés à l&#x27;annotation, dont du JavaScript. Le paquet sert à intégrer vidéo et audio dans un PDF via l&#x27;interface media9, sans Flash.</p>
+<p class="source">Source : CTAN</p>
+</article>
+<article>
+<h3><a href="https://www.ctan.org/ctan-ann/id/axUyUbPPBkFaXYAN@prptp">tenkana 1.0.0 : accélérer les compilations répétées en repartant d&#x27;instantanés du moteur</a></h3>
+<p>Le paquet tenkana passe en version 1.0.0 sous licence GPL3+. Il vise des compilations LaTeX répétées plus rapides en reprenant depuis des instantanés du moteur. Il se construit avec Rust 1.70 ou plus récent, son Cargo.lock n&#x27;exigeant plus Rust 1.78, et ses métadonnées Cargo sont prêtes pour crates.io.</p>
+<p class="source">Source : CTAN</p>
+</article>
+<article>
+<h3><a href="https://tex.stackexchange.com/questions/700665/how-to-achieve-this-reference-style-using-biblatex">Reproduire un style de références imposé par une université avec biblatex</a></h3>
+<p>Un étudiant en fin de thèse n&#x27;arrive pas à reproduire avec biblatex le style de références exigé par son université. La question compare une image du rendu attendu et une du rendu obtenu, avec la configuration biblatex déjà en place.</p>
+<p class="source">Source : TeX StackExchange</p>
+</article>
+</section>
+<section>
+<h2>Divers</h2>
+<article>
+<h3><a href="https://tex.stackexchange.com/questions/770393/why-a-strange-output-instead-of-a-syntax-error-when-i-omit-a-macro-argument">Pourquoi une sortie étrange plutôt qu&#x27;une erreur de syntaxe quand un argument de macro manque</a></h3>
+<p>Avec des macros imbriquées construites sur siunitx, omettre par erreur l&#x27;argument d&#x27;une macro ne provoque pas d&#x27;erreur de syntaxe claire : l&#x27;argument n&#x27;est pas imprimé, un retour à la ligne apparaît à sa place et une espace remplace le saut de ligne. La question cherche l&#x27;explication de ce comportement.</p>
+<p class="source">Source : TeX StackExchange</p>
+</article>
+</section>
+<section>
+<h2>En bref</h2>
+<ul class="breves">
+<li><a href="https://www.reddit.com/r/LaTeX/comments/1ybd5ba/aigenerated_latex_tools/">Des outils LaTeX générés par IA</a> — Source : r/LaTeX</li>
+<li><a href="https://tex.stackexchange.com/questions/770396/how-can-i-draw-a-chess-piece-in-another-color-e-g-red">Dessiner une pièce d&#x27;échecs d&#x27;une autre couleur, en rouge par exemple</a> — Source : TeX StackExchange</li>
+<li><a href="https://tex.stackexchange.com/questions/595499/pdftex-error-pdflatex-file-2-usr-share-lyx-images-buffer-view-pdf-reading">Erreur pdfTeX : lecture impossible du fichier image buffer-view.pdf de LyX</a> — Source : TeX StackExchange</li>
+<li><a href="https://tex.stackexchange.com/questions/445754/how-to-change-the-direction-of-the-bibliography">Changer l&#x27;orientation de la bibliographie</a> — Source : TeX StackExchange</li>
+<li><a href="https://www.ctan.org/ctan-ann/id/a20f4f9e72c7ee7b@hogwart">Mise à jour CTAN : BabelBidi</a> — Source : CTAN</li>
+<li><a href="https://tex.stackexchange.com/questions/146946/how-does-latexians-live-preview-feature-work">Comment fonctionne l&#x27;aperçu en direct de Latexian ?</a> — Source : TeX StackExchange</li>
+</ul>
+</section>]]></description>
+</item>
 <item>
 <title>Veille LaTeX — samedi 5 décembre 2026</title>
 <link>https://opware2000.github.io/veille/editions/latex/2026-12-05.html</link>
