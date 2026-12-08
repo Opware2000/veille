@@ -6,9 +6,150 @@
 <description>Hermes, Nous Research et les agents autonomes.</description>
 <language>fr-fr</language>
 <atom:link href="https://opware2000.github.io/veille/hermesagent.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Mon, 07 Dec 2026 05:00:00 +0100</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 05:00:00 +0100</lastBuildDate>
 <generator>Hermes Agent — publier_public.py</generator>
 <ttl>15</ttl>
+<item>
+<title>Veille Hermes — mardi 8 décembre 2026</title>
+<link>https://opware2000.github.io/veille/editions/hermesagent/2026-12-08.html</link>
+<guid isPermaLink="false">hermesagent-2026-12-08</guid>
+<pubDate>Tue, 08 Dec 2026 05:00:00 +0100</pubDate>
+<category>Veille Hermes</category>
+<description><![CDATA[<h1>Veille Hermes — 8 décembre 2026</h1>
+<p class="meta">Fenêtre du 6 décembre 2026 au 8 décembre 2026 · 26 éléments, dont 1 développés.</p>
+<section>
+<h2>À la une</h2>
+<article>
+<h3><a href="https://www.reddit.com/r/hermesagent/comments/1yfapvb/this_week_in_hermes_agent_nov_30dec_7_1298_prs/">Cette semaine dans Hermes Agent (30 novembre - 7 décembre) : 1 298 pull requests fusionnées</a></h3>
+<p>1 298 pull requests ont été fusionnées dans Hermes Agent cette semaine. Le billet détaille les changements de sécurité, les correctifs importants et les nouvelles fonctionnalités, dont 45 correctifs de sécurité : reconnaissance des contacts WhatsApp autorisés dans tous les profils d&#x27;une passerelle multi-profils, refus de toute variante de sudo lisant un mot de passe deviné sur l&#x27;entrée standard, enregistrement d&#x27;un nouveau jeton seulement après vérification, ou encore contrôle des identifiants XAI avant usage. Les petites corrections et les tâches d&#x27;entretien sont comptées à la fin.</p>
+<p class="source">Source : r/hermesagent</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/hermesagent/comments/1yfcqtr/violin_v401_is_out_44_pentest_playbooks_required/">Violin 4.0.1 : 44 playbooks de pentest, plugin violin_guard requis, Hermes 0.21.5 minimum</a></h3>
+<p>Violin 4.0.1 est publié sur la branche master, construit sur la réécriture du runtime 4.0.0, à destination de ceux qui utilisent Hermes pour des tests de sécurité autorisés. La version apporte 44 playbooks de pentest et exige le plugin violin_guard ainsi qu&#x27;Hermes 0.21.5 ou plus récent.</p>
+<p class="source">Source : r/hermesagent</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/hermesagent/comments/1yfa43n/lets_fix_the_ai_agent_alignment_problems_inside_a/">MirrorDimensions : mesurer ce que fait vraiment un agent IA en entreprise</a></h3>
+<p>L&#x27;auteur a créé MirrorDimensions à partir d&#x27;une question que se pose toute entreprise adoptant des agents : que fera réellement l&#x27;agent une fois qu&#x27;il aura accès aux systèmes ? Les démonstrations et les benchmarks n&#x27;y répondent pas ; ce qui compte, c&#x27;est son comportement quand il trouve un secret dans un dépôt ou quand une instruction est ambiguë.</p>
+<p class="source">Source : r/hermesagent</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/hermesagent/comments/1yf7c5s/when_you_run_hermes_on_approval_mode_off/">Hermes en mode approbation désactivé : la VM tombe</a></h3>
+<p>L&#x27;auteur avait demandé à Hermes de vérifier et de modifier quelques fichiers texte ; deux minutes plus tard, toute la machine virtuelle était hors service, ce qu&#x27;il n&#x27;a constaté qu&#x27;en revenant vingt minutes plus tard. Tout est revenu en ligne seul au bout de quinze minutes supplémentaires.</p>
+<p class="source">Source : r/hermesagent</p>
+</article>
+</section>
+<section>
+<h2>Agents</h2>
+<article>
+<h3><a href="https://www.reddit.com/r/hermesagent/comments/1yf5byz/i_tested_7_memory_setups_for_hermes_on_a_month_of/">Sept configurations de mémoire testées sur 375 sessions : le dossier de fichiers Markdown l&#x27;emporte</a></h3>
+<p>Pour savoir quelle configuration mémoire fonctionne le mieux, l&#x27;auteur a fait comparer par Hermes ses discussions et son travail kanban du mois précédent, environ 375 sessions : chaque système a reçu la même histoire chargée, puis 42 questions sur des éléments précis. La configuration reposant sur un dossier de fichiers Markdown obtient le meilleur résultat.</p>
+<p class="source">Source : r/hermesagent</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/hermesagent/comments/1yf8047/one_week_with_hermes_changed_how_i_work_thank_you/">Une semaine avec Hermes a changé ma façon de travailler</a></h3>
+<p>Designer de marque depuis cinq ans et entrepreneur en Bulgarie, l&#x27;auteur cherchait depuis un an à dépasser l&#x27;usage de l&#x27;IA pour écrire des textes ou répondre à des questions, après des débuts modestes avec Gemini et ChatGPT ; l&#x27;abonnement à Claude Pro a marqué un tournant.</p>
+<p class="source">Source : r/hermesagent</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/hermesagent/comments/1yertd8/i_cant_setup_qwen4_for_hermes_what_am_i_doing/">Configurer Qwen4 pour Hermes : un problème de vitesse, pas de réglage</a></h3>
+<p>L&#x27;auteur corrige sa question initiale : Hermes fonctionne bien avec Qwen4, mais à 5 jetons par seconde, ce qui rend l&#x27;usage très lent. Sa machine combine une Radeon 7800XT de 16 Go, 64 Go de RAM, un Ryzen 5800X sous Windows 11, llama.cpp via llama.app et ROCm.</p>
+<p class="source">Source : r/hermesagent</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/hermesagent/comments/1yeynvg/tired_of_wasting_tokens_on_the_wrong_model_rovik/">Rovik, un routeur de modèles local entraîné sur vos prompts</a></h3>
+<p>Né sous le nom de Bouncer, Rovik est devenu un routeur de modèles fonctionnant d&#x27;abord en local, sur tout système d&#x27;exploitation, entraîné sur les prompts de l&#x27;utilisateur. Il ajoute la prise en charge de Docker et a pour la première fois été vérifié de bout en bout par une autre personne, sur un matériel qui n&#x27;est pas celui de l&#x27;auteur.</p>
+<p class="source">Source : r/hermesagent</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/hermesagent/comments/1yf02at/crons_runs_output_as_chat_sessions_in_webapp/">Faire apparaître les exécutions cron comme sessions de chat dans l&#x27;interface web</a></h3>
+<p>Utilisateur d&#x27;Hermes Agent 0.23.6+canary sous Windows avec l&#x27;interface repensée, l&#x27;auteur veut déplacer ses notifications cron de Teams et Telegram vers l&#x27;interface d&#x27;Hermes et demande comment les autres s&#x27;y prennent pour que chaque exécution apparaisse comme une session.</p>
+<p class="source">Source : r/hermesagent</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/hermesagent/comments/1yetezs/how_do_you_structure_your_professional_coding/">Structurer un flux de développement professionnel avec Hermes</a></h3>
+<p>L&#x27;auteur envisage un abonnement Claude Max mais hésite à brancher Claude dans Hermes en raison de récits de bannissement de comptes, sans vouloir renoncer à la mémoire persistante ni aux capacités d&#x27;auto-amélioration d&#x27;Hermes. Il demande aux développeurs à plein temps comment ils organisent ce partage.</p>
+<p class="source">Source : r/hermesagent</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/hermesagent/comments/1yf5tjr/whats_one_thing_you_wish_you_had_set_up_in_hermes/">La configuration à mettre en place dans Hermes dès le premier jour</a></h3>
+<p>L&#x27;auteur a essayé plusieurs façons de rendre Hermes plus utile au quotidien : certaines configurations demandent du temps, d&#x27;autres paraissent intéressantes sans être réutilisées, quelques-unes entrent dans la routine. Il demande aux autres laquelle ils auraient aimé installer dès le départ.</p>
+<p class="source">Source : r/hermesagent</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/hermesagent/comments/1yeurs5/qwen435ba3b_vs_qwen3827b_as_the_brain_of_a_real/">Qwen4-35B-A3B contre Qwen3.8-27B comme cerveau d&#x27;une pile d&#x27;agents Hermes : deux fois plus rapide et un peu plus précis</a></h3>
+<p>Comparé à Qwen3.8-27B comme cerveau d&#x27;une véritable pile d&#x27;agents Hermes, Qwen4-35B-A3B se montre deux fois plus rapide et légèrement plus précis, ce qui a décidé l&#x27;auteur à changer de modèle.</p>
+<p class="source">Source : r/hermesagent</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/hermesagent/comments/1yf4blw/why_does_hermes_update_takes_so_long/">Pourquoi les mises à jour d&#x27;Hermes sont-elles si longues ?</a></h3>
+<p>L&#x27;auteur s&#x27;agace de la durée des mises à jour d&#x27;Hermes, au moins 25 minutes et parfois plus de 40, plus que toute autre application qu&#x27;il ait installée, et demande si c&#x27;est normal ou si son installation pose problème.</p>
+<p class="source">Source : r/hermesagent</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/hermesagent/comments/1yfbx00/personal_health_coach/">Un coach santé personnel dans un profil Hermes</a></h3>
+<p>L&#x27;auteur a monté un profil Hermes dédié à sa santé, avec son propre bot Telegram, sa propre mémoire, une compétence qui lit sa montre Garmin et l&#x27;envoi de ses exports de santé Renpho ; baptisé Dr. Suzuki, il a pour mission de le faire vivre plus longtemps et mieux. Il demande comment les autres utilisent ce genre de profil.</p>
+<p class="source">Source : r/hermesagent</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/hermesagent/comments/1yf7y6r/is_external_memory_actually_worth_it_the_bitter/">La mémoire externe en vaut-elle la peine ? La leçon amère de la mémoire des agents</a></h3>
+<p>L&#x27;auteur met en regard deux points de vue, celui d&#x27;un éditeur qui vend une solution de mémoire et celui d&#x27;un observateur qui prend du recul, et demande aux utilisateurs d&#x27;Hermes de quel côté ils se rangent au vu de leur expérience.</p>
+<p class="source">Source : r/hermesagent</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/hermesagent/comments/1yf9wb0/why_is_hermes_so_slow_with_openai_subscription/">Pourquoi Hermes est-il si lent avec l&#x27;abonnement OpenAI ?</a></h3>
+<p>L&#x27;auteur utilise l&#x27;application de bureau Hermes depuis trois semaines avec un abonnement OpenAI Pro à 200 dollars et la trouve bien plus lente que l&#x27;application de bureau Codex ; il cherche un réglage qui pourrait l&#x27;accélérer.</p>
+<p class="source">Source : r/hermesagent</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/hermesagent/comments/1yfcs76/rea_hermes_reverse_engineer_one_feature_and_build/">REA + Hermes : rétroconcevoir une fonctionnalité et créer la vôtre</a></h3>
+<p>L&#x27;auteur montre comment analyser le fonctionnement d&#x27;une fonctionnalité existante avec REA et Hermes, puis en construire sa propre version.</p>
+<p class="source">Source : r/hermesagent</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/hermesagent/comments/1yezbeg/my_mouse_has_hermes_running_inside_it_shake_it_to/">Une souris avec Hermes à l&#x27;intérieur : secouez-la pour y accéder</a></h3>
+<p>L&#x27;auteur a logé Hermes dans une souris : il suffit de la secouer pour y accéder.</p>
+<p class="source">Source : r/hermesagent</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/hermesagent/comments/1yf1knd/i_built_an_opensource_mac_toolkit_to_keep/">Une boîte à outils Mac open source pour garder journaux d&#x27;agents, PDF et captures d&#x27;écran en local</a></h3>
+<p>L&#x27;auteur a construit une boîte à outils open source pour macOS afin de conserver localement les journaux d&#x27;agents de codage, les PDF et les captures d&#x27;écran.</p>
+<p class="source">Source : r/hermesagent</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/hermesagent/comments/1yetv2j/i_got_tired_of_rebuilding_the_same_infrastructure/">Un noyau d&#x27;agent inspiré d&#x27;Unix, écrit en Rust</a></h3>
+<p>Lassé de reconstruire la même infrastructure pour chaque agent IA, l&#x27;auteur a commencé à écrire en Rust un noyau d&#x27;agent inspiré d&#x27;Unix.</p>
+<p class="source">Source : r/hermesagent</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/hermesagent/comments/1yf0ijo/how_can_i_get_muse_to_respond_in_slack/">Faire répondre Muse immédiatement à Hermes sur Slack</a></h3>
+<p>Muse finit par répondre si on l&#x27;y pousse, mais ignore les messages venant d&#x27;un bot ou d&#x27;un agent pour éviter les boucles infinies ; l&#x27;auteur cherche comment obtenir une réponse immédiate.</p>
+<p class="source">Source : r/hermesagent</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/hermesagent/comments/1yfcjco/what_is_the_worst_model_you_had_used/">Quel est le pire modèle que vous ayez utilisé ?</a></h3>
+<p>L&#x27;auteur invite à se souvenir des mauvais modèles plutôt que des bons : pour lui, c&#x27;est GPT 5.6 Luna à sa sortie, trop prompt à « corriger » et trop verbeux.</p>
+<p class="source">Source : r/hermesagent</p>
+</article>
+</section>
+<section>
+<h2>Divers</h2>
+<article>
+<h3><a href="https://www.reddit.com/r/hermesagent/comments/1yezyh9/how_do_i_stop_a_stage_dropping_a_constraint_it/">Empêcher une étape de supprimer une contrainte qu&#x27;elle connaît déjà</a></h3>
+<p>Une étape d&#x27;implémentation supprime une contrainte pourtant inscrite dans le brief de planification, notamment l&#x27;interdiction d&#x27;ajouter une dépendance sans validation ; l&#x27;auteur constate qu&#x27;elle le sait et le fait quand même, et cherche comment l&#x27;empêcher.</p>
+<p class="source">Source : r/hermesagent</p>
+</article>
+</section>
+<section>
+<h2>En bref</h2>
+<ul class="breves">
+<li><a href="https://www.reddit.com/r/hermesagent/comments/1yeq0t2/cu%C3%A1nto_est%C3%A1s_gastando_con_ia/">Combien dépensez-vous avec l&#x27;IA ?</a> — Source : r/hermesagent</li>
+<li><a href="https://www.reddit.com/r/hermesagent/comments/1yf82x9/can_i_hide_this_bar/">Peut-on masquer cette barre ?</a> — Source : r/hermesagent</li>
+<li><a href="https://www.reddit.com/r/hermesagent/comments/1yf76c0/is_mnemosyne_still_the_best_choice/">Mnémosyne reste-t-il toujours le meilleur choix ?</a> — Source : r/hermesagent</li>
+</ul>
+</section>]]></description>
+</item>
 <item>
 <title>Veille Hermes — lundi 7 décembre 2026</title>
 <link>https://opware2000.github.io/veille/editions/hermesagent/2026-12-07.html</link>
