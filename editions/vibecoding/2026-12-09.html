@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Veille vibecoding — 9 décembre 2026</title>
+<style>
+body{max-width:46rem;margin:2rem auto;padding:0 1rem;font:1.05rem/1.6 system-ui,-apple-system,sans-serif;color:#222}
+h1{font-size:1.8rem;line-height:1.2;margin-bottom:.3rem}
+.meta{color:#666;font-size:.9rem}
+h2{margin-top:2.2rem;border-bottom:1px solid #ddd;padding-bottom:.3rem}
+h3{font-size:1.15rem;margin-bottom:.2rem}
+article{margin:1.3rem 0}
+.source{color:#666;font-size:.85rem;font-style:italic;margin-top:.3rem}
+ul.breves li{margin:.25rem 0}
+a{color:#0b57d0;text-decoration:none}
+a:hover{text-decoration:underline}
+</style>
+</head>
+<body>
+<h1>Veille vibecoding — 9 décembre 2026</h1>
+<p class="meta">Fenêtre du 8 décembre 2026 au 9 décembre 2026 · 62 éléments, dont 2 développés.</p>
+<section>
+<h2>À la une</h2>
+<article>
+<h3><a href="https://www.reddit.com/r/vibecoding/comments/1ygwsx8/i_vibe_coded_a_full_arcade_game_in_about_3_months/">Un jeu d&#x27;arcade complet en trois mois de temps libre avec Codex et Claude Code : 1 100 commits, 109 niveaux</a></h3>
+<p>RogueSplit est un jeu d&#x27;arcade gratuit dans le navigateur, dans la lignée de JezzBall : on lance des murs, on piège les balles et on capture 80 % du plateau. Écrit en TypeScript et Babylon.js, il totalise environ 1 100 commits sur trois mois de soirées et de week-ends, presque tout le code étant produit par Codex et Claude Code tandis que l&#x27;auteur dirigeait, jouait et relisait. La règle décisive tient en une ligne d&#x27;architecture dans AGENTS.md : la logique du jeu vit dans src/core et n&#x27;importe jamais Babylon ni ne touche au DOM ; le moteur de rendu n&#x27;observe le cœur que par événements, ce qui rend le core testable sous Node.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/vibecoding/comments/1ygu2u6/how_do_you_optimize_your_workflow_with_claude/">Comment optimiser un flux de travail entre Claude Code, Codex et ChatGPT ?</a></h3>
+<p>Avec Claude Max et ChatGPT Plus, l&#x27;auteur discute de ses idées avec ChatGPT, qui produit un plan puis un prompt pour Claude Code ; il recopie ensuite les résultats dans ChatGPT pour revue et génération du prompt suivant, Codex servant aux revues indépendantes et au débogage. Ce va-et-vient fonctionne, mais les copies manuelles de prompts et de résultats coûtent du temps, d&#x27;où sa demande d&#x27;outils, de compétences, de serveurs MCP ou de projets capables d&#x27;automatiser la collaboration entre agents.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/vibecoding/comments/1ygqbz3/as_someone_who_is_pretty_against_genai_im_asking/">Un sceptique de l&#x27;IA générative demande, de bonne foi, à quoi sert le vibecoding</a></h3>
+<p>L&#x27;auteur se dit favorable aux usages de l&#x27;IA en coulisses mais hostile à ses emplois dans les domaines créatifs, qu&#x27;il juge délétères pour plusieurs secteurs, et voit dans le vibecoding une béquille pour qui refuse de travailler ses compétences. Il précise que sa question n&#x27;est pas une provocation et vient chercher des réponses argumentées.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+<article>
+<h3><a href="https://www.onbox.ing/en">Onbox : un agent de support client que l&#x27;on configure depuis Claude Code</a></h3>
+<p>Les fondateurs d&#x27;Onbox ont d&#x27;abord fait grandir leur projet Bingers, un suivi de séries comptant 200 000 utilisateurs actifs par semaine et une cinquantaine de demandes de support par jour. Las des outils de support existants, difficiles à configurer au-delà des questions simples, et de leurs propres essais avec Claude Code et des compétences, ils proposent un agent de support client mis en place depuis Claude Code.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+</section>
+<section>
+<h2>Agents et IDE</h2>
+<article>
+<h3><a href="https://www.reddit.com/r/vibecoding/comments/1ygxk45/claude_and_cursor_built_on_the_same_floot_project/">Claude et Cursor sur le même projet Floot : ce qui a ralenti</a></h3>
+<p>Claude a réalisé la construction principale sur MCP, Cursor une passe de finition, les deux suivant un document AGENTS partagé : un seul projet, une URL en direct, aucun désordre lors du transfert. L&#x27;auteur relève une première publication en environ 19 minutes de temps d&#x27;agent, un hébergement avec Postgres, cron et sitemap intégrés, et 0,09 dollar d&#x27;hébergement après deux semaines ; il signale aussi que la prévisualisation et le site principal partagent une base de données et que cron ne s&#x27;y exécute pas selon un calendrier.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/vibecoding/comments/1ygqp56/if_your_users_role_lives_on_the_profiles_table/">Supabase : quand le rôle est dans la table des profils, vérifier la politique RLS avant le lancement</a></h3>
+<p>Une faille fréquente touche les applications Supabase construites avec Lovable, Bolt ou Cursor : le rôle est stocké dans la table des profils, à côté du nom et de l&#x27;avatar, et la politique qui autorise chacun à modifier son profil se contente de auth.uid() = id. Elle ne vérifie que la ligne modifiée, pas les colonnes, si bien qu&#x27;un utilisateur ordinaire peut s&#x27;envoyer un rôle d&#x27;administrateur ou un plan payant et passer le filtre RLS.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+<article>
+<h3><a href="https://app.sideguard.dev/login">Ce que Greptile, Vercel, Devin et Codex Security ne vérifient pas</a></h3>
+<p>L&#x27;article examine les angles morts des outils d&#x27;analyse et de revue de code cités, en pointant ce qu&#x27;ils ne contrôlent pas. Le service renvoie vers la plateforme Sideguard.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+<article>
+<h3><a href="https://e2b.dev/resources/which-sandbox-can-pause-and-resume-a-coding-agent">Quel bac à sable peut mettre en pause et reprendre un agent de codage en conservant son état ?</a></h3>
+<p>La question compare les solutions de bac à sable capables d&#x27;interrompre un agent de codage puis de le relancer avec son état intact, en s&#x27;appuyant sur une page de ressources d&#x27;E2B et sur des mesures publiées.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/vibecoding/comments/1ygsdq7/im_building_the_definitive_list_of_apps_to_help/">Construire la liste de référence des applications d&#x27;aide au TDAH</a></h3>
+<p>L&#x27;auteur annonce vouloir constituer une liste définitive des applications destinées à aider les personnes atteintes de TDAH, en recensant les outils existants.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+</section>
+<section>
+<h2>Pratiques</h2>
+<article>
+<h3><a href="https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/">Le fondateur qui a vendu Fig à Amazon lève 41 millions de dollars pour porter le vibecoding en entreprise</a></h3>
+<p>TechCrunch rapporte une levée de 41 millions de dollars menée par le fondateur ayant vendu Fig à Amazon, destinée à introduire le vibecoding dans les entreprises.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+</section>
+<section>
+<h2>Divers</h2>
+<article>
+<h3><a href="https://www.reddit.com/r/vibecoding/comments/1ygpxc3/im_a_university_lecturer_who_got_tired_of/">Un enseignant universitaire crée un tableau noir pour tablette, sans installation</a></h3>
+<p>Agacé par les applications de tableau blanc, un enseignant du supérieur a codé pour ses propres cours un tableau noir utilisable sur tablette, sans compte ni installation, accessible directement et accompagné d&#x27;un guide interactif. Le problème visé : enseigner sur Zoom ou dans un amphithéâtre dépourvu de tableau lisible, quand l&#x27;écriture au fond de la salle devient illisible.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/vibecoding/comments/1ygp0g2/i_measure_my_side_project_in_weekly_resets_and/">Mesurer son projet secondaire en réinitialisations hebdomadaires : une semaine sans épuiser le quota</a></h3>
+<p>Planificateur d&#x27;expéditions dans une entreprise de transport et non développeur, l&#x27;auteur a commencé en août un outil qui envoie sur les téléphones de l&#x27;entrepôt la liste des chargements du lendemain, à la place du papier. Il lui a fallu quatre réinitialisations hebdomadaires pour une première version soumise aux chefs de quart, et jusqu&#x27;ici son quota de codage s&#x27;épuisait chaque semaine dès le jeudi ou le vendredi soir.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+<article>
+<h3><a href="https://github.com/AltimateAI/altimate-code">Altimate : un harnais open source d&#x27;ingénierie des données agentique</a></h3>
+<p>Altimate est un harnais agentique open source consacré à l&#x27;ingénierie des données. Le code est publié sur GitHub sous le nom altimate-code.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/vibecoding/comments/1ygxp9n/flavors_pairing_tool/">Un outil pour accorder les saveurs</a></h3>
+<p>L&#x27;auteur présente un outil qui propose des accords de saveurs, autrement dit des associations d&#x27;aliments ou d&#x27;arômes.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/vibecoding/comments/1ygy5hl/soap_bubbles_drawn_with_js/">Des bulles de savon dessinées en JavaScript</a></h3>
+<p>L&#x27;auteur montre une animation de bulles de savon réalisée en JavaScript.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+</section>
+<section>
+<h2>En bref</h2>
+<ul class="breves">
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1ygrk6k/weve_completely_lost_the_plot_in_the_best_way/">« Nous avons complètement perdu le fil » : un fil de discussion enthousiaste</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1ygst32/app_hosting/">Hébergement d&#x27;applications : questions et retours</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1ygi52p/made_this_to_help_keep_track_of_my_weekly_usage/">Un outil pour suivre son usage hebdomadaire</a> — Source : r/vibecoding</li>
+<li><a href="https://bronto.io/blog/why-it-took-four-months-of-telemetry-to-fix-my-claude-code-setup">Quatre mois de télémétrie pour corriger sa configuration de Claude Code</a> — Source : r/vibecoding</li>
+<li><a href="https://blow.sg/blog/kopi">Remplacer Pi par Kopi : construire un harnais d&#x27;agent de codage en Go</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1ygxkx4/i_built_glide_a_58_kb_opensource_alternative_to/">Glide : une alternative open source de 58 Ko à FNG pour les lanceurs tiers HyperOS et MIUI</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1ygr1i2/ai_can_write_the_code_but_who_verifies_it/">L&#x27;IA écrit le code, mais qui le vérifie ? Le « vericoding » ou codage vérifié</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1ygy1jp/creating_the_environment_of_my_magic_guardian/">Créer l&#x27;environnement de la scène Magic Guardian</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1ygidr7/contract_autotrader_update/">Contract AutoTrader : point d&#x27;avancement</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1ygsll1/what_do_you_guys_think_how_vibecoded_does_my_shit/">À quel point mon projet sent-il le vibecoding ?</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1ygv8ji/i_vibe_coded_a_chrome_extension_that_shows/">Une extension Chrome affiche les paroles de YouTube Music en plein écran au rythme de la musique</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1ygvfde/list_of_uncensored_llm_providers_offering_monthly/">Liste de fournisseurs de LLM non censurés proposant des abonnements mensuels</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1ygwb9t/who_edited_my_file_has_finally_someone_to_blame/">« Qui a modifié mon fichier ? » a enfin quelqu&#x27;un à blâmer</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1ygrphn/gemini_ultra_x20_vs_claude_ultra/">Gemini Ultra x20 contre Claude Ultra</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1ygusst/found_this_website_built_with_claude_that_changes/">Un site bâti avec Claude change de mise en page selon la météo</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1ygx7zn/i_built_a_tool_where_your_agent_livesketches_your/">Un outil où l&#x27;agent dessine en direct son code en carte 3D</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1ygrubf/i_vibecoded_my_first_android_game_what_a_crazy/">Premier jeu Android réalisé en vibecoding</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1ygte69/vibe_coded_a_free_alienware_keyboard_auto_rgb/">Un fondu RGB automatique gratuit pour clavier Alienware, codé en vibe</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1ybp46n/put_these_accessibility_lines_in_your_first/">Ajouter des lignes d&#x27;accessibilité dès la première invite, puis vérifier à la main</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1ybutbb/rvibecoding_discussion_thread_thursday_december_3/">Fil de discussion r/VibeCoding du jeudi 3 décembre 2026</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1ygos3g/gave_muse_ember_11_free_one_prompt_in_opencode/">Une invite à Muse Ember 1.1 Free dans OpenCode, et une application full-stack fonctionnelle</a> — Source : r/vibecoding</li>
+<li><a href="https://web.eecs.umich.edu/~paulgrub/essay.html">Un cri d&#x27;alarme chiffré contre les restrictions d&#x27;usage des LLM en recherche cryptographique</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1ybtyro/113_brick_models_all_python_scripts_how_i_check/">113 modèles de briques en scripts Python : l&#x27;IA aligne la construction, l&#x27;auteur tranche</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1ybljp6/former_primary_teacher_here_i_built_a_spythemed/">Une application de lecture sur le thème de l&#x27;espionnage pour les lecteurs réticents</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1ybx11f/please_dont_laugh/">« S&#x27;il vous plaît, ne riez pas » : un projet présenté avec autodérision</a> — Source : r/vibecoding</li>
+<li><a href="https://github.com/EpicWise/session-atlas">Session Atlas : voir ce que vos sessions Claude Code ont produit</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1ybtl92/blackice_agentic_harness_lessons_learned/">BLACKICE, harnais agentique : leçons apprises</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1ygi6g3/i_made_this_live_wallpaper_for_my_desktop_using/">Un fond d&#x27;écran animé pour son bureau, réalisé avec Claude</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1ybibh7/analysis_paralysis_when_picking_a_model_and_tools/">Paralysie du choix devant les modèles et les outils</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1ybi7jl/orbit_radar/">Radar d&#x27;orbite</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1ybwppb/switched_back_to_antigravity_again/">Retour à Antigravity</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1ybhrcp/im_rebuilding_tf2_1000x_from_scratch/">Reconstruire TF2 mille fois plus grand, depuis zéro</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1ybkw92/i_built_a_completely_free_sobriety_daily/">Une application gratuite de réflexions quotidiennes sur la sobriété pour l&#x27;App Store</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1ybmdrj/animations_based_on_simple_game_engine/">Des animations fondées sur un moteur de jeu simple</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1ybmh8s/vibecoded_a_ps2_game_into_a_native_pc_port_def/">Un jeu PS2 porté nativement sur PC en vibecoding : Def Jam Vendetta en 4K/60 sur Linux</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1ybx4my/wild_riders_open_beta/">Wild Riders : bêta ouverte</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1ybus1y/i_finally_launched_my_first_mobile_game_super/">Super Nibbly, premier jeu mobile publié sur iOS et Android</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1yblkgu/openai_documents_a_monthly_hard_cap_for/">OpenAI documente un plafond mensuel pour chaque clé API</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1ybmj32/i_made_a_medical_themed_game_check_it_out_give_me/">Un jeu sur le thème médical, présenté pour avis</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1ybnihl/agenticmind_a_visual_platform_to_build_evaluate/">AgenticMind : une plateforme visuelle pour créer, évaluer et déployer des agents (Python et React)</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1ybnzya/im_a_bench_jeweler_not_a_software_engineer/">Un bijoutier code une suite de CAO pour bijoux 3D dans le navigateur, avec un traceur de chemins WebGPU</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1ybhtf1/i_built_a_turfwar_city_game_lan_theft_auto_that/">LAN Theft Auto : une ville de guerre de turf jouée par des agents via MCP, avec des résidents CPU</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1ybm7yd/i_made_a_little_app_to_automatically_update_my/">Une petite application pour mettre à jour automatiquement ses dépôts GitHub favoris</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1ybpvkc/i_made_this_browser_based_3d_animation_software/">Simpler3d : un logiciel d&#x27;animation 3D dans le navigateur, passerelle vers Blender</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1ybqseb/i_checked_my_website_logs_today_and_apparently/">Des tentatives de vol de clés API repérées dans les journaux d&#x27;un site</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1ybulg8/santas_workshop_meets_blockbuster_video/">L&#x27;atelier du Père Noël rencontre Blockbuster Video</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1ybl920/how_do_i_create_really_good_websites/">Comment créer de vraiment bons sites web ?</a> — Source : r/vibecoding</li>
+</ul>
+</section>
+</body>
+</html>
