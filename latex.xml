@@ -6,9 +6,127 @@
 <description>LaTeX, Typst, CTAN et outils de composition.</description>
 <language>fr-fr</language>
 <atom:link href="https://opware2000.github.io/veille/latex.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Tue, 08 Dec 2026 05:00:00 +0100</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 05:00:00 +0100</lastBuildDate>
 <generator>Hermes Agent — publier_public.py</generator>
 <ttl>15</ttl>
+<item>
+<title>Veille LaTeX — mercredi 9 décembre 2026</title>
+<link>https://opware2000.github.io/veille/editions/latex/2026-12-09.html</link>
+<guid isPermaLink="false">latex-2026-12-09</guid>
+<pubDate>Wed, 09 Dec 2026 05:00:00 +0100</pubDate>
+<category>Veille LaTeX</category>
+<description><![CDATA[<h1>Veille LaTeX — 9 décembre 2026</h1>
+<p class="meta">Fenêtre du 7 décembre 2026 au 9 décembre 2026 · 28 éléments, dont 0 développés.</p>
+<section>
+<h2>À la une</h2>
+<article>
+<h3><a href="https://tex.stackexchange.com/questions/770445/adjusting-font-kerning-in-urls">Ajuster le crénage des polices dans les URL</a></h3>
+<p>Sous la police Merwede, le crénage des glyphes autour des barres obliques est satisfaisant dans une bibliographie biblatex, sauf pour les chiffres elzéviriens et le croisillon, trop espacés de la barre. L&#x27;auteur a tenté des réglages dans FontForge, encore imparfaits, et cherche la bonne méthode pour corriger ces URL.</p>
+<p class="source">Source : TeX StackExchange</p>
+</article>
+<article>
+<h3><a href="https://tex.stackexchange.com/questions/770427/center-section-and-dots-in-beamer-navigation-pane">Centrer le titre de section et les points du volet de navigation dans beamer</a></h3>
+<p>Un thème Singapore modifié, combiné au thème extérieur miniframes sans sous-sections, sert de base à ce problème de mise en page. La question porte sur le centrage du nom de section et des points de navigation dans le volet beamer, avec un exemple minimal complet.</p>
+<p class="source">Source : TeX StackExchange</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/LaTeX/comments/1ygq58q/free_browser_tool_zerodependency_cli_to_catch/">CiteTruth : un outil gratuit pour détecter les entrées BibTeX inventées et les faux DOI</a></h3>
+<p>CiteTruth (licence MIT, sans dépendance à l&#x27;exécution) vérifie les entrées BibTeX et les listes de références contre les API de Crossref, OpenAlex et arXiv, pour repérer les DOI hallucinés par un LLM, les années échangées et les listes d&#x27;auteurs déformées. Il rend un verdict lisible, par exemple « vérifié » lorsque le DOI ou l&#x27;identifiant arXiv est exact ou que titre, auteur et année concordent avec un haut niveau de confiance.</p>
+<p class="source">Source : r/LaTeX</p>
+</article>
+<article>
+<h3><a href="https://tex.stackexchange.com/questions/770435/mysterious-space-appearing-in-footers-of-a-koma-script-letter">Un espace mystérieux dans les pieds de page d&#x27;une lettre KOMA-Script</a></h3>
+<p>Avec scrartcl et scrletter, l&#x27;auteur veut un pied de page presque identique sur toutes les pages d&#x27;une lettre de plusieurs pages, le numéro n&#x27;apparaissant qu&#x27;à partir de la deuxième, un interligne de corps plus grand que celui du pied et des paragraphes non indentés. Un espace inattendu apparaît dans ces pieds de page, qu&#x27;il n&#x27;explique pas après une journée d&#x27;investigation.</p>
+<p class="source">Source : TeX StackExchange</p>
+</article>
+</section>
+<section>
+<h2>LaTeX</h2>
+<article>
+<h3><a href="https://www.ctan.org/ctan-ann/id/62b2bf78-49f3-3a97-e01b-f474f1bcf34e@ctan.org">CTAN : mise à jour de ltx-talk, classe pour présentations accessibles</a></h3>
+<p>Joseph Wright publie la version 0.6.15 de ltx-talk, une classe LaTeX pour composer des présentations accessibles, sous licence LPPL 1.3c. L&#x27;annonce détaille les correctifs depuis la version 0.6.12 du 12 novembre 2026.</p>
+<p class="source">Source : CTAN</p>
+</article>
+<article>
+<h3><a href="https://www.ctan.org/ctan-ann/id/a20f502ec5b6f622@hogwart">CTAN : TikZlings 2.7, des petits animaux à dessiner</a></h3>
+<p>samcarter publie TikZlings 2.7, la collection de petits animaux et créatures en TikZ, sous licence LPPL 1.3c. La nouvelle version ajoute notamment l&#x27;option nose à l&#x27;ours pour en régler la couleur.</p>
+<p class="source">Source : CTAN</p>
+</article>
+<article>
+<h3><a href="https://www.ctan.org/ctan-ann/id/D87ED439-A015-4D1C-B0AB-A6D7BB0B4723@ctan.org">CTAN : overarrows 1.6 sait dessiner les flèches avec MetaPost</a></h3>
+<p>overarrows, paquet de Julien Labbé qui trace des flèches extensibles au-dessus (ou au-dessous) d&#x27;expressions mathématiques, passe en version 1.6 sous licence LPPL 1.3c. Les flèches s&#x27;étirent avec le contenu, suivent les styles mathématiques et respectent le crénage devant un indice ; cette version permet de les dessiner avec MetaPost.</p>
+<p class="source">Source : CTAN</p>
+</article>
+<article>
+<h3><a href="https://www.ctan.org/ctan-ann/id/B7B6EEAC-A83F-4D15-84A8-3EFA47F29D14@ctan.org">CTAN : asmeconf 1.48, refonte du modèle pour les articles de conférence ASME</a></h3>
+<p>John H. Lienhard publie la version 1.48 d&#x27;asmeconf, modèle LaTeX pour les articles de conférence de l&#x27;American Society of Mechanical Engineers, sous licence MIT. Cette version constitue une révision étendue du modèle.</p>
+<p class="source">Source : CTAN</p>
+</article>
+<article>
+<h3><a href="https://www.ctan.org/ctan-ann/id/axhoiX7navTIppWa@prptp">CTAN : DTK-Bibliography intègre les articles du DTK 4/2026</a></h3>
+<p>Stephan Lukasczyk met à jour la bibliographie de Die TeXnische Komödie, qui référence désormais les articles du numéro 4/2026. Le paquet reste sous licence LPPL 1.3c.</p>
+<p class="source">Source : CTAN</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/LaTeX/comments/1ygjjja/ipad_notes_app_that_typesets_tex_natively_next_to/">Une application de notes pour iPad qui compose du TeX à côté de l&#x27;écriture manuscrite</a></h3>
+<p>L&#x27;application compose nativement du TeX à côté des notes manuscrites, en s&#x27;appuyant sur la table MATH de la police utilisée. Elle est gratuite et open source.</p>
+<p class="source">Source : r/LaTeX</p>
+</article>
+<article>
+<h3><a href="https://www.ctan.org/ctan-ann/id/axl_XNRWteRWKRYx@prptp">CTAN : transcript 1.1 corrige l&#x27;étiquetage entre chapitres et articles</a></h3>
+<p>Jürgen Spitzmüller publie la version 1.1 de transcript, paquet de composition de transcriptions de conversations, sous licence LPPL 1.3. Elle corrige l&#x27;étiquetage lorsque le compteur de transcriptions est remis à zéro entre chapitres ou entre articles d&#x27;un recueil.</p>
+<p class="source">Source : CTAN</p>
+</article>
+<article>
+<h3><a href="https://tex.stackexchange.com/questions/483503/how-to-use-longtable-in-ieee-trans-template-with-considering-multirow-and-multic">Utiliser longtable dans le modèle IEEE Trans avec multirow et multicolumn</a></h3>
+<p>L&#x27;auteur veut dresser un long tableau dans le modèle IEEE, mais ne parvient pas à en régler la largeur et n&#x27;arrive pas à écrire du texte immédiatement après le tableau. La question part d&#x27;un tableau saisi en environnement tabular.</p>
+<p class="source">Source : TeX StackExchange</p>
+</article>
+<article>
+<h3><a href="https://tex.stackexchange.com/questions/542676/shift-titlegraphic-logo-upwards-in-beamer-title-frame">Remonter le logo de \titlegraphic dans la page de titre beamer</a></h3>
+<p>Avec le thème Madrid et le thème de couleurs beaver, l&#x27;auteur veut déplacer verticalement vers le haut l&#x27;image placée dans \titlegraphic sur la page de titre. La question joint le code complet de la page de garde personnalisée.</p>
+<p class="source">Source : TeX StackExchange</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/LaTeX/comments/1yg619z/4th_edition_latex_template/">Un modèle LaTeX pour une quatrième édition</a></h3>
+<p>Ce fil du forum LaTeX signale un modèle destiné à la quatrième édition d&#x27;un ouvrage. Il ne donne pas de détail supplémentaire dans l&#x27;extrait.</p>
+<p class="source">Source : r/LaTeX</p>
+</article>
+</section>
+<section>
+<h2>Outils</h2>
+<article>
+<h3><a href="https://tex.stackexchange.com/questions/425098/which-opentype-math-fonts-are-available">Quelles polices mathématiques OpenType sont disponibles ?</a></h3>
+<p>La question recense les polices mathématiques OpenType utilisables en LaTeX avec le paquet unicode-math. Chacune peut être testée à partir d&#x27;un exemple minimal fourni dans la question, contenant un théorème des résidus et des commandes de démonstration.</p>
+<p class="source">Source : TeX StackExchange</p>
+</article>
+</section>
+<section>
+<h2>Divers</h2>
+<article>
+<h3><a href="https://tex.stackexchange.com/questions/770443/how-to-calculate-the-geodesic-line-of-the-torus-with-luadraw">Tracer la géodésique d&#x27;un tore avec LuaDraw</a></h3>
+<p>L&#x27;auteur veut reproduire un schéma où une courbe rouge figure une géodésique sur un tore, oscillant entre deux parallèles en pointillés bleus à mesure qu&#x27;elle s&#x27;enroule autour de l&#x27;axe de révolution. Il dispose du code LuaDraw en 3D mais pas de la formule de la courbe.</p>
+<p class="source">Source : TeX StackExchange</p>
+</article>
+</section>
+<section>
+<h2>En bref</h2>
+<ul class="breves">
+<li><a href="https://tex.stackexchange.com/questions/550053/miktex-cant-auto-download-the-packages">MiKTeX n&#x27;arrive plus à télécharger automatiquement les paquets</a> — Source : TeX StackExchange</li>
+<li><a href="https://www.reddit.com/r/LaTeX/comments/1yfmtye/is_there_an_easy_way_to_export_to_powerpoint/">Existe-t-il un moyen simple d&#x27;exporter vers PowerPoint ?</a> — Source : r/LaTeX</li>
+<li><a href="https://tex.stackexchange.com/questions/770426/using-texstudio-is-it-possible-to-write-a-custom-texstudio-macro-which-can-dete">Une macro TeXStudio peut-elle récupérer des éléments de la phrase déclencheuse ?</a> — Source : TeX StackExchange</li>
+<li><a href="https://tex.stackexchange.com/questions/267121/redefine-block-environment-in-beamer">Redéfinir l&#x27;environnement block dans beamer</a> — Source : TeX StackExchange</li>
+<li><a href="https://tex.stackexchange.com/questions/623379/draw-a-non-geodesic-rectangle">Dessiner un rectangle non géodésique</a> — Source : TeX StackExchange</li>
+<li><a href="https://tex.stackexchange.com/questions/325836/center-image-in-tabularx">Centrer une image dans un tabularx</a> — Source : TeX StackExchange</li>
+<li><a href="https://tex.stackexchange.com/questions/6209/how-do-i-omit-a-column-separator-in-a-tabular-environment">Comment omettre un séparateur de colonne dans un environnement tabular ?</a> — Source : TeX StackExchange</li>
+<li><a href="https://tex.stackexchange.com/questions/501246/how-to-use-dash-or-dot-after-footnote-numbers-in-para-feature-with-manyfo">Tiret ou point après les numéros de note dans le mode para de manyfoot</a> — Source : TeX StackExchange</li>
+<li><a href="https://tex.stackexchange.com/questions/611782/everymath-and-everydisplay-changes-color-of-tables">\everymath et \everydisplay changent-ils la couleur des tableaux ?</a> — Source : TeX StackExchange</li>
+<li><a href="https://tex.stackexchange.com/questions/468059/chemfig-a-3d-molecule">Chemfig : dessiner une molécule en 3D</a> — Source : TeX StackExchange</li>
+<li><a href="https://tex.stackexchange.com/questions/671319/texshop-doesnt-compile-any-new-documents-after-upgrading-to-ventura-13-1">TeXShop ne compile plus de nouveaux documents après le passage à Ventura 13.1</a> — Source : TeX StackExchange</li>
+<li><a href="https://tex.stackexchange.com/questions/476076/drawing-mechanical-systems-mass-damper-spring-in-latex">Dessiner des systèmes mécaniques masse-ressort-amortisseur en LaTeX</a> — Source : TeX StackExchange</li>
+</ul>
+</section>]]></description>
+</item>
 <item>
 <title>Veille LaTeX — mardi 8 décembre 2026</title>
 <link>https://opware2000.github.io/veille/editions/latex/2026-12-08.html</link>
