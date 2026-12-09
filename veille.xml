@@ -7,6 +7,153 @@
     <language>fr</language>
     <lastBuildDate>Wed, 09 Dec 2026 05:00:00 +0100</lastBuildDate>
     <item>
+      <title>Veille OpenCode — mercredi 9 décembre 2026</title>
+      <link>https://opware2000.github.io/veille/editions/opencode/2026-12-09.html</link>
+      <guid isPermaLink="false">opencode-2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 05:00:00 +0100</pubDate>
+      <category>Veille OpenCode</category>
+      <description>&lt;h1&gt;Veille OpenCode — 9 décembre 2026&lt;/h1&gt;
+&lt;p class="meta"&gt;Fenêtre du 8 décembre 2026 au 9 décembre 2026 · 49 éléments, dont 0 développés.&lt;/p&gt;
+&lt;section&gt;
+&lt;h2&gt;À la une&lt;/h2&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://github.com/mroops0111/openapi-mcp-gateway"&gt;openapi-mcp-gateway : transformer une spécification OpenAPI en serveur MCP avec des portées OAuth par client&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Ce projet convertit une spécification OpenAPI en serveur MCP, avec plusieurs méthodes d&amp;#x27;authentification, une exposition dynamique des outils et un ajustement des paramètres. Son auteur insiste sur la correspondance de portées (scopes) qu&amp;#x27;il a ajoutée pour résoudre le problème de permissions des agents : beaucoup d&amp;#x27;API, surtout internes, n&amp;#x27;acceptent qu&amp;#x27;une clé ou des identifiants de client, alors qu&amp;#x27;un agent agit pour différents utilisateurs dans différentes situations.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/opencode&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://github.com/Nico1kali/aether-0"&gt;Aether-0 : un serveur MCP à durée de vie finie où les agents votent pour modifier ses règles&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Aether-0 est un serveur MCP dont la durée de vie est finie et dont les règles peuvent être modifiées par le vote des agents qui l&amp;#x27;utilisent. Le code est publié sur GitHub.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/opencode&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/opencode/comments/1ygf82v/opencode_autocomplete_plugin_using_small_local_llm/"&gt;Un plugin d&amp;#x27;autocomplétion pour OpenCode fondé sur un petit modèle local&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Un plugin ajoute à OpenCode une autocomplétion assurée par un petit modèle de langage exécuté en local. Le fil Reddit présente le plugin et les échanges de la communauté à son sujet.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/opencode&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/opencode/comments/1ygna38/opencode_go_why_am_i_at_96_monthly_usage_after/"&gt;OpenCode Go : 96 % d&amp;#x27;usage mensuel pour 17,40 $ sur DeepSeek V4.1 Flash&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Sur le plan standard OpenCode Go à 10 dollars par mois, l&amp;#x27;utilisateur constate un usage mensuel déjà à 96 % alors que son tableau indique 17,40 dollars de dépense. Il corrige lui-même son erreur de période — le vrai montant est de 73 dollars — mais ne comprend toujours pas le calcul de la limite, sachant que DeepSeek V4.1 Flash 1017 est plafonné à 100 dollars par mois sur ce plan.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/opencode&lt;/p&gt;
+&lt;/article&gt;
+&lt;/section&gt;
+&lt;section&gt;
+&lt;h2&gt;Agents et outils&lt;/h2&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://crawlcheck.io/guides/mcp-servers-compared"&gt;Serveurs MCP testés : les outils approuvés restent-ils les mêmes ?&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Deux audits comparés portent sur des serveurs MCP et sur la stabilité des outils qu&amp;#x27;un utilisateur a approuvés, autrement dit sur le risque qu&amp;#x27;un serveur modifie discrètement la surface d&amp;#x27;outils exposée.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/opencode&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://github.com/lifan-builds/perks-reminder"&gt;Perks Reminder : mémoriser les avantages des cartes bancaires pour les agents, en MCP et en CLI&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Perks Reminder conserve en mémoire les avantages attachés aux cartes bancaires et les met à disposition d&amp;#x27;un agent, par un serveur MCP et une interface en ligne de commande. Le projet est publié sur GitHub.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/opencode&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://github.com/mrsachindixit/thryd"&gt;Thryd : une interface en terminal à conversations repliables pour Claude Code, OpenCode, Pi et Agy&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Thryd propose une interface en terminal pour les conversations des agents, avec des blocs repliables, compatible avec Claude Code, OpenCode, Pi et Agy. Le dépôt est public sur GitHub.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/opencode&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/opencode/comments/1yg8olc/when_the_agent_reads_but_does_not_write_five/"&gt;Quand l&amp;#x27;agent lit sans écrire : cinq échecs de prompt en pré-mortem&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Lors d&amp;#x27;une session, OpenCode pouvait lire le dépôt mais n&amp;#x27;avait aucun accès en écriture : ni édition de fichiers, ni création de branche, ni commit, tout passant par l&amp;#x27;utilisateur qui appliquait les suggestions à la main. L&amp;#x27;auteur analyse cet écart : quand l&amp;#x27;agent peut éditer, la boucle suggérer-appliquer-tester se resserre ; quand il ne peut que lire, l&amp;#x27;utilisateur devient compilateur, interprète et outil de fusion.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/opencode&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://github.com/gtm-api/linkedin-mcp"&gt;Un serveur MCP LinkedIn qui expose 190 actions derrière trois outils&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Ce serveur MCP pour LinkedIn regroupe 190 actions accessibles à l&amp;#x27;agent via seulement trois outils, afin de limiter l&amp;#x27;encombrement de la liste d&amp;#x27;outils. Le projet est publié sur GitHub.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/opencode&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/opencode/comments/1ygifvm/id_rather_consume_more_cheap_tokens_for_better/"&gt;Consommer plus de jetons bon marché pour gagner en précision : un répartiteur d&amp;#x27;agents pour OpenCode&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;L&amp;#x27;auteur préfère dépenser davantage de jetons peu coûteux pour améliorer la précision, et présente un répartiteur d&amp;#x27;agents pour OpenCode évalué avec ThoroughBench.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/opencode&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/opencode/comments/1ygq6ow/how_to_manage_opencode_go_sub/"&gt;Comment gérer son abonnement OpenCode Go ?&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Nouvel abonné, l&amp;#x27;utilisateur pensait maîtriser son usage jusqu&amp;#x27;à ce qu&amp;#x27;il dépasse largement la fenêtre de cinq heures les 23 et 24 novembre avec GLM 5.3, sans avoir l&amp;#x27;impression d&amp;#x27;en faire beaucoup plus que les jours précédents. Il demande des conseils pour mieux gérer son abonnement et joint une capture de la période du 21 au 24 novembre.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/opencode&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://claude.ai/artifact/JxPqqMiY1b3y9cSZ3AT6U6"&gt;OpenCode Go Model Picker : un sélecteur de modèles pour OpenCode Go&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;OpenCode Go Model Picker est un artefact publié sur claude.ai qui aide à choisir un modèle parmi l&amp;#x27;offre d&amp;#x27;OpenCode Go.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/opencode&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/opencode/comments/1yg9w1l/openchamber_with_an_opencode_go_subscription/"&gt;Faire tourner OpenChamber sur un abonnement OpenCode Go tout en ajoutant des crédits&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;L&amp;#x27;utilisateur mène une tâche de recherche multi-agents dans OpenChamber avec un abonnement OpenCode Go ; les conversations s&amp;#x27;allongent et consomment ses limites très vite. Il veut ajouter 10 dollars de crédits et les affecter d&amp;#x27;emblée à cette tâche pour préserver son allocation Go, tout en conservant l&amp;#x27;historique des agents existants qui utilisent Grok 4.7 et Gemini 4 Argon.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/opencode&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/opencode/comments/1ygtft6/is_there_an_usage_ring_usage_meter_in_opencode/"&gt;Existe-t-il un indicateur d&amp;#x27;usage dans OpenCode Desktop ?&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;L&amp;#x27;utilisateur d&amp;#x27;OpenCode Desktop ne trouve aucun indicateur d&amp;#x27;usage pour ses fournisseurs externes. Faute de cette fonction, il est passé à Paseo et demande si un plugin permet de l&amp;#x27;obtenir dans OpenCode.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/opencode&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://chatgpt.com/plugins/plugin_asdk_app_6afeefc96d308191b82051e2b1766cc6?search=gsc"&gt;GSC Magic : un serveur MCP pour Search Console, Bing et GA4&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;GSC Magic est un serveur MCP destiné à exposer les données de Google Search Console, de Bing et de Google Analytics 4 à un agent. Il est distribué comme greffon ChatGPT.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/opencode&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/opencode/comments/1yg9u6v/has_anyone_tried_the_new_opencodenative_rust_cli/"&gt;Quelqu&amp;#x27;un a-t-il essayé le nouvel aperçu de la CLI Rust d&amp;#x27;opencode-native ?&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;L&amp;#x27;utilisateur demande si quelqu&amp;#x27;un a testé l&amp;#x27;aperçu de la nouvelle interface en ligne de commande d&amp;#x27;opencode-native, réécrite en Rust.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/opencode&lt;/p&gt;
+&lt;/article&gt;
+&lt;/section&gt;
+&lt;section&gt;
+&lt;h2&gt;Développement&lt;/h2&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/opencode/comments/1ygrf1j/savant_for_retiring_ingrained_features/"&gt;Confier à Savant le retrait d&amp;#x27;une fonctionnalité très imbriquée dans le code&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Après avoir retiré une fonctionnalité centrale de son projet avec l&amp;#x27;aide d&amp;#x27;Opus, l&amp;#x27;utilisateur rencontrait encore des problèmes des semaines plus tard à cause des fonctions qu&amp;#x27;elle touchait. Il a donc demandé à Savant, en lui annonçant une fenêtre de contexte quasi illimitée, de lire toute la base de code, de cartographier les fonctions et leurs relations, puis de supprimer toute mention de la fonctionnalité et de réorganiser l&amp;#x27;ensemble.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/opencode&lt;/p&gt;
+&lt;/article&gt;
+&lt;/section&gt;
+&lt;section&gt;
+&lt;h2&gt;Divers&lt;/h2&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/opencode/comments/1ygvf6t/we_compared_a_collective_against_a_single_model/"&gt;Un collectif de modèles comparé à un modèle unique au même coût d&amp;#x27;inférence&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;À la suite d&amp;#x27;une remarque sur leur benchmark, l&amp;#x27;équipe a comparé un pool coordonné de modèles ouverts de sous-frontière, doté d&amp;#x27;un vérificateur déterministe, avec le meilleur modèle unique de coût d&amp;#x27;inférence équivalent. Le collectif obtient 37 sur 38 sur des tâches objectivement vérifiables, contre 68 à 82 % pour les modèles de frontière utilisés seuls.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/opencode&lt;/p&gt;
+&lt;/article&gt;
+&lt;/section&gt;
+&lt;section&gt;
+&lt;h2&gt;En bref&lt;/h2&gt;
+&lt;ul class="breves"&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/opencode/comments/1ygoqw8/oneshotted_a_fullstack_app_with_muse_ember_11/"&gt;Une application full-stack produite d&amp;#x27;un seul coup avec Muse Ember 1.1 Free dans OpenCode&lt;/a&gt; — Source : r/opencode&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/opencode/comments/1ygsfco/opencode_community_is_now_on_the_app_store_and_in/"&gt;La communauté OpenCode arrive sur l&amp;#x27;App Store et en bêta sur Google Play&lt;/a&gt; — Source : r/opencode&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/opencode/comments/1ygsj5q/levantar_servidor_local_desde_opencode_si_no_est%C3%A1/"&gt;Lancer le serveur local depuis OpenCode s&amp;#x27;il ne tourne pas déjà&lt;/a&gt; — Source : r/opencode&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/opencode/comments/1ygnh5l/i_put_my_opencode_sessions_in_the_mac_notch_so_i/"&gt;Sessions OpenCode affichées dans l&amp;#x27;encoche du Mac pour ne plus manquer les demandes de permission&lt;/a&gt; — Source : r/opencode&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/opencode/comments/1ygyjdj/using_opencode_free_models_with_dsh/"&gt;Utiliser les modèles gratuits d&amp;#x27;OpenCode avec DSH&lt;/a&gt; — Source : r/opencode&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/opencode/comments/1ygfbtj/1m_context_in_opencode_was_already_a_lot_4m_or/"&gt;Un million de jetons de contexte, déjà beaucoup ; quatre millions, et ensuite ?&lt;/a&gt; — Source : r/opencode&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/opencode/comments/1yg5sy3/i_made_a_wrapped_for_coding_agents_opencode_with/"&gt;Un « Wrapped » pour les agents de codage : OpenCode avec DeepSeek fait le gros du travail pour une fraction de la facture&lt;/a&gt; — Source : r/opencode&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/opencode/comments/1ygpymu/price_of_go/"&gt;Le prix d&amp;#x27;OpenCode Go en question&lt;/a&gt; — Source : r/opencode&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/opencode/comments/1ygt3lr/opencode_free_vs_go/"&gt;OpenCode gratuit ou OpenCode Go : que choisir ?&lt;/a&gt; — Source : r/opencode&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/opencode/comments/1ygdesc/authorization_failed_chatgpt_in_opencode/"&gt;Échec de l&amp;#x27;autorisation ChatGPT dans OpenCode&lt;/a&gt; — Source : r/opencode&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/opencode/comments/1yg8vt0/i_built_a_windows_dictation_app_with_subq_savant/"&gt;Une application de dictée Windows bâtie avec SubQ Savant 1.4 Free, désormais utilisée à la place de Wispr Flow&lt;/a&gt; — Source : r/opencode&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/opencode/comments/1ygvlf0/free_nexus_api_key_fireworks_ai/"&gt;Une clé API Nexus gratuite chez Fireworks AI&lt;/a&gt; — Source : r/opencode&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/opencode/comments/1ygrnl0/difference_between_deepseek_v41_flash_1017_and/"&gt;Quelle différence entre DeepSeek V4.1 Flash 1017 et DeepSeek V4.1 Ultra Rapide ?&lt;/a&gt; — Source : r/opencode&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/opencode/comments/1ygp806/muse_ember_11_vs_haiku_55_vs_sonnet_55_vs/"&gt;Comparatif : Muse Ember 1.1, Haiku 5.5, Sonnet 5.5, DeepSeek 4.1 Flash 1017, Muse Spark 1.3 Contributor et Hy4 Flash&lt;/a&gt; — Source : r/opencode&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/opencode/comments/1ygrbtt/thanks_meta_ai_6b_tokens_in_a_day/"&gt;Six milliards de jetons en une journée : merci Meta AI&lt;/a&gt; — Source : r/opencode&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/opencode/comments/1ygsdj5/deepseek_flash_on_med_high_or_max/"&gt;DeepSeek Flash réglé sur moyen, élevé ou maximal ?&lt;/a&gt; — Source : r/opencode&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/opencode/comments/1yggsub/is_this_bug/"&gt;S&amp;#x27;agit-il d&amp;#x27;un bug ?&lt;/a&gt; — Source : r/opencode&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/opencode/comments/1yg4u8n/broken_free_limit/"&gt;La limite gratuite serait cassée&lt;/a&gt; — Source : r/opencode&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/opencode/comments/1ygcyhi/wheres_the_git_tree_hello/"&gt;Où est passé l&amp;#x27;arbre Git ?&lt;/a&gt; — Source : r/opencode&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/opencode/comments/1ygmqq0/multiple_accounts_for_more_free_usage/"&gt;Multiplier les comptes pour obtenir plus d&amp;#x27;usage gratuit&lt;/a&gt; — Source : r/opencode&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/opencode/comments/1ygv4gq/question_for_users/"&gt;Une question adressée aux utilisateurs&lt;/a&gt; — Source : r/opencode&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/opencode/comments/1ye1ltm/need_advice_developing_a_plugin/"&gt;Besoin de conseils pour développer un plugin&lt;/a&gt; — Source : r/opencode&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/opencode/comments/1ygohcl/porque_pone_que_procesa_471_tokens_pero_no/"&gt;Pourquoi 471 jetons annoncés sans affichage ?&lt;/a&gt; — Source : r/opencode&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/opencode/comments/1yg404j/do_i_lose_the_unused_credits_when_i_pay_for_the/"&gt;Les crédits inutilisés sont-ils perdus si l&amp;#x27;on paie le mois suivant d&amp;#x27;avance ?&lt;/a&gt; — Source : r/opencode&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/opencode/comments/1ygjmbc/how_to_cheapen_the_tokens_in_your_interaction/"&gt;Comment réduire le coût des jetons dans ses échanges&lt;/a&gt; — Source : r/opencode&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/opencode/comments/1yg2lfh/tinsel_alpha_revealed_as_muse_ember_11/"&gt;Tinsel Alpha identifié comme Muse Ember 1.1&lt;/a&gt; — Source : r/opencode&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/opencode/comments/1yg9xcf/i_am_trying_muse_ember_11_so_far_very_impressive/"&gt;Premier essai de Muse Ember 1.1 : rapide, précis et impressionnant&lt;/a&gt; — Source : r/opencode&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/opencode/comments/1yg4njg/introducing_poly_lossless_context_switching/"&gt;Poly : changer de modèle ou de harnais sans perdre le contexte&lt;/a&gt; — Source : r/opencode&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/opencode/comments/1ydu3ub/help_us_understand_the_subq_savant_rate_limits/"&gt;Mieux comprendre les limites de débit de SubQ Savant&lt;/a&gt; — Source : r/opencode&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/opencode/comments/1yg39f9/deepseek_im_sorry_i_didnt_meant_to_be_unfaithful/"&gt;« DeepSeek, pardon d&amp;#x27;avoir été infidèle » : un changement de modèle raconté&lt;/a&gt; — Source : r/opencode&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/opencode/comments/1yg3ng6/why_did_go_become_more_expnsive/"&gt;Pourquoi OpenCode Go est-il devenu plus cher ?&lt;/a&gt; — Source : r/opencode&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/section&gt;</description>
+    </item>
+    <item>
       <title>Veille numérique — mercredi 9 décembre 2026</title>
       <link>https://opware2000.github.io/veille/editions/numerique/2026-12-09.html</link>
       <guid isPermaLink="false">numerique-2026-12-09</guid>
