@@ -6,9 +6,112 @@
 <description>LaTeX, Typst, CTAN et outils de composition.</description>
 <language>fr-fr</language>
 <atom:link href="https://opware2000.github.io/veille/latex.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Thu, 10 Dec 2026 05:00:00 +0100</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 05:00:00 +0100</lastBuildDate>
 <generator>Hermes Agent — publier_public.py</generator>
 <ttl>15</ttl>
+<item>
+<title>Veille LaTeX — vendredi 11 décembre 2026</title>
+<link>https://opware2000.github.io/veille/editions/latex/2026-12-11.html</link>
+<guid isPermaLink="false">latex-2026-12-11</guid>
+<pubDate>Fri, 11 Dec 2026 05:00:00 +0100</pubDate>
+<category>Veille LaTeX</category>
+<description><![CDATA[<h1>Veille LaTeX — 11 décembre 2026</h1>
+<p class="meta">Fenêtre du 9 décembre 2026 au 11 décembre 2026 · 20 éléments, dont 1 développés.</p>
+<section>
+<h2>À la une</h2>
+<article>
+<h3><a href="https://forum.typst.app/t/typrest-easiest-way-to-turn-your-typst-templates-into-a-rest-api/10362">Typrest : le moyen le plus simple de transformer vos modèles Typst en API REST</a></h3>
+<p>Typrest est un serveur HTTP qui rend des documents à partir de modèles Typst via une API REST familière, en version 0.1.0. Son auteur, développeur web backend, cherchait un moyen simple d&#x27;utiliser Typst côté serveur, la plupart des solutions existantes lançant un nouveau processus à chaque requête ou enveloppant l&#x27;interface en ligne de commande de Typst. L&#x27;objectif est un outil facile, extensible et utilisable dans tout environnement capable d&#x27;émettre une requête HTTP ; l&#x27;auteur attend surtout des avis et des usages réels.</p>
+<p class="source">Source : Forum Typst</p>
+</article>
+<article>
+<h3><a href="https://forum.typst.app/t/typst-compiler-does-recognize-imported-package/10363">Le compilateur Typst ne reconnaît pas un paquet importé</a></h3>
+<p>Un utilisateur importe le paquet board-n-pieces (« #import &quot;@preview/board-n-pieces:0.9.0&quot; ») puis appelle « #board() » pour dessiner un échiquier, mais obtient l&#x27;erreur « unknown variable: board ». Il demande ce qu&#x27;il fait de travers, son cas ne correspondant pas à celui déjà documenté sur le forum pour les fichiers de chapitre d&#x27;un projet plus vaste.</p>
+<p class="source">Source : Forum Typst</p>
+</article>
+<article>
+<h3><a href="https://www.ctan.org/ctan-ann/id/223baee9018fb304@hogwart">Mise à jour CTAN : graphicxpsd</a></h3>
+<p>Munehiro Yamamoto publie graphicxpsd 2.1, sous licence MIT. Le paquet ne prend désormais en charge que le format Adobe Photoshop Data (PSD) : la prise en charge des fichiers .ai et .AI (Adobe Illustrator) est retirée.</p>
+<p class="source">Source : CTAN</p>
+</article>
+<article>
+<h3><a href="https://www.ctan.org/ctan-ann/id/axw7RkyyYYQOzKGF@prptp">Mise à jour CTAN : ecnuthesis</a></h3>
+<p>Fumio Koyanagi publie la version 1.2 du modèle de thèse de l&#x27;East China Normal University (ECNU), sous licence lppl1.3c. Cette version apporte la prise en charge de LuaTeX, une personnalisation accrue des pages de couverture intérieure et de déclaration, une configuration améliorée des polices CJK et plusieurs corrections de mise en page.</p>
+<p class="source">Source : CTAN</p>
+</article>
+</section>
+<section>
+<h2>LaTeX</h2>
+<article>
+<h3><a href="https://www.ctan.org/ctan-ann/id/1660f919-8d42-3c2a-2b97-e64bb230d1a8@ctan.org">Mise à jour CTAN : WestlakeThesis</a></h3>
+<p>Mingyu Xia publie la version 0.2.0 de WestlakeThesis, un ensemble LaTeX pour les mémoires de la Westlake University, sous licence lppl1.3c. Cette version conserve les valeurs de clé verbatim dans « \westlakeset ».</p>
+<p class="source">Source : CTAN</p>
+</article>
+<article>
+<h3><a href="https://www.ctan.org/ctan-ann/id/axxNSYo66dYzsuE5@prptp">Mise à jour CTAN : verse</a></h3>
+<p>L&#x27;équipe du projet LaTeX publie la version 2.6 du paquet verse, consacré à la composition de poésie simple, sous licence lppl1.3c. Elle corrige le motif d&#x27;indentation répété dans patverse*.</p>
+<p class="source">Source : CTAN</p>
+</article>
+<article>
+<h3><a href="https://www.ctan.org/ctan-ann/id/c4c26435-dee7-e96e-be97-9365c5d894a5@ctan.org">Nouveau sur CTAN : xeroemoji</a></h3>
+<p>Max Infeld publie xeroemoji 0.1.0, sous licences cc-by-4 et lppl1.3c. Le paquet permet d&#x27;utiliser les illustrations Xero Emoji dans LaTeX par inclusion d&#x27;images, sans recourir à une police d&#x27;emoji.</p>
+<p class="source">Source : CTAN</p>
+</article>
+<article>
+<h3><a href="https://www.ctan.org/ctan-ann/id/da5b07e5-6474-3b1e-1063-81863d4f479e@ctan.org">Mise à jour CTAN : beamertheme-westlake</a></h3>
+<p>Mingyu Xia publie la version 0.2B de beamertheme-westlake, sous licence lppl1.3c. Il s&#x27;agit d&#x27;un thème beamer inspiré du lac de l&#x27;Ouest et de la Westlake University.</p>
+<p class="source">Source : CTAN</p>
+</article>
+<article>
+<h3><a href="https://www.ctan.org/ctan-ann/id/axvOpbOaXOVQhZjn@prptp">Nouveau sur CTAN : MathDraw</a></h3>
+<p>Severino V. Gervacio publie MathDraw 3.42, sous licence lppl1.3c. Ce paquet LaTeX généraliste sert à créer des illustrations mathématiques, avec des commandes dédiées aux graphes, figures géométriques, courbes mathématiques et diagrammes en deux ou trois dimensions.</p>
+<p class="source">Source : CTAN</p>
+</article>
+<article>
+<h3><a href="https://www.ctan.org/ctan-ann/id/c42daf4a-cb5a-494b-4274-55fa95cf801f@ctan.org">Nouveau sur CTAN : graphicxpdf</a></h3>
+<p>Munehiro Yamamoto publie graphicxpdf 0.1, sous licence lppl1.3c, en première version (phase 1). Le paquet permet d&#x27;inclure des fichiers PDF avec graphicx depuis l&#x27;état graphique initial.</p>
+<p class="source">Source : CTAN</p>
+</article>
+<article>
+<h3><a href="https://www.ctan.org/ctan-ann/id/f89fd7ec-1ecd-faea-ca46-8d13b6885053@ctan.org">Mise à jour CTAN : LuaTeX-ko</a></h3>
+<p>Dohyun Kim publie la version 6.0 de LuaTeX-ko, consacré à la composition du coréen avec Lua(La)TeX, sous licence lppl1.3c. Elle introduit « \hangulspaceskip=0 » pour permettre de désactiver la fonctionnalité correspondante, la valeur par défaut étant 1.</p>
+<p class="source">Source : CTAN</p>
+</article>
+<article>
+<h3><a href="https://www.ctan.org/ctan-ann/id/axu-pKsMzk9KCAyu@prptp">Nouveau sur CTAN : LuaSinhala</a></h3>
+<p>Dehiwalage Don Dilruwan publie LuaSinhala 0.4.1, première sortie sur CTAN, sous licence lppl1.3c. Le paquet fournit une saisie phonétique du sinhala en LuaLaTeX : « \singlish{shrii laxkaava} » imprime ශ්‍රී ලංකාව.</p>
+<p class="source">Source : CTAN</p>
+</article>
+<article>
+<h3><a href="https://tex.stackexchange.com/questions/771451/decimal-alignment-using-tabularray-without-siunitx-option">Aligner les décimales avec tabularray sans l&#x27;option siunitx</a></h3>
+<p>Un utilisateur demande comment obtenir l&#x27;alignement des décimales dans des tableaux avec le paquet tabularray sans recourir à l&#x27;option siunitx.</p>
+<p class="source">Source : TeX StackExchange</p>
+</article>
+<article>
+<h3><a href="https://www.ctan.org/ctan-ann/id/axr9STqTU11A5HDM@prptp">Nouveau sur CTAN : Vazirmatn</a></h3>
+<p>Qaher Marufiazar publie la première version de Vazirmatn sur CTAN, sous licences ofl, apache2 et mit. Il s&#x27;agit d&#x27;une police sans empattements libre et open source, conçue à l&#x27;origine par le regretté Saber Rastikerdar, destinée à la composition multilingue avec LuaLaTeX et XeLaTeX.</p>
+<p class="source">Source : CTAN</p>
+</article>
+</section>
+<section>
+<h2>Divers</h2>
+<article>
+<h3><a href="https://tex.stackexchange.com/questions/771457/enumerate-like-environment-with-a-righthand-column-of-labels">Un environnement proche d&#x27;enumerate avec une colonne d&#x27;étiquettes à droite</a></h3>
+<p>Un utilisateur cherche à construire un environnement de type liste pour composer des arguments : des numéros à gauche comme dans enumerate, un texte qui se replie proprement sans passer sous ces numéros, et à droite une étiquette propre à chaque ligne, automatiquement composée entre parenthèses.</p>
+<p class="source">Source : TeX StackExchange</p>
+</article>
+</section>
+<section>
+<h2>En bref</h2>
+<ul class="breves">
+<li><a href="https://forum.typst.app/t/is-there-a-way-to-set-a-minimum-height-while-leaving-page-height-auto-for-growth/10361">Fixer une hauteur minimale tout en laissant la page « height: auto » pour la croissance ?</a> — Source : Forum Typst</li>
+<li><a href="https://tex.stackexchange.com/questions/515485/problems-with-styles-of-multiple-glossaries">Problèmes de styles avec plusieurs glossaires</a> — Source : TeX StackExchange</li>
+<li><a href="https://tex.stackexchange.com/questions/586510/cygwins-pdflatex-several-times-slower-starting-some-time-between-2015-and-summe">Le pdflatex de Cygwin plusieurs fois plus lent depuis une date entre 2015 et l&#x27;été 2019</a> — Source : TeX StackExchange</li>
+<li><a href="https://tex.stackexchange.com/questions/593181/is-it-possible-to-define-the-center-of-the-current-block-as-a-tikz-node">Peut-on définir le centre du bloc courant comme un nœud TikZ ?</a> — Source : TeX StackExchange</li>
+<li><a href="https://tex.stackexchange.com/questions/628709/how-do-i-create-a-timeline-charts-similar-to-this-style-suggestions">Comment créer des diagrammes chronologiques dans ce style ? Suggestions</a> — Source : TeX StackExchange</li>
+</ul>
+</section>]]></description>
+</item>
 <item>
 <title>Veille LaTeX — jeudi 10 décembre 2026</title>
 <link>https://opware2000.github.io/veille/editions/latex/2026-12-10.html</link>
