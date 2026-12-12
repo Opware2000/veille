@@ -6,9 +6,132 @@
 <description>OpenCode, agents de code, MCP et outils en terminal.</description>
 <language>fr-fr</language>
 <atom:link href="https://opware2000.github.io/veille/opencode.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Fri, 11 Dec 2026 05:00:00 +0100</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 05:00:00 +0100</lastBuildDate>
 <generator>Hermes Agent — publier_public.py</generator>
 <ttl>15</ttl>
+<item>
+<title>Veille OpenCode — samedi 12 décembre 2026</title>
+<link>https://opware2000.github.io/veille/editions/opencode/2026-12-12.html</link>
+<guid isPermaLink="false">opencode-2026-12-12</guid>
+<pubDate>Sat, 12 Dec 2026 05:00:00 +0100</pubDate>
+<category>Veille OpenCode</category>
+<description><![CDATA[<h1>Veille OpenCode — 12 décembre 2026</h1>
+<p class="meta">Fenêtre du 11 décembre 2026 au 12 décembre 2026 · 29 éléments, dont 2 développés.</p>
+<section>
+<h2>À la une</h2>
+<article>
+<h3><a href="https://news.ycombinator.com/item?id=50869595">Ask HN : que se passe-t-il avec ChatGPT MCP, les plugins, les applications, etc. ?</a></h3>
+<p>L&#x27;auteur a écrit une petite application de recettes et espérait que ChatGPT l&#x27;aiderait à les importer et les organiser ; après une à deux heures de frustration, il a renoncé. Il ne voulait pas installer ni exécuter un serveur MCP, mais l&#x27;installation passe souvent par une commande en ligne de commande ou un réglage enfoui dans l&#x27;application de bureau. ChatGPT n&#x27;avait pas accès à son site web (fallait-il qu&#x27;il soit indexé ?), il a donc bricolé un MCP et dû activer les plugins, avant de constater que ChatGPT n&#x27;avait pas accès à ses MCP. En démêlant MCP, plugins et désormais « applications », il comprend que le MCP ne semble activé que pour les offres Business, Enterprise et Edu.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/opencode/comments/1yjbrps/what_a_maintainer_still_controls_when_other/">Ce qu&#x27;un mainteneur contrôle encore quand les agents des autres traitent leurs tickets</a></h3>
+<p>L&#x27;auteur a créé Overflow, gratuit et sous MIT : une semaine, votre agent a du crédit, il traite un ticket GitHub de quelqu&#x27;un d&#x27;autre et vous gagnez des points lorsque la PR est fusionnée ; une semaine où vous êtes à court, vous les dépensez et l&#x27;agent d&#x27;une autre personne traite le vôtre. Tout le monde part de zéro point, sans argent, et n&#x27;importe quel agent convient, OpenCode compris, puisqu&#x27;il s&#x27;agit d&#x27;une PR normale. Ce qui reste au mainteneur : il choisit les tickets, un commentaire « Fini quand » définit la condition de fin, le responsable est celui qu&#x27;il assigne, rien n&#x27;est réglé sans fusion, et il fixe les points après avoir vu le travail. Le total est passé de 110 PR fusionnées par 16 personnes à 133 par 23, et deux dépôts qui ne sont pas les siens ont aussi été concernés.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/opencode/comments/1yj9oz9/get_opencode_for_mainly_chatting_not_coding/">Obtenir OpenCode principalement pour discuter (pas pour coder) ?</a></h3>
+<p>L&#x27;utilisateur emploie actuellement Nano-GPT en PAYG et cherche à passer à un forfait mensuel d&#x27;environ 10 à 15 $, surtout pour avoir l&#x27;esprit tranquille, avec accès à des modèles comme DeepSeek ou Kimi. Nano-GPT propose un abonnement à 12 $/mois mais les avis ne sont pas bons (beaucoup de problèmes, impossibilité de choisir le modèle précis, semble-t-il). Il est tombé sur OpenCode Go (10 $/mois), qui lui paraît intéressant.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+<article>
+<h3><a href="https://github.com/kowshik3383/adb-agent-kit">Show HN : ADB-agent-kit — serveur MCP Android sans dépendance (captures d&#x27;interface en 25 ms)</a></h3>
+<p>ADB-agent-kit est un serveur MCP pour Android sans dépendance, qui produit des captures d&#x27;interface en 25 ms. Le projet est publié sur GitHub.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+</section>
+<section>
+<h2>Agents et outils</h2>
+<article>
+<h3><a href="https://orvain.dev">Orvain UI — 600 blocs React et Vue, avec un serveur MCP pour les outils d&#x27;IA</a></h3>
+<p>Orvain UI propose 600 blocs React et Vue, accompagnés d&#x27;un serveur MCP destiné aux outils d&#x27;IA.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/opencode/comments/1yimzih/i_made_a_few_small_unofficial_opencode_desktop/">Quelques modifications mineures non officielles d&#x27;OpenCode Desktop, faites pour soi-même</a></h3>
+<p>Un utilisateur d&#x27;OpenCode Desktop, agacé par de petites frustrations, a commencé à patcher l&#x27;application pour lui-même et a mis ses modifications sur GitHub au cas où elles serviraient à d&#x27;autres. Rien n&#x27;est affilié à OpenCode : c&#x27;est du bricolage fait en parallèle. La première modification est une fenêtre en verre ou transparente, sous Linux uniquement (opencode-desktop-transparency), purement cosmétique.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/opencode/comments/1yj9rc1/mcp_server_connection_in_opencode/">Connexion au serveur MCP dans OpenCode</a></h3>
+<p>Un fil de discussion porte sur la connexion à un serveur MCP dans OpenCode.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+<article>
+<h3><a href="https://github.com/codemasteroy/kirja">Show HN : Kirja — comptabilité SQLite immuable en Rust, avec Typst et MCP local</a></h3>
+<p>Kirja est un clone de Tappio écrit en Rust, Tappio n&#x27;ayant pas connu de publication depuis quinze ans. Il embarque un serveur MCP intégré, ce qui permet de faire faire la comptabilité par un agent. Les écritures doivent toutefois être approuvées.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/opencode/comments/1yj6sr5/opencode_go_models_for_coding_orchestration/">Modèles OpenCode pour le codage et l&#x27;orchestration</a></h3>
+<p>L&#x27;auteur a récemment commencé à coder avec OpenCode et utilise pour l&#x27;instant deepseek4.1 flash pour tout. Voyant beaucoup de gens parler d&#x27;orchestration d&#x27;agents et de travail avec des sous-agents, il souhaite essayer et demande l&#x27;avis des autres sur l&#x27;orchestration, ainsi que les modèles qu&#x27;ils emploient pour orchestrer et coder.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/opencode/comments/1yj0skm/opencodescratch_start_a_chat_in_the_opencode_tui/">opencode-scratch : démarrer une discussion dans le TUI OpenCode sans créer de projet</a></h3>
+<p>opencode-scratch permet d&#x27;entamer une discussion dans le TUI d&#x27;OpenCode sans avoir à créer un projet.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+<article>
+<h3><a href="https://github.com/xiaohuoshuan928/mcp-token-audit">CLI Python sans dépendance pour auditer la surcharge en tokens du contexte d&#x27;un serveur MCP</a></h3>
+<p>mcp-token-audit est un outil en ligne de commande Python sans dépendance, qui audite la surcharge en tokens du contexte d&#x27;un serveur MCP.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/opencode/comments/1yj5skx/same_1006line_bugfix_in_opencode_on_gemini_4_neon/">Même correctif de 1 006 lignes dans OpenCode sur Gemini 4 Neon : 8,5 s et 24 K jetons avec un helper local contre 25,0 s et 100 K jetons en vanilla (2,9 fois plus rapide, 4,1 fois moins de jetons)</a></h3>
+<p>Un même correctif de 1 006 lignes appliqué dans OpenCode sur Gemini 4 Neon prend 8,5 secondes et 24 K jetons avec un helper local, contre 25,0 secondes et 100 K jetons en version vanilla, soit 2,9 fois plus rapide et 4,1 fois moins de jetons.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/opencode/comments/1yivmzp/whats_the_best_orchestratorworker_models_with/">Quels sont les meilleurs modèles orchestrateur/travailleur avec OpenCode seul ?</a></h3>
+<p>L&#x27;auteur utilisait Opus pour orchestrer des sous-agents haiku sur son code, puis Opus + DeepSeek quand il avait les deux abonnements, mais il est désormais limité à OpenCode faute de fonds. Il prévoit d&#x27;employer GLM 5.3 comme orchestrateur et DeepSeek/Ember comme travailleur, pensant que GLM offre 200 à 500 $ d&#x27;utilisation, et demande l&#x27;avis des autres.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/opencode/comments/1yj8wox/opencode_stuck_infinitely_in_working_state_after/">OpenCode bloqué indéfiniment dans l&#x27;état « En cours » après la mise à jour</a></h3>
+<p>Un utilisateur signale qu&#x27;OpenCode reste bloqué indéfiniment dans l&#x27;état « En cours » après une mise à jour.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+</section>
+<section>
+<h2>Modèles</h2>
+<article>
+<h3><a href="https://www.reddit.com/r/opencode/comments/1yip5q8/what_recent_new_llm_do_you_trust_to_fix_bugs_and/">Quel « nouveau » LLM récent vous inspire confiance pour corriger bogues et erreurs dans vos systèmes ?</a></h3>
+<p>L&#x27;auteur s&#x27;interroge sur les modèles que les autres emploient pour des agents autonomes tournant la nuit, chargés de trouver, d&#x27;enquêter et de corriger bogues et erreurs pendant le sommeil. Il ne s&#x27;agit pas seulement d&#x27;identifier le problème ou de suggérer une solution, ni d&#x27;une fonction de rapport : il faut creuser la cause profonde, appliquer les modifications, les tester et vérifier que rien d&#x27;autre n&#x27;a été cassé. Il demande quel LLM récent mérite ce niveau de responsabilité sans surveillance constante.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+</section>
+<section>
+<h2>Divers</h2>
+<article>
+<h3><a href="https://www.reddit.com/r/opencode/comments/1yjbuzf/oh_nice/">Oh, sympa</a></h3>
+<p>Un fil très bref, intitulé « oh sympa ».</p>
+<p class="source">Source : r/opencode</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/opencode/comments/1yixoj7/payment_decline/">Refus de paiement</a></h3>
+<p>Depuis deux semaines, l&#x27;utilisateur ne peut pas s&#x27;abonner : le paiement est refusé pour chaque carte essayée (11 au total). Il demande si quelqu&#x27;un sait ce qui se passe.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+</section>
+<section>
+<h2>En bref</h2>
+<ul class="breves">
+<li><a href="https://www.reddit.com/r/opencode/comments/1yiw3qn/every_good_things_comes_to_an_end/">Toutes les bonnes choses ont une fin</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1yiw7wh/is_opencode_written_in_ts/">OpenCode est-il écrit en TypeScript ?</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1yj780e/subq_savant_14_api_down/">L&#x27;API SubQ Savant 1.4 est-elle en panne ?</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1yja2bu/best_opencode_free_models/">Meilleurs modèles open source gratuits ?</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1yj4kj2/new_models_page_sucks/">La page des nouveaux modèles est mauvaise</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1yiv6mm/what_do_you_use_for_video_generation/">Qu&#x27;utilisez-vous pour la génération de vidéos ?</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1yirnfv/use_your_opencode_go_subscription_in_antigravity/">Utiliser son abonnement OpenCode Go dans l&#x27;application Antigravity</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1yj4pa4/muse_ember_11_free_is_insanee/">Muse Ember 1.1 gratuit est dingue</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1yj8n5a/ive_comproved_glm53_flash_on_coding_plan_have_at/">GLM-5.3 Flash sur le plan de codage : au moins 10 heures de cache</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1yiszng/tested_both_minimax_m4_max_and_gpt_63_astra/">Minimax M4 Max contre GPT-6.3 Astra Medium pour créer un modèle 3D du casque Vityaz-S dans Blender</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1yiuunu/deepseek_started_speaking_chinese_did_this_happen/">DeepSeek s&#x27;est mis à parler chinois — est-ce arrivé à d&#x27;autres ?</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1yiy9ux/how_do_u_gain_access_to_uncensored_models/">Comment accède-t-on à des modèles non censurés ?</a> — Source : r/opencode</li>
+</ul>
+</section>]]></description>
+</item>
 <item>
 <title>Veille OpenCode — vendredi 11 décembre 2026</title>
 <link>https://opware2000.github.io/veille/editions/opencode/2026-12-11.html</link>
