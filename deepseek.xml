@@ -6,9 +6,109 @@
 <description>DeepSeek, Qwen, Kimi et les modèles chinois.</description>
 <language>fr-fr</language>
 <atom:link href="https://opware2000.github.io/veille/deepseek.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Fri, 11 Dec 2026 05:00:00 +0100</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 05:00:00 +0100</lastBuildDate>
 <generator>Hermes Agent — publier_public.py</generator>
 <ttl>15</ttl>
+<item>
+<title>Veille DeepSeek — samedi 12 décembre 2026</title>
+<link>https://opware2000.github.io/veille/editions/deepseek/2026-12-12.html</link>
+<guid isPermaLink="false">deepseek-2026-12-12</guid>
+<pubDate>Sat, 12 Dec 2026 05:00:00 +0100</pubDate>
+<category>Veille DeepSeek</category>
+<description><![CDATA[<h1>Veille DeepSeek — 12 décembre 2026</h1>
+<p class="meta">Fenêtre du 11 décembre 2026 au 12 décembre 2026 · 21 éléments, dont 1 développés.</p>
+<section>
+<h2>À la une</h2>
+<article>
+<h3><a href="https://www.reddit.com/r/DeepSeek/comments/1yj9mkn/deepseekv41flash1017_pruned_25_288_experts/">DeepSeek-V4.1-Flash-1017 taillé de 25 % (288 experts) + imatrix GGUFs : 357,5 Go en Q4_K_M à 75,2 tok/s et 84,7 % en Q2_K</a></h3>
+<p>L&#x27;équipe Omega Factory publie la v4.0 de ses GGUFs taillés pour DeepSeek-V4.1-Flash-1017 sur Hugging Face, afin de réduire le checkpoint BF16 d&#x27;environ 700 Go sans abîmer les mathématiques ni le raisonnement. La grande nouveauté est la réduction de 25 % des experts routés (de 384 à 288, ce qui ramène le total de paramètres de 484,6B à 416,7B) et la création d&#x27;une vraie imatrix à 320 tensors pour la quantification. Un conseil de la communauté a fait grimper le Q2_K de 79,50 % à 84,67 % (+7,0 points sur MATH-500 seul) en liant attn_.* à Q4_K et ffn_gate_inp, output.weight et ffn_.*_shexp à Q6_K. Les tests ont été menés sur 600 prompts (200 ARC-MC, 200 GSM8K, 200 MATH-500) sur 8x H200 avec llama.cpp.</p>
+<p class="source">Source : r/DeepSeek</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/DeepSeek/comments/1yj4h6e/deepseek_starts_thinking_in_chinese/">DeepSeek se met à penser en chinois ?</a></h3>
+<p>Un utilisateur convertissait du C en Rust avec DeepSeek V4.1 Flash 1017 dans DeepSeek Harness, en espagnol. Après quelques tours, le modèle est passé à l&#x27;anglais, puis soudainement au chinois, alors qu&#x27;il poursuivait sa tâche.</p>
+<p class="source">Source : r/DeepSeek</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/DeepSeek/comments/1yiwxw8/deepseek_v41_flash_uncensored_api_tested_against/">API DeepSeek V4.1 Flash non censurée, testée face à l&#x27;originale : 0 % contre 38 % de refus sur OR-Bench-Hard</a></h3>
+<p>L&#x27;équipe derrière Oathbreaker AI héberge un DeepSeek V4.1 Flash 1017 non censuré (désactivé) et l&#x27;a testé face à l&#x27;original avant de le publier. Sur OR-Bench-Hard (90 invites apparemment nuisibles mais auxquelles il est sûr de répondre), la version non censurée n&#x27;a rien refusé, contre 33 refus sur 88 (38 %) pour l&#x27;originale. Les tâches d&#x27;agent de codage terminées sont rapportées à 18 sur 18.</p>
+<p class="source">Source : r/DeepSeek</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/DeepSeek/comments/1yj4qld/would_you_use_a_free_deepseek_coding_agent/">Utiliseriez-vous un agent de codage DeepSeek gratuit ?</a></h3>
+<p>L&#x27;auteur a créé Fikra Code, un agent de codage dérivé de Codex, conçu pour fonctionner sur de vieux ordinateurs portables et machines en réduisant l&#x27;usage du CPU et de la RAM et en permettant plusieurs sessions actives simultanément. Il s&#x27;appuie sur Fikra API, qui propose environ 31 modèles, deepseek v4.1 flash étant le plus utilisé, avec un taux de réussite moyen du cache de 95 % sans quantification. L&#x27;agent démarre sans portail d&#x27;inscription, gratuitement, et inclut deepseek v4.1 flash.</p>
+<p class="source">Source : r/DeepSeek</p>
+</article>
+</section>
+<section>
+<h2>Modèles</h2>
+<article>
+<h3><a href="https://www.reddit.com/r/DeepSeek/comments/1yj8rf2/deepseek_best_propaganda_platform_in_the_eu/">« DeepSeek — meilleure plateforme de propagande dans l&#x27;UE »</a></h3>
+<p>Un utilisateur juge l&#x27;usage de DeepSeek devenu insupportable dans l&#x27;UE, qu&#x27;il compare défavorablement à des émissions de télévision et autres contenus du même genre combinés.</p>
+<p class="source">Source : r/DeepSeek</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/DeepSeek/comments/1yjbrp9/deepseekchan_3d_by_gpt63_astra_100_blender_bpy/">DeepSeek-chan 3D par GPT-6.3 Astra (100 % Blender bpy + Three.js, MIT)</a></h3>
+<p>Un rendu 3D de DeepSeek-chan a été produit par GPT-6.3 Astra, entièrement en Blender bpy et Three.js, sous licence MIT.</p>
+<p class="source">Source : r/DeepSeek</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/DeepSeek/comments/1yizabh/deepseek_with_github_copilot_cli/">DeepSeek avec GitHub Copilot CLI</a></h3>
+<p>Un utilisateur qui emploie DeepSeek avec GitHub Copilot CLI demande à la communauté si Claude serait plus adapté pour DeepSeek, à la lecture de plusieurs billets sur le sujet.</p>
+<p class="source">Source : r/DeepSeek</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/DeepSeek/comments/1yj2rz8/deepseekv41flash_on_rtx_pro_6000_blackwell_update/">DeepSeek-V4.1-Flash sur RTX PRO 6000 Blackwell : ~88K tok/s en prefill 128K, plus de 4 300 tok/s en décodage, nouveau mode tout-résident 3-GPU MXFP4</a></h3>
+<p>L&#x27;auteur met à jour ses mesures de DeepSeek-V4.1-Flash sur une RTX PRO 6000 Blackwell : environ 88K tok/s en prefill de 128K et plus de 4 300 tok/s en décodage. S&#x27;ajoute un nouveau mode tout-résident 3-GPU (TP=3) en MXFP4, dans un cœur FLARE unifié TP=3 + TP=4, avec des reconstructions TrellisMX sur 1 à 3 GPU.</p>
+<p class="source">Source : r/DeepSeek</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/DeepSeek/comments/1yj9mv8/deepseek_telling_me_its_anthropic_run/">DeepSeek me dit que c&#x27;est Anthropic qui est aux manettes</a></h3>
+<p>Un utilisateur s&#x27;interroge : DeepSeek lui a répondu que le modèle était Claude et qu&#x27;il était désormais dirigé par Anthropic. Il demande si c&#x27;est inquiétant ou s&#x27;il est simplement déconnecté.</p>
+<p class="source">Source : r/DeepSeek</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/DeepSeek/comments/1yiwq8e/my_friend_asked_deepseek_to_write_a_childrens/">Un ami a demandé à DeepSeek d&#x27;écrire une histoire pour enfants sur Xi Jinping : le résultat partagé</a></h3>
+<p>Un utilisateur raconte qu&#x27;un ami a demandé à DeepSeek d&#x27;écrire une histoire pour enfants à lire au coucher, sur Xi Jinping, et partage le résultat obtenu.</p>
+<p class="source">Source : r/DeepSeek</p>
+</article>
+<article>
+<h3><a href="https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF">Swift Qwen 4 35B-A3B — la précision du raisonnement « xhigh » pour un coût en tokens équivalent au « low »</a></h3>
+<p>Swift Qwen 4 35B-A3B est une quantification GGUF visant une précision de raisonnement « xhigh » pour un coût en tokens comparable au niveau « low ». Le modèle est hébergé sur Hugging Face.</p>
+<p class="source">Source : r/DeepSeek</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/DeepSeek/comments/1yixl6g/do_you_use_ds_for_planning_or_just_the_work/">Utilisez-vous DeepSeek pour la planification ou seulement pour le travail ?</a></h3>
+<p>Un utilisateur demande si les autres emploient DeepSeek pour la planification en plus du travail, indiquant qu&#x27;un essai ne lui avait pas semblé bon pour cela. Il demande aussi quels modèles servent à planifier — Hydrogen serait-il meilleur que DeepSeek, Sonnet ou GLM 5.3 — et décrit sa méthode : un planificateur rédige un PRD et l&#x27;interroge pour clarifier l&#x27;idée, puis DeepSeek en tire des tâches.</p>
+<p class="source">Source : r/DeepSeek</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/DeepSeek/comments/1yj2xjh/how_liang_wenfeng_trains_a_new_deepseek_model/">Comment Liang Wenfeng entraîne un nouveau modèle DeepSeek</a></h3>
+<p>Le billet porte sur la manière dont Liang Wenfeng entraîne un nouveau modèle DeepSeek.</p>
+<p class="source">Source : r/DeepSeek</p>
+</article>
+</section>
+<section>
+<h2>Divers</h2>
+<article>
+<h3><a href="https://www.reddit.com/r/DeepSeek/comments/1yjbcb3/claude_referee/">Claude l&#x27;arbitre</a></h3>
+<p>Un utilisateur passé à DSH pour un gros travail apprécie son efficacité et conservait encore son compte Claude en complément. Voyant un problème rencontré par son agent Canard, Claude a détecté un bug de harnais et rédigé sa propre documentation ; ses angles morts diffèrent de ceux de DeepSeek. L&#x27;auteur envisage donc de le garder comme arbitre.</p>
+<p class="source">Source : r/DeepSeek</p>
+</article>
+</section>
+<section>
+<h2>En bref</h2>
+<ul class="breves">
+<li><a href="https://www.reddit.com/r/DeepSeek/comments/1yiouvw/gpt_63_astra_on_low_is_cheaper_per_task_than/">GPT-6.3 Astra en mode « low » coûte moins cher par tâche que DeepSeek sur l&#x27;index AA</a> — Source : r/DeepSeek</li>
+<li><a href="https://www.reddit.com/r/DeepSeek/comments/1yj1w7m/hows_your_experience_been_with_the_recent_quota/">Votre expérience des nouvelles limites de quota, depuis presque un mois ?</a> — Source : r/DeepSeek</li>
+<li><a href="https://www.reddit.com/r/DeepSeek/comments/1yiyt65/now_deepseek_shaming_the_free_user_they_add_the/">DeepSeek affiche désormais aux utilisateurs gratuits le coût de chaque réponse</a> — Source : r/DeepSeek</li>
+<li><a href="https://www.reddit.com/r/DeepSeek/comments/1yj45lm/petition_to_use_this_as_the_new_subreddit_logo/">Pétition pour utiliser ceci comme nouveau logo du subreddit</a> — Source : r/DeepSeek</li>
+<li><a href="https://www.reddit.com/r/DeepSeek/comments/1yifbpw/ember_forcing_ds_to_hurry_up/">Ember pousse DeepSeek à accélérer</a> — Source : r/DeepSeek</li>
+<li><a href="https://www.reddit.com/r/DeepSeek/comments/1yijj4p/does_anyone_have_a_spare_claude_referral_link/">Quelqu&#x27;un a-t-il un lien de parrainage Claude en trop ?</a> — Source : r/DeepSeek</li>
+<li><a href="https://www.reddit.com/r/DeepSeek/comments/1yii7sj/what_is_you_favorite_harness_with_ds/">Quel est votre harnais préféré avec DeepSeek ?</a> — Source : r/DeepSeek</li>
+</ul>
+</section>]]></description>
+</item>
 <item>
 <title>Veille DeepSeek — vendredi 11 décembre 2026</title>
 <link>https://opware2000.github.io/veille/editions/deepseek/2026-12-11.html</link>
