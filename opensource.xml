@@ -6,9 +6,77 @@
 <description>Logiciel libre, licences, gouvernance et communauté.</description>
 <language>fr-fr</language>
 <atom:link href="https://opware2000.github.io/veille/opensource.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Fri, 11 Dec 2026 05:00:00 +0100</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 05:00:00 +0100</lastBuildDate>
 <generator>Hermes Agent — publier_public.py</generator>
 <ttl>15</ttl>
+<item>
+<title>Veille open source — samedi 12 décembre 2026</title>
+<link>https://opware2000.github.io/veille/editions/opensource/2026-12-12.html</link>
+<guid isPermaLink="false">opensource-2026-12-12</guid>
+<pubDate>Sat, 12 Dec 2026 05:00:00 +0100</pubDate>
+<category>Veille open source</category>
+<description><![CDATA[<h1>Veille open source — 12 décembre 2026</h1>
+<p class="meta">Fenêtre du 11 décembre 2026 au 12 décembre 2026 · 20 éléments, dont 1 développés.</p>
+<section>
+<h2>À la une</h2>
+<article>
+<h3><a href="https://www.reddit.com/r/opensource/comments/1yj5ajs/my_live_wallpaper_app_was_eating_700_mb_ram_so_i/">Son application de fonds d&#x27;écran animés prenait 700 Mo de RAM : une alternative mpv sans bloat à 97 Mo sur Windows 10/11 (MIT, open source)</a></h3>
+<p>Agacé par les applications de fonds d&#x27;écran animés consommant 700 Mo de RAM sur son ordinateur portable, l&#x27;auteur a créé un petit wrapper natif autour de mpv (mpv-wallpaper-lite). Sur la même boucle vidéo (portable Intel UHD + RTX 2050, écran 1080p) : une application typique prend environ 700 Mo, mpv non réglé 423 Mo, et mpv-wallpaper-lite réglé 97,2 Mo avec 1,6 % de CPU et 0 % de disque. Ni Electron, ni Python, ni FFmpeg requis : uniquement mpv (installation en un clic via winget), PowerShell Windows et l&#x27;API Win32. L&#x27;outil gère la pause automatique pour les jeux en plein écran, la sélection multi-écrans et le basculement iGPU/dGPU, sous Windows 10/11 23H2 et Windows 11 24H2+.</p>
+<p class="source">Source : r/opensource</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/opensource/comments/1yj4wm0/i_built_a_calm_and_open_source_new_tab_page_for/">Une page d&#x27;onglet calme et open source pour Chrome, en quête de retours</a></h3>
+<p>L&#x27;auteur a lancé sa première extension Chrome, Stilltab, une page d&#x27;onglet calme. À l&#x27;ouverture d&#x27;un onglet apparaissent une horloge, une barre de recherche et les raccourcis, sur un fond photo choisi. Des modules optionnels existent : minuteur de concentration, tâches et notes, exercice de respiration et une salle de jeux avec 30 jeux hors ligne, chaque fonction restant cachée jusqu&#x27;à son activation.</p>
+<p class="source">Source : r/opensource</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/opensource/comments/1yieti2/opensourced_an_unofficial_185_mb_muse_wrapper_for/">Un wrapper non officiel de 1,85 Mo pour Muse sur Windows, open source (MIT), en quête de testeurs</a></h3>
+<p>L&#x27;auteur précise d&#x27;emblée que ce wrapper est non officiel, non réalisé par Meta et non affilié à Meta ; il sera probablement arrêté lorsque l&#x27;application Windows officielle sortira, et comble le vide d&#x27;ici là. Sous licence MIT, il n&#x27;a pas de télémétrie et n&#x27;expose aucune API native à la page ; le seul code injecté est un script de clic documenté. Le code source est entièrement public.</p>
+<p class="source">Source : r/opensource</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/opensource/comments/1yizyq6/arbitalstar_gpl30_native_c20_kemar_hrtf_3d/">ArbitalStar (GPL-3.0) : lecteur audio spatial 3D KEMAR HRTF natif en C++20 pour Android</a></h3>
+<p>ArbitalStar est un lecteur audio spatial 3D natif en C++20 pour Android, utilisant des HRTF KEMAR, publié sous licence GPL-3.0.</p>
+<p class="source">Source : r/opensource</p>
+</article>
+</section>
+<section>
+<h2>Logiciels</h2>
+<article>
+<h3><a href="https://github.com/Azzurriii/egron">Show HN : Egron, un pare-feu macOS open source dans l&#x27;esprit de Little Snitch</a></h3>
+<p>Egron est un pare-feu macOS open source conçu dans l&#x27;esprit de Little Snitch. Le projet est publié sur GitHub.</p>
+<p class="source">Source : r/opensource</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/opensource/comments/1yivxo3/orion_for_windows_originally_by_kagi_is_now_open/">Orion pour Windows (à l&#x27;origine par Kagi) passe en open source, première bêta publique disponible (par DoublOne Studios)</a></h3>
+<p>Orion pour Windows, à l&#x27;origine développé par Kagi, est désormais open source ; sa première version bêta publique est disponible, portée par DoublOne Studios.</p>
+<p class="source">Source : r/opensource</p>
+</article>
+<article>
+<h3><a href="https://pesto.pt/">Pesto — client de bureau gratuit et open source pour Kubernetes</a></h3>
+<p>Pesto est un client de bureau gratuit et open source pour Kubernetes.</p>
+<p class="source">Source : r/opensource</p>
+</article>
+</section>
+<section>
+<h2>En bref</h2>
+<ul class="breves">
+<li><a href="https://www.reddit.com/r/opensource/comments/1yibdtp/sketch_your_postgres_schema_pgsketch/">Dessinez votre schéma Postgres : PGSketch</a> — Source : r/opensource</li>
+<li><a href="https://www.reddit.com/r/opensource/comments/1yj2twg/humanledai_standard_draft/">Brouillon de norme sur l&#x27;IA dirigée par l&#x27;homme</a> — Source : r/opensource</li>
+<li><a href="https://www.reddit.com/r/opensource/comments/1yh3hjf/contributors_wanted_monthly_thread/">Contributeurs recherchés (fil mensuel)</a> — Source : r/opensource</li>
+<li><a href="https://www.reddit.com/r/opensource/comments/1yhthue/spelunkr_an_opensource_gpl30_retro_cable_tv/">SPELUNKR : un lecteur de câble rétro open source (GPL-3.0) pour les chaînes Internet Archive de spelunkr.tv, sur Windows, Linux, Switch et 3DS</a> — Source : r/opensource</li>
+<li><a href="https://www.reddit.com/r/opensource/comments/1yiq1g4/kef_a_custom_file_format_containing_chunks_of/">KEF : un format de fichier personnalisé contenant des morceaux de données chiffrées avec OpenSSL</a> — Source : r/opensource</li>
+<li><a href="https://www.reddit.com/r/opensource/comments/1yhvjji/idea_tech_stack_check_a_notionstyle_app_that/">Vérification d&#x27;idée et de pile technique : une application de style Notion qui sauvegarde des fichiers Markdown locaux et se synchronise avec GitHub</a> — Source : r/opensource</li>
+<li><a href="https://www.reddit.com/r/opensource/comments/1yioz9n/we_built_lanepull_a_small_free_windows_download/">Lanepull : un petit gestionnaire de téléchargements gratuit pour Windows (~3,9 Mo, ~0,6 Mo de RAM au repos)</a> — Source : r/opensource</li>
+<li><a href="https://www.reddit.com/r/opensource/comments/1yh1tpi/opensource_harvest_time_tracking_replacement/">Un remplacement open source au suivi du temps Harvest</a> — Source : r/opensource</li>
+<li><a href="https://www.reddit.com/r/opensource/comments/1yhowri/released_lanemu_p2p_vpn_0142_opensource_lgpl3/">Lanemu P2P VPN 0.14.2 publié (open source, LGPL3)</a> — Source : r/opensource</li>
+<li><a href="https://www.reddit.com/r/opensource/comments/1yib7qp/github_shashankkharefaust_min/">GitHub — shashankkhare/faust_min</a> — Source : r/opensource</li>
+<li><a href="https://www.reddit.com/r/opensource/comments/1yhfaxi/kde_comes_bearing_gifts_kde_gear_2612_is_out_new/">KDE Gear 26.12 est sorti : nouveautés et améliorations pour Dolphin, Merkuro, Kdenlive, Kate, Calligra et plus</a> — Source : r/opensource</li>
+<li><a href="https://www.reddit.com/r/opensource/comments/1yhiu55/github_sponsors_took_a_1000_fee_on_a_1000_donation/">GitHub Sponsors a prélevé des frais de 1 000 $ sur un don de 1 000 $</a> — Source : r/opensource</li>
+<li><a href="https://www.reddit.com/r/opensource/comments/1yhl8n5/github_krithickdesignnibe/">GitHub — krithickdesign/Nib-E</a> — Source : r/opensource</li>
+</ul>
+</section>]]></description>
+</item>
 <item>
 <title>Veille open source — vendredi 11 décembre 2026</title>
 <link>https://opware2000.github.io/veille/editions/opensource/2026-12-11.html</link>
