@@ -7,6 +7,115 @@
     <language>fr</language>
     <lastBuildDate>Sat, 12 Dec 2026 05:00:00 +0100</lastBuildDate>
     <item>
+      <title>Veille LaTeX — samedi 12 décembre 2026</title>
+      <link>https://opware2000.github.io/veille/editions/latex/2026-12-12.html</link>
+      <guid isPermaLink="false">latex-2026-12-12</guid>
+      <pubDate>Sat, 12 Dec 2026 05:00:00 +0100</pubDate>
+      <category>Veille LaTeX</category>
+      <description>&lt;h1&gt;Veille LaTeX — 12 décembre 2026&lt;/h1&gt;
+&lt;p class="meta"&gt;Fenêtre du 10 décembre 2026 au 12 décembre 2026 · 26 éléments, dont 0 développés.&lt;/p&gt;
+&lt;section&gt;
+&lt;h2&gt;À la une&lt;/h2&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://tex.stackexchange.com/questions/771474/does-the-strikedecimalsepsymbol-option-in-the-xlop-package-cause-a-bug"&gt;L&amp;#x27;option `strikedecimalsepsymbol` du paquet `xlop` provoque-t-elle un bug ?&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;L&amp;#x27;option strikedecimalsepsymbol, qui préserve le séparateur décimal (virgule en français, point en anglais) lors de la division de nombres décimaux, ne fonctionne plus dans xlop. Décommentée, en réglage global comme local, elle déclenche l&amp;#x27;erreur « Missing number, treated as… ». L&amp;#x27;auteur montre le résultat obtenu sans l&amp;#x27;option.&lt;/p&gt;
+&lt;p class="source"&gt;Source : TeX StackExchange&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://tex.stackexchange.com/questions/771473/variable-instance-identifiers-exhausted-in-metapost"&gt;« variable instance identifiers exhausted » en MetaPost&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Dans un gros programme MetaPost, après un certain temps d&amp;#x27;exécution, un « Emergency stop » se déclenche avec, dans les journaux, le message « variable instance identifiers exhausted ». Un exemple minimal à trois boucles imbriquées plante après « 2047 *1M », mais s&amp;#x27;achève sans erreur si l&amp;#x27;affectation a := 1 est mise en commentaire. L&amp;#x27;auteur n&amp;#x27;a rien trouvé en ligne et suppose un lien avec la gestion des variables.&lt;/p&gt;
+&lt;p class="source"&gt;Source : TeX StackExchange&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://tex.stackexchange.com/questions/771467/proper-scaling-and-alignment-of-a-custom-mathematical-symbol-in-subscripts-and-s"&gt;Bonne mise à l&amp;#x27;échelle et alignement d&amp;#x27;un symbole mathématique personnalisé en indices et exposants (issu de Staccato222B.ttf)&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;L&amp;#x27;auteur utilise XeLaTeX avec Times New Roman, mtpro2 lite et une lettre grecque π tirée de la police libre Staccato222B. Il a défini la commande \pin pour employer ce glyphe en mathématiques, mais le symbole n&amp;#x27;est pas proportionné aux lettres voisines en indices et exposants. Il a essayé \mathpalette puis \mathchoice avec des ajustements verticaux pour les quatre styles mathématiques, et cherche la meilleure façon de le faire évoluer automatiquement.&lt;/p&gt;
+&lt;p class="source"&gt;Source : TeX StackExchange&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://github.com/McFredward/TableTop-Beamer"&gt;TableTop-Beamer : projection mapping atmosphérique pour jeux de plateau&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;TableTop-Beamer projette une ambiance atmosphérique sur les jeux de plateau posés sur une table, via du projection mapping. Le projet est publié sur GitHub.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/LaTeX&lt;/p&gt;
+&lt;/article&gt;
+&lt;/section&gt;
+&lt;section&gt;
+&lt;h2&gt;LaTeX&lt;/h2&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://tex.stackexchange.com/questions/771463/undefined-backend-control-sequence"&gt;Séquence de contrôle backend non définie&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Après une mise à jour via TeX Live Utility, un fichier source minimal échoue à la compilation avec « Undefined control sequence » sur \pdf_pagesize_gset:nn, à la ligne \begin{document}. Le fichier utilise \NeedsTeXFormat{LaTeX2e}[2026-11-01], \DocumentMetadata{}, \listfiles et la classe article ; l&amp;#x27;erreur disparaît si l&amp;#x27;on commente la ligne \DocumentMetadata. L&amp;#x27;auteur signale en outre des fichiers texlive apparemment en double.&lt;/p&gt;
+&lt;p class="source"&gt;Source : TeX StackExchange&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.ctan.org/ctan-ann/id/223baef7e2e468a4@hogwart"&gt;Nouveau sur CTAN : namedoverlays&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Arthur Azevedo de Amorim a publié le paquet namedoverlays, version 1.0, sous licence lppl1.3c. Il permet de nommer hiérarchiquement les overlays de Beamer : chaque overlay reçoit automatiquement un numéro, ce qui facilite leur réordonnancement.&lt;/p&gt;
+&lt;p class="source"&gt;Source : CTAN&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.ctan.org/ctan-ann/id/223baefd9308ac17@hogwart"&gt;Nouveau sur CTAN : rosmaryn-esoteric&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Baptiste Oddos Giamarchi a publié le paquet rosmaryn-esoteric, version 0.1.0 (2026-11-25), sous licences lppl1.3c et ofl. Il fournit des commandes nommées pour 120 symboles astrologiques et du Yijing : signes du zodiaque, planètes, astéroïdes, aspects, monogrammes, digrammes, trigrammes et les 64 hexagrammes, pour XeLaTeX et LuaLaTeX.&lt;/p&gt;
+&lt;p class="source"&gt;Source : CTAN&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.ctan.org/ctan-ann/id/ax0jsL7FyvFZgCYF@prptp"&gt;Nouveau sur CTAN : Podium&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;László Ákos Kun a publié le paquet Podium, version 1.0 (2026-12-11), sous licence MIT. Podium stocke les notes de présentateur de Beamer à l&amp;#x27;intérieur du PDF, de façon invisible : le PDF a exactement l&amp;#x27;apparence des diapositives dans tous les lecteurs, si bien qu&amp;#x27;un même fichier peut être remis et présenté.&lt;/p&gt;
+&lt;p class="source"&gt;Source : CTAN&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.ctan.org/ctan-ann/id/ax0jaSt6f9ESVkxI@prptp"&gt;Mise à jour CTAN : cahierprof&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Raphaël Giromini a publié une mise à jour du paquet cahierprof, version 2.0 (2026-12-10), sous licence lppl1.3c. Cahierprof sert à créer des emplois du temps et des carnets de notes pour enseignants français ; la version 2.0 est désormais entièrement écrite en expl3.&lt;/p&gt;
+&lt;p class="source"&gt;Source : CTAN&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/LaTeX/comments/1yh3xe9/i_built_a_latex_editor_after_one_too_many/"&gt;J&amp;#x27;ai construit un éditeur LaTeX après trop de timeouts sur Overleaf&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;L&amp;#x27;auteur, doctorant de première année au Royaume-Uni, rédige ses articles avec LaTeX, préférant LaTeX Workshop en local à Overleaf, où il subit sans cesse des timeouts. Ses relecteurs et collègues voulant collaborer en direct avec lui, il développe depuis quelques mois « Tutki », son propre éditeur en ligne.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/LaTeX&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.ctan.org/ctan-ann/id/axz_JvUohvv8IEtZ@prptp"&gt;Nouveau sur CTAN : PDF/UA Letter&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Erik Nijenhuis a publié le paquet PDF/UA Letter, version 0.1.1 (2026-12-10), sous licence lppl1.3c. Xerdi a ouvert le code de pdfua-letter, la classe LuaLaTeX qu&amp;#x27;elle utilise pour ses lettres commerciales : elle produit des PDF balisés validant PDF/UA-2, qu&amp;#x27;un lecteur d&amp;#x27;écran peut parcourir.&lt;/p&gt;
+&lt;p class="source"&gt;Source : CTAN&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/LaTeX/comments/1yhk57e/infinite_compute_barring_fair_use_collaborators/"&gt;Calcul infini (sous réserve d&amp;#x27;usage équitable), collaborateurs, IA (optionnelle + locale), Live TeX, problèmes et demandes de PR : recherche de testeurs alpha (gratuit)&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Une organisation cherche à lancer un flux de travail TeX en ligne et hors ligne offrant, comme le titre l&amp;#x27;indique, un calcul infini (à condition de ne pas faire planter le système), des collaborateurs illimités, une IA optionnelle pour la révision et les citations (sans entraînement de modèle, bientôt utilisable en local et avec vos propres abonnements), des problèmes et demandes de tirage illimités pour les équipes, ainsi que Live TeX et un chat. Elle recrute des testeurs alpha, gratuitement.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/LaTeX&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.ctan.org/ctan-ann/id/223baf0ddb07b420@hogwart"&gt;Mise à jour CTAN : BabelBidi&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Amer Amikhteh a publié une mise à jour du paquet BabelBidi, version 1.3.3 (2026-12-11), sous licence lppl1.3c. Extension du support bidirectionnel de babel, elle améliore les performances du repli de police de LuaTeX par mise en cache et corrige les étiquettes d&amp;#x27;équations AMS dans les boîtes RTL, quel que soit l&amp;#x27;ordre de chargement d&amp;#x27;amsmath.&lt;/p&gt;
+&lt;p class="source"&gt;Source : CTAN&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/LaTeX/comments/1yh7cuj/tift_a_nextgeneration_structureaware_latex_bibtex/"&gt;tift : un formateur LaTeX + BibTeX de nouvelle génération, conscient de la structure&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;L&amp;#x27;auteur maintient tift, un formateur LaTeX et BibTeX open source écrit en Rust (MIT), qui dispose le code source pour rendre cohérentes équations, tableaux, structures imbriquées et entrées bibliographiques. Il indente environnements, listes et preuves, et aligne les équations dans align/aligned. Un dépôt GitHub, un playground dans le navigateur et une documentation sont fournis.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/LaTeX&lt;/p&gt;
+&lt;/article&gt;
+&lt;/section&gt;
+&lt;section&gt;
+&lt;h2&gt;Divers&lt;/h2&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://tex.stackexchange.com/questions/771471/the-purpose-of-protected-functions-and-when-to-use-them"&gt;L&amp;#x27;utilité des fonctions protégées et quand les employer&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;L&amp;#x27;auteur lit l&amp;#x27;interface latex3 et y définit des fonctions avec \cs_new:. La section 4.3.1 « Defining Functions » liste les restrictions sur les paramètres, mais, hormis le fait qu&amp;#x27;elles créent une fonction avec la restriction « protected », elle n&amp;#x27;explique pas quand employer \cs_new_protected:. Il demande à quoi sert « protected ».&lt;/p&gt;
+&lt;p class="source"&gt;Source : TeX StackExchange&lt;/p&gt;
+&lt;/article&gt;
+&lt;/section&gt;
+&lt;section&gt;
+&lt;h2&gt;En bref&lt;/h2&gt;
+&lt;ul class="breves"&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/LaTeX/comments/1yi0039/dataoriented_design_in_tex_1982_hardware_vs_today/"&gt;Conception orientée données dans TeX : matériel de 1982 contre aujourd&amp;#x27;hui (mise à jour du moteur hobby)&lt;/a&gt; — Source : r/LaTeX&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://tex.stackexchange.com/questions/585707/named-overlay-specifications-in-beamer"&gt;Spécifications d&amp;#x27;overlay nommées dans beamer ?&lt;/a&gt; — Source : TeX StackExchange&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://tex.stackexchange.com/questions/757325/custom-3d-line-plot-in-plain-tikz-and-or-luadraw"&gt;Tracé de ligne 3D personnalisé en tikz pur et/ou luadraw&lt;/a&gt; — Source : TeX StackExchange&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://literati.ai/"&gt;Un IDE gratuit pour écrire du LaTeX en direct&lt;/a&gt; — Source : r/LaTeX&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/LaTeX/comments/1yh2a1r/editable_chemical_structures_and_reaction_schemes/"&gt;Structures chimiques et schémas de réaction modifiables en LaTeX : éditeur gratuit pour Lattice, VS Code et Overleaf&lt;/a&gt; — Source : r/LaTeX&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://tex.stackexchange.com/questions/524030/make-beamer-sidebar-transparent-i-e-remove-its-background"&gt;Rendre la barre latérale beamer transparente (supprimer son arrière-plan)&lt;/a&gt; — Source : TeX StackExchange&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://tex.stackexchange.com/questions/258913/packages-not-found-windows-7-texmaker"&gt;Paquets introuvables (TeXmaker sous Windows 7)&lt;/a&gt; — Source : TeX StackExchange&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://tex.stackexchange.com/questions/537696/remove-zero-as-chapter-number-in-header-using-scrlayer-scrpage"&gt;Supprimer le zéro comme numéro de chapitre dans l&amp;#x27;en-tête avec scrlayer-scrpage&lt;/a&gt; — Source : TeX StackExchange&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://tex.stackexchange.com/questions/574054/adding-a-date-to-my-title-page-given-my-current-usepackage-set"&gt;Ajouter une date à la page de titre avec l&amp;#x27;ensemble de paquets actuel&lt;/a&gt; — Source : TeX StackExchange&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://tex.stackexchange.com/questions/567422/calculation-summations-in-latex"&gt;Calculer des sommes en LaTeX&lt;/a&gt; — Source : TeX StackExchange&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://tex.stackexchange.com/questions/302259/how-to-add-a-logo-inside-a-blocks-title"&gt;Comment ajouter un logo dans le titre d&amp;#x27;un bloc&lt;/a&gt; — Source : TeX StackExchange&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/section&gt;</description>
+    </item>
+    <item>
       <title>Veille Hermes — samedi 12 décembre 2026</title>
       <link>https://opware2000.github.io/veille/editions/hermesagent/2026-12-12.html</link>
       <guid isPermaLink="false">hermesagent-2026-12-12</guid>
