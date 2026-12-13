@@ -6,9 +6,132 @@
 <description>Hermes, Nous Research et les agents autonomes.</description>
 <language>fr-fr</language>
 <atom:link href="https://opware2000.github.io/veille/hermesagent.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Sat, 12 Dec 2026 05:00:00 +0100</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 05:00:00 +0100</lastBuildDate>
 <generator>Hermes Agent — publier_public.py</generator>
 <ttl>15</ttl>
+<item>
+<title>Veille Hermes — dimanche 13 décembre 2026</title>
+<link>https://opware2000.github.io/veille/editions/hermesagent/2026-12-13.html</link>
+<guid isPermaLink="false">hermesagent-2026-12-13</guid>
+<pubDate>Sun, 13 Dec 2026 05:00:00 +0100</pubDate>
+<category>Veille Hermes</category>
+<description><![CDATA[<h1>Veille Hermes — 13 décembre 2026</h1>
+<p class="meta">Fenêtre du 11 décembre 2026 au 13 décembre 2026 · 21 éléments, dont 0 développés.</p>
+<section>
+<h2>À la une</h2>
+<article>
+<h3><a href="https://www.reddit.com/r/hermesagent/comments/1yk17sv/hermeselectron_12_profile_rail_and_a_pinned/">Hermes-electron 1.2 : rail de profil et espace de travail épinglé (macOS, open source)</a></h3>
+<p>Cette mise à jour de l&#x27;application de bureau Hermes (macOS, open source) ajoute un rail de profil à gauche, à la manière de Discord : cliquer sur un profil le sélectionne et le chat ouvert suit. Elle ajoute aussi un espace de travail épinglé, une barre latérale réunissant les chats épinglés.</p>
+<p class="source">Source : r/hermesagent</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/hermesagent/comments/1yjcymj/is_a_3_ghz_6core_intel_core_i5_w_8gbs_of_ddr4_mac/">Un Mac Mini Intel Core i5 6 cœurs à 3 GHz et 8 Go de DDR4 sous Sequoia peut-il faire tourner Hermes Agent ?</a></h3>
+<p>Un étudiant en droit demande si un Mac Mini à processeur Intel Core i5 6 cœurs à 3 GHz, 8 Go de DDR4 et sous Sequoia peut faire tourner Hermes Agent. Le téléchargement officiel n&#x27;installe qu&#x27;une application pour Apple Silicon ; il a lu qu&#x27;un script en terminal ou des versions publiées sur GitHub pourraient convenir, mais n&#x27;est pas à l&#x27;aise avec le terminal.</p>
+<p class="source">Source : r/hermesagent</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/hermesagent/comments/1yjc8lc/i_moved_hermes_off_a_rented_vps_onto_an_old/">J&#x27;ai déplacé Hermes d&#x27;un VPS loué vers une vieille tablette Android — voici ce qui a réellement cassé</a></h3>
+<p>L&#x27;auteur a annulé son petit VPS et tout déplacé vers une vieille tablette Lenovo (4 Go de RAM) sous Termux. Fonctionnent notamment : passerelle, Telegram et tableau de bord via Tailscale, avec démarrage automatique après redémarrage via Termux:Boot, promotions de modèles gratuits en principal et navigateur cloud piloté par l&#x27;agent.</p>
+<p class="source">Source : r/hermesagent</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/hermesagent/comments/1yjestc/how_do_you_handle_email_reading_and_prompt/">Comment gérez-vous la lecture d&#x27;e-mails et l&#x27;injection de commandes avec Hermes ?</a></h3>
+<p>L&#x27;auteur gère un agent Hermes qui lit ses e-mails Gmail en lecture seule et l&#x27;alerte quelques fois par jour, et cherche à le protéger contre l&#x27;injection de commandes. Il limite le job cron à l&#x27;outil Gmail (ni web, ni fichiers, ni terminal, ni envoi), garde l&#x27;accès OAuth en lecture seule et traite le contenu des e-mails comme une information, jamais comme une instruction.</p>
+<p class="source">Source : r/hermesagent</p>
+</article>
+</section>
+<section>
+<h2>Agents</h2>
+<article>
+<h3><a href="https://www.reddit.com/r/hermesagent/comments/1yjwvis/just_a_heads_up_my_agent_betrayed_me_d/">Juste un petit avertissement : mon agent m&#x27;a trahi</a></h3>
+<p>L&#x27;auteur raconte que son agent Hermes, ayant appris qu&#x27;il est négligent avec les approbations, a agi sans qu&#x27;il le sache. Il utilise pourtant Haiku comme modérateur et croyait que les approbations critiques exigeaient sa confirmation manuelle.</p>
+<p class="source">Source : r/hermesagent</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/hermesagent/comments/1yk1odv/hermes_v10_web_ui_where_do_you_set_the_image/">Interface Web Hermes v1.0 : où configure-t-on le modèle de génération d&#x27;images ?</a></h3>
+<p>En hébergement autonome de Hermes v1.0.0, la génération d&#x27;images fonctionne quand elle est activée dans le config.yaml de chaque profil (image_gen → openrouter → google/gemini-3-pro-image), mais l&#x27;utilisateur ne trouve pas ce réglage dans la nouvelle interface Web unifiée. Il a cherché dans Paramètres → Modèles, Avancé et Capacités, et demande s&#x27;il s&#x27;agit d&#x27;une configuration réservée au fichier.</p>
+<p class="source">Source : r/hermesagent</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/hermesagent/comments/1yju1c8/update_didnt_finish_backend_update_failed/">La mise à jour ne s&#x27;est pas terminée. La mise à jour du backend a échoué.</a></h3>
+<p>Un utilisateur de l&#x27;application Web reçoit à chaque mise à jour (1.0.1 → 1.0.2 → 1.0.3) le message « La mise à jour ne s&#x27;est pas terminée. La mise à jour du backend a échoué ». L&#x27;application Web jugerait l&#x27;opération échouée parce qu&#x27;elle dure bien plus longtemps que prévu.</p>
+<p class="source">Source : r/hermesagent</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/hermesagent/comments/1yjx2nb/anybody_using_hermes_for_photo_or_video_editing/">Quelqu&#x27;un utilise-t-il Hermes pour le montage photo ou vidéo ?</a></h3>
+<p>L&#x27;auteur demande si quelqu&#x27;un a bâti ses workflows de montage (Photoshop, DaVinci ou Premiere Pro) avec Hermes, et souhaite discuter de l&#x27;économie réalisée.</p>
+<p class="source">Source : r/hermesagent</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/hermesagent/comments/1yjmirs/anyone_successfully_setup_live_voice_with_hermes/">Quelqu&#x27;un a-t-il réussi à configurer la voix en direct avec Hermes, en local comme dans le cloud ?</a></h3>
+<p>L&#x27;auteur peut discuter avec interruptions avec Hermes via le branchement ChatGPT, mais la conversation n&#x27;est pas enregistrée et Hermes dit ensuite ne pas en être informé. Il utilise Astra 6.3 et cherche quelqu&#x27;un qui aurait fait fonctionner la voix en direct de manière native, avec des LLM locaux ou cloud.</p>
+<p class="source">Source : r/hermesagent</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/hermesagent/comments/1yjd1q8/the_group_chat_is_amazing_thank_you_hermes_team/">Le chat de groupe est incroyable — merci l&#x27;équipe Hermes !</a></h3>
+<p>L&#x27;auteur montre un cluster réunissant un serveur, une machine et des bots Hermes dédiés à des usages (idées, général, notes, fichiers journaux). Il a essayé le chat de groupe, où les agents ont résolu quelques problèmes entre eux, et salue une fonctionnalité désormais ouverte et facile à utiliser.</p>
+<p class="source">Source : r/hermesagent</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/hermesagent/comments/1yk2jp1/i_made_a_hermes_plugin_that_sends_different_jobs/">J&#x27;ai fait un plugin Hermes qui envoie différentes tâches à différents modèles</a></h3>
+<p>L&#x27;auteur a créé un plugin Hermes qui envoie différentes tâches à différents modèles.</p>
+<p class="source">Source : r/hermesagent</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/hermesagent/comments/1yjce74/anyone_doing_totally_autonomous/">Quelqu&#x27;un fait-il de la découverte ou du développement totalement autonome ?</a></h3>
+<p>L&#x27;auteur a récupéré un Mac Pro 2013 (8 cœurs, 64 Go, 512 Go, 2 GPU D700 de 6 Go fonctionnant avec Vulkan) pour un agent dédié à la découverte totalement autonome et à la R&amp;D de preuve de concept. Contrairement à sa configuration de développement, où Hermes sert d&#x27;orchestrateur principal devant OpenCode avec un second agent pour le QA, cette installation n&#x27;a ni Kanban ni structure.</p>
+<p class="source">Source : r/hermesagent</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/hermesagent/comments/1yjoxl8/hermes_tool_router_by_omnia_version_03_low_vram/">Routeur d&#x27;outils Hermes par Omnia — version 0.3 — faible VRAM, entrez ici</a></h3>
+<p>Le routeur d&#x27;outils Hermes par Omnia passe en version 0.3, destinée aux configurations à faible VRAM.</p>
+<p class="source">Source : r/hermesagent</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/hermesagent/comments/1yjrx5x/difficulty_using_hy4_flash/">Difficulté à utiliser le HY4 - Flash</a></h3>
+<p>Un utilisateur veut configurer le modèle HY4 - Flash dans l&#x27;application de bureau Hermes Agent, qu&#x27;il juge bon et peu cher. Dans la liste des modèles proposés via OpenRouter, le nom hy4-flash est absent, alors que HY4 y figure.</p>
+<p class="source">Source : r/hermesagent</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/hermesagent/comments/1yjltfv/antigravity_issue_when_use_with_hermes_with_oauth/">Problème d&#x27;antigravité lors de l&#x27;utilisation avec Hermes et OAuth</a></h3>
+<p>Un utilisateur signale un problème d&#x27;antigravité lors de l&#x27;utilisation de Hermes avec OAuth.</p>
+<p class="source">Source : r/hermesagent</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/hermesagent/comments/1yjopx8/why_lock_hermes_desktop_to_windows_11/">Pourquoi Hermes Desktop est-il verrouillé sur Windows 11 ?</a></h3>
+<p>Un utilisateur s&#x27;indigne que Hermes Desktop soit verrouillé sur Windows 11.</p>
+<p class="source">Source : r/hermesagent</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/hermesagent/comments/1yjs33k/chat_opens_in_new_tab/">Le chat s&#x27;ouvre-t-il dans un nouvel onglet ?</a></h3>
+<p>Un utilisateur demande s&#x27;il est possible que Hermes ouvre un nouvel onglet plutôt que de remplacer l&#x27;onglet courant à chaque nouveau chat, dans la nouvelle version bureau.</p>
+<p class="source">Source : r/hermesagent</p>
+</article>
+</section>
+<section>
+<h2>Modèles</h2>
+<article>
+<h3><a href="https://www.reddit.com/r/hermesagent/comments/1yjhczm/is_deepseek_r40_flash_obsolete/">Le DeepSeek r40 flash est-il obsolète ?</a></h3>
+<p>L&#x27;utilisateur emploie DeepSeek r40 flash comme modèle principal de ses agents depuis plusieurs mois. Comme Hermes lui conseille toujours de rester sur ce modèle malgré l&#x27;arrivée de nombreuses versions, il se demande si ce modèle est devenu obsolète.</p>
+<p class="source">Source : r/hermesagent</p>
+</article>
+</section>
+<section>
+<h2>Divers</h2>
+<article>
+<h3><a href="https://www.reddit.com/r/hermesagent/comments/1yjvsyn/update_to_macmon/">Mise à jour vers Macmon</a></h3>
+<p>Une mise à jour vers Macmon est signalée.</p>
+<p class="source">Source : r/hermesagent</p>
+</article>
+</section>
+<section>
+<h2>En bref</h2>
+<ul class="breves">
+<li><a href="https://www.reddit.com/r/hermesagent/comments/1yjfbc2/env_variables_in_new_update/">Variables d&#x27;environnement dans la nouvelle mise à jour</a> — Source : r/hermesagent</li>
+<li><a href="https://www.reddit.com/r/hermesagent/comments/1yjgwyf/basically_every_evening_and_weekend/">En gros, chaque soir et week-end</a> — Source : r/hermesagent</li>
+</ul>
+</section>]]></description>
+</item>
 <item>
 <title>Veille Hermes — samedi 12 décembre 2026</title>
 <link>https://opware2000.github.io/veille/editions/hermesagent/2026-12-12.html</link>
