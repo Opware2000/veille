@@ -7,6 +7,147 @@
     <language>fr</language>
     <lastBuildDate>Sun, 13 Dec 2026 05:00:00 +0100</lastBuildDate>
     <item>
+      <title>Veille OpenCode — dimanche 13 décembre 2026</title>
+      <link>https://opware2000.github.io/veille/editions/opencode/2026-12-13.html</link>
+      <guid isPermaLink="false">opencode-2026-12-13</guid>
+      <pubDate>Sun, 13 Dec 2026 05:00:00 +0100</pubDate>
+      <category>Veille OpenCode</category>
+      <description>&lt;h1&gt;Veille OpenCode — 13 décembre 2026&lt;/h1&gt;
+&lt;p class="meta"&gt;Fenêtre du 12 décembre 2026 au 13 décembre 2026 · 31 éléments, dont 2 développés.&lt;/p&gt;
+&lt;section&gt;
+&lt;h2&gt;À la une&lt;/h2&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://github.com/osauer/canary/"&gt;Canary — un démon Go local, une CLI et un serveur MCP pour IBKR&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Canary est un démon Go local accompagné d&amp;#x27;une CLI et d&amp;#x27;un serveur MCP en lecture seule pour Interactive Brokers, né du besoin de vraies données de marché dans Claude Desktop à la place de celles de Yahoo Finance. L&amp;#x27;outil dialogue directement avec TWS/IB Gateway via son propre client Go (le paquet pkg/ibkr est utilisable séparément) et fournit un simulateur, des contrôles de régime de marché, des calendriers d&amp;#x27;échanges et d&amp;#x27;événements ainsi qu&amp;#x27;une analyse du risque de portefeuille. Conçu comme brique de base, il peut servir de serveur MCP en lecture seule à brancher dans Claude Desktop, Claude Code ou tout autre environnement.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/opencode&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/opencode/comments/1yjs4bn/smp_a_live_structural_code_graph_that_wires_into/"&gt;SMP : un graphe de code structurel en direct qui se branche sur OpenCode via MCP&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;SMP est un graphe de code structurel en direct. Il se connecte à OpenCode via le protocole MCP.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/opencode&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/opencode/comments/1yjqy5h/opensource_skill_use_opencode_as_a_freemodel/"&gt;Compétence open source : utiliser OpenCode comme sous-agent d&amp;#x27;exécution sur modèle gratuit pour les tâches de codage&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Une compétence/plugin open source permet à une IA principale de se concentrer sur la planification et la révision pendant qu&amp;#x27;OpenCode exécute les tâches de codage : modifications, tests, refactorisations, débogage. Le projet découvre dynamiquement les modèles d&amp;#x27;appel d&amp;#x27;outils gratuits disponibles sur OpenCode, les classe et revient sur les modèles gratuits restants, et fonctionne avec Antigravity, Claude Code, Codex, Cursor et OpenCode.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/opencode&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/opencode/comments/1yjdte2/sharing_my_2month_opencode_agent_setup_and_so_far/"&gt;Je partage ma configuration d&amp;#x27;agent OpenCode de 2 mois, et jusqu&amp;#x27;ici tout fonctionne bien&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;L&amp;#x27;auteur partage depuis environ deux mois une configuration multi-agent où différents modèles remplissent différentes responsabilités selon leurs compétences et le raisonnement requis. L&amp;#x27;orchestrateur GLM-5.3-Flash coordonne tout, DeepSeek V4 Pro implémente les modifications de code et relit le code, tandis que DeepSeek Flash enquête côté frontend.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/opencode&lt;/p&gt;
+&lt;/article&gt;
+&lt;/section&gt;
+&lt;section&gt;
+&lt;h2&gt;Agents et outils&lt;/h2&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/opencode/comments/1yjzrpb/i_built_an_opencode_plugin_so_i_can_inspect_and/"&gt;J&amp;#x27;ai créé un plugin OpenCode pour inspecter et éditer les résumés de contexte compressés&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Un plugin OpenCode a été créé pour inspecter et éditer les résumés de contexte compressés.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/opencode&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/opencode/comments/1yjdwyb/i_built_an_antigravity_plugin_opencodemcpbridge/"&gt;J&amp;#x27;ai construit un plugin Antigravity (opencode-mcp-bridge) pour délester les tâches de codage limitées et les tâches en lecture seule vers des sous-agents OpenCode en worktrees git isolés&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Un plugin Antigravity (opencode-mcp-bridge) décharge les tâches de codage limitées et les tâches en lecture seule vers des sous-agents OpenCode dans des worktrees git isolés.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/opencode&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/opencode/comments/1yk1jt6/never_hitting_a_usage_limit_again/"&gt;Ne plus jamais atteindre de limite d&amp;#x27;utilisation ?&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;L&amp;#x27;auteur, utilisateur d&amp;#x27;agents de codage (opencode, codex, claude code), butait sur les limites de cinq heures ou hebdomadaires sans pouvoir ajouter un second compte ou changer de fournisseur. Il a créé Fikra Code, un fork de codex qui conserve les capacités de pointe, adossé à sa passerelle Fikra API.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/opencode&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/opencode/comments/1yk1lf9/i_made_bots_for_opencode_rune_persistent_ai/"&gt;J&amp;#x27;ai créé des Bots pour OpenCode Rune : des coéquipiers IA persistants avec un visage, une mémoire et des routines programmées&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Les Bots pour OpenCode Rune sont des coéquipiers IA persistants, dotés d&amp;#x27;un visage, d&amp;#x27;une mémoire et de routines programmées.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/opencode&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://historiawelcomesyou.blogspot.com/2026/12/running-local-ai-on-laptop-what.html"&gt;Faire tourner Qwen 3.5 4B en local avec Ollama et OpenCode&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Un article décrit l&amp;#x27;exécution locale du modèle Qwen 3.5 4B sur un ordinateur portable, à l&amp;#x27;aide d&amp;#x27;Ollama et d&amp;#x27;OpenCode.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/opencode&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/opencode/comments/1yk19od/connection_problem_between_openrouter_and_opencode/"&gt;Problème de connexion entre OpenRouter et OpenCode&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Un utilisateur a connecté le fournisseur OpenRouter à son OpenCode et reçoit « Non autorisé - Token invalide » lorsqu&amp;#x27;il utilise un modèle comme GPT Astra. Il demande d&amp;#x27;où vient le problème.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/opencode&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/opencode/comments/1yjeb1e/how_do_you_use_ai_models_for_research_while/"&gt;Comment utiliser des modèles d&amp;#x27;IA pour la recherche quand des sites bloquent les bots et agents ?&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;L&amp;#x27;auteur veut utiliser l&amp;#x27;IA pour compiler de longs fils Reddit en un document unique et organisé, mais OpenCode, qui ouvre un navigateur dans la barre latérale, tombe sur une vérification de bot ou un blocage. Il demande comment d&amp;#x27;autres contournent cela, sur Reddit comme sur YouTube et d&amp;#x27;autres sites.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/opencode&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/opencode/comments/1yk10pz/hard_to_justify_200mo_subscriptions_right_now/"&gt;Difficile de justifier des abonnements à 200 $/mois quand une clé API Meta directe permet de lancer gratuitement 10 sous-agents parallèles sur Muse Ember 1.1 Xhigh&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;L&amp;#x27;auteur juge difficile de justifier des abonnements à 200 $/mois, une clé API Meta directe permettant selon lui de lancer gratuitement dix sous-agents parallèles sur Muse Ember 1.1 Xhigh.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/opencode&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/opencode/comments/1yk1s13/anyone_got_a_good_setup_for_one_strong_model_a/"&gt;Quelqu&amp;#x27;un a-t-il une bonne configuration pour un modèle solide et beaucoup de travailleurs peu chers ?&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;L&amp;#x27;auteur cherche une configuration où un modèle solide comprend le plan, envoie des morceaux à des agents moins chers puis vérifie leur travail et le renvoie en cas d&amp;#x27;erreur. Il arrive déjà à faire lancer les autres agents par un CLI et veut pouvoir voir qui est bloqué et ce que le responsable a réellement examiné ; il demande quel orchestrateur les gens emploient au quotidien.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/opencode&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/opencode/comments/1yk19l2/does_anyone_actually_build_real_projects_with/"&gt;Quelqu&amp;#x27;un construit-il réellement des projets concrets avec des modèles très peu chers ?&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;L&amp;#x27;auteur a testé Deepseek et Muse Ember dans OpenCode, Muse Code CLI et CommandCode : il les juge « terribles » pour de vrais projets, avec un temps de finition 3 à 5 fois plus long qu&amp;#x27;avec Sol 6.2/Opus. Il note que 300 tokens/s ne servent à rien si les modèles consomment dix fois plus de jetons pour achever une tâche.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/opencode&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/opencode/comments/1yjcctg/psa_recent_opencode_changes_may_destroy_your/"&gt;PSA : des changements récents dans OpenCode peuvent détruire votre flux de travail&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Selon un signalement renvoyant à un ticket GitHub, des changements récents dans OpenCode forcent les sous-agents à fonctionner en mode arrière-plan, rendant impossibles les sous-agents bloquants. Cela perturberait les modèles plus petits sur des contextes longs et produirait des résultats de sous-agents inachevés et hallucinés, avec une chute générale de la qualité.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/opencode&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://eremoterra.com/"&gt;Un jeu de simulation lent construit comme un MCP, avec un agent IA pour client&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Eremoterra est un jeu de simulation lent conçu comme un MCP, l&amp;#x27;agent IA en étant le client.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/opencode&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/opencode/comments/1yjsz99/it_was_worth_it_opencode_goat/"&gt;C&amp;#x27;était un bon investissement (Opencode GO)&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;L&amp;#x27;auteur estime que son investissement dans Opencode GO en valait la peine.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/opencode&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/opencode/comments/1yjtrkv/is_it_possible_to_automate_instagram_edits_app_on/"&gt;Est-il possible d&amp;#x27;automatiser les modifications d&amp;#x27;Instagram sur Mac via OpenCode ?&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Un utilisateur demande s&amp;#x27;il est possible d&amp;#x27;automatiser les modifications de l&amp;#x27;application Instagram sur Mac via OpenCode.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/opencode&lt;/p&gt;
+&lt;/article&gt;
+&lt;/section&gt;
+&lt;section&gt;
+&lt;h2&gt;Développement&lt;/h2&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/opencode/comments/1yjs0zi/how_do_people_build_things_without_reading_the/"&gt;Comment les gens construisent-ils des choses sans lire le code ?&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Un fil demande comment les gens construisent des choses sans lire le code.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/opencode&lt;/p&gt;
+&lt;/article&gt;
+&lt;/section&gt;
+&lt;section&gt;
+&lt;h2&gt;Divers&lt;/h2&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/opencode/comments/1yk2mlq/i_was_bored_so_presenting_the_80s_command_center/"&gt;Je m&amp;#x27;ennuyais… voici le thème et le tableau de commande des années 80&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;L&amp;#x27;auteur présente un thème et un tableau de commande aux couleurs des années 80 pour OpenCode.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/opencode&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/opencode/comments/1yk2128/how_to_set_the_retry_wait_timer_to_immediately/"&gt;Comment régler le minuteur d&amp;#x27;attente de nouvelle tentative sur « immédiatement » ?&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Un utilisateur demande comment régler le minuteur d&amp;#x27;attente de nouvelle tentative sur « immédiatement ».&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/opencode&lt;/p&gt;
+&lt;/article&gt;
+&lt;/section&gt;
+&lt;section&gt;
+&lt;h2&gt;En bref&lt;/h2&gt;
+&lt;ul class="breves"&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/opencode/comments/1yjkmoo/stretching_the_opencode_go_subscription_further/"&gt;Rendre l&amp;#x27;abonnement Opencode Go encore plus avantageux&lt;/a&gt; — Source : r/opencode&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/opencode/comments/1yjglil/i_opensourced_dropshelf_selfhost_your_ai_agents/"&gt;J&amp;#x27;ai mis dropshelf en open source : auto-hébergez les artefacts de vos agents IA, pour ne pas être enfermé dans un outil IA&lt;/a&gt; — Source : r/opencode&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/opencode/comments/1yk0ry9/bonne_note_pour_le_mod%C3%A8le_subq_savant_14_selon/"&gt;Bonne note pour le modèle SubQ savant 1.4 selon ChatGPT ; il est gratuit&lt;/a&gt; — Source : r/opencode&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/opencode/comments/1yk27bw/in_your_opinion_what_quant_is_deepseek_v41_flash/"&gt;À votre avis, quelle quantification pour DeepSeek V4.1 Flash Free ?&lt;/a&gt; — Source : r/opencode&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/opencode/comments/1yjjtap/am_i_the_only_one_getting_horrible_cache_hit/"&gt;Suis-je le seul à avoir d&amp;#x27;horribles taux de hit du cache ? Le support par e-mail et Telegram n&amp;#x27;aide pas&lt;/a&gt; — Source : r/opencode&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/opencode/comments/1yjpdry/google_ai_pilot/"&gt;Google Ai Pilot&lt;/a&gt; — Source : r/opencode&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/opencode/comments/1yjso4r/is_muse_ember_11_free_being_slow_response_limited/"&gt;Le Muse Ember 1.1 gratuit souffre-t-il de réponses lentes ou limitées ?&lt;/a&gt; — Source : r/opencode&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/opencode/comments/1yjel0p/official_swebench_810_praxisone_ornith/"&gt;SWE-bench officiel : 8/10, praxis-one + ornith&lt;/a&gt; — Source : r/opencode&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/opencode/comments/1yji1kt/problems_that_even_deepseekv41flash_cannot_solve/"&gt;Des problèmes que même DeepSeek-V4.1-Flash ne peut pas résoudre&lt;/a&gt; — Source : r/opencode&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/opencode/comments/1yjhnqg/smart_connect_for_linux_040_an_opensource_rust/"&gt;Smart Connect pour Linux 0.4.0 : un client open source en Rust compatible avec l&amp;#x27;application Smart Connect d&amp;#x27;origine de Motorola&lt;/a&gt; — Source : r/opencode&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/section&gt;</description>
+    </item>
+    <item>
       <title>Veille numérique — dimanche 13 décembre 2026</title>
       <link>https://opware2000.github.io/veille/editions/numerique/2026-12-13.html</link>
       <guid isPermaLink="false">numerique-2026-12-13</guid>
