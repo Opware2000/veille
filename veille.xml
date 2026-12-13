@@ -7,6 +7,62 @@
     <language>fr</language>
     <lastBuildDate>Sun, 13 Dec 2026 05:00:00 +0100</lastBuildDate>
     <item>
+      <title>Veille open source — dimanche 13 décembre 2026</title>
+      <link>https://opware2000.github.io/veille/editions/opensource/2026-12-13.html</link>
+      <guid isPermaLink="false">opensource-2026-12-13</guid>
+      <pubDate>Sun, 13 Dec 2026 05:00:00 +0100</pubDate>
+      <category>Veille open source</category>
+      <description>&lt;h1&gt;Veille open source — 13 décembre 2026&lt;/h1&gt;
+&lt;p class="meta"&gt;Fenêtre du 12 décembre 2026 au 13 décembre 2026 · 9 éléments, dont 1 développés.&lt;/p&gt;
+&lt;section&gt;
+&lt;h2&gt;À la une&lt;/h2&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/opensource/comments/1yjtei4/i_opensourced_a_selfhosted_multitenant_whatsapp/"&gt;J&amp;#x27;ai mis en open source une API WhatsApp auto-hébergée, multi-tenant, avec tableau de bord SvelteKit, CLI et Docker Compose (MIT)&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;La version 2 de WhatsApp-Service est publiée sous licence MIT ; elle connecte un ou plusieurs comptes WhatsApp par QR code, en multi-tenant avec des clés API. Elle envoie et reçoit textes et médias via une API REST, le CLI wsvc ou un tableau de bord web SvelteKit (mode clair/sombre), avec livraison en attente et messages programmés via Redis + BullMQ et stockage PostgreSQL. S&amp;#x27;y ajoutent des webhooks signés en HMAC-SHA256 avec reprises, des flux SSE en temps réel, une documentation OpenAPI, des métriques Prometheus et une configuration Docker Compose. L&amp;#x27;outil s&amp;#x27;appuie sur Baileys et non sur l&amp;#x27;API Cloud officielle de Meta, ce qui le destine aux installations auto-hébergées et aux usages personnels ou internes.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/opensource&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/opensource/comments/1yk0tnt/built_an_oss_project_in_front_of_clickhouse_so_i/"&gt;J&amp;#x27;ai construit un projet open source devant ClickHouse pour ne pas payer Tinybird&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;L&amp;#x27;auteur construit depuis un an un service d&amp;#x27;analyse pour son propre SaaS afin de montrer à ses clients leurs chiffres dans l&amp;#x27;application, en écartant Tinybird pour éviter des factures à l&amp;#x27;usage qui grimpent à chaque actualisation de tableau de bord. Il a publié la version 3 en open source sous MIT : à partir d&amp;#x27;un fichier de configuration JSON décrivant dimensions, mesures, agrégations et rapports enregistrés, l&amp;#x27;outil crée les tables et vues matérialisées dans ClickHouse.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/opensource&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/opensource/comments/1yjwmwk/outlinechroma_horizon_an_opensource_amoled_icon/"&gt;OutlineChroma Horizon — un pack d&amp;#x27;icônes AMOLED open source avec un pipeline de construction Python sans Gradle&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;OutlineChroma Horizon est un pack d&amp;#x27;icônes Android open source pensé pour un noir pur AMOLED : 210 icônes SVG faites à la main, un fond d&amp;#x27;écran inclus et un pipeline de construction Python reproductible (SVG → PNG → aapt2 → zipalign → apksigner) sans Gradle. Le code est sous MIT et l&amp;#x27;art des icônes sous CC BY-NC-SA 4.0, l&amp;#x27;APK étant publié dans les releases GitHub.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/opensource&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/opensource/comments/1yjvpy7/usid_compact_timesortable_ids_that_dont_go/"&gt;USID — des identifiants compacts et triables par ordre temporel qui ne reculent pas quand l&amp;#x27;horloge recule&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;USID fournit des identifiants compacts et sécurisés pour les URL, qui se trient comme des chaînes et continuent d&amp;#x27;avancer même si l&amp;#x27;horloge système saute en arrière. Il est disponible en bibliothèque Rust, en CLI et en version WebAssembly pour le navigateur.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/opensource&lt;/p&gt;
+&lt;/article&gt;
+&lt;/section&gt;
+&lt;section&gt;
+&lt;h2&gt;Licences et gouvernance&lt;/h2&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/opensource/comments/1yja92q/sumsync_a_localfirst_file_sync_cli_in_rust_built/"&gt;SumSync — un outil de synchronisation de fichiers local-first en ligne de commande écrit en Rust, bâti autour d&amp;#x27;un planificateur à 3 voies sans I/O et d&amp;#x27;une récupération après plantage&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;SumSync est un outil en ligne de commande de synchronisation de fichiers local-first écrit en Rust, voulu pour ne jamais remplacer silencieusement des fichiers en cas de modifications simultanées, de plantage en cours de synchronisation, de lecteurs non montés ou de collisions de noms entre systèmes. La version v0.2.0 est marquée comme aperçu précoce pour développeurs, sous licences MIT / Apache-2.0.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/opensource&lt;/p&gt;
+&lt;/article&gt;
+&lt;/section&gt;
+&lt;section&gt;
+&lt;h2&gt;Divers&lt;/h2&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.patreon.com/bcachefs/posts/and-now-we-are-178028089"&gt;And now we are Rust&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Un billet du projet bcachefs, intitulé « And now we are Rust », annonce son passage à Rust.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/opensource&lt;/p&gt;
+&lt;/article&gt;
+&lt;/section&gt;
+&lt;section&gt;
+&lt;h2&gt;En bref&lt;/h2&gt;
+&lt;ul class="breves"&gt;
+&lt;li&gt;&lt;a href="https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/"&gt;Stop the STOP CSAM Act&lt;/a&gt; — Source : r/opensource&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/opensource/comments/1yjji48/paperhold_a_selfhosted_vrar_manga_reader/"&gt;Paperhold — un lecteur de manga VR/AR auto-hébergé&lt;/a&gt; — Source : r/opensource&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://carette.xyz/posts/how_do_i_compute/"&gt;Comment je calcule : un billet d&amp;#x27;opinion pour nerds de l&amp;#x27;informatique&lt;/a&gt; — Source : r/opensource&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/section&gt;</description>
+    </item>
+    <item>
       <title>Veille OpenCode — dimanche 13 décembre 2026</title>
       <link>https://opware2000.github.io/veille/editions/opencode/2026-12-13.html</link>
       <guid isPermaLink="false">opencode-2026-12-13</guid>

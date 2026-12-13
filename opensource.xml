@@ -6,9 +6,65 @@
 <description>Logiciel libre, licences, gouvernance et communauté.</description>
 <language>fr-fr</language>
 <atom:link href="https://opware2000.github.io/veille/opensource.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Sat, 12 Dec 2026 05:00:00 +0100</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 05:00:00 +0100</lastBuildDate>
 <generator>Hermes Agent — publier_public.py</generator>
 <ttl>15</ttl>
+<item>
+<title>Veille open source — dimanche 13 décembre 2026</title>
+<link>https://opware2000.github.io/veille/editions/opensource/2026-12-13.html</link>
+<guid isPermaLink="false">opensource-2026-12-13</guid>
+<pubDate>Sun, 13 Dec 2026 05:00:00 +0100</pubDate>
+<category>Veille open source</category>
+<description><![CDATA[<h1>Veille open source — 13 décembre 2026</h1>
+<p class="meta">Fenêtre du 12 décembre 2026 au 13 décembre 2026 · 9 éléments, dont 1 développés.</p>
+<section>
+<h2>À la une</h2>
+<article>
+<h3><a href="https://www.reddit.com/r/opensource/comments/1yjtei4/i_opensourced_a_selfhosted_multitenant_whatsapp/">J&#x27;ai mis en open source une API WhatsApp auto-hébergée, multi-tenant, avec tableau de bord SvelteKit, CLI et Docker Compose (MIT)</a></h3>
+<p>La version 2 de WhatsApp-Service est publiée sous licence MIT ; elle connecte un ou plusieurs comptes WhatsApp par QR code, en multi-tenant avec des clés API. Elle envoie et reçoit textes et médias via une API REST, le CLI wsvc ou un tableau de bord web SvelteKit (mode clair/sombre), avec livraison en attente et messages programmés via Redis + BullMQ et stockage PostgreSQL. S&#x27;y ajoutent des webhooks signés en HMAC-SHA256 avec reprises, des flux SSE en temps réel, une documentation OpenAPI, des métriques Prometheus et une configuration Docker Compose. L&#x27;outil s&#x27;appuie sur Baileys et non sur l&#x27;API Cloud officielle de Meta, ce qui le destine aux installations auto-hébergées et aux usages personnels ou internes.</p>
+<p class="source">Source : r/opensource</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/opensource/comments/1yk0tnt/built_an_oss_project_in_front_of_clickhouse_so_i/">J&#x27;ai construit un projet open source devant ClickHouse pour ne pas payer Tinybird</a></h3>
+<p>L&#x27;auteur construit depuis un an un service d&#x27;analyse pour son propre SaaS afin de montrer à ses clients leurs chiffres dans l&#x27;application, en écartant Tinybird pour éviter des factures à l&#x27;usage qui grimpent à chaque actualisation de tableau de bord. Il a publié la version 3 en open source sous MIT : à partir d&#x27;un fichier de configuration JSON décrivant dimensions, mesures, agrégations et rapports enregistrés, l&#x27;outil crée les tables et vues matérialisées dans ClickHouse.</p>
+<p class="source">Source : r/opensource</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/opensource/comments/1yjwmwk/outlinechroma_horizon_an_opensource_amoled_icon/">OutlineChroma Horizon — un pack d&#x27;icônes AMOLED open source avec un pipeline de construction Python sans Gradle</a></h3>
+<p>OutlineChroma Horizon est un pack d&#x27;icônes Android open source pensé pour un noir pur AMOLED : 210 icônes SVG faites à la main, un fond d&#x27;écran inclus et un pipeline de construction Python reproductible (SVG → PNG → aapt2 → zipalign → apksigner) sans Gradle. Le code est sous MIT et l&#x27;art des icônes sous CC BY-NC-SA 4.0, l&#x27;APK étant publié dans les releases GitHub.</p>
+<p class="source">Source : r/opensource</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/opensource/comments/1yjvpy7/usid_compact_timesortable_ids_that_dont_go/">USID — des identifiants compacts et triables par ordre temporel qui ne reculent pas quand l&#x27;horloge recule</a></h3>
+<p>USID fournit des identifiants compacts et sécurisés pour les URL, qui se trient comme des chaînes et continuent d&#x27;avancer même si l&#x27;horloge système saute en arrière. Il est disponible en bibliothèque Rust, en CLI et en version WebAssembly pour le navigateur.</p>
+<p class="source">Source : r/opensource</p>
+</article>
+</section>
+<section>
+<h2>Licences et gouvernance</h2>
+<article>
+<h3><a href="https://www.reddit.com/r/opensource/comments/1yja92q/sumsync_a_localfirst_file_sync_cli_in_rust_built/">SumSync — un outil de synchronisation de fichiers local-first en ligne de commande écrit en Rust, bâti autour d&#x27;un planificateur à 3 voies sans I/O et d&#x27;une récupération après plantage</a></h3>
+<p>SumSync est un outil en ligne de commande de synchronisation de fichiers local-first écrit en Rust, voulu pour ne jamais remplacer silencieusement des fichiers en cas de modifications simultanées, de plantage en cours de synchronisation, de lecteurs non montés ou de collisions de noms entre systèmes. La version v0.2.0 est marquée comme aperçu précoce pour développeurs, sous licences MIT / Apache-2.0.</p>
+<p class="source">Source : r/opensource</p>
+</article>
+</section>
+<section>
+<h2>Divers</h2>
+<article>
+<h3><a href="https://www.patreon.com/bcachefs/posts/and-now-we-are-178028089">And now we are Rust</a></h3>
+<p>Un billet du projet bcachefs, intitulé « And now we are Rust », annonce son passage à Rust.</p>
+<p class="source">Source : r/opensource</p>
+</article>
+</section>
+<section>
+<h2>En bref</h2>
+<ul class="breves">
+<li><a href="https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/">Stop the STOP CSAM Act</a> — Source : r/opensource</li>
+<li><a href="https://www.reddit.com/r/opensource/comments/1yjji48/paperhold_a_selfhosted_vrar_manga_reader/">Paperhold — un lecteur de manga VR/AR auto-hébergé</a> — Source : r/opensource</li>
+<li><a href="https://carette.xyz/posts/how_do_i_compute/">Comment je calcule : un billet d&#x27;opinion pour nerds de l&#x27;informatique</a> — Source : r/opensource</li>
+</ul>
+</section>]]></description>
+</item>
 <item>
 <title>Veille open source — samedi 12 décembre 2026</title>
 <link>https://opware2000.github.io/veille/editions/opensource/2026-12-12.html</link>
