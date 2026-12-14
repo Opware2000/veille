@@ -6,9 +6,89 @@
 <description>OpenCode, agents de code, MCP et outils en terminal.</description>
 <language>fr-fr</language>
 <atom:link href="https://opware2000.github.io/veille/opencode.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Sun, 13 Dec 2026 05:00:00 +0100</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 05:00:00 +0100</lastBuildDate>
 <generator>Hermes Agent — publier_public.py</generator>
 <ttl>15</ttl>
+<item>
+<title>Veille OpenCode — lundi 14 décembre 2026</title>
+<link>https://opware2000.github.io/veille/editions/opencode/2026-12-14.html</link>
+<guid isPermaLink="false">opencode-2026-12-14</guid>
+<pubDate>Mon, 14 Dec 2026 05:00:00 +0100</pubDate>
+<category>Veille OpenCode</category>
+<description><![CDATA[<h1>Veille OpenCode — 14 décembre 2026</h1>
+<p class="meta">Fenêtre du 13 décembre 2026 au 14 décembre 2026 · 14 éléments, dont 1 développés.</p>
+<section>
+<h2>À la une</h2>
+<article>
+<h3><a href="https://www.reddit.com/r/opencode/comments/1ykf3d0/i_built_an_opencode_plugin_daybook_to_capture_ai/">DayBook : un plugin OpenCode pour consigner les apprentissages d&#x27;une session</a></h3>
+<p>L&#x27;auteur décrit l&#x27;amnésie contextuelle comme l&#x27;un des plus grands gaspillages de temps avec les agents de codage IA : un problème délicat résolu est reperdu quelques sessions plus tard, surtout en changeant d&#x27;outil. Pour y remédier il a bâti dans OpenCode un plugin nommé DayBook, registre d&#x27;activités qui capture apprentissages, pièges et décisions pendant le travail. Le flux passe par une capture passive, une curation périodique — plus de 60 apprentissages uniques passés au crible sur le projet en cours — puis la promotion des règles durables dans un AGENTS.md concis à la racine du dépôt, l&#x27;intérêt étant la portabilité entre Antigravity, OpenCode, Codex, Cursor et Claude Code.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/opencode/comments/1yki3g7/opencode_zen_now_asks_me_to_allow_paid_endpoints/">OpenCode Zen demande d&#x27;autoriser des points de terminaison payants entraînés sur les données</a></h3>
+<p>Un utilisateur habitué à travailler avec Hydrogen et OpenCode Zen a reçu un message d&#x27;erreur l&#x27;invitant à activer « Autoriser les points de terminaison payants qui s&#x27;entraînent sur les données de demande ». Il paie l&#x27;inférence et ne souhaite pas que ses données servent à l&#x27;entraînement. Après recherche, il constate qu&#x27;OpenCode Zen passe par /google/v1beta/ et non /google/v1/, et cite la documentation de Google sur la version stable de l&#x27;API.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+<article>
+<h3><a href="https://www.ledachat.com">LedaChat, alternative open source à ManyChat avec MCP</a></h3>
+<p>Mika, auteur du projet, raconte avoir atteint 50 000 abonnés sur ses comptes Instagram et s&#x27;être appuyé sur Manychat, notamment pour envoyer des guides via des automatisations de messages. L&#x27;offre à 29 dollars par mois a débouché sur une facture proche de 200 dollars, Manychat facturant selon les contacts actifs, si bien que plus un compte devenait viral, plus il coûtait cher. Après l&#x27;accès aux API de commentaires et de messagerie d&#x27;Instagram via Adeli, il a construit une alternative open source, LedaChat, qu&#x27;il configure au moyen d&#x27;un agent IA.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/opencode/comments/1yk46ic/built_an_opensource_opencode_v2_plugin/">Plugin OpenCode V2 open source (hmoc-steward-acp v0.8.0) pour piloter plusieurs IDE via ACP</a></h3>
+<p>Un utilisateur présente hmoc-steward-acp v0.8.0, un plugin Open Source pour OpenCode V2 qui permet d&#x27;exécuter nativement Antigravity, Claude Code, Cursor / Grok Build, Devin et GitHub Copilot via le protocole ACP. Il est publié sur GitHub.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+</section>
+<section>
+<h2>Agents et outils</h2>
+<article>
+<h3><a href="https://www.reddit.com/r/opencode/comments/1ykdhn1/get_a_not_quite_coderabbit_experience_with_you/">Une expérience proche de Coderabbit avec son abonnement OpenCode</a></h3>
+<p>L&#x27;auteur partage un flux de travail permettant d&#x27;employer son abonnement OpenCode pour des revues agentiques de pull requests. Il s&#x27;agit essentiellement d&#x27;une interface autour de l&#x27;outil de revue OpenCode d&#x27;Alibaba, enrichie de bons paramètres par défaut, de la résolution automatique des fils de discussion et de la possibilité de converser avec les échanges générés par l&#x27;agent.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+<article>
+<h3><a href="https://onyxcine.com/pdf/benchmark">Serveur MCP MIT sans dépendance, nœud n8n et API PDF pour edge workers</a></h3>
+<p>Un projet propose un serveur MCP sous licence MIT sans dépendance, un nœud n8n et une API PDF destinés aux edge workers. Une page de benchmark est associée.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/opencode/comments/1ykgpvh/translating_manga_using_opencode_go_is_hellish/">Traduire des mangas avec opencode go s&#x27;avère très lent</a></h3>
+<p>Un utilisateur juge l&#x27;expérience pénible : environ 30 secondes par page pour traduire des mangas avec opencode go. Il relève que même le studio d&#x27;IA gratuit de Google est presque instantané, entre 3 et 5 secondes, dès lors qu&#x27;on n&#x27;affronte pas d&#x27;erreur de saturation de type 503. Le sujet renvoie aussi à un fil sur un code d&#x27;erreur identique pour toutes les requêtes.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/opencode/comments/1ykd783/disasterous_parameter_in_lm_studio_opencode/">Un paramètre désastreux dans LM Studio, problème OpenCode désormais corrigé</a></h3>
+<p>Un fil signale un paramètre qualifié de désastreux dans LM Studio et indique un problème OpenCode désormais corrigé. L&#x27;extrait ne détaille pas la nature exacte du réglage ni du correctif.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+</section>
+<section>
+<h2>Modèles</h2>
+<article>
+<h3><a href="https://www.reddit.com/r/opencode/comments/1yka9v2/i_built_a_registermatched_memory_selection_layer/">Une couche de sélection de mémoire alignée sur les registres pour les LLM en fenêtre de chat</a></h3>
+<p>Un développeur présente une couche de sélection de mémoire « register-matched » pour les LLM en fenêtre de chat, exposant la conception et les tests. Le même travail est également publié sur le forum DeepSeek.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+</section>
+<section>
+<h2>Développement</h2>
+<article>
+<h3><a href="https://www.reddit.com/r/opencode/comments/1ykfr2n/looking_to_get_an_app_codesecurity_audited/">Recherche d&#x27;un audit de sécurité d&#x27;application</a></h3>
+<p>L&#x27;auteur code une application depuis quelques mois, y a consacré des centaines d&#x27;heures sans compter les consultations d&#x27;avocats, l&#x27;intégration de tiers, l&#x27;ouverture de comptes et l&#x27;étude de marché. Le produit approche de sa forme finale et il veut s&#x27;assurer de ne rien manquer sur le plan de la sécurité ; ses connaissances de base en protocoles lui paraissent trop limitées pour se prononcer seul sur les mesures déjà mises en place.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+</section>
+<section>
+<h2>En bref</h2>
+<ul class="breves">
+<li><a href="https://www.reddit.com/r/opencode/comments/1yk4yl6/i_installed_opencode_but_dont_know_how_to_use_it/">OpenCode installé mais comment l&#x27;utiliser ?</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1yk4d5n/so_muse_ember_11_is/">Muse Ember 1.1 en question</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1yk8fa8/short_take_on_ember_11_additive_bias/">Aperçu rapide d&#x27;Ember 1.1 : biais additif</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1ykdncy/best_model_for_qa_testing_is_deepseek_good_or_do/">Meilleur modèle pour les tests QA : DeepSeek ou Claude Code ?</a> — Source : r/opencode</li>
+</ul>
+</section>]]></description>
+</item>
 <item>
 <title>Veille OpenCode — dimanche 13 décembre 2026</title>
 <link>https://opware2000.github.io/veille/editions/opencode/2026-12-13.html</link>
