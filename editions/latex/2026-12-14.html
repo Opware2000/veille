@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Veille LaTeX — 14 décembre 2026</title>
+<style>
+body{max-width:46rem;margin:2rem auto;padding:0 1rem;font:1.05rem/1.6 system-ui,-apple-system,sans-serif;color:#222}
+h1{font-size:1.8rem;line-height:1.2;margin-bottom:.3rem}
+.meta{color:#666;font-size:.9rem}
+h2{margin-top:2.2rem;border-bottom:1px solid #ddd;padding-bottom:.3rem}
+h3{font-size:1.15rem;margin-bottom:.2rem}
+article{margin:1.3rem 0}
+.source{color:#666;font-size:.85rem;font-style:italic;margin-top:.3rem}
+ul.breves li{margin:.25rem 0}
+a{color:#0b57d0;text-decoration:none}
+a:hover{text-decoration:underline}
+</style>
+</head>
+<body>
+<h1>Veille LaTeX — 14 décembre 2026</h1>
+<p class="meta">Fenêtre du 12 décembre 2026 au 14 décembre 2026 · 14 éléments, dont 0 développés.</p>
+<section>
+<h2>À la une</h2>
+<article>
+<h3><a href="https://tex.stackexchange.com/questions/771498/error-whilst-trying-to-use-gmdoc-newbie-question">Erreur à l&#x27;usage du paquet gmdoc (question de débutant)</a></h3>
+<p>Un utilisateur essaie d&#x27;employer le paquet gmdoc mais rencontre des difficultés. Il fournit un fichier salut.sty bâtissant un paquet fondé sur la classe article, chargé avec les options countalllines et codespacesgrey, et incluant le fichier par SelfInclude. Le problème empêche la compilation du document.</p>
+<p class="source">Source : TeX StackExchange</p>
+</article>
+<article>
+<h3><a href="https://www.ctan.org/ctan-ann/id/ax-3don8ES4ikWe3@prptp">Mise à jour CTAN : enumext 2.8</a></h3>
+<p>Pablo González Luengo publie la version 2.8 du paquet enumext, datée du 13 décembre 2026, sous licence LPPL 1.3c. Elle sert à composer des feuilles d&#x27;exercices énumérées. La commande \AddEnumextCounter accepte désormais une liste optionnelle de valeurs, de sorte que start* et widest peuvent recevoir une chaîne dotée d&#x27;un style de compteur enregistré.</p>
+<p class="source">Source : CTAN</p>
+</article>
+<article>
+<h3><a href="https://www.ctan.org/ctan-ann/id/ax-kakLWr1bkn8wA@prptp">Mise à jour CTAN : tabularray-abnt</a></h3>
+<p>Sadao Massago publie la version 2026A du paquet tabularray-abnt, datée du 12 décembre 2026, sous licence LPPL 1.3c. Il fournit un thème aux normes ABNT (norme brésilienne) pour tabularray. La mise à jour adopte un nouveau schéma de numérotation de version et corrige le premier exemple du document qui ne compilait pas.</p>
+<p class="source">Source : CTAN</p>
+</article>
+<article>
+<h3><a href="https://tex.stackexchange.com/questions/771492/why-fontspecs-addfontfeaturesnumbers-uppercase-hasnt-any-effect-on-siunit">Pourquoi l&#x27;option Numbers={Uppercase} de fontspec reste-t-elle sans effet sur \num de siunitx ?</a></h3>
+<p>Un exemple minimal fixe les chiffres en bas de casse dans tout le document via Numbers = Lowercase, y compris avec \num grâce à l&#x27;option mode=text de siunitx. Si l&#x27;on rétablit à un endroit Numbers={Uppercase} par \addfontfeatures, les chiffres passent en capitales dans le texte courant mais pas dans \num. La question demande d&#x27;où vient ce comportement et comment le contourner.</p>
+<p class="source">Source : TeX StackExchange</p>
+</article>
+</section>
+<section>
+<h2>LaTeX</h2>
+<article>
+<h3><a href="https://tex.stackexchange.com/questions/771494/document-no-longer-compiles-after-texlive-update">Un document ne compile plus après une mise à jour de TeX Live</a></h3>
+<p>Un utilisateur signale qu&#x27;un document qui compilait auparavant échoue depuis une mise à jour de TeX Live. L&#x27;exemple minimal utilise \DocumentMetadata avec lang = da et tagging = on, puis génère automatiquement des tableaux au moyen de commandes expl3. La question porte sur la cause de la régression.</p>
+<p class="source">Source : TeX StackExchange</p>
+</article>
+<article>
+<h3><a href="https://www.ctan.org/ctan-ann/id/ayAbhppwQpplXkhf@prptp">Mise à jour CTAN : LuaCJK 0.2.0</a></h3>
+<p>Mingyu Xia publie la version 0.2.0 du paquet LuaCJK, datée du 13 décembre 2026, sous licence LPPL 1.3c. Ce paquet assure la composition CJK sous LuaTeX. L&#x27;interlettrage d&#x27;une police n&#x27;indente plus une ligne, car le crénage ajouté se place devant le CJKglue qui suit.</p>
+<p class="source">Source : CTAN</p>
+</article>
+</section>
+<section>
+<h2>Outils</h2>
+<article>
+<h3><a href="https://tex.stackexchange.com/questions/601127/larger-name-in-resume-class">Agrandir le nom dans la classe resume</a></h3>
+<p>Un utilisateur compose son CV avec la classe resume et a mis en forme les titres à la main avec \hsc{}{} pour relever la première lettre. Il cherche un moyen d&#x27;afficher son nom plus grand, au moins un peu plus que le premier titre de section « EDUCATION ». Il joint le code de la classe et une capture du rendu souhaité.</p>
+<p class="source">Source : TeX StackExchange</p>
+</article>
+</section>
+<section>
+<h2>En bref</h2>
+<ul class="breves">
+<li><a href="https://forum.typst.app/t/writing-lean-code-with-codly/10367">Écrire du code LEAN avec codly</a> — Source : Forum Typst</li>
+<li><a href="https://tex.stackexchange.com/questions/649887/highlight-multiple-lines-of-algorithm2e-environment">Surligner plusieurs lignes d&#x27;un environnement algorithm2e</a> — Source : TeX StackExchange</li>
+<li><a href="https://tex.stackexchange.com/questions/674505/vs-code-latex-workshop-viewer-jumps-to-the-first-page-when-saving">VS Code et LaTeX Workshop : le visualiseur revient à la première page à l&#x27;enregistrement</a> — Source : TeX StackExchange</li>
+<li><a href="https://tex.stackexchange.com/questions/459420/appendix-contents-shown-under-wrong-heading-in-table-of-contents">Contenu de l&#x27;annexe rangé sous le mauvais titre dans la table des matières</a> — Source : TeX StackExchange</li>
+<li><a href="https://tex.stackexchange.com/questions/491267/signaling-the-last-overlay-in-a-beamer-frame">Signaler la dernière superposition dans une diapositive beamer</a> — Source : TeX StackExchange</li>
+<li><a href="https://tex.stackexchange.com/questions/474025/how-to-change-logo-position-to-bottom-in-first-page-in-beamer">Déplacer le logo vers le bas de la première page dans beamer</a> — Source : TeX StackExchange</li>
+<li><a href="https://tex.stackexchange.com/questions/656033/bending-the-arrow-to-align-with-a-circle-curve">Courber une flèche pour l&#x27;aligner sur un cercle ou une courbe</a> — Source : TeX StackExchange</li>
+</ul>
+</section>
+</body>
+</html>
