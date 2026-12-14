@@ -7,6 +7,97 @@
     <language>fr</language>
     <lastBuildDate>Mon, 14 Dec 2026 05:00:00 +0100</lastBuildDate>
     <item>
+      <title>Veille Hermes — lundi 14 décembre 2026</title>
+      <link>https://opware2000.github.io/veille/editions/hermesagent/2026-12-14.html</link>
+      <guid isPermaLink="false">hermesagent-2026-12-14</guid>
+      <pubDate>Mon, 14 Dec 2026 05:00:00 +0100</pubDate>
+      <category>Veille Hermes</category>
+      <description>&lt;h1&gt;Veille Hermes — 14 décembre 2026&lt;/h1&gt;
+&lt;p class="meta"&gt;Fenêtre du 12 décembre 2026 au 14 décembre 2026 · 16 éléments, dont 2 développés.&lt;/p&gt;
+&lt;section&gt;
+&lt;h2&gt;À la une&lt;/h2&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/hermesagent/comments/1yk6otg/hermes_agent_ollama_context_length_error_despite/"&gt;Erreur de longueur de contexte avec Hermes Agent et Ollama sous Umbrel OS&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Un utilisateur n&amp;#x27;arrive pas à faire fonctionner Hermes Agent avec un modèle Ollama local sous UmbrelOS, sur un mini-PC Blackview MP100 (Ryzen 7 5825U, 32 Go de DDR4). Il a essayé Qwen2.5 7B non censuré en Q4_K_M et Qwen3.5 9B en Q8_0, tous deux corrects via Ollama et Open WebUI, mais Hermes renvoie toujours la même erreur de contexte. Augmenter la longueur de contexte à 65 536 jetons dans Open WebUI et redémarrer n&amp;#x27;a rien changé ; il rappelle que sous Windows, modifier la configuration du modèle via PowerShell avait réglé un problème semblable avec Clawdbot, devenu OpenClaw.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/hermesagent&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/hermesagent/comments/1ykhn7a/how_are_you_handling_multiagent_orchestration_in/"&gt;Comment gérez-vous l&amp;#x27;orchestration multi-agents dans Hermes 1.0 ?&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Un architecte d&amp;#x27;infrastructure expose son environnement multi-agents personnel et demande comment d&amp;#x27;autres exploitent l&amp;#x27;orchestration native d&amp;#x27;Hermes depuis la sortie de la version 1.0 (Olympus). Il a bâti neuf agents spécialistes permanents, chacun avec ses instructions, sources de connaissances, intégrations MCP, outils et restrictions d&amp;#x27;accès, couvrant réseau et infrastructure, Kubernetes, CI/CD, Grafana et télémétrie, SQL Server, API internes, reporting et support applicatif. Il souhaite que son agent Hermes par défaut joue le rôle de chef de cabinet, coordonnateur qui connaît les responsabilités et capacités de chaque spécialiste.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/hermesagent&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/hermesagent/comments/1ykb00b/i_am_close_the_an_end_with_hermes_agents/"&gt;« Je suis proche de la fin avec les agents Hermes »&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Un adoptant de la première heure raconte avoir beaucoup aimé Hermes pour son fichier de l&amp;#x27;âme et ses types de mémoire, et l&amp;#x27;utiliser avec un abonnement Codex sans hébergement local, jugeant le niveau d&amp;#x27;intelligence du modèle local insuffisant. Il teste Muse, qui selon lui fait quantité de choses d&amp;#x27;emblée : navigation dans le navigateur, outils de réservation et bon accès au courriel et au calendrier.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/hermesagent&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/hermesagent/comments/1yk7l9e/should_i_be_worried_about_nous_research_intentions/"&gt;Faut-il s&amp;#x27;inquiéter des intentions de Nous Research ?&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Un fil s&amp;#x27;interroge sur les intentions de Nous Research après la publication d&amp;#x27;Arete-27B, un affinage de Qwen3.8 27b dont la base de connaissances aurait été débarrassée de la « propagande orientale ». L&amp;#x27;auteur estime qu&amp;#x27;il n&amp;#x27;existe pas de point de vue neutre sur les thèmes controversés et en conclut à un remplacement par des valeurs occidentales, signalant aussi que la plupart des fils opposés à cette démarche ont été supprimés sur la page du modèle ; il indique l&amp;#x27;avoir remarqué après une mise à niveau vers Hermes Agent 1.0.0.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/hermesagent&lt;/p&gt;
+&lt;/article&gt;
+&lt;/section&gt;
+&lt;section&gt;
+&lt;h2&gt;Agents&lt;/h2&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/hermesagent/comments/1ykekp5/muse_said_hermes_is_80_the_capability_of_muse/"&gt;Muse affirme qu&amp;#x27;Hermès atteint environ 80 % de ses capacités&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Un utilisateur a demandé à Muse de comparer ses fonctionnalités à celles d&amp;#x27;Hermès, capacité par capacité, et présente le résultat comme produit par Muse. Là où Hermès égalerait ou dépasserait Muse, le texte cite l&amp;#x27;ordinateur persistant — Muse fournit une VM Linux gérée avec système de fichiers et shell, tandis qu&amp;#x27;Hermès tourne sur un VPS ou serveur personnel avec des backends terminal locaux, Docker, SSH, Modal, Daytona ou Vercel Sandbox — ainsi que la mémoire et l&amp;#x27;identité, bâties des deux côtés sur MEMORY.md et USER.md avec recherche en texte intégral.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/hermesagent&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/hermesagent/comments/1ykbkzy/has_anyone_gotten_slack_bottobot_mentions_working/"&gt;Mentions de bot à bot sur le Hermes Team Gateway hébergé&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Un utilisateur peut mentionner du travail dans son canal Slack privé, mais une mention directe venant d&amp;#x27;une autre application Slack n&amp;#x27;apparaît jamais dans les journaux entrants de Hermes, malgré une passerelle connectée, un canal sur la liste d&amp;#x27;écoute, un expéditeur sur liste blanche et allowOtherBots=true. Aucun rejet ni message d&amp;#x27;erreur ne remonte du côté d&amp;#x27;Hermes, ce qui évoque le problème #167889 ; il cherche une solution vérifiée sur le Hermes hébergé par Nous.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/hermesagent&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/hermesagent/comments/1ykbtst/browse_the_internet_like_muse/"&gt;Naviguer sur Internet comme Muse&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Un utilisateur peine à faire naviguer son agent Hermes sur Internet de manière aussi autonome que Muse, qui parcourt les sites, résout les CAPTCHA et mène des tâches complexes sans instructions détaillées. Il a expérimenté Camofox, avec des résultats inconstants : parfois parfait, parfois en échec, l&amp;#x27;objectif étant de ne plus dépendre de Meta pour ces tâches de navigation.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/hermesagent&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/hermesagent/comments/1ykf1su/fractional_consultants_how_do_you_keep_work/"&gt;Consultants indépendants : comment isoler le travail par client ?&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Un utilisateur veut faire passer Hermes d&amp;#x27;un outil de gestion de la vie personnelle à un outil servant à rationaliser son travail pour ses clients. Le conseil reçu dans Claude était d&amp;#x27;employer une instance distincte d&amp;#x27;Hermes et un utilisateur Linux par client, plus un pour les superviser, ce qu&amp;#x27;il juge pénible à maintenir ; il envisage plutôt une instance de travail séparée de son instance personnelle.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/hermesagent&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/hermesagent/comments/1yk7omp/is_there_a_way_to_make_hermes_really_proactive/"&gt;Peut-on rendre Hermes vraiment proactif ?&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Un utilisateur habitué à Muse et Dot trouve son agent Hermes toujours très utile mais dépourvu de toute proactivité, à l&amp;#x27;inverse de Muse. Il regrette notamment que Muse ait mis au jour quantité de choses qu&amp;#x27;il avait oublié de faire, et se dit peiné à l&amp;#x27;idée qu&amp;#x27;Hermes devienne bientôt inutile, lui qui l&amp;#x27;utilise depuis son lancement.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/hermesagent&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/hermesagent/comments/1ykcufx/restart_loop/"&gt;Boucle de redémarrage&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Après une mise à jour de son Hermes de 0.225 à 1.03, un utilisateur se retrouve coincé dans une boucle de redémarrage d&amp;#x27;environ cinq minutes. Il peut y accéder via Discord, mais pas assez longtemps pour diagnostiquer et résoudre seul le problème, et demande si quelqu&amp;#x27;un a déjà rencontré la même situation.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/hermesagent&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/hermesagent/comments/1yk8cfa/hermes_memory_wiki/"&gt;Hermes Memory Wiki&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Un utilisateur demande si quelqu&amp;#x27;un a essayé le plugin officiel Hermes-Agent « Memory Wiki » et ce qu&amp;#x27;il en pense. À ses yeux, il ressemble davantage à un moyen d&amp;#x27;organiser les sessions et les composants mémoriels pour les utilisateurs humains que pour Hermes-Agent lui-même.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/hermesagent&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/hermesagent/comments/1ykao6p/conduit_for_hermes_i_built_something_a_little/"&gt;Conduit pour Hermes : quelque chose d&amp;#x27;un peu différent&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Un fil partage « Conduit », présenté comme une réalisation d&amp;#x27;un genre un peu différent de ce qui se fait d&amp;#x27;ordinaire autour d&amp;#x27;Hermes. L&amp;#x27;auteur ne détaille pas le fonctionnement dans l&amp;#x27;extrait.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/hermesagent&lt;/p&gt;
+&lt;/article&gt;
+&lt;/section&gt;
+&lt;section&gt;
+&lt;h2&gt;Modèles&lt;/h2&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/hermesagent/comments/1ykd77s/how_the_hell_do_you_setup_local_llm/"&gt;Comment configurer un LLM local ?&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Un utilisateur travaillant sur un vieux ThinkPad doté de 16 Go de mémoire unifiée veut essayer Hermes avant d&amp;#x27;acheter une meilleure machine. Il tente de faire tourner un petit modèle local Qwen 3.5 4B, dit avoir suivi la procédure (Fournisseurs et clés, exécution locale, modèle téléchargé), mais n&amp;#x27;arrive pas à franchir la configuration du LLM local. Le fil indique avoir été résolu, son ordinateur étant trop faible pour le modèle visé.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/hermesagent&lt;/p&gt;
+&lt;/article&gt;
+&lt;/section&gt;
+&lt;section&gt;
+&lt;h2&gt;En bref&lt;/h2&gt;
+&lt;ul class="breves"&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/hermesagent/comments/1yk394c/new_to_hermes_can_i_connect_my_apps_without/"&gt;Nouveau sur Hermes : connecter ses applications sans Composio ?&lt;/a&gt; — Source : r/hermesagent&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/hermesagent/comments/1ykb9rl/project_ruby_a_proactive_answer_to_all_the_posts/"&gt;Projet Ruby : une réponse proactive aux posts sur les bots et les points&lt;/a&gt; — Source : r/hermesagent&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/hermesagent/comments/1ykc2ov/google_ultra_plan_usage_limits_in_opencode/"&gt;Limites d&amp;#x27;usage du plan Google Ultra dans OpenCode&lt;/a&gt; — Source : r/hermesagent&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/section&gt;</description>
+    </item>
+    <item>
       <title>Veille Forge — lundi 14 décembre 2026</title>
       <link>https://opware2000.github.io/veille/editions/forge/2026-12-14.html</link>
       <guid isPermaLink="false">forge-2026-12-14</guid>
