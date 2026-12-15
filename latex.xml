@@ -6,9 +6,101 @@
 <description>LaTeX, Typst, CTAN et outils de composition.</description>
 <language>fr-fr</language>
 <atom:link href="https://opware2000.github.io/veille/latex.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Mon, 14 Dec 2026 05:00:00 +0100</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 05:00:00 +0100</lastBuildDate>
 <generator>Hermes Agent — publier_public.py</generator>
 <ttl>15</ttl>
+<item>
+<title>Veille LaTeX — mardi 15 décembre 2026</title>
+<link>https://opware2000.github.io/veille/editions/latex/2026-12-15.html</link>
+<guid isPermaLink="false">latex-2026-12-15</guid>
+<pubDate>Tue, 15 Dec 2026 05:00:00 +0100</pubDate>
+<category>Veille LaTeX</category>
+<description><![CDATA[<h1>Veille LaTeX — 15 décembre 2026</h1>
+<p class="meta">Fenêtre du 13 décembre 2026 au 15 décembre 2026 · 18 éléments, dont 0 développés.</p>
+<section>
+<h2>À la une</h2>
+<article>
+<h3><a href="https://tex.stackexchange.com/questions/771505/simulating-a-pneumatic-lottery-drawing-machine-with-tikz-90-balls-in-turbulent">Simuler une machine de tirage pneumatique du Lotto avec TikZ : 90 boules en mouvement turbulent</a></h3>
+<p>Un utilisateur italien veut animer avec TikZ le tambour d&#x27;un tirage du Lotto, qui contient 90 boules tirées au hasard, cinq boules par tirage et par ville, remises dans le tambour avant le tirage suivant. Il a recréé le souffle d&#x27;air mais ne sait pas comment changer le numéro tiré à chaque tirage.</p>
+<p class="source">Source : TeX StackExchange</p>
+</article>
+<article>
+<h3><a href="https://www.ctan.org/ctan-ann/id/ayGHpH6yZBErPRoy@prptp">Nouveau paquet CTAN : yinshui</a></h3>
+<p>Liam Huang publie yinshui (饮水), un ensemble de polices chinoises sous licence libre dans les styles Song, Hei, Kai et Fangsong. Le paquet, en version 0.150 datée du 14 décembre 2026, vise les systèmes dépourvus de polices chinoises adaptées et s&#x27;emploie avec l&#x27;ensemble ctex. C&#x27;est sa première publication sur CTAN.</p>
+<p class="source">Source : CTAN</p>
+</article>
+<article>
+<h3><a href="https://www.ctan.org/ctan-ann/id/ayF3RXoByDkqjthF@prptp">Mise à jour CTAN : lisnoti 2.012</a></h3>
+<p>Tim Gordon publie la version 2.012 du paquet lisnoti, une police sans empattement pour le texte et les mathématiques, datée du 14 décembre 2026. Elle succède à la version 2.008 précédemment publiée sur CTAN.</p>
+<p class="source">Source : CTAN</p>
+</article>
+<article>
+<h3><a href="https://forum.typst.app/t/xml-input-support-in-typst/10368">Prise en charge de XML en entrée dans Typst</a></h3>
+<p>Un utilisateur traite des XML de clients différents, chacun avec ses propres DTD et son propre balisage, et demande si Typst accepte directement XML en entrée. À défaut, il cherche la meilleure approche pour s&#x27;en charger.</p>
+<p class="source">Source : Forum Typst</p>
+</article>
+</section>
+<section>
+<h2>LaTeX</h2>
+<article>
+<h3><a href="https://www.ctan.org/ctan-ann/id/ayD70oRvG3-OHCmS@prptp">Mise à jour CTAN : TikZpingus 1.5</a></h3>
+<p>Florian Sihler publie la version 1.5 du paquet TikZpingus, consacré aux pingouins en TikZ, datée du 14 décembre 2026. Cette version ajoute des robes, des clans, des marques et des effets pour l&#x27;eau, le feu, la terre et l&#x27;air.</p>
+<p class="source">Source : CTAN</p>
+</article>
+<article>
+<h3><a href="https://tex.stackexchange.com/questions/771506/creating-a-command-like-patchcmd-that-performs-a-global-redefinition">Créer une commande comme \patchcmd à redéfinition globale</a></h3>
+<p>Un utilisateur veut une commande, \gpatchcmd, analogue à \patchcmd du paquet etoolbox mais redéfinissant globalement. Il note que \globaldefs=1 ne fonctionne que par intermittence et cherche une solution fiable.</p>
+<p class="source">Source : TeX StackExchange</p>
+</article>
+<article>
+<h3><a href="https://tex.stackexchange.com/questions/771512/migrating-a-longtable-with-a-nested-tabular-and-3-column-multicolumn-text">Migrer un longtable à tabular imbriqué et bloc multicolumn sur trois colonnes vers tabularray</a></h3>
+<p>Un utilisateur prépare un document de programme scolaire avec les macros \rbttable et \usummary, et cherche à migrer un longtable contenant un tabular imbriqué et un bloc de texte \multicolumn sur trois colonnes vers tabularray. Dans le document réel, les objectifs passés aux arguments sont référencés par hyperref et cleveref.</p>
+<p class="source">Source : TeX StackExchange</p>
+</article>
+<article>
+<h3><a href="https://tex.stackexchange.com/questions/771509/tex-magnification-not-working">La magnification TeX ne fonctionne pas</a></h3>
+<p>Un utilisateur habitué à \magnification 1200 pour passer d&#x27;un corps de 10 à 12 points sous PCTeX constate que sous TeXworks la taille de police ne change pas. Seules la largeur et la longueur de page diminuent, la marge droite devenant trop grande.</p>
+<p class="source">Source : TeX StackExchange</p>
+</article>
+</section>
+<section>
+<h2>Typst</h2>
+<article>
+<h3><a href="https://forum.typst.app/t/should-datetime-docs-include-whether-datetime-arguments-should-be-zero-or-one-based/10371">La documentation du type datetime doit-elle préciser si les valeurs partent de zéro ou de un ?</a></h3>
+<p>Un utilisateur remarque que la documentation du type datetime de Typst ne précise pas si les valeurs sont indexées à partir de zéro ou de un, par exemple pour le premier jour du mois ou pour weekday. Il propose d&#x27;ouvrir une demande de tirage pour l&#x27;ajouter.</p>
+<p class="source">Source : Forum Typst</p>
+</article>
+</section>
+<section>
+<h2>Divers</h2>
+<article>
+<h3><a href="https://tex.stackexchange.com/questions/771525/did-macos-27-3-break-lyx">MacOS 27.3 a-t-il cassé LyX ?</a></h3>
+<p>Depuis le passage de MacOS 27.2 à 27.3, les menus de LyX ne semblent plus fonctionner, empêchant par exemple d&#x27;insérer un environnement de définition ou d&#x27;ouvrir la palette de délimiteurs. L&#x27;utilisateur a tenté de redémarrer LyX et de modifier l&#x27;apparence de son système, dont la désactivation du mode sombre.</p>
+<p class="source">Source : TeX StackExchange</p>
+</article>
+<article>
+<h3><a href="https://tex.stackexchange.com/questions/771518/duplicate-letters-in-lists">Lettres dupliquées dans les listes</a></h3>
+<p>Un utilisateur veut une liste qui double les lettres une fois la séquence simple épuisée, passant de a) à aa), bb) et ainsi de suite, avec un compteur réinitialisé à chaque nouvelle liste. Sa tentative provoque des erreurs « counter too large » et l&#x27;avertissement sur des étiquettes définies plusieurs fois.</p>
+<p class="source">Source : TeX StackExchange</p>
+</article>
+<article>
+<h3><a href="https://tex.stackexchange.com/questions/771508/teaching-doc-programming-latex3">Document pédagogique « Programming LaTeX3 »</a></h3>
+<p>Un utilisateur veut écrire un document pédagogique intitulé « Programming LaTeX3 » couvrant les concepts fondamentaux. Il demande quels concepts traiter et dans quel ordre.</p>
+<p class="source">Source : TeX StackExchange</p>
+</article>
+</section>
+<section>
+<h2>En bref</h2>
+<ul class="breves">
+<li><a href="https://tex.stackexchange.com/questions/745516/how-can-i-write-the-equation-of-the-plane-that-passes-through-three-points-given">Écrire l&#x27;équation du plan passant par trois points d&#x27;une liste</a> — Source : TeX StackExchange</li>
+<li><a href="https://tex.stackexchange.com/questions/314887/customize-the-columnseprule-for-one-particular-column-in-multicols-environment">Personnaliser \columnseprule pour une colonne dans un environnement multicols</a> — Source : TeX StackExchange</li>
+<li><a href="https://tex.stackexchange.com/questions/326957/pdf-meta-data-and-title-bar-of-pdf-viewer">Métadonnées PDF et barre de titre du lecteur PDF</a> — Source : TeX StackExchange</li>
+<li><a href="https://tex.stackexchange.com/questions/388529/issue-with-ctanify-on-my-texlive2017-windows-os">Problème avec ctanify sous texlive2017 sous Windows</a> — Source : TeX StackExchange</li>
+<li><a href="https://tex.stackexchange.com/questions/676452/custom-margin-for-listoftables-and-listoffigure">Marges personnalisées pour \listoftables et \listoffigures</a> — Source : TeX StackExchange</li>
+<li><a href="https://tex.stackexchange.com/questions/695233/texstudio-miktex-cant-find-cls-file">TeXstudio/MikTeX ne trouve pas le fichier .cls</a> — Source : TeX StackExchange</li>
+</ul>
+</section>]]></description>
+</item>
 <item>
 <title>Veille LaTeX — lundi 14 décembre 2026</title>
 <link>https://opware2000.github.io/veille/editions/latex/2026-12-14.html</link>
