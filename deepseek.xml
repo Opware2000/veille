@@ -6,9 +6,103 @@
 <description>DeepSeek, Qwen, Kimi et les modèles chinois.</description>
 <language>fr-fr</language>
 <atom:link href="https://opware2000.github.io/veille/deepseek.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Mon, 14 Dec 2026 05:00:00 +0100</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 05:00:00 +0100</lastBuildDate>
 <generator>Hermes Agent — publier_public.py</generator>
 <ttl>15</ttl>
+<item>
+<title>Veille DeepSeek — mardi 15 décembre 2026</title>
+<link>https://opware2000.github.io/veille/editions/deepseek/2026-12-15.html</link>
+<guid isPermaLink="false">deepseek-2026-12-15</guid>
+<pubDate>Tue, 15 Dec 2026 05:00:00 +0100</pubDate>
+<category>Veille DeepSeek</category>
+<description><![CDATA[<h1>Veille DeepSeek — 15 décembre 2026</h1>
+<p class="meta">Fenêtre du 14 décembre 2026 au 15 décembre 2026 · 38 éléments, dont 0 développés.</p>
+<section>
+<h2>À la une</h2>
+<article>
+<h3><a href="https://www.reddit.com/r/DeepSeek/comments/1ykyi6a/deepseek_v41_flash_1214_vs_opus_55_4_points_apart/">DeepSeek V4.1 Flash 1214 contre Opus 5.5 : 4 points d&#x27;écart aux benchmarks, un coût 38 fois supérieur pour un mois d&#x27;agent à 10 milliards de tokens</a></h3>
+<p>Un utilisateur compare le coût d&#x27;un même mois à 10 milliards de tokens entre DeepSeek V4.1 Flash 1214 et Opus 5.5, aux tarifs publics relevés le 14 décembre 2026. L&#x27;écart aux benchmarks est de 4 à 5 points, mais l&#x27;écart sur la facture atteint 38,6 fois, ce qui devrait selon lui déterminer le routage. Le relevé de tokens provient d&#x27;un opérateur gérant une flotte d&#x27;agents planifiés, dont la pile et les dépenses restent confidentielles.</p>
+<p class="source">Source : r/DeepSeek</p>
+</article>
+<article>
+<h3><a href="https://news.ycombinator.com/item?id=50903448">Si DeepSeek sortait un modèle meilleur que Claude, changeriez-vous ?</a></h3>
+<p>Un intervenant imagine qu&#x27;un modèle DeepSeek proposé au même prix, ou un peu plus cher, avec des performances comparables pourrait faire chuter fortement l&#x27;action de Claude et mettre ChatGPT en difficulté pour couvrir ses dépenses futures. Il demande si les entreprises cesseraient de payer des millions à Claude.</p>
+<p class="source">Source : r/DeepSeek</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/DeepSeek/comments/1ykukya/testing_deepseekv41flash1214_on_long_multiturn/">Tester DeepSeek-V4.1-Flash-1214 sur de longues histoires à plusieurs tours : ce qui tient et trois astuces contre la dérive</a></h3>
+<p>Un utilisateur teste DeepSeek-V4.1-Flash-1214 sur des fictions à plusieurs tours et des histoires interactives longues, là où la plupart des publications portent sur le code et les benchmarks d&#x27;agents. Il note que la vitesse et le contexte d&#x27;un million de tokens rendent les longs fils faciles à gérer, avec un respect des consignes nettement meilleur qu&#x27;avant, mais relève un penchant marqué du modèle en écriture créative.</p>
+<p class="source">Source : r/DeepSeek</p>
+</article>
+<article>
+<h3><a href="https://www.anyscale.com/blog/migrating-claude-code-traffic">Migrer notre trafic Claude Code d&#x27;Opus vers GLM auto-hébergé</a></h3>
+<p>Un billet d&#x27;Anyscale relate la migration de son trafic Claude Code d&#x27;Opus vers un modèle GLM auto-hébergé.</p>
+<p class="source">Source : r/DeepSeek</p>
+</article>
+</section>
+<section>
+<h2>Modèles</h2>
+<article>
+<h3><a href="https://www.reddit.com/r/DeepSeek/comments/1ykrl90/deepseek_v41_flash_1214_gguf_prism_dynamic_20/">DeepSeek V4.1 Flash 1214 en GGUF : quantification Prism Dynamic 2.0 MXFP4, 97,8 % en top-1, vision et décodage spéculatif DSpark</a></h3>
+<p>Un quant communautaire GGUF de DeepSeek V4.1 Flash 1214 est publié pour llama.cpp, sans être une version officielle. Il combine des experts MXFP4 routés et des tenseurs sensibles conservés en Q8_0, Q5_K et F32, avec 97,8 % en top-1 sur le texte et 98,5 % sur le code, pour environ 403 GiB de modèle texte et 412 GiB en bundle complet avec vision et projet DSpark. Sous licence MIT, il vise les machines à mémoire unifiée comme le Mac Studio M5 Ultra.</p>
+<p class="source">Source : r/DeepSeek</p>
+</article>
+<article>
+<h3><a href="https://www.stet.sh/blog/deepseek-v4-1-flash-1214-three-releases">Évaluation de DeepSeek v4.1 Flash 1214 et analyse de comportement sur ses propres tâches</a></h3>
+<p>Un billet évalue DeepSeek v4.1 Flash 1214 et analyse son comportement sur les tâches de son auteur.</p>
+<p class="source">Source : r/DeepSeek</p>
+</article>
+<article>
+<h3><a href="https://breakingvibe.dev/">DeepSeek-1214 demande 42 % d&#x27;étapes d&#x27;agent en plus que 1017</a></h3>
+<p>Une analyse mesure que DeepSeek-1214 effectue 42 % d&#x27;étapes d&#x27;agent de plus que la version 1017.</p>
+<p class="source">Source : r/DeepSeek</p>
+</article>
+<article>
+<h3><a href="https://github.com/croondottv/live-dubbing-benchmark">Battre Gemini 4, GPT Realtime et Qwen 3.8 en doublage en direct multi-locuteurs</a></h3>
+<p>Un banc d&#x27;essai compare des modèles de doublage en direct multi-locuteurs, où ses auteurs annoncent battre Gemini 4, GPT Realtime et Qwen 3.8. Le code est publié sur GitHub.</p>
+<p class="source">Source : r/DeepSeek</p>
+</article>
+<article>
+<h3><a href="https://arxiv.org/abs/2612.07395">MiniMax Sparse Attention 2 : modélisation efficace à long contexte à l&#x27;échelle frontière</a></h3>
+<p>Un article arXiv présente MiniMax Sparse Attention 2, consacré à la modélisation efficace à long contexte à l&#x27;échelle frontière.</p>
+<p class="source">Source : r/DeepSeek</p>
+</article>
+</section>
+<section>
+<h2>En bref</h2>
+<ul class="breves">
+<li><a href="https://www.reddit.com/r/DeepSeek/comments/1ykpw8f/thanks_you_deepseek_for_great_timing/">Merci DeepSeek pour ce super timing</a> — Source : r/DeepSeek</li>
+<li><a href="https://www.reddit.com/r/DeepSeek/comments/1ykxcf5/deepseek_is_playing_a_very_strategic_game/">DeepSeek joue une partie très stratégique</a> — Source : r/DeepSeek</li>
+<li><a href="https://neurorouters.com/blog/fixing-xgrammar-qwen3-json-loops-edge-429">Pourquoi disable_any_whitespace de xgrammar casse le JSON de Qwen3, et comment corriger</a> — Source : r/DeepSeek</li>
+<li><a href="https://ppindex.dev/en/models/deepseek-v4-1-flash-1214/">Coûts réels de l&#x27;API DeepSeek V4.1 Flash pour les agents de codage (cache et ZDR)</a> — Source : r/DeepSeek</li>
+<li><a href="https://www.reddit.com/r/DeepSeek/comments/1ykpg2y/checking_whether_deepseek_knows_a_space_launch/">Vérifier si DeepSeek connaît un lancement spatial du mois dernier</a> — Source : r/DeepSeek</li>
+<li><a href="https://www.reddit.com/r/DeepSeek/comments/1ykxs04/deepseekv41flash1214uncensored_gsqrco_quants/">Quantifications GSQ-RCO non censurées de DeepSeek-V4.1-Flash-1214</a> — Source : r/DeepSeek</li>
+<li><a href="https://www.reddit.com/r/DeepSeek/comments/1yksrrv/1214_vs_1017_behaviour_observations/">Observations de comportement : 1214 contre 1017</a> — Source : r/DeepSeek</li>
+<li><a href="https://www.reddit.com/r/DeepSeek/comments/1ykol2d/deepseek_dropped_flash_1214_v41_weights_mit_763b/">DeepSeek publie les poids de Flash 1214 (V4.1) : MIT, 763B, et Terminal-Bench Science passe de 11,3 à 46,5</a> — Source : r/DeepSeek</li>
+<li><a href="https://www.reddit.com/r/DeepSeek/comments/1ykoss3/rough_estimate_based_on_the_benchmark_scores_its/">Estimation approximative d&#x27;après les scores de benchmarks, non officielle</a> — Source : r/DeepSeek</li>
+<li><a href="https://www.reddit.com/r/DeepSeek/comments/1yknvfj/deepseek_is_building_toward_recursive/">DeepSeek construit vers l&#x27;amélioration de soi récursive : V4.1-Flash-1214 cible sa propre pile d&#x27;entraînement</a> — Source : r/DeepSeek</li>
+<li><a href="https://www.reddit.com/r/DeepSeek/comments/1ykr3jr/deepseekv411214/">deepseek-v4.1-1214</a> — Source : r/DeepSeek</li>
+<li><a href="https://www.reddit.com/r/DeepSeek/comments/1ykr8tg/newest_deepseek_model_supports_computer_use/">Le nouveau modèle DeepSeek prend en charge l&#x27;utilisation d&#x27;ordinateur, compatible avec Codex, Cua Driver et MCP</a> — Source : r/DeepSeek</li>
+<li><a href="https://dari.dev/blog/qwen4-swarm">Un essaim d&#x27;agents pour construire un moteur d&#x27;inférence Qwen4 local</a> — Source : r/DeepSeek</li>
+<li><a href="https://mntre.com/media/reform_md/2026-12-12-mnt-ai-policy.html">MNT Research : politique sur l&#x27;intelligence artificielle</a> — Source : r/DeepSeek</li>
+<li><a href="https://github.com/RiccardoTOTI/strata-metal">Strata-Metal : Qwen4-35B-A3B à 163 tok/s sans perte sur un M4 Pro de 24 Go</a> — Source : r/DeepSeek</li>
+<li><a href="https://www.reddit.com/r/DeepSeek/comments/1ykqojt/theyre_coming/">Ils arrivent</a> — Source : r/DeepSeek</li>
+<li><a href="https://www.reddit.com/r/DeepSeek/comments/1ykrv0t/fish_grew/">Le poisson a grandi</a> — Source : r/DeepSeek</li>
+<li><a href="https://www.reddit.com/r/DeepSeek/comments/1ykn2zv/first_impressions_41_1214/">Premières impressions de la 4.1-1214</a> — Source : r/DeepSeek</li>
+<li><a href="https://radicle.dpc.pw/nodes/radicle.dpc.pw/rad:z2L45WkPes8KgaUZxLP1x27buvydm">Renference : inférence rapide de Qwen4-35B sur R9700</a> — Source : r/DeepSeek</li>
+<li><a href="https://www.reddit.com/r/DeepSeek/comments/1ykp2o9/why_deepseek_is_not_so_popularly_used_as_chatgpt/">Pourquoi DeepSeek n&#x27;est-il pas aussi utilisé que ChatGPT ou Claude ?</a> — Source : r/DeepSeek</li>
+<li><a href="https://www.reddit.com/r/DeepSeek/comments/1ykzocu/big_fat_fish_after_dropping_41f_1214/">Big Fat Fish après la sortie de la 4.1 F 1214</a> — Source : r/DeepSeek</li>
+<li><a href="https://www.reddit.com/r/DeepSeek/comments/1ykol1q/saw_a_post_from_a_few_days_and_was_inspired_by/">Inspiré par la sortie du Flash 1214 en version 4.1</a> — Source : r/DeepSeek</li>
+<li><a href="https://www.reddit.com/r/DeepSeek/comments/1ykp82g/first_results_and_experiences_start_to_come_in/">Les premiers résultats et expériences commencent à arriver : DeepSeek a travaillé dur avec V4.1 Flash 1214</a> — Source : r/DeepSeek</li>
+<li><a href="https://www.reddit.com/r/DeepSeek/comments/1ykrymn/everyone_go_and_claim_your_free_dollar/">Tout le monde, allez réclamer votre dollar gratuit</a> — Source : r/DeepSeek</li>
+<li><a href="https://www.reddit.com/r/DeepSeek/comments/1yku7aq/told_neon_to_put_1214_to_the_test_shocked/">J&#x27;ai demandé à Neon de mettre 1214 à l&#x27;épreuve : choqué</a> — Source : r/DeepSeek</li>
+<li><a href="https://www.reddit.com/r/DeepSeek/comments/1ykonfn/reverse_uno_muse_ember_11_gets_yeeted_48_hours/">Reverse Uno : Muse Ember 1.1 retiré 48 heures après le post de hype</a> — Source : r/DeepSeek</li>
+<li><a href="https://www.reddit.com/r/DeepSeek/comments/1ykrpb1/do_you_like_the_new_model_what_have_you_seen_as/">Aimes-tu le nouveau modèle ? Qu&#x27;as-tu vu fonctionner mieux ?</a> — Source : r/DeepSeek</li>
+<li><a href="https://www.reddit.com/r/DeepSeek/comments/1ykotf9/latest_flash_three_prompts_three_identities/">Dernier Flash : trois incitations, trois identités</a> — Source : r/DeepSeek</li>
+<li><a href="https://www.reddit.com/r/DeepSeek/comments/1yknyrk/10ish_got_me_this_driving_experience/">Une expérience de conduite m&#x27;a coûté environ 10 dollars</a> — Source : r/DeepSeek</li>
+</ul>
+</section>]]></description>
+</item>
 <item>
 <title>Veille DeepSeek — lundi 14 décembre 2026</title>
 <link>https://opware2000.github.io/veille/editions/deepseek/2026-12-14.html</link>
