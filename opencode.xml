@@ -6,9 +6,106 @@
 <description>OpenCode, agents de code, MCP et outils en terminal.</description>
 <language>fr-fr</language>
 <atom:link href="https://opware2000.github.io/veille/opencode.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Mon, 14 Dec 2026 05:00:00 +0100</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 05:00:00 +0100</lastBuildDate>
 <generator>Hermes Agent — publier_public.py</generator>
 <ttl>15</ttl>
+<item>
+<title>Veille OpenCode — mardi 15 décembre 2026</title>
+<link>https://opware2000.github.io/veille/editions/opencode/2026-12-15.html</link>
+<guid isPermaLink="false">opencode-2026-12-15</guid>
+<pubDate>Tue, 15 Dec 2026 05:00:00 +0100</pubDate>
+<category>Veille OpenCode</category>
+<description><![CDATA[<h1>Veille OpenCode — 15 décembre 2026</h1>
+<p class="meta">Fenêtre du 14 décembre 2026 au 15 décembre 2026 · 33 éléments, dont 0 développés.</p>
+<section>
+<h2>À la une</h2>
+<article>
+<h3><a href="https://www.reddit.com/r/opencode/comments/1ykxe71/is_the_chatthenwait_really_the_way_we_should_be/">Le mode « discuter puis attendre » est-il la bonne façon de travailler sur du code ?</a></h3>
+<p>Un utilisateur trouve que la programmation assistée par IA le déconnecte du code : le chat l&#x27;éloigne du code et la génération automatique accentue ce sentiment. Il propose d&#x27;inverser l&#x27;approche en écrivant lui-même le code et en faisant programmer l&#x27;IA en binôme, pour éviter l&#x27;étape d&#x27;interprétation avec perte d&#x27;information. Il teste un plugin OpenCode dans cette logique.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/opencode/comments/1ykxl6v/i_built_a_plugin_that_gives_opencode_model_tiers/">Un plugin attribue des niveaux de modèles à OpenCode : économiques pour les tâches simples, puissants pour les difficiles</a></h3>
+<p>opencode-modeltier permet de définir des niveaux selon le type de travail, chaque agent ou sous-agent utilisant celui qui convient. Les niveaux se définissent une fois dans ~/.config/opencode/modeltier.jsonc, ou par projet dans .opencode/modeltier.jsonc, et un niveau peut combiner plusieurs fournisseurs.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+<article>
+<h3><a href="https://toolrator.org/report">248 146 outils MCP en lecture seule appelés sur 62 435 serveurs publics</a></h3>
+<p>Un rapport recense 248 146 outils MCP en lecture seule appelés à travers 62 435 serveurs publics. Le site toolrator.org publie les résultats.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+<article>
+<h3><a href="https://github.com/Tibab222/cvMaker">CV Maker : application de recherche d&#x27;emploi locale fonctionnant avec Claude via MCP</a></h3>
+<p>CV Maker est une application de recherche d&#x27;emploi locale, née de la lourdeur à réécrire son CV pour chaque offre. Elle propose un profil maître, un interrupteur par expérience, projet et puce pour composer chaque candidature, des modèles et une génération de PDF, dans un cadre travaillant avec Claude par MCP.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+</section>
+<section>
+<h2>Agents et outils</h2>
+<article>
+<h3><a href="https://www.reddit.com/r/opencode/comments/1ykusie/opencode_just_announced_blood_a_new_memorysafe/">OpenCode annonce Blood, un nouveau langage système sécurisé pour la mémoire</a></h3>
+<p>OpenCode serait derrière Blood, un langage système sécurisé pour la mémoire compilant en code natif et en WebAssembly, sans unsafe ni ramasse-miettes. Il ajoute des types de raffinement prouvant des limites à la compilation et des effets typés, les fonctions déclarant les services qu&#x27;elles utilisent. Cinq outils en ligne de commande existent déjà — bgrep, bfd, bdu, bjq et bawk — avec des benchmarks face à des équivalents Rust, C et Go.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+<article>
+<h3><a href="https://github.com/metasmile/zedhl">CLI d&#x27;agent Zed sans interface, autonome</a></h3>
+<p>zedhl est une interface en ligne de commande autonome pour l&#x27;agent de Zed, sans environnement graphique.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/opencode/comments/1yktt00/opensource_hardaudit_skill_for_opencode_catches/">Compétence d&#x27;audit open source pour OpenCode : détecte les bugs d&#x27;authentification, de concurrence en base et de webhook avant livraison (MIT)</a></h3>
+<p>Igotchu est un pack de compétences d&#x27;ingénierie sous licence MIT, avec un support natif pour OpenCode via igc install opencode. Il répond au constat qu&#x27;une demande de révision générique produit un résumé poli qui manque les dangers propres à la pile ou valide des affirmations non vérifiées. Sa commande d&#x27;initialisation cartographie la pile technologique réelle : frameworks, ORM, gardes d&#x27;authentification et files d&#x27;attente.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+<article>
+<h3><a href="https://github.com/lups2000/mitmproxy-MCP">Un serveur MCP pour mitmproxy afin de laisser les agents IA inspecter le trafic HTTP</a></h3>
+<p>Un développeur publie un serveur MCP pour mitmproxy, qui permet à des agents d&#x27;intelligence artificielle d&#x27;inspecter le trafic HTTP.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+<article>
+<h3><a href="https://wp-careers.com/">WP Careers : chaque offre d&#x27;emploi WordPress lue chaque matin, avec un serveur MCP</a></h3>
+<p>WP Careers recense chaque matin les offres d&#x27;emploi WordPress et les rend accessibles via un serveur MCP.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+<article>
+<h3><a href="https://nu-mcp.nubank.com.br/?lang=en">Nubank, au Brésil, fournira un serveur MCP pour les agents IA</a></h3>
+<p>La banque brésilienne Nubank fournira un serveur MCP destiné aux agents d&#x27;intelligence artificielle.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+<article>
+<h3><a href="https://github.com/tedin7/android-browser-bridge">Piloter Firefox sur Android depuis un serveur MCP Linux sans ADB</a></h3>
+<p>android-browser-bridge permet de piloter Firefox sur Android depuis un serveur MCP sous Linux, sans passer par ADB.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+</section>
+<section>
+<h2>En bref</h2>
+<ul class="breves">
+<li><a href="https://www.reddit.com/r/opencode/comments/1ykx30m/are_my_prompts_the_problem_or_is_hy4_flash_free/">Le problème vient-il de mes prompts, ou HY4 Flash Free n&#x27;est-il pas adapté à ce type d&#x27;automatisation ?</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1ykrb2n/looks_like_deepseek_1214_is_active_now_within_the/">DeepSeek 1214 semble actif depuis quelques minutes</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1ykw2vp/alternative_to_opencode_with_around10_subscription/">Alternative à OpenCode avec un abonnement d&#x27;environ 10 dollars</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1ykqo8n/theyre_coming/">Ils arrivent</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1ykn56w/hi_trying_opencode_for_the_first_time_need_help/">Premier essai d&#x27;OpenCode : besoin d&#x27;aide</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1ykrdp3/websocket_connection_limit_reached_when_will_it/">Limite de connexion WebSocket atteinte : quand sera-ce réparé ?</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1ye7bq5/subq_savant_14_as_an_orchestrator/">SubQ Savant 1.4 comme orchestrateur</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1ykqupl/deepseek_1214_is_now_available_in_opencode_go/">DeepSeek 1214 disponible dans OpenCode Go</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1yktul7/why_did_the_reset_time_for_my_free_tokens_get/">Pourquoi l&#x27;heure de réinitialisation de mes jetons gratuits a-t-elle été retardée ?</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1ykx9bd/deepseek_v41_flash_14_is_exactly_what_ive_been/">DeepSeek V4.1 Flash 14, exactement ce que j&#x27;attendais</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1ye3en4/google_subs_coming_to_opencode/">Des sous-titres Google arrivent sur OpenCode ?</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1ykumqy/just_got_a_month_of_go/">Je viens d&#x27;obtenir un mois de Go</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1yktcje/which_ai_model_should_i_choose/">Quel modèle d&#x27;IA devrais-je choisir ?</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1yknqnk/bye_bye_muse_ember_11_you_wont_be_missed/">Au revoir Muse Ember 1.1, tu ne seras pas vraiment regretté</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1yksb6d/am_i_using_my_go_plan_incorrectly/">Est-ce que j&#x27;utilise mal mon plan Go ?</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1ykonq8/why_is_my_daily_quota_so_short/">Pourquoi mon quota quotidien est-il si court ?</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1ykrtyo/deepseekv41flash1214_got_updated_right_in_the/">DeepSeek-V4.1-Flash-1214 mis à jour en plein milieu d&#x27;un projet en cours</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1ykvh20/is_deepseek_usage_normal/">L&#x27;utilisation de DeepSeek est-elle normale ?</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1ye6sfj/how_to_fix_missing_shell_output/">Comment réparer la sortie de shell manquante</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1ykt90r/well_well_well/">Eh bien, eh bien, eh bien</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1ykrzlm/deepseek1214/">DeepSeek…1214</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1ye9sni/how_to_make_free_models_last_longer/">Comment faire durer plus longtemps les modèles gratuits ?</a> — Source : r/opencode</li>
+</ul>
+</section>]]></description>
+</item>
 <item>
 <title>Veille OpenCode — lundi 14 décembre 2026</title>
 <link>https://opware2000.github.io/veille/editions/opencode/2026-12-14.html</link>
