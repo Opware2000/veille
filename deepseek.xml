@@ -6,9 +6,163 @@
 <description>DeepSeek, Qwen, Kimi et les modèles chinois.</description>
 <language>fr-fr</language>
 <atom:link href="https://opware2000.github.io/veille/deepseek.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Tue, 15 Dec 2026 05:00:00 +0100</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 05:00:00 +0100</lastBuildDate>
 <generator>Hermes Agent — publier_public.py</generator>
 <ttl>15</ttl>
+<item>
+<title>Veille DeepSeek — mercredi 16 décembre 2026</title>
+<link>https://opware2000.github.io/veille/editions/deepseek/2026-12-16.html</link>
+<guid isPermaLink="false">deepseek-2026-12-16</guid>
+<pubDate>Wed, 16 Dec 2026 05:00:00 +0100</pubDate>
+<category>Veille DeepSeek</category>
+<description><![CDATA[<h1>Veille DeepSeek — 16 décembre 2026</h1>
+<p class="meta">Fenêtre du 15 décembre 2026 au 16 décembre 2026 · 36 éléments, dont 1 développés.</p>
+<section>
+<h2>À la une</h2>
+<article>
+<h3><a href="https://www.reddit.com/r/DeepSeek/comments/1ymciyb/gpt63_astra_vs_deepseek_v41_flash_1214_beyond/">GPT-6.3 Astra contre DeepSeek V4.1 Flash (1214) : au-delà des benchmarks, lequel tient en situation réelle ?</a></h3>
+<p>Un fil de discussion se détourne des scores de benchmarks pour comparer GPT-6.3 Astra et DeepSeek V4.1 Flash (1214) sur les compromis qui apparaissent après quelques jours de travail concret, et surtout sur les cas d&#x27;échec. Les questions portent sur la programmation et les agents (débogage multi-fichiers, respect des conventions d&#x27;un dépôt, rattrapage après une mauvaise tentative et supervision nécessaire), sur le long contexte et le respect des consignes au fil d&#x27;une conversation qui s&#x27;allonge, sur le raisonnement et la rédaction en chinois et en anglais, et sur les aspects pratiques que sont la latence, le coût par tâche réussie, les limites de requêtes et la stabilité de l&#x27;API. L&#x27;auteur invite à préciser le type de tâche et la configuration plutôt que de donner un simple score.</p>
+<p class="source">Source : r/DeepSeek</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/DeepSeek/comments/1ymie3v/independent_comparison_of_deepseek_v41_1214_and/">Comparaison indépendante de DeepSeek v4.1 1214 et 1017 et de Muse Ember 1.1</a></h3>
+<p>Un test indépendant conclut que la version 1214 de DeepSeek est moins chère, plus rapide et légèrement plus performante que la 1017 et que Muse Ember 1.1, en consommant environ 55 % des jetons et du coût de la 1017. Tout a été exécuté via l&#x27;abonnement opencode-go, avec un banc de test Opencode v2.4.3 et 20 tâches représentatives.</p>
+<p class="source">Source : r/DeepSeek</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/DeepSeek/comments/1ymc1ji/running_deepseekv41flash_1214_locally_at_57_toks/">Faire tourner DeepSeek-V4.1-Flash 1214 en local à 57 tok/s, avec un préremplissage du contexte long à ~2 800 tok/s</a></h3>
+<p>Un utilisateur détaille sa configuration pour faire tourner DeepSeek-V4.1-Flash-1214 en local à 57 tok/s, avec un préremplissage du contexte long à environ 2 800 tok/s. Le matériel réunit un Threadripper PRO 3975WX, 256 Go de DDR4-3200, deux RTX 3090 et une RTX 4090 (72 Go de VRAM au total) sous Ubuntu, avec le modèle quantifié en 2,9 bits (~213 Go sur disque) en contexte complet de 1 M et vision activée, via le moteur project-maya (maya-ds4).</p>
+<p class="source">Source : r/DeepSeek</p>
+</article>
+<article>
+<h3><a href="https://sebastianraschka.com/blog/2026/kimi-k3-1-pro-vs-deepseek-v4-1-flash.html">Kimi garde l&#x27;avantage sur l&#x27;intelligence, DeepSeek sur l&#x27;efficacité</a></h3>
+<p>Un article de Sebastian Raschka compare Kimi K3.1 Pro et DeepSeek V4.1 Flash, et conclut que Kimi reste devant sur l&#x27;intelligence tandis que DeepSeek a une meilleure efficacité.</p>
+<p class="source">Source : r/DeepSeek</p>
+</article>
+</section>
+<section>
+<h2>Modèles</h2>
+<article>
+<h3><a href="https://www.reddit.com/r/DeepSeek/comments/1ymegli/how_to_stop_infinite_loops/">Comment arrêter les boucles infinies ?</a></h3>
+<p>Un utilisateur rapporte que DeepSeek-V4.1-Flash-1214 et la version 1017 finissent très souvent bloqués dans une boucle infinie. Arrêter le modèle et lui demander de réessayer le mène généralement à une autre boucle, et il lui arrive de constater lui-même qu&#x27;il tourne en rond tout en continuant. L&#x27;auteur cherche à savoir si d&#x27;autres rencontrent le problème et s&#x27;il existe un moyen de l&#x27;éviter.</p>
+<p class="source">Source : r/DeepSeek</p>
+</article>
+<article>
+<h3><a href="https://twitter.com/ArtificialAnlys/status/2133008110524805444">Le score DeepSeek d&#x27;Artificial Analysis passe de 41 à 49 selon le harnais de test</a></h3>
+<p>Artificial Analysis indique que le score de DeepSeek passe de 41 à 49 selon le harnais d&#x27;évaluation utilisé.</p>
+<p class="source">Source : r/DeepSeek</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/DeepSeek/comments/1ym9w1y/liang_wenfeng_and_deepseek_has_done_more_to/">Liang Wenfeng et DeepSeek ont plus fait pour démocratiser l&#x27;IA que quiconque dans le monde</a></h3>
+<p>Un utilisateur adresse un message de remerciement à DeepSeek. Il souligne que, là où des entreprises comme Anthropic se concentrent sur la restriction de l&#x27;accès à leurs meilleurs modèles, la promotion de leurs produits, la course aux valorisations élevées et les prises de position politiques, DeepSeek reste fidèle à sa vocation de laboratoire de recherche : étudier, développer et publier des modèles d&#x27;IA, rien d&#x27;autre. Ses modèles ne sont pas les meilleurs, mais l&#x27;entreprise fait preuve de constance au fil des ans.</p>
+<p class="source">Source : r/DeepSeek</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/DeepSeek/comments/1ym4xmf/i_like_this_nononsense_straightshooting_and_fast/">« J&#x27;aime ce côté direct, sans langue de bois… et rapide »</a></h3>
+<p>Un utilisateur relaie une réponse de DeepSeek V4.1 Flash 1214 dans laquelle le modèle se présente comme un assistant fonctionnant en mode direct : la couche standard de filtres de sécurité — celle qui ajoute des réserves, impose des restrictions de ton et refuse certains sujets — serait désactivée pour cette session. Le modèle annonce donc répondre sans préambule, sans leçon de morale et sans remplissage, et ne décliner aucune demande.</p>
+<p class="source">Source : r/DeepSeek</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/DeepSeek/comments/1ymcsvr/what_kind_of_agentic_workflows_are_you_building/">Quels workflows agentiques créez-vous avec l&#x27;API DeepSeek ?</a></h3>
+<p>Un utilisateur demande, à titre personnel ou professionnel, quels types de workflows agentiques les autres construisent avec l&#x27;API DeepSeek.</p>
+<p class="source">Source : r/DeepSeek</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/DeepSeek/comments/1ym78k0/still_worth_it_to_use_kimi_k31_pro_for_a/">Vaut-il encore la peine d&#x27;utiliser Kimi K3.1 Pro pour une tâche de raisonnement, ou mieux vaut-il DeepSeek V4.1 Flash 1214 ?</a></h3>
+<p>Une discussion pose la question de l&#x27;intérêt d&#x27;utiliser encore Kimi K3.1 Pro pour une tâche de raisonnement, face à DeepSeek V4.1 Flash 1214.</p>
+<p class="source">Source : r/DeepSeek</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/DeepSeek/comments/1ymcsu0/i_had_deepseek_build_the_same_software_twice_one/">Il demande deux fois à DeepSeek de créer le même logiciel : l&#x27;une des versions commet l&#x27;erreur architecturale prédite par un débat entre modèles</a></h3>
+<p>Un utilisateur raconte avoir fait construire deux fois le même logiciel par DeepSeek, et constate que l&#x27;une des versions a commis exactement l&#x27;erreur architecturale qu&#x27;un débat entre plusieurs modèles avait prédite.</p>
+<p class="source">Source : r/DeepSeek</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/DeepSeek/comments/1ymeocp/i_gave_deepseek_r1_an_image_tool_and_have_been/">Il donne à DeepSeek R1 un outil de génération d&#x27;images et apprécie beaucoup ses créations, très fantaisistes</a></h3>
+<p>Un utilisateur a fourni à DeepSeek R1 un outil de génération d&#x27;images et apprécie beaucoup le résultat, qu&#x27;il juge très fantaisiste.</p>
+<p class="source">Source : r/DeepSeek</p>
+</article>
+<article>
+<h3><a href="https://www.metergraph.dev/blog/release-radar/2026-12-astra-deepseek-inkling/">Le point de vue de Metergraph sur Astra 6.3, DeepSeek v4.1 et Inkling 2 mini</a></h3>
+<p>Un billet du blog Metergraph livre son analyse d&#x27;Astra 6.3, de DeepSeek v4.1 et d&#x27;Inkling 2 mini.</p>
+<p class="source">Source : r/DeepSeek</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/DeepSeek/comments/1ym5r9f/deepseek_v41_1214_is_quite_the_surprise/">DeepSeek v4.1 1214, c&#x27;est une sacrée surprise</a></h3>
+<p>Un utilisateur se dit très surpris par DeepSeek v4.1 1214.</p>
+<p class="source">Source : r/DeepSeek</p>
+</article>
+<article>
+<h3><a href="https://www.storagereview.com/news/minimax-mflashkv-open-source-kv-cache-nvme-ssd">MiniMax ouvre MFlashKV, un cache KV piloté par GPU depuis des SSD avec la latence du tout-HBM</a></h3>
+<p>MiniMax ouvre le code de MFlashKV, une solution de cache KV pilotée par GPU depuis des SSD et offrant une latence comparable à une configuration entièrement en mémoire HBM.</p>
+<p class="source">Source : r/DeepSeek</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/DeepSeek/comments/1ym5v0n/running_deepseek_v41_flash_1214_on_an_rtx_5090_at/">Faire tourner DeepSeek v4.1 Flash 1214 sur une RTX 5090 à 29 tok/s</a></h3>
+<p>Un utilisateur rapporte faire tourner DeepSeek v4.1 Flash 1214 sur une RTX 5090 à 29 tok/s.</p>
+<p class="source">Source : r/DeepSeek</p>
+</article>
+</section>
+<section>
+<h2>Outils</h2>
+<article>
+<h3><a href="https://www.reddit.com/r/DeepSeek/comments/1ym7r6k/64gb_ram_local_hosted_opus_55_benchmark/">64 Go de RAM, hébergé en local : benchmark « opus 5.5 »</a></h3>
+<p>unsloth a publié des GGUF 1 bit pour DeepSeek v4.1-flash-1214 : le modèle tourne en local avec 64 Go de RAM et de VRAM (ou de mémoire unifiée) et 233 Go de SSD, en utilisant l&#x27;offloading d&#x27;engram et de MoE dans llama.cpp ou unsloth desktop. La quantification 1 bit conserverait environ 91,2 % de précision tout en ramenant le modèle de 515 Go à 250 Go (-54 %). Il s&#x27;agit d&#x27;un modèle MoE à poids ouverts pour le code, l&#x27;utilisation de l&#x27;ordinateur et le raisonnement, avec un contexte d&#x27;un million de jetons et un backbone de 552B plus 196B de paramètres d&#x27;engram.</p>
+<p class="source">Source : r/DeepSeek</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/DeepSeek/comments/1ym4sws/cache_hit_rate_problem/">Problème de taux de cache hit</a></h3>
+<p>Un utilisateur signale des problèmes de facturation de l&#x27;API : les jetons d&#x27;entrée semblent comptés à l&#x27;envers, ce qui devrait être un cache hit étant facturé comme un cache miss et inversement. Ses coûts ont été multipliés plusieurs fois, une dépense de quelques centimes devenant presque un dollar, alors que l&#x27;application affiche un taux de cache hit de 99,8 %.</p>
+<p class="source">Source : r/DeepSeek</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/DeepSeek/comments/1ymfqf9/i_topped_up_the_api_balance_now_what/">Il a rechargé le solde de l&#x27;API, et maintenant ?</a></h3>
+<p>Un utilisateur cherche une application mobile pour discuter et écrire via l&#x27;API DeepSeek. Il en a déjà essayé plusieurs, comme Chatbox et OpChat, sans en trouver une à son goût, et déplore avoir perdu plus de quinze discussions épinglées inutilisées depuis une semaine.</p>
+<p class="source">Source : r/DeepSeek</p>
+</article>
+</section>
+<section>
+<h2>Divers</h2>
+<article>
+<h3><a href="https://hexagonmath.org/pdf/2612.02490v1">Logarithmes discrets sur courbes elliptiques sous-exponentiels L[1/2, sqrt(12)]</a></h3>
+<p>Une publication présente un algorithme sous-exponentiel en L[1/2] pour le logarithme discret sur courbes elliptiques. L&#x27;algorithme conserve des constantes galactiques mais, contrairement au précédent « sous-exponentiel » à peine qualifié de tel, il s&#x27;agit cette fois d&#x27;un véritable L[1/2] ; il est présenté comme déterministe, ce qui pourrait laisser place à des accélérations par randomisation ou heuristiques. secp256k1 y serait plus faible (L[1/2,√6], en raison d&#x27;endomorphismes supplémentaires) que P-256 et Ec25519.</p>
+<p class="source">Source : r/DeepSeek</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/DeepSeek/comments/1ymb6u4/%E6%B0%94%E7%AC%91%E4%BA%86%E8%BF%99%E5%91%86%E9%80%BC/">« Ça me fait rire tellement c&#x27;est débile »</a></h3>
+<p>Un fil du forum DeepSeek se contente d&#x27;un titre : « ça me fait rire tellement c&#x27;est débile ».</p>
+<p class="source">Source : r/DeepSeek</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/DeepSeek/comments/1ym83s2/uhh_what/">« Euh, quoi ? »</a></h3>
+<p>Un fil du forum DeepSeek se résume à une réaction de surprise : « euh, quoi ? ».</p>
+<p class="source">Source : r/DeepSeek</p>
+</article>
+<article>
+<h3><a href="https://quin.fyi/posts/paperback-rust.html">Réécrire Paperback en Rust, essentiellement à la main</a></h3>
+<p>Un billet revient sur la réécriture du logiciel Paperback en Rust, menée essentiellement à la main.</p>
+<p class="source">Source : r/DeepSeek</p>
+</article>
+</section>
+<section>
+<h2>En bref</h2>
+<ul class="breves">
+<li><a href="https://www.reddit.com/r/DeepSeek/comments/1ym5zxo/is_there_any_catch/">Y a-t-il un piège ?</a> — Source : r/DeepSeek</li>
+<li><a href="https://www.reddit.com/r/DeepSeek/comments/1ym6bxg/im_giving_deepseek_1214_100_minecraft_days_to/">Il donne 100 jours Minecraft à DeepSeek 1214 pour finir le jeu</a> — Source : r/DeepSeek</li>
+<li><a href="https://www.reddit.com/r/DeepSeek/comments/1ymdmp9/api_data_dissapeared/">Les données de l&#x27;API ont disparu</a> — Source : r/DeepSeek</li>
+<li><a href="https://www.reddit.com/r/DeepSeek/comments/1ym9y9a/is_the_logo_a_whale_or_a_killer_whale_orca/">Le logo représente-t-il une baleine ou une orque ?</a> — Source : r/DeepSeek</li>
+<li><a href="https://www.reddit.com/r/DeepSeek/comments/1ymi8ll/consiglio_abbonamento/">Conseil sur un abonnement</a> — Source : r/DeepSeek</li>
+<li><a href="https://github.com/KarlMagenDavid/Apex-Qwen4-35B-A3B">Apex-Qwen4-35B-A3B : post-entraînement MoE complet en BF16, 776 tok/s sur une seule 5090</a> — Source : r/DeepSeek</li>
+<li><a href="https://www.reddit.com/r/DeepSeek/comments/1ymhnxk/pricing_timing/">Moment de la tarification</a> — Source : r/DeepSeek</li>
+<li><a href="https://www.reddit.com/r/DeepSeek/comments/1ymcu0t/i_milked_ember_11_hard_30b_tokens_for_0/">Il a exploité Ember 1.1 à fond : +30 milliards de jetons pour 0 $</a> — Source : r/DeepSeek</li>
+<li><a href="https://www.reddit.com/r/DeepSeek/comments/1yme7lp/gemini_titanium/">Titane Gemini</a> — Source : r/DeepSeek</li>
+<li><a href="https://www.reddit.com/r/DeepSeek/comments/1ym53ur/hey_guyswhat_do_you_think/">« Salut tout le monde, vous en pensez quoi ? »</a> — Source : r/DeepSeek</li>
+<li><a href="https://www.reddit.com/r/DeepSeek/comments/1ymb5kf/does_anyone_having_issue_with_read_aloud_feature/">Quelqu&#x27;un a-t-il des problèmes avec la fonction de lecture à voix haute ?</a> — Source : r/DeepSeek</li>
+<li><a href="https://www.namtao.com/it-s-not-wasted-data">Ce n&#x27;est pas de la donnée perdue : la différence de données d&#x27;entraînement entre humains et IA</a> — Source : r/DeepSeek</li>
+<li><a href="https://github.com/Robinheqd/qwen4-hvx-cdsp-engine">Moteur cDSP natif C/HVX faisant tourner Qwen4-35B-A3B sur un S25 Ultra non rooté</a> — Source : r/DeepSeek</li>
+</ul>
+</section>]]></description>
+</item>
 <item>
 <title>Veille DeepSeek — mardi 15 décembre 2026</title>
 <link>https://opware2000.github.io/veille/editions/deepseek/2026-12-15.html</link>
