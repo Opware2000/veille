@@ -6,9 +6,170 @@
 <description>Agents de code, IDE assistés et pratiques de vibecoding.</description>
 <language>fr-fr</language>
 <atom:link href="https://opware2000.github.io/veille/vibecoding.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Tue, 15 Dec 2026 05:00:00 +0100</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 05:00:00 +0100</lastBuildDate>
 <generator>Hermes Agent — publier_public.py</generator>
 <ttl>15</ttl>
+<item>
+<title>Veille vibecoding — mercredi 16 décembre 2026</title>
+<link>https://opware2000.github.io/veille/editions/vibecoding/2026-12-16.html</link>
+<guid isPermaLink="false">vibecoding-2026-12-16</guid>
+<pubDate>Wed, 16 Dec 2026 05:00:00 +0100</pubDate>
+<category>Veille vibecoding</category>
+<description><![CDATA[<h1>Veille vibecoding — 16 décembre 2026</h1>
+<p class="meta">Fenêtre du 15 décembre 2026 au 16 décembre 2026 · 46 éléments, dont 1 développés.</p>
+<section>
+<h2>À la une</h2>
+<article>
+<h3><a href="https://www.reddit.com/r/vibecoding/comments/1ym3kua/an_opensource_security_agent_to_help_you_decide/">Un agent de sécurité open source pour décider quoi corriger avant de lancer une application créée par vibe coding</a></h3>
+<p>L&#x27;auteur maintient Ship Safe, un agent de sécurité open source qui aide à décider quoi vérifier avant de laisser de vrais utilisateurs utiliser une application créée avec l&#x27;IA, le plus difficile étant de déterminer si un problème signalé est réel et ce qu&#x27;il faut changer. Ship Safe s&#x27;exécute depuis le terminal et recherche notamment les clés exposées, les vérifications manquantes côté serveur et les dépendances risquées ; pour un problème détecté, il indique les fichiers et lignes concernés ainsi que le degré de certitude. S&#x27;il est invité à corriger, il montre les modifications et attend l&#x27;approbation avant de modifier le code, et si l&#x27;avertissement disparaît après la modification, le rapport considère le résultat comme non concluant. L&#x27;auteur recommande aussi de tester séparément, en préproduction, la création de deux comptes de test dont chacun ne peut accéder qu&#x27;à ses propres données.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/vibecoding/comments/1ymf6g0/i_made_a_free_check_that_shows_which_of_your/">Un outil gratuit qui montre quelles tables Supabase sont lisibles par tout le monde</a></h3>
+<p>Quand une application est créée avec Lovable, Bolt ou Cursor, la clé Supabase est envoyée au navigateur de chaque visiteur, ce qui est normal : la sécurité au niveau des lignes (RLS) est la seule chose qui empêche cette clé de lire toutes les lignes, et les outils de création par IA la laissent souvent désactivée ou posent une règle qui laisse tout le monde passer. L&#x27;auteur, qui dirige une petite entreprise britannique de tests de sécurité, dit avoir créé un outil de vérification gratuit face à ce problème récurrent.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/vibecoding/comments/1ymh1vp/abyss_dynamics_ship_sinking_simulator/">Abyss Dynamics, un simulateur de naufrage de navires</a></h3>
+<p>Abyss Dynamics reprend en 3D le concept du classique Sinking Simulator. Le jeu propose des intérieurs de navires détaillés, des inondations dynamiques, une simulation des fluides et un système physique à nœuds et poutres qui permet aux navires de se plier, se déformer et se briser sous la pression. On peut observer la destruction de l&#x27;extérieur, passer en vue en coupe pour voir l&#x27;intérieur, ou explorer le navire à la première personne pendant qu&#x27;il coule ; le jeu est encore en développement.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+<article>
+<h3><a href="https://kextcache.com/hindsight-ai-memory-setup-guide/">Donner à Claude Code, Codex et Hermes une mémoire partagée avec Hindsight</a></h3>
+<p>Un guide de configuration explique comment donner à Claude Code, Codex et Hermes une mémoire partagée grâce à Hindsight.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+</section>
+<section>
+<h2>Agents et IDE</h2>
+<article>
+<h3><a href="https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/">GitHub Copilot Fusion peut économiser de l&#x27;énergie sur les tâches d&#x27;agents de codage</a></h3>
+<p>Un billet du blog GitHub explique comment GitHub Copilot Fusion peut économiser de l&#x27;énergie sur les tâches confiées aux agents de codage.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/vibecoding/comments/1ym2yug/i_vibe_coded_a_movie_recommender_for_stremio_and/">Un moteur de recommandations de films pour Stremio, testé avec ses anciennes notes IMDb</a></h3>
+<p>L&#x27;auteur raconte regarder parfois un mauvais thriller jusqu&#x27;au bout juste pour connaître le coupable, puis le noter 2/10 sur IMDb, ce qui compte comme un visionnage complet dans son historique. Il a donc créé ReelFern, une extension gratuite et open source pour Stremio et Nuvio qui affiche des recommandations de films sur la télé : si un film a été noté, cette note prime sur l&#x27;historique de visionnage, et un 2/10 pénalise vraiment les films similaires. Il a commencé par rédiger un fichier Markdown décrivant ce qu&#x27;il voulait, puis l&#x27;a donné à Codex.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+<article>
+<h3><a href="https://github.com/0xSufi/unGodly">Un compilateur auto-hébergé et un OS bare-metal, sans C, 100 % JavaScript (fait tourner Claude Code)</a></h3>
+<p>unGodly est un projet de compilateur auto-hébergé et de système d&#x27;exploitation bare-metal écrit sans C, entièrement en JavaScript, capable de faire tourner Claude Code.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+<article>
+<h3><a href="https://twitter.com/ArtificialAnlys/status/2133008110524805444">Le nouveau DeepSeek Flash gagne 12 points sur l&#x27;Artificial Analysis Coding Agent Index</a></h3>
+<p>Artificial Analysis indique que le nouveau DeepSeek Flash gagne 12 points sur son Coding Agent Index.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+<article>
+<h3><a href="https://hypersetai.com">Hyperset : un agent de codage doté de vision à l&#x27;exécution et de vérification automatique</a></h3>
+<p>Hyperset se présente comme un agent de codage doté de vision à l&#x27;exécution et d&#x27;une vérification automatique.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+<article>
+<h3><a href="https://github.com/UseHandoff/agentenv">Agentenv : gérer plusieurs connexions Claude et Codex entre projets</a></h3>
+<p>Agentenv permet de gérer plusieurs connexions Claude et Codex à travers différents projets.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+<article>
+<h3><a href="https://pawelmiech.com/ai/claude-code/llm/fact-check/2026/12/15/omniroute-1-6-billion-free-tokens.html">OmniRoute : 1,6 milliard de jetons gratuits pour Claude Code ? Non</a></h3>
+<p>Une vérification factuelle démonte l&#x27;affirmation selon laquelle OmniRoute offrirait 1,6 milliard de jetons gratuits pour Claude Code.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+<article>
+<h3><a href="https://github.com/tokenkitty/tokenkitty">Tokenkitty : un tableau de bord auto-hébergé des dépenses des agents de codage IA</a></h3>
+<p>Tokenkitty est un tableau de bord auto-hébergé qui suit les dépenses liées aux agents de codage IA.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+<article>
+<h3><a href="https://github.com/JanyKoulen/Varys">Varys : Claude Code sort du terminal et s&#x27;installe dans la maison</a></h3>
+<p>Varys est un projet qui sort Claude Code du terminal pour l&#x27;intégrer dans la maison.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+<article>
+<h3><a href="https://github.com/anthropics/claude-code/issues/116934">Un bug de Claude Code réduit les limites d&#x27;usage</a></h3>
+<p>Une issue du dépôt de Claude Code signale un bug entraînant une réduction des limites d&#x27;usage.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/vibecoding/comments/1ymboz9/i_built_an_opensource_mac_app_for_making_music/">Une application Mac open source pour faire de la musique avec son abonnement Claude ou Codex</a></h3>
+<p>L&#x27;auteur a créé une application Mac open source qui permet de faire de la musique en s&#x27;appuyant sur un abonnement Claude ou Codex, et propose d&#x27;écouter un morceau créé par GPT-6.3 Astra.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+<article>
+<h3><a href="https://unmeshed.io/blog/claude-code-cost">Le coût de Claude Code : ce que dépensent les équipes et comment le maîtriser</a></h3>
+<p>Un article détaille les dépenses des équipes liées à Claude Code et les moyens de les maîtriser.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+</section>
+<section>
+<h2>Divers</h2>
+<article>
+<h3><a href="https://www.reddit.com/r/vibecoding/comments/1ym1g35/best_vibecoder_or_ai_for_vibecoding/">Quel est le meilleur vibecoder ou IA pour faire du vibecoding ?</a></h3>
+<p>Un débutant qui se lance dans le vibecoding demande conseil sur le meilleur outil ou modèle à utiliser. Il veut notamment créer un scraper web personnel (par exemple pour trouver des voitures à moins de 5 000 $ sur Facebook Marketplace), un lecteur de musique, un outil de recherche, et peut-être un site ou une application pour stocker une énorme quantité d&#x27;onglets et y retrouver ceux qui sont utiles, par exemple sur le J-rock.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/vibecoding/comments/1ym7wxi/prediction_the_video_game_market_actually_wont_be/">Prédiction : le marché du jeu vidéo ne sera en fait pas tant affecté que ça</a></h3>
+<p>Dans l&#x27;hypothèse où l&#x27;IA saurait réaliser à la perfection tout ce qu&#x27;on peut imaginer, un utilisateur prédit que le marché du jeu vidéo ne serait pas tant bouleversé. Il souligne que ce marché était déjà ultra-concurrentiel avant l&#x27;IA, un véritable carnage où la grande majorité des projets échouaient et des entreprises faisaient faillite. La barre est placée absurdement haut et il faut énormément de chance pour réussir, indépendamment du volume de contenu produit par heure ; même si le travail purement humain ne représentait plus que 1 % des jeux sortis, il en resterait beaucoup.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+<article>
+<h3><a href="https://hexagonmath.org/pdf/2612.02490v1">Logarithmes discrets sur courbes elliptiques sous-exponentiels L[1/2, sqrt(12)]</a></h3>
+<p>Une publication présente un algorithme sous-exponentiel en L[1/2] pour le logarithme discret sur courbes elliptiques. L&#x27;algorithme conserve des constantes galactiques mais, contrairement au précédent « sous-exponentiel » à peine qualifié de tel, il s&#x27;agit cette fois d&#x27;un véritable L[1/2] ; il est présenté comme déterministe, ce qui pourrait laisser place à des accélérations par randomisation ou heuristiques. secp256k1 y serait plus faible (L[1/2,√6], en raison d&#x27;endomorphismes supplémentaires) que P-256 et Ec25519.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/vibecoding/comments/1ymgdgf/mobile_app_bros_this_for_you/">Les gars des applications mobiles, c&#x27;est pour vous</a></h3>
+<p>Un fil du forum vibecoding adressé aux développeurs d&#x27;applications mobiles.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/vibecoding/comments/1ym9qtm/bullets_and_kisses/">Balles et baisers</a></h3>
+<p>Un projet du forum vibecoding intitulé « Balles et baisers ».</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/vibecoding/comments/1ymb9iz/skipjack_a_free_opensource_and_adfree_youtube/">Skipjack : un lecteur YouTube gratuit, open source et sans publicité pour Android</a></h3>
+<p>Skipjack est une application Android gratuite et open source conçue pour lire des flux YouTube publics sans publicité ni fonctionnalités superflues. L&#x27;auteur met à disposition la page d&#x27;accueil du projet, le téléchargement de l&#x27;APK et le code source, et accueille les commentaires, suggestions ou contributions.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/vibecoding/comments/1ymiqu7/%C3%A6girs_odessy_a_procedural_deepsea_exploration/">L&#x27;Odyssée d&#x27;Ægir : un jeu d&#x27;exploration des grands fonds généré de manière procédurale pour iPhone</a></h3>
+<p>L&#x27;Odyssée d&#x27;Ægir est un jeu d&#x27;exploration des grands fonds généré de manière procédurale pour iPhone.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+</section>
+<section>
+<h2>En bref</h2>
+<ul class="breves">
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1ym21nb/what_do_you_do_with_projects_youve_lost_interest/">Que faites-vous des projets qui ne vous intéressent plus ?</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1ymai93/do_web_frameworks_still_matter/">Les frameworks web ont-ils encore de l&#x27;importance ?</a> — Source : r/vibecoding</li>
+<li><a href="https://github.com/ezbz/meshy">Meshy : messagerie pair-à-pair chiffrée entre espaces de travail Claude Code</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1ym51f9/i_gave_grok_bot_and_meta_muse_the_same_five_jobs/">Les mêmes cinq tâches confiées à Grok Bot et à Meta Muse</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1ymhhxk/astra_63_built_a_procedural_universe_93_billion/">Astra 6.3 a créé avec Three.js un univers procédural de 93 milliards d&#x27;années-lumière de diamètre</a> — Source : r/vibecoding</li>
+<li><a href="https://quin.fyi/posts/paperback-rust.html">Réécrire Paperback en Rust, essentiellement à la main</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1ym86y8/templeos_redsea_filesystem_and_partial_holyc_port/">Le système de fichiers RedSea de TempleOS et un portage partiel de HolyC en WebAssembly, exécuté dans Firefox</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1ymbjms/i_made_a_gta_radio_app_with_android_auto_support/">Une application radio GTA compatible Android Auto pour écouter les stations de GTA en voiture</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1ymbm3t/swarm_it_hard_i_want_the_matrix_style_robots_like/">« Foncez en essaim. Je veux des robots façon Matrix, comme s&#x27;il y avait plein de clones et que tu faisais ce que je te dis. »</a> — Source : r/vibecoding</li>
+<li><a href="https://tranhoangtu-it.github.io/mcp-shield/">Un auditeur hors ligne et gratuit pour les configurations de sécurité MCP de Claude et Cursor</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1ym6175/built_an_expense_tracker_where_the_al_runs_on/">Une application de suivi des dépenses où l&#x27;IA tourne sur le téléphone, à la recherche de testeurs</a> — Source : r/vibecoding</li>
+<li><a href="https://github.com/Hash-7777/HashGentic-CLI">HashGentic-CLI : un agent de codage écrit en Rust, compatible avec Ollama</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1ym44ow/summon_your_army_with_european_roulette_spin/">Invoquer son armée avec European Roulette Spin, un jeu au style pixel</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1ym4w8k/need_major_slop_update_for_the_slop_site/">Il faut une grosse mise à jour bien bâclée pour ce site à la va-vite</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1ym1k4o/my_meeting_experience_at_the_national_ict/">Mon expérience lors d&#x27;une rencontre au pôle national d&#x27;innovation dans les TIC</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1ym1ona/house_party_simulator/">Simulateur de fête à la maison</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1ym3phz/hybrid_desktop_voice_agent_open_source_uses/">Agent vocal hybride pour ordinateur (open source) : Gemini 4 Live, Carbon/Neon, Windows-MCP et Qwen4 hors ligne avec LM Studio</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1ym4yh3/hooked_google_ai_chat_search_straight_to_freebuff/">Relier la recherche du chat Google AI à Freebuff avec un bouton de synchronisation en un clic</a> — Source : r/vibecoding</li>
+<li><a href="https://www.randalolson.com/2026/12/12/superpowers-plugin-coding-agent/">Le plugin Superpowers rend probablement votre agent de codage IA moins performant</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1ym1x7x/astra_63_pelican_test/">Test Astra 6.3 Pelican</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1ym29c9/i_have_skills_installed_but_its_skill_not/">Des compétences installées, mais l&#x27;interface ne se met pas à jour avec elles</a> — Source : r/vibecoding</li>
+<li><a href="https://www.namtao.com/it-s-not-wasted-data">Ce n&#x27;est pas de la donnée perdue : la différence de données d&#x27;entraînement entre humains et IA</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1yllhpe/os_your_nonapple_earbuds_deserve_a_proper_mac_app/">Vos écouteurs autres qu&#x27;Apple méritent une vraie application Mac</a> — Source : r/vibecoding</li>
+</ul>
+</section>]]></description>
+</item>
 <item>
 <title>Veille vibecoding — mardi 15 décembre 2026</title>
 <link>https://opware2000.github.io/veille/editions/vibecoding/2026-12-15.html</link>
