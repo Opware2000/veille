@@ -6,9 +6,148 @@
 <description>OpenCode, agents de code, MCP et outils en terminal.</description>
 <language>fr-fr</language>
 <atom:link href="https://opware2000.github.io/veille/opencode.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Tue, 15 Dec 2026 05:00:00 +0100</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 05:00:00 +0100</lastBuildDate>
 <generator>Hermes Agent — publier_public.py</generator>
 <ttl>15</ttl>
+<item>
+<title>Veille OpenCode — mercredi 16 décembre 2026</title>
+<link>https://opware2000.github.io/veille/editions/opencode/2026-12-16.html</link>
+<guid isPermaLink="false">opencode-2026-12-16</guid>
+<pubDate>Wed, 16 Dec 2026 05:00:00 +0100</pubDate>
+<category>Veille OpenCode</category>
+<description><![CDATA[<h1>Veille OpenCode — 16 décembre 2026</h1>
+<p class="meta">Fenêtre du 15 décembre 2026 au 16 décembre 2026 · 30 éléments, dont 1 développés.</p>
+<section>
+<h2>À la une</h2>
+<article>
+<h3><a href="https://www.reddit.com/r/opencode/comments/1ymdgdq/i_name_each_agent_session_after_the_task_and/">Donner à chaque session d&#x27;agent le nom de la tâche, pour que le tri ne soit plus une affaire de devinettes</a></h3>
+<p>Un utilisateur raconte qu&#x27;en laissant le nom par défaut, sa liste de sessions est devenue un fourre-tout : pour reprendre un travail, il devait en ouvrir trois ou quatre, et n&#x27;osait pas supprimer les sessions abandonnées, incapable de distinguer les terminées des en pause. Sa solution consiste à nommer chaque session d&#x27;après la tâche dès son démarrage, puis, une fois terminée, à l&#x27;archiver avec une note d&#x27;une ligne résumant ce qui a été essayé et où il en est arrivé. Cela simplifie la reprise et rend le tri objectif : une note de clôture signale une session terminée, et son absence un travail toujours en cours.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/opencode/comments/1ymc1le/opencode_seems_to_stop_working_even_with_explicit/">OpenCode semble s&#x27;arrêter de fonctionner même avec une étape de validation explicite</a></h3>
+<p>Un utilisateur constate de plus en plus souvent que des tâches en cours sont interrompues au nom de la « réduction des coûts ». En interrogeant l&#x27;agent, il obtient une réponse admettant que l&#x27;appel à task_complete a été déclenché trop tôt : l&#x27;agent reconnaît qu&#x27;il n&#x27;aurait pas dû s&#x27;arrêter alors qu&#x27;il restait du travail.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/opencode/comments/1ymhmef/eu_reviso_o_diff_do_agente_em_tr%C3%AAs_passagens_e_a/">Passer le diff de l&#x27;agent en revue trois fois, la deuxième révélant le plus de problèmes</a></h3>
+<p>Après avoir accepté deux changements qui passaient les tests mais cassaient autre chose, un utilisateur a cessé de lire le diff de l&#x27;agent de haut en bas et le passe désormais en revue trois fois, toujours dans le même ordre. La première passe ne porte que sur la liste des fichiers, comparée à la demande : un fichier de configuration, une migration ou une nouvelle dépendance non demandée suffit à s&#x27;arrêter et poser la question. La deuxième passe porte uniquement sur ce qui a été supprimé ou renommé, là où se révèlent le plus de problèmes.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/opencode/comments/1ymb0at/i_benchmarked_3_free_opencode_models_which_is/">Trois modèles OpenCode gratuits comparés : subq pour la précision, beam pour la vitesse, iceman pour les deux</a></h3>
+<p>Un benchmark de trois modèles OpenCode gratuits conclut qu&#x27;ils peuvent assurer le matching : subq-savant-1.4-free#high obtient un score de 62,72 avec 15/20 exacts, iceman-contributor-free un score de 61,08 avec 14/20, et beam-contributor#high un score de 61,12 avec 11/20. Un auditeur peu coûteux vérifie le travail du modèle de matching, et muse-ember-1.1#low offre le meilleur rapport qualité-prix et la meilleure vitesse ; la configuration retenue est un modèle de matching gratuit plus un auditeur Ember #low.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+</section>
+<section>
+<h2>Agents et outils</h2>
+<article>
+<h3><a href="https://www.reddit.com/r/opencode/comments/1ymgnu1/i_built_a_lightweight_edit_gate_and_tamperevident/">Une barrière légère à la modification et un registre d&#x27;audit infalsifiable pour Claude Code et OpenCode</a></h3>
+<p>Un utilisateur a créé pour Claude Code et OpenCode une barrière légère à la modification, assortie d&#x27;un registre d&#x27;audit infalsifiable.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/opencode/comments/1ym9q0j/better_deal_for_ember_11_meta_high_usage/">Meilleure offre pour Ember 1.1 : l&#x27;abonnement Meta High Usage ou OpenCode Go ?</a></h3>
+<p>Un utilisateur cherche quel abonnement offre le meilleur rapport qualité-prix pour un usage principal de Muse Ember 1.1. OpenCode Go affiche des quotas calculés en dollars (par exemple l&#x27;équivalent de 60 $ par mois sur les modèles Muse pour l&#x27;offre à 10 $), tandis que Meta ne publie ni l&#x27;équivalence exacte en crédits API ni les limites de jetons de son offre High Usage. Il demande des chiffres ou des retours de personnes ayant testé l&#x27;offre High Usage de Meta.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+<article>
+<h3><a href="https://opencode.ai/status/">OpenCode : performances dégradées</a></h3>
+<p>La page de statut d&#x27;OpenCode signale des performances dégradées.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/opencode/comments/1ymg7bd/geminidecision2_in_opencode_go/">Gemini-decision-2 dans OpenCode Go</a></h3>
+<p>Un utilisateur a essayé Gemini-decision-2 dans OpenCode Go mais reçoit une réponse « pas de crédits » de l&#x27;API, alors qu&#x27;il voit tous les modèles Decision dans son abonnement Go, dans les paramètres. Il demande si d&#x27;autres ont réussi et si l&#x27;erreur vient de lui.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/opencode/comments/1ymj391/what_have_you_done_recently_with_opencode_and_ai/">Qu&#x27;avez-vous fait récemment avec OpenCode et l&#x27;IA ?</a></h3>
+<p>Un fil invite chacun à partager ses projets récents réalisés avec OpenCode et l&#x27;IA, en ne postant que des projets ayant des URL valides. L&#x27;auteur cite ses propres réalisations : un travail quasi quotidien sur f1racing.site, un nouveau jeu GTA/Burnout à l&#x27;adresse f1racing.site/nolaws (où il a beaucoup utilisé Astra), une application de diagnostic des problèmes de sa voiture et un convertisseur KN vers GLB avec visionneuse 3D hors ligne.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+<article>
+<h3><a href="https://genesis-agent-tools.genesisagenttools.workers.dev/">Un scanner de sécurité gratuit pour les serveurs MCP (Model Context Protocol)</a></h3>
+<p>Un scanner de sécurité gratuit est proposé pour les serveurs MCP (Model Context Protocol), accompagné d&#x27;une étude sur l&#x27;état de la sécurité de MCP.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/opencode/comments/1ymawdf/lmao_opencode_changed_their_websites_ui_back_to/">OpenCode a remis l&#x27;ancienne interface de son site dès que les critiques ont commencé</a></h3>
+<p>Un utilisateur relève, sur le ton de la plaisanterie, qu&#x27;OpenCode a rétabli l&#x27;ancienne interface de son site dès que tout le monde a commencé à la critiquer.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/opencode/comments/1ymg9am/because_its_new_update/">Est-ce dû à la nouvelle mise à jour ?</a></h3>
+<p>Un utilisateur d&#x27;opencode go avec une clé API DeepSeek remarque que le modèle opencode ds 1214 est parfois extrêmement rapide, entre 200 et 394,2 tok/s. Il demande si d&#x27;autres l&#x27;ont constaté, à quoi cela est dû, et si cela finira par ralentir après plusieurs semaines.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/opencode/comments/1ymf206/really_love_agy_powerline_pace_line_so_i_made/">Une ligne d&#x27;infos Powerline pour l&#x27;interface en ligne de commande d&#x27;OpenCode, inspirée d&#x27;AGY</a></h3>
+<p>Un utilisateur appréciant la ligne d&#x27;infos Powerline d&#x27;AGY en a créé une pour l&#x27;interface en ligne de commande d&#x27;OpenCode.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/opencode/comments/1ymgv1m/please_help_clinepass_is_shutting_down/">Clinepass ferme : peut-on faire la même chose avec OpenCode Go ?</a></h3>
+<p>Un utilisateur de Linux Mint ayant connecté Clinepass au harnais Deepseek via l&#x27;API, avec Deepseek Flash 4.1 comme outil quotidien, demande si la même configuration est possible avec OpenCode Go, maintenant que Clinepass ferme.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+<article>
+<h3><a href="https://github.com/vizentro-labs/provost">Provost : un service desk informatique auto-hébergé avec un serveur MCP natif</a></h3>
+<p>Provost est un service desk informatique auto-hébergé qui intègre un serveur MCP (Model Context Protocol) natif.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+<article>
+<h3><a href="https://pebblestonecms.com">Pebblestone : interface de tableur, API REST et serveur MCP au-dessus de votre propre base de données</a></h3>
+<p>Pebblestone fournit au-dessus de sa propre base de données une interface de type tableur, une API REST et un serveur MCP.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/opencode/comments/1ym9kis/on_go_plan_1214_is_insanely_slow/">Sur le forfait Go, le 1214 est incroyablement lent</a></h3>
+<p>Un utilisateur signale que sur le forfait Go, le modèle 1214 est horriblement lent, sans savoir si l&#x27;équipe d&#x27;OpenCode compte corriger le problème. Selon lui, Antigravity, Claude Code ou Codex mettent environ cinq fois moins de temps que le modèle DeepSeek 1214 d&#x27;OpenCode.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+</section>
+<section>
+<h2>Modèles</h2>
+<article>
+<h3><a href="https://www.reddit.com/r/opencode/comments/1ymi9hk/independent_comparison_of_deepseek_v41_1214_and/">Comparaison indépendante de Deepseek v4.1 1214 et 1017 et de Muse Ember 1.1</a></h3>
+<p>Un test indépendant conclut que la version 1214 de Deepseek est moins chère, plus rapide et légèrement plus performante que la 1017 et que Muse Ember 1.1, en consommant environ 55 % des jetons et du coût de la 1017. Tout a été exécuté avec l&#x27;abonnement opencode-go dans un environnement Opencode v2.4.3 ; les résultats de Muse avaient été faussés par un arrêt prématuré lors d&#x27;un test précédent.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+</section>
+<section>
+<h2>Développement</h2>
+<article>
+<h3><a href="https://www.reddit.com/r/opencode/comments/1ymho2a/outside_reproduction_of_results/">Reproduction externe des résultats</a></h3>
+<p>Un utilisateur cherche une personne extérieure pour reproduire les résultats d&#x27;ounce-core, via une seule commande de clonage et l&#x27;exécution d&#x27;un script de reproduction. La dernière ligne du script indique MATCH, DIFFERENT ou COULD NOT RUN ; les résultats DIFFERENT et les tentatives infructueuses sont aussi bienvenus que MATCH, un échec étant aussi un résultat.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+</section>
+<section>
+<h2>Divers</h2>
+<article>
+<h3><a href="https://www.reddit.com/r/opencode/comments/1ym9qge/wheres_the_graph/">Où est le graphique ?!?</a></h3>
+<p>Un fil du forum OpenCode s&#x27;interroge : « où est le graphique ?!? ».</p>
+<p class="source">Source : r/opencode</p>
+</article>
+</section>
+<section>
+<h2>En bref</h2>
+<ul class="breves">
+<li><a href="https://www.reddit.com/r/opencode/comments/1ymbxy1/i_tried_out_the_new_deepseek_v41_flash_fast_on/">DeepSeek V4.1 Flash Fast testé sur OpenCode Go : très rapide, mais aussi très cher</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1ymdo8o/how_are_the_restrictions_on_the_new_deepseek_model/">Quelles sont les restrictions du nouveau modèle DeepSeek ?</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1ymgx8i/what_does_it_actually_cost_to_build_a_707671line/">Combien coûte réellement la création avec l&#x27;IA d&#x27;un produit système Linux de 707 671 lignes ?</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1ymh7rs/im_not_sure_subquadratic_savant_is_ready_for_real/">Subquadratic Savant n&#x27;est peut-être pas encore prêt pour de vrais travaux de programmation</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1ymf8qs/they_bring_back_the_old_ui_guess_the_backlash/">Ils remettent l&#x27;ancienne interface : la levée de boucliers a porté ses fruits</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1ymbvau/orchestrator_for_opencode_v2/">Orchestrateur pour OpenCode v2+</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1ymbqmx/deepseek_v41_flash_1214_is_the_top_value_per/">Deepseek v4.1 Flash 1214, meilleur rapport qualité-prix de tous les benchmarks d&#x27;AA avec 17 M par dollar</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1ymdsm3/threejs_astronomical_watch_test_on_sensenova_69/">Test d&#x27;une montre astronomique en Three.js avec SenseNova 6.9 Flash (897 lignes dans un seul fichier)</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1ymcw7l/i_had_deepseek_build_the_same_software_twice_one/">Même logiciel créé deux fois par DeepSeek : l&#x27;une des versions commet l&#x27;erreur architecturale prédite par un débat entre modèles</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1yme5o7/new_ds_got_stuck_in_loop_for_4h_and_burnt_a_lot/">Le nouveau DS est resté bloqué dans une boucle pendant 4 h et a brûlé beaucoup de jetons</a> — Source : r/opencode</li>
+</ul>
+</section>]]></description>
+</item>
 <item>
 <title>Veille OpenCode — mardi 15 décembre 2026</title>
 <link>https://opware2000.github.io/veille/editions/opencode/2026-12-15.html</link>
