@@ -7,6 +7,100 @@
     <language>fr</language>
     <lastBuildDate>Fri, 18 Dec 2026 05:00:00 +0100</lastBuildDate>
     <item>
+      <title>Veille LaTeX — vendredi 18 décembre 2026</title>
+      <link>https://opware2000.github.io/veille/editions/latex/2026-12-18.html</link>
+      <guid isPermaLink="false">latex-2026-12-18</guid>
+      <pubDate>Fri, 18 Dec 2026 05:00:00 +0100</pubDate>
+      <category>Veille LaTeX</category>
+      <description>&lt;h1&gt;Veille LaTeX — 18 décembre 2026&lt;/h1&gt;
+&lt;p class="meta"&gt;Fenêtre du 16 décembre 2026 au 18 décembre 2026 · 22 éléments, dont 0 développés.&lt;/p&gt;
+&lt;section&gt;
+&lt;h2&gt;À la une&lt;/h2&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://forum.typst.app/t/a-serious-visual-editor-for-typst-with-features-on-par-with-lyx/10383"&gt;Texpile : un éditeur visuel sérieux pour Typst, à la hauteur de LyX&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Texpile est un éditeur visuel open source pour Typst, projet existant depuis plus d&amp;#x27;un an : il stocke les fichiers en .typ et affiche un éditeur visuel en temps réel, les changements faits dans l&amp;#x27;éditeur étant synchronisés vers les fichiers .typ. Au-delà des fonctions de base, il propose l&amp;#x27;édition mathématique WYSIWYG native Typst, un éditeur WYSIWYG CeTZ, des tableaux avec fusion de cellules, des images avec de nombreuses mises en page et des définitions personnalisées.&lt;/p&gt;
+&lt;p class="source"&gt;Source : Forum Typst&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://tex.stackexchange.com/questions/771555/passing-language-to-babel-as-class-options"&gt;Passer la langue à babel comme option de classe&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;L&amp;#x27;auteur écrit une nouvelle classe où les langues sont gérées par babel, et cherche à définir une option de classe acceptant une liste de langues fournie par l&amp;#x27;utilisateur, transmise ensuite à babel. Il veut par exemple pouvoir écrire \documentclass[main = italian, british]{myclass} pour obtenir l&amp;#x27;équivalent d&amp;#x27;une classe qui charge memoir puis appelle babel avec ces langues.&lt;/p&gt;
+&lt;p class="source"&gt;Source : TeX StackExchange&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://tex.stackexchange.com/questions/771559/programs-to-use-with-latest-latex-expl3"&gt;Quels programmes utiliser avec le dernier LaTeX expl3 ?&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Après avoir consulté la documentation de pdflatex, qui exécute le programme pdfTeX sous-jacent pour produire le fichier PDF, l&amp;#x27;auteur rappelle l&amp;#x27;existence de xelatex et lualatex. Après avoir installé la dernière TeX Live, il demande quels programmes utiliser pour les fichiers LaTeX exploitant le dernier expl3.&lt;/p&gt;
+&lt;p class="source"&gt;Source : TeX StackExchange&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.ctan.org/ctan-ann/id/203bfc79-2f53-ee85-9e45-30e09beae6f7@ctan.org"&gt;Mise à jour CTAN : tablefootnote&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Hans-Martin Münch publie la version 2.0a du paquet tablefootnote, sous licence lppl1.3c, qui permet d&amp;#x27;insérer des notes de bas de page dans les tableaux. La mise à jour passe à LaTeX 2025-11-01 en exploitant les nouvelles commandes et hooks du noyau, ne gère plus les cas d&amp;#x27;ε-TEX manquant, corrige le mauvais placement des liens en Lua et ne charge plus les paquets letltxmacro, xifthen, iflua et etoolbox.&lt;/p&gt;
+&lt;p class="source"&gt;Source : CTAN&lt;/p&gt;
+&lt;/article&gt;
+&lt;/section&gt;
+&lt;section&gt;
+&lt;h2&gt;LaTeX&lt;/h2&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.ctan.org/ctan-ann/id/ayVFbXHOLUteX_Qn@prptp"&gt;Mise à jour CTAN : zhmetrics-uptex&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Liam Huang publie la version 1.1 du paquet zhmetrics-uptex, sous licence lppl1.3, qui fournit les métriques de polices chinoises pour upTeX. Cette version ajoute une correspondance de police Yinshui autonome, étend la couverture des caractères CJK au plan idéographique supplémentaire et ajuste les métriques de ponctuation en composition horizontale comme verticale.&lt;/p&gt;
+&lt;p class="source"&gt;Source : CTAN&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.ctan.org/ctan-ann/id/ayVEQ4rwz08_oez5@prptp"&gt;Mise à jour CTAN : ccicons&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Michael Ummels publie la version 1.7.1 du paquet ccicons, sous licences lppl1.3c et ofl, qui apporte le support LaTeX des icônes Creative Commons. Cette version ajoute la prise en charge du tagging.&lt;/p&gt;
+&lt;p class="source"&gt;Source : CTAN&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.ctan.org/ctan-ann/id/D4914754-5ED3-48CD-8047-291098ABC638@ctan.org"&gt;Mise à jour CTAN : modroman&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Yvon Henel publie la version 1.2 du paquet modroman, sous licence lppl1.2, qui écrit les nombres en chiffres romains minuscules. Cette version propose 12 styles pour écrire un nombre ou un compteur en chiffres romains, via 6 familles de macros et 6 options, ainsi que 5 styles de formatage utilisables avec \pagenumbering.&lt;/p&gt;
+&lt;p class="source"&gt;Source : CTAN&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/LaTeX/comments/1ymmpw7/enscribe_import_latex_into_a_web_page_you_can/"&gt;Enscribe : importer du LaTeX dans une page web modifiable (recherche des testeurs)&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Enscribe est un système open source pour rédiger des documents universitaires et techniques dont la version finale est une page web : on écrit avec une syntaxe à balises concise et le navigateur affiche directement le résultat, sans étape de compilation. Son fonctionnement s&amp;#x27;inspire largement de Quarto — références croisées, blocs de théorème, numérotation, mise en page d&amp;#x27;un livre — et l&amp;#x27;auteur a d&amp;#x27;abord créé une fonction d&amp;#x27;importation depuis Quarto, ainsi que depuis R Markdown, LaTeX et Word.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/LaTeX&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/LaTeX/comments/1ynpbvk/any_android_apps_for_latex/"&gt;Existe-t-il des applications Android pour LaTeX ?&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Un utilisateur demande quelles applications Android permettent de travailler avec LaTeX.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/LaTeX&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.ctan.org/ctan-ann/id/ayV9uLTR2zPsqggR@prptp"&gt;Mise à jour CTAN : appendix&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;L&amp;#x27;équipe du projet LaTeX publie la version 1.2d du paquet appendix, sous licence lppl1.3c, qui offre un contrôle supplémentaire des annexes. Cette version documente le tagging, accueille un nouveau mainteneur — le projet LaTeX lui-même — et utilise la nouvelle clé hypersetup pour changer le préfixe des cibles.&lt;/p&gt;
+&lt;p class="source"&gt;Source : CTAN&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.ctan.org/ctan-ann/id/ayVE5G_45-NqR7LQ@prptp"&gt;Mise à jour CTAN : jacellmid&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Yuwsuke Kieda publie la version 20261217.0 du paquet jacellmid, sous licence MIT, qui centre verticalement le texte japonais dans les cellules de tableau. Cette version étend notamment la compensation de l&amp;#x27;épaisseur des filets horizontaux.&lt;/p&gt;
+&lt;p class="source"&gt;Source : CTAN&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.ctan.org/ctan-ann/id/ayVEjqo3yxvDDMeB@prptp"&gt;Mise à jour CTAN : graphicxpdf&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Munehiro Yamamoto publie la version 0.2 du paquet graphicxpdf, sous licence lppl1.3c, qui inclut des fichiers PDF avec graphicx depuis l&amp;#x27;état graphique initial. Cette mise à jour du 17 décembre 2026 porte sur le dictionnaire ExtGState, en phase 2.&lt;/p&gt;
+&lt;p class="source"&gt;Source : CTAN&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/LaTeX/comments/1ynbroe/found_out_google_doc_secretly_supports_latex/"&gt;Google Docs prend secrètement en charge les équations LaTeX, sans module complémentaire&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Un utilisateur a découvert que Google Docs prend secrètement en charge les équations LaTeX, sans qu&amp;#x27;il soit besoin d&amp;#x27;un module complémentaire.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/LaTeX&lt;/p&gt;
+&lt;/article&gt;
+&lt;/section&gt;
+&lt;section&gt;
+&lt;h2&gt;En bref&lt;/h2&gt;
+&lt;ul class="breves"&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/LaTeX/comments/1yn5nel/how_to_solve_problem_of_latex_program/"&gt;Comment résoudre le problème du programme LaTeX (KLatexFormula) ?&lt;/a&gt; — Source : r/LaTeX&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://tex.stackexchange.com/questions/771557/program-to-make-html-output"&gt;Un programme pour produire du HTML [doublon]&lt;/a&gt; — Source : TeX StackExchange&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/LaTeX/comments/1ymo7k7/whats_your_current_way_of_getting_tables_from/"&gt;Quelle méthode utilisez-vous actuellement pour passer des tableaux d&amp;#x27;Excel à LaTeX ?&lt;/a&gt; — Source : r/LaTeX&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://tex.stackexchange.com/questions/699688/pdflscape-counterclockwise-landscape-with-section"&gt;pdflscape : paysage antihoraire avec section&lt;/a&gt; — Source : TeX StackExchange&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://tex.stackexchange.com/questions/464112/not-obsolete-latex-to-html-converter"&gt;Un convertisseur LaTeX vers HTML qui ne soit pas obsolète ?&lt;/a&gt; — Source : TeX StackExchange&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://tex.stackexchange.com/questions/594940/path-problems-in-write18-call-after-miktex-update"&gt;Problèmes de chemin dans un appel write18 après une mise à jour MiKTeX&lt;/a&gt; — Source : TeX StackExchange&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://tex.stackexchange.com/questions/295937/extra-inter-line-spacing-in-a-tabular-environment"&gt;Espacement inter-ligne supplémentaire dans un environnement tabular [doublon]&lt;/a&gt; — Source : TeX StackExchange&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://tex.stackexchange.com/questions/107220/bold-the-name-of-the-speaker-on-specific-frame"&gt;Mettre le nom de l&amp;#x27;intervenant en gras sur une diapositive précise&lt;/a&gt; — Source : TeX StackExchange&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://tex.stackexchange.com/questions/67310/shadow-blocks-in-beamer"&gt;Blocs avec ombre dans Beamer&lt;/a&gt; — Source : TeX StackExchange&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/section&gt;</description>
+    </item>
+    <item>
       <title>Veille Hermes — vendredi 18 décembre 2026</title>
       <link>https://opware2000.github.io/veille/editions/hermesagent/2026-12-18.html</link>
       <guid isPermaLink="false">hermesagent-2026-12-18</guid>
