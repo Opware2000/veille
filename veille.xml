@@ -7,6 +7,122 @@
     <language>fr</language>
     <lastBuildDate>Fri, 18 Dec 2026 05:00:00 +0100</lastBuildDate>
     <item>
+      <title>Veille dépôts GitHub — vendredi 18 décembre 2026</title>
+      <link>https://opware2000.github.io/veille/editions/bestgithubrepos/2026-12-18.html</link>
+      <guid isPermaLink="false">bestgithubrepos-2026-12-18</guid>
+      <pubDate>Fri, 18 Dec 2026 05:00:00 +0100</pubDate>
+      <category>Veille dépôts GitHub</category>
+      <description>&lt;h1&gt;Veille dépôts GitHub — 18 décembre 2026&lt;/h1&gt;
+&lt;p class="meta"&gt;Fenêtre du 16 décembre 2026 au 18 décembre 2026 · 46 éléments, dont 0 développés.&lt;/p&gt;
+&lt;section&gt;
+&lt;h2&gt;À la une&lt;/h2&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://snewpapers.com/connect"&gt;Extraire les journaux de la Library of Congress : SNEWPapers passe à l&amp;#x27;IA&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;SNEWPapers, qui s&amp;#x27;attaque à l&amp;#x27;extraction de vieux journaux, délaisse la recherche par formulaire pour une intégration complète aux LLM : il figure désormais dans les répertoires officiels de plugins Claude et ChatGPT, transformant l&amp;#x27;IA en chercheur d&amp;#x27;historien. L&amp;#x27;essai est gratuit.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/BestGitHubRepos&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://news.ycombinator.com/item?id=50954111"&gt;Vérification formelle pour TypeScript&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;TLA-ts transpile un fichier TypeScript en module TLA+, puis le passe au model checker : la commande `npx tla counter.ts` suffit. Dans l&amp;#x27;exemple donné, les variables `let` constituent l&amp;#x27;état et les fonctions exportées qui modifient l&amp;#x27;état sont les actions ; l&amp;#x27;outil essaie tous les ordres d&amp;#x27;actions et signale l&amp;#x27;invariant qui échoue après trois appels.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/BestGitHubRepos&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://sqlite.org/forum/forumpost/3609795cdc8d"&gt;Le build JavaScript/WASM officiel de SQLite se passe désormais d&amp;#x27;Emscripten&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Le build JS/WASM canonique du projet SQLite n&amp;#x27;exige plus Emscripten : il se construit avec n&amp;#x27;importe quel clang capable de générer du WASM, y compris le WASI-SDK. Cela retire un outil tiers de la chaîne de build, accélère nettement la construction et réduit la taille des fichiers — moins 46 ko pour le WASM et 155 ko pour le JS au moment de la fusion. Seule l&amp;#x27;application fiddle reste à l&amp;#x27;écart.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/BestGitHubRepos&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://frostline.sh"&gt;Frostline : exécuter des applications du simulateur iOS sous Linux ARM64&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;L&amp;#x27;équipe de CrowdVolt s&amp;#x27;appuie sur des agents headless tournant presque sans relâche sur des machines Linux, mais sans Mac dans la boucle, les agents ne pouvaient pas valider leurs changements sur l&amp;#x27;application React Native/Expo ; les runners Mac loués se sont vite révélés trop coûteux. Frostline vise spécifiquement Linux ARM64 pour exécuter les binaires du simulateur conçus pour Apple Silicon sans émulation du processeur, le plus difficile étant tout ce qui entoure le processeur.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/BestGitHubRepos&lt;/p&gt;
+&lt;/article&gt;
+&lt;/section&gt;
+&lt;section&gt;
+&lt;h2&gt;Dépôts et outils&lt;/h2&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://knoxcall.com/blog/article/redis-github-breach-package-signing-key"&gt;Redis confirme une intrusion GitHub : des comptes détournés atteignent la clé de signature&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Redis confirme une intrusion chez GitHub : des comptes détournés ont atteint la clé de signature des paquets.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/BestGitHubRepos&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/"&gt;GitHub Apps font désormais confiance aux workflows Actions comme identifiants&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;GitHub Apps acceptent désormais les workflows Actions comme identifiants de confiance.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/BestGitHubRepos&lt;/p&gt;
+&lt;/article&gt;
+&lt;/section&gt;
+&lt;section&gt;
+&lt;h2&gt;Langages&lt;/h2&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://github.com/hridaya423/kelvin"&gt;Kelvin : concevoir des circuits imprimés en Rust, en ouvrant et enregistrant les fichiers KiCad 10&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Kelvin est un outil de conception de circuits imprimés écrit en Rust, capable d&amp;#x27;ouvrir et d&amp;#x27;enregistrer les fichiers KiCad 10.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/BestGitHubRepos&lt;/p&gt;
+&lt;/article&gt;
+&lt;/section&gt;
+&lt;section&gt;
+&lt;h2&gt;Divers&lt;/h2&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://jeremyckahn.github.io/posts/closing-down-my-open-source/"&gt;Fermer son projet open source&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;L&amp;#x27;auteur de jeremyckahn.github.io explique pourquoi il ferme son projet open source.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/BestGitHubRepos&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://suvakov.github.io/vibes/CoffeeCupNavigation/index.html"&gt;Dans quel sens doit pointer le trou du couvercle de votre café ?&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;En marchant ou en conduisant avec un café chaud tout juste acheté, l&amp;#x27;auteur pointe instinctivement le trou de dégustation perpendiculairement à sa direction de déplacement. Pour vérifier si c&amp;#x27;est réellement optimal, il a « vibecodé » avec Claude un simulateur interactif.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/BestGitHubRepos&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://glengarry-xmas.rogerdickey.com/"&gt;« Coffee is for closers » : un spectacle de lumières de Noël simulé&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Un spectacle de lumières de Noël simulé, inspiré de la réplique « Coffee is for closers ».&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/BestGitHubRepos&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://github.com/zerobounds/axiomzero"&gt;34 846 916 automates cellulaires 2D de Moore réversibles, prouvés en Lean 4&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Le projet axiomzero présente 34 846 916 automates cellulaires 2D de Moore réversibles, prouvés en Lean 4.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/BestGitHubRepos&lt;/p&gt;
+&lt;/article&gt;
+&lt;/section&gt;
+&lt;section&gt;
+&lt;h2&gt;En bref&lt;/h2&gt;
+&lt;ul class="breves"&gt;
+&lt;li&gt;&lt;a href="https://onsi.github.io/mosaic/"&gt;Mosaic : un petit mosaïqueur de fenêtres pour macOS&lt;/a&gt; — Source : r/BestGitHubRepos&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.mend.io/blog/mend-renovate-10th-anniversary/"&gt;Renovate fête ses 10 ans&lt;/a&gt; — Source : r/BestGitHubRepos&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://cojudge.cloud"&gt;S&amp;#x27;entraîner sur plus de 1 000 problèmes algorithmiques sélectionnés dans 8 langages, hors ligne&lt;/a&gt; — Source : r/BestGitHubRepos&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/V3sr/chonk.cpp"&gt;107,9 tokens/s sur une seule RTX 3090 avec Mistral 5 Nano (95B) via chonk.cpp&lt;/a&gt; — Source : r/BestGitHubRepos&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://valuationvertigo.com"&gt;Une carte interactive des financements de la ruée vers l&amp;#x27;IA : le terrier est profond&lt;/a&gt; — Source : r/BestGitHubRepos&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://taicu.org/cuddle"&gt;Cuddle-1 : un modèle vocal duplex complet avec mémoire encodée dans l&amp;#x27;audio&lt;/a&gt; — Source : r/BestGitHubRepos&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://enshittification.peng.ly/"&gt;Everything Is Shit Now&lt;/a&gt; — Source : r/BestGitHubRepos&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/FedNazar/KittenRed"&gt;Kitten Red : des taux de compression proches de zlib -9, à la vitesse de décodage de LZ4&lt;/a&gt; — Source : r/BestGitHubRepos&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.fredrin.com"&gt;Fredrin.com : l&amp;#x27;usine logicielle multijoueur&lt;/a&gt; — Source : r/BestGitHubRepos&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.ocrarena.ai"&gt;OCR Arena, la façon la plus rapide d&amp;#x27;évaluer l&amp;#x27;OCR&lt;/a&gt; — Source : r/BestGitHubRepos&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://flaremail.app/"&gt;Flaremail (FMail) : Gmail sur Cloudflare&lt;/a&gt; — Source : r/BestGitHubRepos&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/BestGitHubRepos/comments/1ymcepz/deepzero_automated_vulnerability_research/"&gt;DeepZero : recherche automatisée de vulnérabilités&lt;/a&gt; — Source : r/BestGitHubRepos&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://lukstei.com/dsh-plugins/"&gt;Les plug-ins DeepSeek Harness : Kanban, Handoff, Sidecar et workflows YAML&lt;/a&gt; — Source : r/BestGitHubRepos&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://dotplane.ai/app"&gt;Dotplane, un éditeur SQL avec analyse de données intégrée&lt;/a&gt; — Source : r/BestGitHubRepos&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/BestGitHubRepos/comments/1ym5ij3/gonvim_a_modern_go_neovim_plugin_based_on/"&gt;go.nvim : un plug-in moderne pour Go et Neovim basé sur treesitter, gopls, le débogueur DAP et l&amp;#x27;IA (2,7 k étoiles)&lt;/a&gt; — Source : r/BestGitHubRepos&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/BestGitHubRepos/comments/1ym62we/arcticdb_a_serverless_dataframe_database_for_the/"&gt;ArcticDB : une base de données serverless pour DataFrames, destinée à l&amp;#x27;écosystème Python de la data science (2,9 k étoiles)&lt;/a&gt; — Source : r/BestGitHubRepos&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://free-tier-control-plane-production.up.railway.app/"&gt;Bac à sable d&amp;#x27;agent expérimental FusionAuth&lt;/a&gt; — Source : r/BestGitHubRepos&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/BestGitHubRepos/comments/1ym63yr/mcp_ruby_sdk_the_official_ruby_sdk_for_model/"&gt;SDK Ruby MCP : le SDK Ruby officiel pour les serveurs et clients du Model Context Protocol (976 étoiles)&lt;/a&gt; — Source : r/BestGitHubRepos&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/BestGitHubRepos/comments/1ymnevw/google_maps_waze_or_music_my_car_head_units/"&gt;StradaOS : le lanceur de l&amp;#x27;écran de voiture ouvre directement n&amp;#x27;importe quelle application depuis l&amp;#x27;écran d&amp;#x27;accueil (Android 9+)&lt;/a&gt; — Source : r/BestGitHubRepos&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/BestGitHubRepos/comments/1ym5h9w/puredarwin_extending_darwin_into_a_complete/"&gt;PureDarwin : faire de Darwin un système d&amp;#x27;exploitation complet et utilisable (3,2 k étoiles)&lt;/a&gt; — Source : r/BestGitHubRepos&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/BestGitHubRepos/comments/1ym63fe/dynamics_365_fasttrack_implementation_assets/"&gt;Ressources de mise en œuvre Dynamics 365 FastTrack : guides de mise en œuvre (518 étoiles)&lt;/a&gt; — Source : r/BestGitHubRepos&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/BestGitHubRepos/comments/1ym62cb/nvimtsautotag_use_treesitter_to_auto_close_and/"&gt;nvim-ts-autotag : utiliser treesitter pour fermer et renommer automatiquement les balises HTML (2,1 k étoiles)&lt;/a&gt; — Source : r/BestGitHubRepos&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/BestGitHubRepos/comments/1ym5eki/konva_build_interactive_graphics_editors_and/"&gt;Konva : créer des graphiques interactifs, des éditeurs et des diagrammes pour le web (15 k étoiles)&lt;/a&gt; — Source : r/BestGitHubRepos&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/BestGitHubRepos/comments/1ym5f6q/lawnicons_monochrome_outlined_brand_icons_for/"&gt;Lawnicons : des icônes de marque monochromes au contour dessiné pour les lanceurs Android (2,2 k étoiles)&lt;/a&gt; — Source : r/BestGitHubRepos&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/BestGitHubRepos/comments/1ym5fiw/status_trio_three_system_signals_in_one_native/"&gt;Status Trio : trois signaux système dans une seule icône d&amp;#x27;état native pour macOS (2,4 k étoiles)&lt;/a&gt; — Source : r/BestGitHubRepos&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/BestGitHubRepos/comments/1ym5kjo/statamic_the_flatfirst_laravel_git_powered_cms/"&gt;Statamic : le CMS privilégiant les fichiers plats, propulsé par Laravel et Git (4,9 k étoiles)&lt;/a&gt; — Source : r/BestGitHubRepos&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/BestGitHubRepos/comments/1ym5i4t/ai_native_call_center_ai_talks_code_controls_the/"&gt;Centre d&amp;#x27;appels natif à l&amp;#x27;IA : l&amp;#x27;IA parle, le code contrôle l&amp;#x27;appel (985 étoiles)&lt;/a&gt; — Source : r/BestGitHubRepos&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/BestGitHubRepos/comments/1ymbi4h/gitwriter_markdown_notetaking_app_that_sync/"&gt;GitWriter : prise de notes en Markdown synchronisée via votre propre dépôt Git, avec chiffrement de bout en bout en option&lt;/a&gt; — Source : r/BestGitHubRepos&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/BestGitHubRepos/comments/1ym64yf/streamline_one_integration_for_multiple_super/"&gt;Streamline : une seule intégration pour plusieurs technologies de super-résolution (1,6 k étoiles)&lt;/a&gt; — Source : r/BestGitHubRepos&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/BestGitHubRepos/comments/1ym5jup/shirudo_ebpfbased_security_platform_for_linux_29k/"&gt;shirudo : plateforme de sécurité eBPF pour Linux (2,9 k étoiles)&lt;/a&gt; — Source : r/BestGitHubRepos&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/BestGitHubRepos/comments/1ym64fi/neogit_a_git_interface_for_neovim_inspired_by/"&gt;Neogit : une interface Git pour Neovim, inspirée de Magit (5,7 k étoiles)&lt;/a&gt; — Source : r/BestGitHubRepos&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/BestGitHubRepos/comments/1ym5gop/flutter_inappwebview_inline_headless_and_inapp/"&gt;Flutter InAppWebView : webviews intégrées, sans interface et navigateur dans l&amp;#x27;application (3,8 k étoiles)&lt;/a&gt; — Source : r/BestGitHubRepos&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/BestGitHubRepos/comments/1ym5j8y/ios_backup_selfhosted_iphoneipad_backup_for_nas/"&gt;iOS Backup : sauvegardes d&amp;#x27;iPhone et d&amp;#x27;iPad auto-hébergées pour NAS et Linux (575 étoiles)&lt;/a&gt; — Source : r/BestGitHubRepos&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/BestGitHubRepos/comments/1ym5k8a/sparrow_desktop_bitcoin_wallet_focused_on/"&gt;Sparrow : portefeuille Bitcoin de bureau axé sur la sécurité et la confidentialité (2,2 k étoiles)&lt;/a&gt; — Source : r/BestGitHubRepos&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/BestGitHubRepos/comments/1ym65ya/openmetadata_the_open_context_layer_for_data_and/"&gt;OpenMetadata : la couche ouverte de contexte pour les données et l&amp;#x27;IA (16 k étoiles)&lt;/a&gt; — Source : r/BestGitHubRepos&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/section&gt;</description>
+    </item>
+    <item>
       <title>Veille ArtCraftAI — vendredi 18 décembre 2026</title>
       <link>https://opware2000.github.io/veille/editions/artcraft/2026-12-18.html</link>
       <guid isPermaLink="false">artcraft-2026-12-18</guid>
