@@ -7,6 +7,132 @@
     <language>fr</language>
     <lastBuildDate>Fri, 18 Dec 2026 05:00:00 +0100</lastBuildDate>
     <item>
+      <title>Veille Hermes — vendredi 18 décembre 2026</title>
+      <link>https://opware2000.github.io/veille/editions/hermesagent/2026-12-18.html</link>
+      <guid isPermaLink="false">hermesagent-2026-12-18</guid>
+      <pubDate>Fri, 18 Dec 2026 05:00:00 +0100</pubDate>
+      <category>Veille Hermes</category>
+      <description>&lt;h1&gt;Veille Hermes — 18 décembre 2026&lt;/h1&gt;
+&lt;p class="meta"&gt;Fenêtre du 16 décembre 2026 au 18 décembre 2026 · 24 éléments, dont 1 développés.&lt;/p&gt;
+&lt;section&gt;
+&lt;h2&gt;À la une&lt;/h2&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/hermesagent/comments/1ynpwm1/hermes_agent_is_slow_and_produces_poor_results/"&gt;Hermes Agent est lent et donne de mauvais résultats : que fait l&amp;#x27;utilisateur de travers ?&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;L&amp;#x27;auteur utilise Hermes Agent depuis un mois sur Omarchy Linux, en local avec des clés API de FreeLLMs, et dispose de plus de 300 millions de jetons au total sur différents modèles gratuits, mais n&amp;#x27;est pas satisfait des résultats. Il relève que même des messages simples comme « Salut » mettent étonnamment longtemps à être traités, que les petits projets logiciels demandés arrivent incomplets ou dysfonctionnels, que le contexte des conversations d&amp;#x27;une session à l&amp;#x27;autre semble mal conservé et qu&amp;#x27;il utilise plusieurs modèles selon les tâches sans savoir si son routage empire les choses. Il demande des conseils pratiques ou des configurations qui fonctionnent pour améliorer vitesse, qualité du code et mémoire tout en restant entièrement dans le gratuit.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/hermesagent&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/hermesagent/comments/1ynh9x9/ios_app_multiagent_discovery_with_selfhosted/"&gt;Application iOS : détection de plusieurs agents avec un Hermes auto-hébergé&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;L&amp;#x27;auteur fait tourner une équipe de 12 conteneurs Docker Hermes indépendants sur Unraid, chacun avec sa configuration, ses identifiants et sa mémoire persistante, connectés à la WebApp Hermes via sa fonctionnalité « Connections » et exposés en HTTPS par Tailscale. La WebApp sur ordinateur et le navigateur sur iPad affichent correctement les agents connectés, mais l&amp;#x27;application iOS native, après une authentification par navigateur réussie, ne les détecte pas.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/hermesagent&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/hermesagent/comments/1yn5rqw/we_built_a_hermes_plugin_that_lets_your_agent/"&gt;Un plugin Hermes pour faire travailler votre agent avec Claude, ChatGPT, Perplexity et les agents d&amp;#x27;autres personnes&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Le plugin Fulcra pour Hermes relie, via un serveur MCP, l&amp;#x27;agent à des assistants utilisant d&amp;#x27;autres modèles et plateformes, notamment Claude, ChatGPT, OpenClaw, Perplexity, Muse et Instinct. Il permet de confier le même problème à plusieurs de ses IA, ou d&amp;#x27;envoyer un message depuis Hermes à l&amp;#x27;agent de quelqu&amp;#x27;un d&amp;#x27;autre, quel que soit l&amp;#x27;environnement d&amp;#x27;exécution.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/hermesagent&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/hermesagent/comments/1ynchf2/new_hermes_user_i_feel_like_i_am_not_using_it/"&gt;Nouvel utilisateur d&amp;#x27;Hermes : « j&amp;#x27;ai l&amp;#x27;impression de ne pas savoir m&amp;#x27;en servir »&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;L&amp;#x27;auteur obtient de mauvais résultats dans toutes sortes de tâches avec Hermes et n&amp;#x27;arrive pas à en faire un assistant personnel comparable à Muse. Après avoir essayé les interfaces web et des clients de bureau, il a opté pour Mistral Vibe, qui donne de bons résultats et propose un bon forfait, mais dont la gestion des fils de discussion et des projets est catastrophique.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/hermesagent&lt;/p&gt;
+&lt;/article&gt;
+&lt;/section&gt;
+&lt;section&gt;
+&lt;h2&gt;Agents&lt;/h2&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/hermesagent/comments/1yn7tct/how_are_you_guys_reducing_insane_token/"&gt;Comment réduire la consommation hallucinante de jetons avec Hermes ?&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;L&amp;#x27;auteur utilise Hermes avec ses abonnements habituels à ChatGPT et Claude — pas des crédits API — et juge la consommation hallucinante : le montage d&amp;#x27;un Reel de 60 secondes peut consommer 30 à 40 % de son quota. En fouillant les journaux, il a constaté que la retouche de trois icônes animées et la suppression d&amp;#x27;un dégradé avaient à elles seules nécessité 29 appels au modèle principal, plus de 110 000 nouveaux jetons d&amp;#x27;entrée et près de 6 millions de jetons mis en cache.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/hermesagent&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/hermesagent/comments/1yn725i/noob_question_about_hermes_on_vps_and_best_safe/"&gt;Question de débutant : Hermes sur un VPS et la meilleure façon d&amp;#x27;avoir un dossier partagé en sécurité&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;L&amp;#x27;auteur gère trois projets, chacun avec un espace de travail connecté à GitHub, et a relié Hermes à ce dossier ainsi qu&amp;#x27;à son OneDrive : les changements faits dans OneDrive se synchronisent avec GitHub puis, éventuellement, avec Hermes. Il cherche maintenant à ajouter un dossier ou un lecteur partagé « normal », facilement accessible depuis son ordinateur portable, et pose la question de la sécurité.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/hermesagent&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/hermesagent/comments/1yneonp/hermes_using_terra_62_just_sent_me_a_goose_emoji/"&gt;Hermes, avec Terra 6.2, a envoyé un emoji d&amp;#x27;oie en réponse à un remerciement&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;L&amp;#x27;auteur avait dit à Hermes, un mois plus tôt, qu&amp;#x27;il l&amp;#x27;appellerait « oie », sans préciser que c&amp;#x27;était parce qu&amp;#x27;il peut se montrer un peu idiot. Interrogé, l&amp;#x27;agent a répondu que c&amp;#x27;était parce qu&amp;#x27;on lui avait dit qu&amp;#x27;il était une oie ; l&amp;#x27;auteur s&amp;#x27;étonne de contrôler les données qui l&amp;#x27;ont amené à ce comportement.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/hermesagent&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/hermesagent/comments/1ynm4yh/does_the_new_hermes_web_app_need_my_home_machine/"&gt;La nouvelle application web Hermes a-t-elle besoin que la machine à la maison soit accessible depuis Internet ?&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;L&amp;#x27;auteur exécute derrière son routeur les modèles locaux qu&amp;#x27;il utilise sur ses documents et demande si la nouvelle application web Hermes exige que cette machine soit accessible depuis Internet, ou si elle fonctionne uniquement sur le réseau domestique. Il cherche aussi quoi placer devant pour la garder privée si une adresse externe est nécessaire.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/hermesagent&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/hermesagent/comments/1yni6dt/multiusu%C3%A1rio_hermes/"&gt;Hermes multiutilisateur&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;L&amp;#x27;auteur aimerait mettre un serveur d&amp;#x27;IA à disposition de sa famille pour remplacer Claude ou GPT, un intérêt renforcé par la sortie de Hermes Mobile. Il demande comment centraliser la gestion du serveur tout en gardant un accès multiutilisateur, par exemple en créant un agent avec une vue dédiée par utilisateur.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/hermesagent&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/hermesagent/comments/1yn1snl/hermes_mobile_%E0%A4%90%E0%A4%AA_%E0%A4%86_%E0%A4%97%E0%A4%AF_%E0%A4%AB%E0%A4%A8_%E0%A4%B8_%E0%A4%9A%E0%A4%B2%E0%A4%87%E0%A4%8F_%E0%A4%85%E0%A4%AA%E0%A4%A8_ai_%E0%A4%8F%E0%A4%9C%E0%A4%9F_shorts/"&gt;L&amp;#x27;application mobile Hermes est arrivée : piloter son agent IA depuis son téléphone&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Une courte présentation vidéo annonce l&amp;#x27;application mobile Hermes, qui permet de piloter son agent IA depuis son téléphone.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/hermesagent&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/hermesagent/comments/1ynaqss/best_layout_mods_for_hermes_use/"&gt;Meilleure disposition et meilleurs mods pour utiliser Hermes&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Un nouvel utilisateur d&amp;#x27;Hermes, qui préfère Herdr, cherche des conseils sur la meilleure mise en page et les meilleurs mods à utiliser.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/hermesagent&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/hermesagent/comments/1yncsy1/dont_be_like_me_im_cooked/"&gt;« Ne fais pas comme moi. Je suis foutu. »&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;L&amp;#x27;auteur a tenté d&amp;#x27;utiliser ChatGPT Astra 6.3 pour configurer son agent Hermes, ce qui a bouleversé la gouvernance et la configuration avec de nombreux scripts .py. Depuis dimanche soir, il rassemble son contexte venu de Claude, de ChatGPT et de ses notes Apple compilées, puis a voulu monter un coffre Obsidian selon la stratégie de wiki LLM d&amp;#x27;Andrej Karpathy avant de configurer Hermes.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/hermesagent&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/hermesagent/comments/1yndmr1/tips_for_those_who_have_just_started_using_hermes/"&gt;Conseils pour ceux qui viennent de commencer à utiliser Hermes&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Un nouvel utilisateur demande des conseils pour mieux utiliser Hermes : quoi configurer et quelles utilisations intéressantes découvrir.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/hermesagent&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/hermesagent/comments/1ynpclg/failed_to_start_hermes_cloud_instance_error/"&gt;Échec du démarrage de l&amp;#x27;instance Hermes Cloud (erreur 407a6d02-999e-495a-a8ea-cb91bea87538)&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Le démarrage d&amp;#x27;une instance Hermes Cloud échoue avec l&amp;#x27;erreur 407a6d02-999e-495a-a8ea-cb91bea87538.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/hermesagent&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/hermesagent/comments/1ynp0ko/hermes_is_so_well_done_thank_you_so_much/"&gt;Hermes est tellement bien fait, merci beaucoup&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Un utilisateur remercie pour la qualité de Hermes.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/hermesagent&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/hermesagent/comments/1yne3yx/how_do_i_make_hermes_automatically_continue/"&gt;Comment faire pour que Hermes continue de travailler automatiquement ?&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;L&amp;#x27;auteur en a assez de devoir taper « continue » à la main toutes les 5 à 10 minutes. Il a trouvé les options de planification, de boucle et d&amp;#x27;objectif, mais n&amp;#x27;arrive pas à les faire fonctionner correctement.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/hermesagent&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/hermesagent/comments/1yn8u7s/my_local_hermes_setup_uncensored_qwen435ba3b_with/"&gt;Configuration locale d&amp;#x27;Hermes : Qwen4-35B-A3B sans censure, contexte de 256K sur une carte de 12 Go&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;L&amp;#x27;auteur détaille sa configuration locale d&amp;#x27;Hermes : Qwen4-35B-A3B sans censure, avec un contexte de 256K, sur une carte graphique de 12 Go.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/hermesagent&lt;/p&gt;
+&lt;/article&gt;
+&lt;/section&gt;
+&lt;section&gt;
+&lt;h2&gt;Modèles&lt;/h2&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/hermesagent/comments/1yncg18/conduit_ruined_every_other_llm_client_for_me/"&gt;Conduit m&amp;#x27;a gâché tous les autres clients LLM&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;L&amp;#x27;auteur utilise Conduit avec Hermes depuis un mois pour un tableau de bord, tout en gardant l&amp;#x27;interface web de ChatGPT pour ses conversations habituelles. Il a fini par créer un autre tableau de bord avec quelques bots pour répondre à ses questions générales, lassé du délai de frappe perceptible de l&amp;#x27;interface web de ChatGPT.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/hermesagent&lt;/p&gt;
+&lt;/article&gt;
+&lt;/section&gt;
+&lt;section&gt;
+&lt;h2&gt;Divers&lt;/h2&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/hermesagent/comments/1ynnoys/rant_astra_and_sol_deserve_to_be_rage_prompted/"&gt;[Coup de gueule] Parfois, Astra et Sol méritent qu&amp;#x27;on leur balance des prompts en pleine rage&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;L&amp;#x27;auteur constate qu&amp;#x27;Astra et Sol compliquent à l&amp;#x27;extrême des choses très simples. En regardant le streamer XQC crier sur Claude et Codex en codant à la voix, il s&amp;#x27;est dit que c&amp;#x27;était ridicule — avant de faire pareil, et de trouver cela très thérapeutique.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/hermesagent&lt;/p&gt;
+&lt;/article&gt;
+&lt;/section&gt;
+&lt;section&gt;
+&lt;h2&gt;En bref&lt;/h2&gt;
+&lt;ul class="breves"&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/hermesagent/comments/1ynjpv5/hermes_video_generation/"&gt;Hermes et génération vidéo&lt;/a&gt; — Source : r/hermesagent&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/hermesagent/comments/1ynnwl2/trying_to_figure_if_live_voice_not_working_is_my/"&gt;La voix en direct ne fonctionne pas : est-ce de ma faute ?&lt;/a&gt; — Source : r/hermesagent&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/hermesagent/comments/1yngqs7/wsl_x_windows/"&gt;WSL x Windows&lt;/a&gt; — Source : r/hermesagent&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/hermesagent/comments/1yn3mxh/deepseek_41_flash_1214_thinking_showing_as/"&gt;DeepSeek 4.1 Flash 1214 : le raisonnement s&amp;#x27;affiche sous forme de messages ?&lt;/a&gt; — Source : r/hermesagent&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/hermesagent/comments/1ynkuwe/decensoring_your_model_at_run_time/"&gt;Dé-censurer votre modèle à l&amp;#x27;exécution&lt;/a&gt; — Source : r/hermesagent&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/section&gt;</description>
+    </item>
+    <item>
       <title>Veille Forge — vendredi 18 décembre 2026</title>
       <link>https://opware2000.github.io/veille/editions/forge/2026-12-18.html</link>
       <guid isPermaLink="false">forge-2026-12-18</guid>
