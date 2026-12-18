@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Veille vibecoding — 18 décembre 2026</title>
+<style>
+body{max-width:46rem;margin:2rem auto;padding:0 1rem;font:1.05rem/1.6 system-ui,-apple-system,sans-serif;color:#222}
+h1{font-size:1.8rem;line-height:1.2;margin-bottom:.3rem}
+.meta{color:#666;font-size:.9rem}
+h2{margin-top:2.2rem;border-bottom:1px solid #ddd;padding-bottom:.3rem}
+h3{font-size:1.15rem;margin-bottom:.2rem}
+article{margin:1.3rem 0}
+.source{color:#666;font-size:.85rem;font-style:italic;margin-top:.3rem}
+ul.breves li{margin:.25rem 0}
+a{color:#0b57d0;text-decoration:none}
+a:hover{text-decoration:underline}
+</style>
+</head>
+<body>
+<h1>Veille vibecoding — 18 décembre 2026</h1>
+<p class="meta">Fenêtre du 17 décembre 2026 au 18 décembre 2026 · 31 éléments, dont 1 développés.</p>
+<section>
+<h2>À la une</h2>
+<article>
+<h3><a href="https://news.ycombinator.com/item?id=50957745">Claude Code tue la star du Clean Code</a></h3>
+<p>L&#x27;auteur observe que plus personne ne dit lire des livres sur le clean code, la qualité logicielle ou les principes du génie logiciel, ni parler de ses patrons d&#x27;architecture favoris : tout cela est désormais un prompt, exécuté par un agent. Il rappelle que Robert C. Martin, auteur de Clean Code, s&#x27;est converti entièrement à l&#x27;« agentique » et a reconnu ne jamais lire le code. Une direction de cette phase suivante est la vérification formelle des programmes créés par les agents, avec des langages comme Rattle d&#x27;Anthropic, dont les auteurs entendent lever les limites décrites dans un billet de blog grâce à leur couche de preuve AnTT intégrée au compilateur Rattle, aux niveaux du typage et de l&#x27;assembleur. C&#x27;est un pari contre la nécessité de lire le code ligne à ligne et de s&#x27;attacher à son apparence, les tests ne suffisant plus et les preuves servant à vérifier le code.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/vibecoding/comments/1ynfmu6/what_building_a_basketball_sim_with_codex_taught/">Ce que la création d&#x27;une simulation de basket avec Codex a appris sur les tests et la tarification</a></h3>
+<p>Développeur indépendant, l&#x27;auteur vient de sortir Front Office: Basketball sur iOS, où l&#x27;on dirige l&#x27;un des 30 clubs fictifs en cumulant les rôles d&#x27;entraîneur — rotation et tactiques, ou simulation — et de gestionnaire du recrutement, des contrats, des échanges, de la draft et de la période des joueurs libres. Codex a produit la majeure partie du code pendant qu&#x27;il réfléchissait au fonctionnement concret du jeu, et la leçon qui lui reste est l&#x27;importance des tests.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/vibecoding/comments/1ynkoz9/whats_one_of_the_more_complicated_things_youve/">Quelle est la chose la plus complexe que vous ayez développée en dehors d&#x27;un jeu ?</a></h3>
+<p>Après avoir passé la majeure partie de ses jetons de vibe coding, ces deux dernières années, à créer de petits jeux un peu idiots, l&#x27;auteur s&#x27;intéresse davantage aux outils traditionnels pour son travail. Il se rend compte qu&#x27;il tolère beaucoup moins les petits problèmes et les détails quand le résultat est censé ressembler à un logiciel professionnel : dans un jeu, il laisse passer presque n&#x27;importe quoi si une mécanique de base est géniale.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+<article>
+<h3><a href="https://stencil.so/blog/joining-fal">Stencil, créateur de l&#x27;agent de codage Oh-My-Pi, rejoint fal</a></h3>
+<p>Stencil, à l&#x27;origine de l&#x27;agent de codage Oh-My-Pi, annonce rejoindre fal.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+</section>
+<section>
+<h2>Agents et IDE</h2>
+<article>
+<h3><a href="https://www.reddit.com/r/vibecoding/comments/1yndba8/zerobuild_local_agent_monitor_with_20_distinct/">Moniteur local d&#x27;agents sans étape de build, avec 20 architectures d&#x27;interface spatiale distinctes (bibliothèque standard Python + JavaScript natif)</a></h3>
+<p>L&#x27;auteur voulait un outil de développement local aux contraintes strictes : aucune dépendance externe, aucune étape de build, aucun jeton LLM consommé, avec une attention particulière à la mise en page et à la typographie. Il a créé Antigravity Live Monitor pour suivre les sessions Google Antigravity, les arborescences de sous-agents Swarm et les données télémétriques locales des quotas. Le backend n&#x27;utilise que la bibliothèque standard de Python 3.10+, avec http.server et SSE sur /api/events, et le frontend repose sur du HTML, CSS et JavaScript natifs.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+<article>
+<h3><a href="https://paperplan.ai">Paperplan : approuvez le plan de votre agent de codage avant qu&#x27;il n&#x27;écrive du code</a></h3>
+<p>Paperplan permet d&#x27;approuver le plan d&#x27;un agent de codage avant qu&#x27;il n&#x27;écrive le code.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/vibecoding/comments/1yneo1q/how_i_run_coding_agents_to_build_a_full_3d_action/">Comment des agents de programmation construisent un jeu d&#x27;action 3D complet (un responsable, plusieurs exécutants, des tests comme garde-fou)</a></h3>
+<p>L&#x27;auteur développe Exchange, un jeu d&#x27;action 3D avec des combats en équipe sous Godot 4, en laissant des agents de programmation écrire le code ; le jeu est sorti pour la jam OpenGame. Il ne parle qu&#x27;à un seul agent responsable, qui répartit le travail, rédige un brief par tâche et lance des agents exécutants, avec les modèles Claude et GPT, le moins cher étant réservé aux tâches courantes, et un worktree Git par tâche.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/vibecoding/comments/1ynf2rq/starting_from_scratch_best_python_architecture/">Partir de zéro : quelle architecture et quelle pile Python pour un assistant IA à la J.A.R.V.I.S. (HUD + LLM local + gestes de la main) ?</a></h3>
+<p>L&#x27;auteur veut créer de zéro, en Python sous Windows, son propre assistant IA à la J.A.R.V.I.S., et demande avant d&#x27;écrire le code des conseils d&#x27;architecture, de bibliothèques et de flux de travail pour éviter le code spaghetti. Son matériel est un Ryzen 7 5800X et une RTX 3070 Ti de 8 Go de VRAM ; il vise notamment un HUD de science-fiction en plein écran, avec PyQt6 ou une solution web.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/vibecoding/comments/1ynf13y/how_do_you_know_if_every_paying_customer_actually/">Comment savoir si chaque client payant a réellement accès à votre application ?</a></h3>
+<p>En discutant avec des fondateurs de leurs problèmes après le lancement d&#x27;applications créées avec l&#x27;IA, l&#x27;auteur a été marqué par l&#x27;histoire d&#x27;un premier client payant resté sur l&#x27;offre gratuite jusqu&#x27;à ce qu&#x27;il écrive pour se plaindre — une situation qui lui est aussi arrivée. Il demande aux membres du groupe s&#x27;ils vérifient vraiment que les clients reçoivent ce pour quoi ils ont payé, et si c&#x27;est automatisé, manuel, ou découvert seulement quand un client se plaint.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+</section>
+<section>
+<h2>Divers</h2>
+<article>
+<h3><a href="https://www.reddit.com/r/vibecoding/comments/1ynmx0k/instead_of_treating_llms_and_vibe_coders_as/">Les LLM et les codeurs au feeling ne sont pas opposés : c&#x27;est une symbiose tripartite</a></h3>
+<p>L&#x27;auteur réfléchit à la façon dont les LLM comblent les lacunes des processus de travail humains : les humains pensent de façon originale, l&#x27;IA excelle dans les tâches colossales — un peu comme les êtres en 5D d&#x27;Interstellar, conscients de tout mais perdus dans le lieu concret, qui ont besoin des êtres en 4D. À bien y regarder, les codeurs comblent le manque de l&#x27;autre côté, et les trois se complètent mutuellement.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+</section>
+<section>
+<h2>En bref</h2>
+<ul class="breves">
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1ynesqf/what_helped_me_get_comfortable_with_longer_coding/">Ce qui m&#x27;a aidé à me sentir à l&#x27;aise avec les longues sessions d&#x27;un agent de codage</a> — Source : r/vibecoding</li>
+<li><a href="https://github.com/x0doit/claude-codex-mcp">Claude × Codex : un serveur MCP qui laisse Claude dessiner via l&#x27;application de bureau Codex</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1yniydl/subq_savant_is_goat/">SubQ Savant est le GOAT</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1ynmwa9/using_chatgpt_dots_to_respond_to_the_hundreds_of/">Utiliser ChatGPT Dots pour répondre aux centaines d&#x27;influenceurs</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1yndthe/my_10yearold_son_just_vibe_coded_his_first_video/">Mon fils de 10 ans vient de coder son premier jeu vidéo avec l&#x27;IA : je cherche des retours constructifs</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1yniv6o/what_is_the_new_moat/">Qu&#x27;est-ce qui constitue le nouvel avantage concurrentiel durable ?</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1ynm6ho/animated_macintosh_se_yule_log_with_classic_carols/">Cheminée animée sur Macintosh SE avec des chants de Noël classiques</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1ynobyl/thought_we_were_cooked/">Je croyais qu&#x27;on était foutus.</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1ynj3ng/new_sidequest_unlocked/">Nouvelle quête secondaire débloquée…</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1ynou9i/astra_is_insane_at_blender_videos_turn_the_sound/">Astra est incroyable pour faire des vidéos sous Blender (activez le son)</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1ynp7q6/got_astra_63_makes_everything_that_i_give_it/">J&#x27;ai Astra 6.3, mais tout ce que je lui donne est plein de bugs et a un rendu horrible</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1yndgy4/i_built_an_app_which_helps_overcome_the_fear_of/">Une application pour surmonter la peur de parler, en entretien ou pour présenter une startup</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1ynelj0/i_got_dragon_flight_working_before_fishing_in_my/">Faire voler un dragon avant d&#x27;ajouter la pêche à mon jeu de pêche (Unreal 5.9 + Astra)</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1yktxgk/hw_do_yall_describe_the_design_you_want_when/">Comment décrire le design voulu quand on demande à l&#x27;IA de construire un site web ?</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1yku00f/xqc_is_right_mere_mortals_could_use_spells/">xQc a raison : de simples mortels pourraient utiliser des sorts</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1yncy1v/ive_been_getting_great_results_using_claude_and/">D&#x27;excellents résultats en utilisant Claude et Astra ensemble (workflow inclus)</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1yndoln/i_really_like_the_sound_of_electric_screwdrivers/">J&#x27;adore le bruit des tournevis électriques, alors j&#x27;en ai fait tout un jeu avec l&#x27;IA</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1ynen3h/i_built_a_place_where_you_can_publish_your/">Un endroit pour publier vos jeux créés au feeling et y jouer en ligne avec vos amis</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1yniq68/millions_of_people_just_watched_xqc_and_asmongold/">Des millions de personnes viennent de regarder xQc et Asmongold créer des jeux avec l&#x27;IA</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1ynhvwa/update_two_days_later/">MISE À JOUR — Deux jours plus tard</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1ykvpon/running_out_of_tokens_plans_with_lots_of_tokens/">Ressources en jetons limitées : des plans avec beaucoup de jetons ? n&#x27;importe quel modèle me convient</a> — Source : r/vibecoding</li>
+</ul>
+</section>
+</body>
+</html>
