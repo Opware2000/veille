@@ -6,9 +6,156 @@
 <description>LaTeX, Typst, CTAN et outils de composition.</description>
 <language>fr-fr</language>
 <atom:link href="https://opware2000.github.io/veille/latex.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Sat, 19 Dec 2026 05:00:00 +0100</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 05:00:00 +0100</lastBuildDate>
 <generator>Hermes Agent — publier_public.py</generator>
 <ttl>15</ttl>
+<item>
+<title>Veille LaTeX — dimanche 20 décembre 2026</title>
+<link>https://opware2000.github.io/veille/editions/latex/2026-12-20.html</link>
+<guid isPermaLink="false">latex-2026-12-20</guid>
+<pubDate>Sun, 20 Dec 2026 05:00:00 +0100</pubDate>
+<category>Veille LaTeX</category>
+<description><![CDATA[<h1>Veille LaTeX — 20 décembre 2026</h1>
+<p class="meta">Fenêtre du 18 décembre 2026 au 20 décembre 2026 · 33 éléments, dont 1 développés.</p>
+<section>
+<h2>À la une</h2>
+<article>
+<h3><a href="https://tex.stackexchange.com/questions/771577/simple-alphabetically-sorted-nomenclature-in-latex-without-the-nomencl-package">Nomenclature triée alphabétiquement en LaTeX sans le paquet nomencl</a></h3>
+<p>Un utilisateur cherche à créer une section de nomenclature en LaTeX : une simple mise en page sur deux colonnes, avec un titre de chapitre et des entrées triées automatiquement par ordre alphabétique. Il préfère éviter le paquet nomencl, qu’il juge compliqué et source de problèmes avec les fichiers .nlo et .nls et le processus de compilation. Il demande une alternative plus simple.</p>
+<p class="source">Source : TeX StackExchange</p>
+</article>
+<article>
+<h3><a href="https://www.ctan.org/ctan-ann/id/9E130227-DA57-42DA-8AC9-D2AC990B95E6@ctan.org">CTAN : mise à jour de LaTeX Tagging Status</a></h3>
+<p>L’équipe du projet LaTeX a publié une mise à jour du paquet LaTeX Tagging Status, en version du 2026-12-18 sous licence lppl1.3c. Elle fait évoluer le statut de marquage de paquets comme aliasctr, fancyvrb ou lt3luabridge.</p>
+<p class="source">Source : CTAN</p>
+</article>
+<article>
+<h3><a href="https://tex.stackexchange.com/questions/771588/documentation-for-a-function-taking-key-value-parameters">Documentation d’une fonction prenant des paramètres clé-valeur</a></h3>
+<p>Un utilisateur qui conçoit une commande en expl3 cherche à en rédiger une bonne documentation. Il s’interroge sur l’usage de la variable \l_nafn_cuna_tl au lieu de puiser la valeur dans les clés définies, et ne comprend pas comment \cuna:n prend ses valeurs des clés kvi_cuna tout en fixant les valeurs via d’autres variables.</p>
+<p class="source">Source : TeX StackExchange</p>
+</article>
+<article>
+<h3><a href="https://www.ctan.org/ctan-ann/id/D15A11AB-389B-4A6A-8B81-5A24E7485C91@ctan.org">CTAN : mise à jour de nl-interval</a></h3>
+<p>Antero Neves publie la version 2.0 du paquet nl-interval, réécrite pour ne plus dépendre de tkz-fct, ifthen ni xparse : seuls TikZ et un noyau LaTeX de 2022-06 ou plus récent sont nécessaires. Les extrémités peuvent être des expressions TikZ comme -pi ou sqrt(2), et une nouvelle commande \nlset ainsi que des styles TikZ modifient l’aspect des intervalles.</p>
+<p class="source">Source : CTAN</p>
+</article>
+</section>
+<section>
+<h2>LaTeX</h2>
+<article>
+<h3><a href="https://www.ctan.org/ctan-ann/id/aygNNqFknSoOqdrb@prptp">Nouveau sur CTAN : mahjongkit</a></h3>
+<p>Muka Ngae publie mahjongkit, un paquet LaTeX3 (expl3) pour composer les tuiles de mahjong japonaises et chinoises à partir d’une notation MPSZ étendue. Il gère les tuiles en ligne, les mains complètes et les parties.</p>
+<p class="source">Source : CTAN</p>
+</article>
+<article>
+<h3><a href="https://www.ctan.org/ctan-ann/id/aygnhjTGEHYLFTVy@prptp">CTAN : mise à jour de string-diagrams</a></h3>
+<p>Paolo Brasolin publie la version 0.6.0 du paquet string-diagrams, pour créer des diagrammes de cordes avec LaTeX et TikZ. Les fils s’attachent désormais aux nœuds de toutes les formes TikZ, à n’importe quel point de leur bord, en restant droits même sur des nœuds pivotés.</p>
+<p class="source">Source : CTAN</p>
+</article>
+<article>
+<h3><a href="https://www.ctan.org/ctan-ann/id/1dd0ca87-c58f-cdd6-c9f6-142bbce7dc1c@ctan.org">Nouveau sur CTAN : piuma</a></h3>
+<p>Filippo Merlo publie piuma, une famille de police pour LuaLaTeX et XeLaTeX : un sans-serif géométrique léger dérivé d’Outfit, en 11 graisses avec italiques vraies, petites capitales et grec, plus une police mathématique OpenType, Piuma Math. Elle s’utilise avec \usepackage{piuma}.</p>
+<p class="source">Source : CTAN</p>
+</article>
+<article>
+<h3><a href="https://www.ctan.org/ctan-ann/id/aye2rzMX5dOi8vN6@prptp">CTAN : mise à jour de piton</a></h3>
+<p>François Pantigny publie la version 4.15 du paquet piton, qui compose des listings informatiques avec LPeg sous LuaLaTeX. Avec la classe Beamer, les commandes listées dans « detected-commands » et « row-detectedcommands » acceptent désormais l’argument optionnel des overlays.</p>
+<p class="source">Source : CTAN</p>
+</article>
+<article>
+<h3><a href="https://www.ctan.org/ctan-ann/id/eb9f00ff-3f52-1fe6-d8cc-9c0f96fb6db8@ctan.org">CTAN : mise à jour de CJKpunct</a></h3>
+<p>Liam Huang publie la version 4.8.5 du paquet CJKpunct. Elle ajoute les données d’espacement de ponctuation pour les six polices Yinshui : Song et Hei (normal et gras), WenKai et Zhuque Fangsong, sélectionnables via \CJKpunctmapfamily.</p>
+<p class="source">Source : CTAN</p>
+</article>
+<article>
+<h3><a href="https://www.ctan.org/ctan-ann/id/f83e5cca-8066-38bc-d922-432cc5368008@ctan.org">Nouveau sur CTAN : leanref</a></h3>
+<p>yuntauhuang publie leanref, sous licence MIT. Le paquet permet de relier un théorème, un lemme ou une définition d’un article LaTeX à une ou plusieurs déclarations Lean 4, en travaillant avec les environnements de théorème existants et en signalant les références manquantes ou mal placées pendant la composition.</p>
+<p class="source">Source : CTAN</p>
+</article>
+<article>
+<h3><a href="https://www.ctan.org/ctan-ann/id/C0B748C0-C28A-448B-B747-41A5036457D5@ctan.org">CTAN : mise à jour de scontents</a></h3>
+<p>Pablo González Luengo publie la version 3.0 du paquet scontents. Les contenus stockés sont désormais enregistrés dans des listes de propriétés liées (l3prop) au lieu de variables seq, de sorte que l’accès par index prend le même temps qu’il y ait peu ou beaucoup de contenus stockés.</p>
+<p class="source">Source : CTAN</p>
+</article>
+<article>
+<h3><a href="https://www.ctan.org/ctan-ann/id/5F182BCF-899A-489F-A2C4-DF383CF95E1A@ctan.org">CTAN : mise à jour de linesys</a></h3>
+<p>Fernando de Lacerda Mortari publie la version 1.1.0 du paquet linesys, qui compose les systèmes linéaires à partir d’une saisie de type matriciel. Elle ajoute l’alignement vertical haut, centré et bas pour les systèmes à délimiteurs invisibles, ainsi qu’un contrôle indépendant de la visibilité des coefficients unitaires.</p>
+<p class="source">Source : CTAN</p>
+</article>
+<article>
+<h3><a href="https://www.ctan.org/ctan-ann/id/61FC4890-A374-4BE8-83EB-AD9F173DC13A@ctan.org">CTAN : mise à jour de udes-genie-these</a></h3>
+<p>Charles-Antoine Brunet publie la version 3.2.2 du paquet udes-genie-these, la classe de thèse de la Faculté de génie de l’Université de Sherbrooke. Cette mise à jour corrige un bug lié aux options de babel-french.</p>
+<p class="source">Source : CTAN</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/LaTeX/comments/1yo7ch0/software_recs_for_reading_papers_that_support/">Des recommandations de logiciels pour lire des articles et les annoter avec LaTeX ?</a></h3>
+<p>Un utilisateur qui lit ses articles avec Adobe Acrobat regrette que celui-ci ne prenne pas en charge LaTeX. Ses articles étant très axés sur les maths, il aimerait utiliser LaTeX dans les annotations en post-it qu’il ajoute en marge pour ses démonstrations et dérivations, sans imprimer ni investir dans un iPad. Il cherche des recommandations de logiciels.</p>
+<p class="source">Source : r/LaTeX</p>
+</article>
+<article>
+<h3><a href="https://tex.stackexchange.com/questions/67434/redefine-includegraphics-for-beamer">Redéfinir \includegraphics pour beamer</a></h3>
+<p>Un utilisateur passe de Markdown à LaTeX ou Beamer avec Pandoc. Le modèle LaTeX de Pandoc redimensionne les images à la largeur du texte, mais pas la sortie Beamer ; en recopiant les commandes dans le modèle Beamer, la compilation avec pdflatex échoue.</p>
+<p class="source">Source : TeX StackExchange</p>
+</article>
+<article>
+<h3><a href="https://tex.stackexchange.com/questions/508749/alternative-to-overleaf-realtime-latex-collaboration-with-the-ability-to-have">Une alternative à Overleaf avec plusieurs collaborateurs, sans frais</a></h3>
+<p>Un enseignant fait rédiger à ses élèves des comptes rendus de TP en LaTeX, jusqu’ici sur Overleaf, ce qui permettait à des groupes de 3 ou 4 de collaborer en temps réel. La collaboration à plus d’une personne étant désormais payante, et la taille minimale des groupes étant de 3, Overleaf ne lui convient plus.</p>
+<p class="source">Source : TeX StackExchange</p>
+</article>
+<article>
+<h3><a href="https://tex.stackexchange.com/questions/624032/how-to-format-numbering-of-sections-subsections-in-titles-and-toc-in-beamer">Formater la numérotation des sections et sous-sections dans les titres et la table des matières de Beamer</a></h3>
+<p>Un utilisateur de Beamer, qui a passé les numéros de section au format à deux chiffres (01, 01.01, 02…), demande comment appliquer le même format dans la table des matières, comment aligner numéros et titres verticalement, et comment supprimer toute numérotation et mise en forme.</p>
+<p class="source">Source : TeX StackExchange</p>
+</article>
+<article>
+<h3><a href="https://tex.stackexchange.com/questions/771575/portable-use-of-overline-and-text">Usage portable de \overline et \text</a></h3>
+<p>Un utilisateur veut afficher des nombres grecs anciens en LaTeX, notamment dans Markdown ou des notebooks Jupyter via MathJax. Sur la plupart des plateformes cela fonctionne, mais dans GitHub Codespace le code évalue mal la hauteur et produit du texte barré.</p>
+<p class="source">Source : TeX StackExchange</p>
+</article>
+</section>
+<section>
+<h2>Typst</h2>
+<article>
+<h3><a href="https://forum.typst.app/t/typst-math-to-unicode-interpreter/10389">Un interpréteur de mathématiques Typst vers Unicode</a></h3>
+<p>En attendant mieux pour l’équivalent Typst d’Unicodeit, un utilisateur a créé un outil en ligne de commande qui convertit la syntaxe mathématique Typst en Unicode, en analysant pour l’instant les noms de symboles et les raccourcis. Il s’intègre aux éditeurs de texte et peut être couplé à ydotool ou autohotkey pour créer un saisisseur universel de mathématiques.</p>
+<p class="source">Source : Forum Typst</p>
+</article>
+</section>
+<section>
+<h2>Divers</h2>
+<article>
+<h3><a href="https://tex.stackexchange.com/questions/771579/ibrackets-with-left-right-cup">ibrackets avec \left]…,…\right[ \cup ]…,…[</a></h3>
+<p>Un utilisateur de ibrackets constate que l’espacement à gauche diffère de l’espacement à droite lorsqu’il écrit \left]…,…\right[ \cup ]…,…[. Il demande si le paragraphe « Implementation » du manuel peut être corrigé en conséquence.</p>
+<p class="source">Source : TeX StackExchange</p>
+</article>
+<article>
+<h3><a href="https://tex.stackexchange.com/questions/771572/smoothen-existing-path-in-metapost">Lisser un chemin existant en MetaPost</a></h3>
+<p>En MetaPost, l’opérateur .. donne souvent un bon résultat de lissage, mais quand un chemin est construit par morceaux, il n’affecte pas les segments et le résultat devient souvent inutilisable. Un utilisateur cherche comment lisser un chemin construit à partir de deux sous-chemins mis bout à bout.</p>
+<p class="source">Source : TeX StackExchange</p>
+</article>
+<article>
+<h3><a href="https://tex.stackexchange.com/questions/771570/removing-function-protection">Supprimer la protection d’une fonction</a></h3>
+<p>Un utilisateur cherche à comprendre comment le code présenté supprime la protection de \bfseries, en recourant à \cs_new_eq:Nc et à \c_space_tl.</p>
+<p class="source">Source : TeX StackExchange</p>
+</article>
+</section>
+<section>
+<h2>En bref</h2>
+<ul class="breves">
+<li><a href="https://tex.stackexchange.com/questions/111628/selfhosted-collaborative-webbased-latex-editor">Éditeur LaTeX collaboratif web auto-hébergé</a> — Source : TeX StackExchange</li>
+<li><a href="https://tex.stackexchange.com/questions/752952/best-way-to-render-latex-to-image-with-selectable-html-css-text-on-top">Meilleure façon de rendre du LaTeX en image avec du texte HTML/CSS sélectionnable par-dessus ?</a> — Source : TeX StackExchange</li>
+<li><a href="https://www.reddit.com/r/LaTeX/comments/1yo172d/google_docs_latex_editor/">Éditeur LaTeX pour Google Docs</a> — Source : r/LaTeX</li>
+<li><a href="https://tex.stackexchange.com/questions/164638/coloring-text-between-pauses-in-beamer">Colorer le texte entre les pauses dans beamer</a> — Source : TeX StackExchange</li>
+<li><a href="https://tex.stackexchange.com/questions/236212/fit-bounding-box-to-gnuplot-legend">Ajuster la boîte englobante à la légende gnuplot</a> — Source : TeX StackExchange</li>
+<li><a href="https://tex.stackexchange.com/questions/670080/nomenclature-two-row-columns-for-a-part">Nomenclature : colonnes sur deux lignes pour une partie</a> — Source : TeX StackExchange</li>
+<li><a href="https://www.reddit.com/r/LaTeX/comments/1yowzjn/vscode_latex_extension/">Extension LaTeX pour VS Code</a> — Source : r/LaTeX</li>
+<li><a href="https://tex.stackexchange.com/questions/669140/alphabetical-order-with-nomenclature">Ordre alphabétique avec nomenclature</a> — Source : TeX StackExchange</li>
+<li><a href="https://www.reddit.com/r/LaTeX/comments/1yo4ccl/i_built_an_open_source_prism_editor_alternative/">J’ai créé une alternative open source à l’éditeur Prism (Refract)</a> — Source : r/LaTeX</li>
+<li><a href="https://www.reddit.com/r/LaTeX/comments/1ynrsoj/quarto_2_is_nearing_an_official_release/">Quarto 2 est sur le point de sortir officiellement !</a> — Source : r/LaTeX</li>
+<li><a href="https://tex.stackexchange.com/questions/179685/customization-of-the-total-page-number">Personnalisation du nombre total de pages</a> — Source : TeX StackExchange</li>
+</ul>
+</section>]]></description>
+</item>
 <item>
 <title>Veille LaTeX — samedi 19 décembre 2026</title>
 <link>https://opware2000.github.io/veille/editions/latex/2026-12-19.html</link>
