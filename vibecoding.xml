@@ -6,9 +6,159 @@
 <description>Agents de code, IDE assistés et pratiques de vibecoding.</description>
 <language>fr-fr</language>
 <atom:link href="https://opware2000.github.io/veille/vibecoding.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Sat, 19 Dec 2026 05:00:00 +0100</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 05:00:00 +0100</lastBuildDate>
 <generator>Hermes Agent — publier_public.py</generator>
 <ttl>15</ttl>
+<item>
+<title>Veille vibecoding — dimanche 20 décembre 2026</title>
+<link>https://opware2000.github.io/veille/editions/vibecoding/2026-12-20.html</link>
+<guid isPermaLink="false">vibecoding-2026-12-20</guid>
+<pubDate>Sun, 20 Dec 2026 05:00:00 +0100</pubDate>
+<category>Veille vibecoding</category>
+<description><![CDATA[<h1>Veille vibecoding — 20 décembre 2026</h1>
+<p class="meta">Fenêtre du 19 décembre 2026 au 20 décembre 2026 · 52 éléments, dont 0 développés.</p>
+<section>
+<h2>À la une</h2>
+<article>
+<h3><a href="https://www.reddit.com/r/vibecoding/comments/1yphwoh/i_built_an_ai_social_media_tool_with_claude_code/">J’ai créé un outil de réseaux sociaux basé sur l’IA avec Claude Code, attiré plus de 1 800 utilisateurs et je viens de le rendre open source</a></h3>
+<p>Postory crée des vidéos, des publicités au style UGC, des images et des publications avec l’IA, puis les publie sur 11 réseaux sociaux. Le projet est désormais open source et peut tourner sur son propre serveur, avec une clé OpenRouter, des modèles locaux ou un abonnement Claude Code ou Codex. L’auteur raconte l’avoir développé seul depuis janvier : Claude Code avec Opus a écrit la majeure partie du code, sur une pile FastAPI, Celery, Next.js, PostgreSQL et Docker, Codex vérifiant les parties sensibles comme les paiements, la connexion et les données.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/vibecoding/comments/1ypkoic/will_ai_bring_an_end_to_the_software_subscription/">L’IA va-t-elle mettre fin à l’ère des abonnements aux logiciels ?</a></h3>
+<p>Un utilisateur estime que l’IA pourrait ramener le logiciel vers un modèle open source ou d’achat direct, plutôt que vers des abonnements mensuels. Comme l’IA abaisse considérablement les barrières à l’entrée du développement, il s’attend à voir se multiplier les alternatives à des produits bien établis comme Photoshop ou les applications Autodesk.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+<article>
+<h3><a href="https://aiunderstanding.org/agents">Open Skill.md pour Hermes, Claude Code et Cursor (données IA vérifiées)</a></h3>
+<p>La page « agents » d’aiunderstanding.org propose un Skill.md ouvert pour Hermes, Claude Code et Cursor, présenté comme des données IA vérifiées.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/vibecoding/comments/1ypipkb/subscriptions/">Abonnements</a></h3>
+<p>Un utilisateur s’interroge sur les plaintes récurrentes concernant les limites d’utilisation des forfaits à 20 dollars, qu’il s’agisse de ChatGPT Plus, de Claude ou de Google AI. Il demande si ces limites sont vraiment si basses ou s’il s’agit d’un effet de Reddit, alors qu’il cherche son prochain abonnement après la fin de son essai gratuit.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+</section>
+<section>
+<h2>Agents et IDE</h2>
+<article>
+<h3><a href="https://www.reddit.com/r/vibecoding/comments/1ypa7l8/free_harness_engineering_playbook_for_vibe_coders/">Guide gratuit d’ingénierie des harnais pour les vibe coders — 100 pages + 30 modèles réutilisables</a></h3>
+<p>L’auteur a préparé un guide gratuit destiné à ceux qui créent et maintiennent des produits avec des agents de programmation IA, en particulier Claude Code et Codex. Il explique ce qui se passe une fois le prototype fonctionnel et comment configurer son projet pour ne pas réexpliquer sans cesse les mêmes choses d’une session à l’autre. Au programme figurent des modèles CLAUDE.md et AGENTS.md avec synchronisation automatique, des modèles d’architecture, de documentation et de journal de développement, des feuilles de route et des critères d’acceptation.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+<article>
+<h3><a href="https://news.ycombinator.com/item?id=50977960">N’y a-t-il aucun moyen de supprimer les sessions Codex Cloud de ChatGPT ?</a></h3>
+<p>Un utilisateur qui a essayé Codex dans l’application ChatGPT sur iPhone se retrouve avec des sessions Codex Cloud « archivées » qu’il ne parvient pas à supprimer. Il cite des rapports similaires et s’interroge sur la légalité de bloquer la suppression de ses propres données, en évoquant des lois comme le RGPD.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+<article>
+<h3><a href="https://github.com/xibe-ai/xibe">Xibe – un agent de codage qui démarre en 47 ms et n’utilise que 21 Mo de RAM</a></h3>
+<p>Xibe est un agent de codage open source écrit en C++, axé sur la vitesse et l’usage minimal de ressources : démarrage en 47 ms, 21 Mo de RAM au repos et 23 Mo sur disque selon ses bancs d’essai. Il prend en charge plusieurs fournisseurs de modèles, des outils, des sous-agents, la planification, l’édition de code, la mémoire persistante, MCP et le bac à sable.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+<article>
+<h3><a href="https://thenewstack.io/bun-javascript-aot-compiler/">Bun 1.5 : le compilateur derrière la réduction de 40 % de mémoire de Claude Code s’ouvre à tous</a></h3>
+<p>Bun 1.5 porte le compilateur JavaScript AOT qui a permis à Claude Code de réduire sa consommation de mémoire de 40 %, et le rend accessible à tous.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/vibecoding/comments/1yp5m7p/vibe_coded_a_micro_site_to_calculate_game_pass/">J’ai codé à l’instinct un petit site pour calculer les économies réalisées avec Game Pass et PS Plus !</a></h3>
+<p>À partir d’une discussion avec son frère sur la rentabilité du Game Pass au fil des ans, l’auteur a codé un petit site pour calculer les économies réalisées, en ajoutant le PSN Plus à la demande d’un collègue. Il n’y a ni publicité ni monétisation ; il indique apprendre. Les outils utilisés sont Replit (offre Core) et Copilot, avec TypeScript, React Native et Expo Router côté interface, Node.js et Express côté serveur.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+</section>
+<section>
+<h2>Pratiques</h2>
+<article>
+<h3><a href="https://www.reddit.com/r/vibecoding/comments/1ypgh0u/pybara_vibecoded_a_gamified_python_learning_app/">PyBara - J’ai créé avec le vibe coding une appli ludique pour apprendre Python, et je cherche des avis sans filtre (sans inscription)</a></h3>
+<p>L’auteur fait du vibe coding sur PyBara, une application web ludique pour apprendre Python par petites leçons, avec un capybara comme mascotte et un parcours de cours façon jeu vidéo. L’IA l’aide presque entièrement à la développer, et il en arrive à ne plus distinguer ce qui est vraiment réussi de ce qui « crie » le vibe coding. L’application fonctionne en mode invité avec une sauvegarde locale, sans inscription.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/vibecoding/comments/1ypg29q/gemini_helium_is_crazy_fast_ridiculously_good/">Gemini Helium est ultra rapide et incroyablement bon (le nouveau chouchou des vibercodeurs ?)</a></h3>
+<p>Sorti cette semaine, Gemini Helium est testé sur sept projets réels plutôt que sur des bancs d’essai, les deux premiers étant aussi confiés à Hydrogen sur un prompt identique et sans nouvelle tentative. Les projets vont d’un site de boutique de bouteilles à une bibliothèque d’inspiration pour le design, en passant par un portfolio photo, un site de ménage à domicile, une appli anti-procrastination avec modèle local sur Mac, un outil de suivi Gmail et un configurateur de montre en 3D.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/vibecoding/comments/1ypfv47/i_wanted_1001_albums_generator_for_literally_any/">Je voulais un 1001 Albums Generator pour absolument tous les médias, alors je l’ai codé au feeling.</a></h3>
+<p>L’auteur voulait un site comme 1001 Albums Generator, mais pour n’importe quel média, avec fréquence de sortie et période configurables : livres, films, jeux vidéo, puis séries, podcasts et jeux de lettres. Il a utilisé ChatGPT Sites pour transformer le prompt en application statique HTML/JS. La première version compte 224 titres, des intervalles de tirage configurables, des filtres par année et par genre, un historique et des notes.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/vibecoding/comments/1ypdaxl/xqc_is_the_final_vibecoding_boss_and_showing_that/">xQC est le boss final du vibe coding et montre que les codeurs professionnels deviennent inutiles avec leur diplôme et leur formation</a></h3>
+<p>Selon l’auteur, on peut tout faire en « rage prompting » avec un nombre illimité de jetons et obtenir un meilleur résultat que 99,99 % des vibe codeurs. Il suffit, dit-il, d’une vision, de goût et de savoir ce que l’on veut.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/vibecoding/comments/1ypkd1r/one_bow_a_goblin_army_and_vibe_coding_my_3d/">Un arc, une armée de gobelins et du vibe coding : mon jeu 3D sur navigateur, Ace of Arrows</a></h3>
+<p>L’auteur présente Ace of Arrows, un jeu 3D sur navigateur mêlant un arc, une armée de gobelins et du vibe coding.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+</section>
+<section>
+<h2>Divers</h2>
+<article>
+<h3><a href="https://www.reddit.com/r/vibecoding/comments/1ypd3fv/debugging_project_structure_and_files/">Débogage, structure du projet et fichiers.</a></h3>
+<p>Un utilisateur travaille sur son premier jeu, une application mobile pour iOS et Android, arrivée à une troisième version. Son principal problème est le design ; le projet prenant de l’ampleur, avec plus de dossiers et de code, il craint d’oublier certaines choses et souhaite en discuter.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/vibecoding/comments/1yp7zvq/how_i_fixed_a_broken_levelup_curve_in_my/">Comment j’ai corrigé une courbe de montée en niveau cassée dans mon auto-battler avec l’IA</a></h3>
+<p>L’auteur, qui n’est pas développeur, crée avec l’IA un auto-battler en pixel art appelé Rune Axe. Un bug d’équilibrage faisait passer son guerrier du niveau 3 au niveau 30, une vague rapportant beaucoup trop d’XP. Il a dissocié le nombre d’ennemis tués de l’XP rapportée par chaque monstre, relevé plus fortement les seuils d’XP à chaque niveau et ajusté les points de vie.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/vibecoding/comments/1ypbo4b/ai_web_experiments/">Expériences web avec l’IA</a></h3>
+<p>L’auteur aime créer des expériences web avec l’IA, la plupart du temps avec Google Gemini, Neon ou Helium. Il privilégie les projets web comme plateforme pour tester des fonctionnalités avant de franchir le pas et de créer une application complète ; certains pourraient devenir des applications ou des jeux, mais ils restent pour l’instant accessibles gratuitement dans le navigateur.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/vibecoding/comments/1ypfg71/civcity_a_love_letter_to_city_builder_games/">CivCity - Une lettre d’amour aux jeux de construction de villes</a></h3>
+<p>L’auteur présente CivCity, un jeu qu’il décrit comme une lettre d’amour aux jeux de construction de villes.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+</section>
+<section>
+<h2>En bref</h2>
+<ul class="breves">
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1yp941i/virtual_hardware/">Matériel virtuel</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1yp9qof/i_built_a_browser_snake_game_with_claude_code_but/">J’ai créé un jeu de Snake sur navigateur avec Claude Code, mais j’ai du mal à le peaufiner pour qu’il ait l’air d’un « vrai produit »</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1yphlwt/best_partner_for_claude/">Meilleur partenaire pour Claude</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1ype7bz/built_a_chaotic_60second_mario_partyinspired/">J’ai créé un jeu de navigateur inspiré de Mario Party en 60 secondes, pendant une game jam de 48 h</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1yphvx2/viziog_new_life_for_my_vizio_surround_sound/">viziOG - une nouvelle vie pour mon système de son surround Vizio</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1ypeeff/could_claude_revive_windows_7/">Claude pourrait-il faire revivre Windows 7 ?</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1ypgv8g/i_built_a_little_christmas_app_where_your_friends/">J’ai créé une petite appli de Noël où tes amis te laissent des messages scellés qui ne s’ouvrent qu’à minuit, le 24 décembre 🎄</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1yphxck/leetcode_projects/">Projets LeetCode !!</a> — Source : r/vibecoding</li>
+<li><a href="https://johnlian.net/posts/wingdex/">C’est un pigeon ? (×300)</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1ypam9x/developers_are_obsolete_what_about_computer/">Les développeurs sont obsolètes. Et les informaticiens, alors ?</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1yplyih/built_a_real_time_3d_volumetric_nebula_space/">J’ai créé une simulation 3D volumétrique de nébuleuse et d’espace en temps réel avec GPT-6.3 en 6 itérations, en un seul fichier HTML hors ligne</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1yp9sbr/web_quiz_framework_ssg_that_turns_schemavalidated/">Web Quiz Framework : un générateur de sites statiques qui transforme des fichiers .md et .json validés par un schéma en pages de quiz web.</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1ypczop/ive_been_busy_building_a_smash_tv_inspired/">J’ai été bien occupé à créer un jeu roguelike/bullet hell inspiré de Smash TV : voici DEADCAST.</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1ype7fw/i_gave_opus_55_a_database_and_it_created_an/">J’ai donné une base de données à Opus 5.5, et il a créé un graphique d’activité animé pour chacun de mes utilisateurs</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1ypeoi3/over_two_days_i_vibed_a_zombie_survival_game/">En deux jours, j’ai créé à l’instinct un jeu de survie contre des zombies dans de vraies rues de villes du monde entier</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1ypco88/been_vibe_coding_for_a_year_and_this_is_the_first/">Ça fait un an que je code au feeling, et c’est la première chose que j’ai vraiment terminée. Je sais que c’est un peu paresseux par rapport à ce que vous créez, vous.</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1ymqp06/im_making_a_mod_so_my_wife_and_i_can_actually/">Je crée un mod pour que ma femme et moi puissions vraiment jouer à Animal Crossing sur un pied d’égalité.</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1yp9wsi/so_i_built_a_lil_a_hypervisor/">Alors, j’ai bricolé un petit hyperviseur...</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1yp9znv/lol_ai_haters_will_say_this_isnt_art_because_i/">mdr, les détracteurs de l’IA vont dire que ce n’est pas de l’art parce que j’ai utilisé Astra (écoutez tout le morceau)</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1ypixuw/who_do_you/">Qui est-ce que tu</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1ypeb7m/i_built_a_3d_christmas_card_site_in_a_week_with/">J’ai créé en une semaine, avec Claude, un site de cartes de Noël en 3D. Voici comment ça marche et ce qui a foiré</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1ypgy10/built_a_nologin_ai_prompt_community_with_gemini/">J’ai créé une communauté de prompts IA sans connexion avec Gemini</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1yp4pgc/remgraph_helping_ai_coding_agents_understand_your/">RemGraph – aide les agents de programmation IA à comprendre plus vite votre base de code, à écrire du code de meilleure qualité et à consommer moins de tokens !</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1yp7w1k/can_i_build_the_ultimate_test_for_ai/">Puis-je créer le test ultime pour l’IA ?</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1ypkfnb/vibe_fun/">Ambiance et fun</a> — Source : r/vibecoding</li>
+<li><a href="https://carette.xyz/posts/one_project_all_responsible/">L’avoir construit, en assumer la responsabilité</a> — Source : r/vibecoding</li>
+<li><a href="https://asciipr0n.com/bonnie/art.html">On peut le dire</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1yp6s32/how_i_connected_claude_to_unity_and_blender_via/">Comment j’ai connecté Claude à Unity et Blender via MCP. 6 jours, 527 prompts et pas une seule ligne de code écrite à la main.</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1ymvy56/what_proof_do_you_include_with_an_aiassisted/">Quelles preuves joignez-vous à une PR open source réalisée avec l’aide de l’IA ?</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1yp7bvt/ai_model_fit_free_ai_model_selector/">Le modèle d’IA qu’il vous faut - sélecteur gratuit de modèles d’IA</a> — Source : r/vibecoding</li>
+<li><a href="https://blog.cappnc.org/blog/alphafold-part-two/">Qu’était AlphaFold ?</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1ymw3ps/south_of_the_border_border_crossing_sneaking_game/">Au sud de la frontière - jeu d’infiltration et de franchissement de frontière</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1ymwfsd/i_made_a_free_macos_app_that_gives_your_cursor_a/">J’ai créé une appli macOS gratuite qui coiffe votre curseur d’un tout petit chapeau quand le verrouillage des majuscules est activé 👑</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1ymp5ct/i_just_had_my_first_sale_for_my_vibecoded_screen/">Je viens de réaliser ma toute première vente de mon appli de gestion du temps d’écran codée au feeling avec l’IA ! Youhou !</a> — Source : r/vibecoding</li>
+</ul>
+</section>]]></description>
+</item>
 <item>
 <title>Veille vibecoding — samedi 19 décembre 2026</title>
 <link>https://opware2000.github.io/veille/editions/vibecoding/2026-12-19.html</link>
