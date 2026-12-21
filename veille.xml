@@ -7,6 +7,138 @@
     <language>fr</language>
     <lastBuildDate>Mon, 21 Dec 2026 05:00:00 +0100</lastBuildDate>
     <item>
+      <title>Veille Hermes — lundi 21 décembre 2026</title>
+      <link>https://opware2000.github.io/veille/editions/hermesagent/2026-12-21.html</link>
+      <guid isPermaLink="false">hermesagent-2026-12-21</guid>
+      <pubDate>Mon, 21 Dec 2026 05:00:00 +0100</pubDate>
+      <category>Veille Hermes</category>
+      <description>&lt;h1&gt;Veille Hermes — 21 décembre 2026&lt;/h1&gt;
+&lt;p class="meta"&gt;Fenêtre du 19 décembre 2026 au 21 décembre 2026 · 24 éléments, dont 6 développés.&lt;/p&gt;
+&lt;section&gt;
+&lt;h2&gt;À la une&lt;/h2&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/hermesagent/comments/1yqe4sw/this_week_in_hermes_agent_dec_14dec_21_1112_prs/"&gt;Cette semaine dans Hermes Agent, du 14 au 21 décembre : 1 112 demandes de fusion intégrées&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Hermes Agent a intégré 1 112 demandes de fusion en une semaine. Le récapitulatif hebdomadaire range à part la sécurité, qui compte 88 entrées, les corrections importantes et les nouvelles fonctionnalités, les petites corrections et l&amp;#x27;entretien venant à la fin. On y trouve notamment la restriction d&amp;#x27;un heredoc littéral à la seule fermeture par &amp;lt;&amp;lt;- avec délimiteur indenté, la suppression du mot de passe machine enregistré à la déconnexion de Nous, et la mise à jour de vaultwarden-secret-source en 1.1.3.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/hermesagent&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/hermesagent/comments/1yq9283/i_built_a_chatgpt_dot_provider_for_hermes_agent/"&gt;Un fournisseur ChatGPT Dot pour Hermes Agent, pour profiter d&amp;#x27;un quota distinct&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;ChatGPT Dots vient d&amp;#x27;être lancé dans le pays de l&amp;#x27;auteur, et son abonnement ChatGPT lui donne droit à des limites d&amp;#x27;usage propres, distinctes du quota partagé entre ChatGPT et Codex. Il a donc écrit OpenAI Dot Adapter, un adaptateur non officiel qui expose Dot comme fournisseur natif dans Hermes Agent, avec bascule vers dot-native sans remplacer le fournisseur par défaut. Ni serveur MCP, ni tunnel, ni point de terminaison public, ni clé API OpenAI supplémentaire : conversations, tâches en plusieurs étapes, compréhension d&amp;#x27;images, appels d&amp;#x27;outils, lecture et écriture de fichiers et exécution de commandes fonctionnent.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/hermesagent&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/hermesagent/comments/1ypyawo/how_are_you_getting_your_hermes_agent_to_read/"&gt;Lire Reddit avec son agent Hermes depuis la disparition du flux RSS&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;L&amp;#x27;agent de l&amp;#x27;auteur, Rocky, tourne sur un Mac mini et s&amp;#x27;est heurté à la vérification anti-robot de Reddit ; la compétence de lecture fournie avec Hermes reposait sur le RSS, sauf accès à l&amp;#x27;API. Il a fini par envoyer dix captures d&amp;#x27;écran du fil. Il voudrait pouvoir transmettre un lien Reddit par Telegram, faire lire le post jusque dans les réponses aux réponses, et lancer des recherches Reddit sur n&amp;#x27;importe quel sujet ; il demande si d&amp;#x27;autres ont obtenu un accès à l&amp;#x27;API pour cet usage.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/hermesagent&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/hermesagent/comments/1yqcepy/top_10_hermes_skill_repos_december_2026_stars/"&gt;Top 10 des dépôts de compétences Hermes en décembre 2026&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Suivi mensuel du fil « Top 10 Hermes Skill Repos », classé par étoiles GitHub parmi les dépôts que skillleaderboard.com donne compatibles avec Hermes. L&amp;#x27;auteur rappelle que les étoiles sont des marque-pages, pas une preuve de fonctionnement, et indique pour chaque entrée ce que les commentateurs ont signalé le mois dernier : obra/superpowers ouvre la liste avec 341 100 étoiles et 6 % de hausse, devant DietrichGebert/ponytail à 216 900 étoiles, Garrytan/gstack à 145 100, et pbakaus/impeccable qui gagne une place avec 13 % de hausse.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/hermesagent&lt;/p&gt;
+&lt;/article&gt;
+&lt;/section&gt;
+&lt;section&gt;
+&lt;h2&gt;Agents&lt;/h2&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/hermesagent/comments/1yqddvq/visual_task_organization_in_hermes/"&gt;Organiser visuellement les tâches et les projets dans Hermes&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;L&amp;#x27;auteur juge le tableau d&amp;#x27;Hermes adapté aux cartes mais pas aux projets, qui ne se réduisent pas à une carte. Les outils qu&amp;#x27;il a examinés, Paperclip, Gumloops ou Diffy, visent la gestion des agents plutôt que des projets ; il cherche l&amp;#x27;équivalent de Monday.com pour suivre le travail ponctuel et récurrent des agents et faire ressortir ce qu&amp;#x27;il doit examiner. Son système actuel, des canaux Slack par sujet, devient vite le bazar et il doute que la multiplication d&amp;#x27;espaces de travail passe à l&amp;#x27;échelle.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/hermesagent&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/hermesagent/comments/1yqflob/if_youre_selfhosting_use_macrodroid_to_automate/"&gt;MacroDroid pour basculer entre Tailscale et AdGuard autour de l&amp;#x27;application Hermes&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Hermes tourne sur un NAS local, accessible de l&amp;#x27;extérieur par Tailscale depuis l&amp;#x27;application mobile. Tailscale et AdGuard se disputant le réglage VPN du téléphone, l&amp;#x27;auteur automatise le basculement avec MacroDroid : ouvrir Hermes connecte Tailscale, balayer l&amp;#x27;application pour la fermer déconnecte Tailscale et réactive AdGuard. Fini la routine manuelle qui imposait d&amp;#x27;ouvrir et fermer chaque application à la main.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/hermesagent&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/hermesagent/comments/1yq6qnc/best_local_model_for_coding_agents_on_8x_a100/"&gt;Quel modèle local pour un agent de programmation sur 8 A100 de 40 Go ?&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Un utilisateur prépare un modèle auto-hébergé pour faire tourner Hermes Agent via un tunnel SSH, sur huit A100 de 40 Go partagés, 1 To de RAM et un EPYC 7742, avant de télécharger des centaines de gigaoctets. Il cherche un modèle solide en programmation et en appels d&amp;#x27;outils, tenant des sessions d&amp;#x27;agent avec plus de 64 000 jetons de contexte, et si possible sans censure.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/hermesagent&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/hermesagent/comments/1yq6r4f/replacing_my_echo_dot_with_hermes_ha_voice_what/"&gt;Remplacer un Echo Dot par Hermes et la voix de Home Assistant&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Hermes gère déjà Home Assistant, l&amp;#x27;agenda et la liste de courses de l&amp;#x27;auteur depuis le chat, mais l&amp;#x27;Echo Dot du salon ne peut pas l&amp;#x27;appeler et comprend mal la moitié de ce qu&amp;#x27;il dit. Son plan : HA Assist en première ligne, avec mot d&amp;#x27;activation, Whisper sur le Mac Studio qui fait tourner Hermes et intentions locales pour les lumières, tout ce qu&amp;#x27;il ne sait pas traiter étant transmis à Hermes, qui répond via Piper ou Kokoro. Il demande quel matériel fonctionne réellement.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/hermesagent&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/hermesagent/comments/1ypxxz7/am_i_using_hermes_wrong_i_cant_seem_to_find_a/"&gt;Utiliser Hermes toute la journée sans retrouver l&amp;#x27;équivalent des sujets Telegram&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Utilisateur d&amp;#x27;OpenClaw depuis janvier puis de Hermes depuis mai, l&amp;#x27;auteur s&amp;#x27;en sert tous les jours et forme des chefs d&amp;#x27;entreprise à configurer leurs propres agents. Il demande à ceux qui travaillent en continu dans Hermes Desktop ou Conduit quand ils ouvrent une nouvelle session et comment ils s&amp;#x27;y retrouvent, faute de retrouver l&amp;#x27;équivalent des sujets Telegram qu&amp;#x27;il emploie avec son agent Rocky.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/hermesagent&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/hermesagent/comments/1ypxet3/migrated_from_my_own_bespoke_framework_to_hermes/"&gt;Migrer de son propre framework vers Hermes : téléphones, enceintes et maison connectés&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Après des années de son framework maison Supernova, l&amp;#x27;auteur dit avoir été assez impressionné par Hermes pour y migrer tout ce qui faisait partie de sa maison et de son quotidien. Le projet publié relie son réseau d&amp;#x27;enceintes connectées et ses téléphones Asterisk à un agent Hermes central nommé « voice ». Il évoque aussi des modèles locaux, des améliorations du cache KV et un greffon de mémoire sur mesure.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/hermesagent&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/hermesagent/comments/1yq6z7z/help_with_running_a_local_agent_model_recs/"&gt;Aide pour un agent local : choix du modèle et limites de contexte&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Un utilisateur emploie inkling-2-mini-UD-IQ2_XXS avec une fenêtre de 64 000 jetons comme assistant de programmation et de résumé. Le modèle suffit pour de petites tâches, comme résumer un document de deux à quatre pages, mais atteint la limite de contexte et s&amp;#x27;arrête sur les plus grosses. Il demande si la cause est la quantification IQ2_XXS, les limites du modèle ou un mauvais réglage du cache KV ou du déchargement.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/hermesagent&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/hermesagent/comments/1yq7wk9/what_are_the_recommended_vps_specifications_for/"&gt;Quelles caractéristiques de VPS pour faire tourner Hermes Agent 24 h/24 ?&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Un membre du forum demande quelles spécifications de serveur virtuel sont recommandées pour faire tourner Hermes Agent en continu, jour et nuit.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/hermesagent&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/hermesagent/comments/1yq2a8r/hermes_in_an_opencode_desktop_dock/"&gt;Hermes dans un dock d&amp;#x27;OpenCode Desktop : opencode-hermes-panel&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Un utilisateur qui fait la plupart de ses tâches dans Hermes mais code dans OpenCode Desktop a écrit un greffon graphique affichant l&amp;#x27;application web Hermes dans un dock à droite, avec un onglet vertical sur le bord de la fenêtre. Le greffon démarre la passerelle Hermes si besoin et se connecte par le lien de lancement à usage unique ; il exige OpenCode Desktop 2.6.4 ou plus et Hermes 1.x, et n&amp;#x27;a été testé que sous macOS.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/hermesagent&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/hermesagent/comments/1ypy9zb/what_do_you_run_as_the_coordinator_and_what_do/"&gt;Quel modèle comme coordinateur et quels modèles pour les agents ?&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Pour garder sa conversation principale courte, l&amp;#x27;auteur donne une session distincte aux tâches de programmation et à celles de recherche, chaque agent renvoyant un résumé et un lien. Il hésite sur la répartition des modèles : un modèle plus puissant coordonne, un moins cher exécute les étapes. Il demande aux autres comment ils répartissent et quelles limites ils ont rencontrées avec le modèle économique.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/hermesagent&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/hermesagent/comments/1yq3g5c/how_do_i_connect_email_etc_without_sending/"&gt;Connecter sa messagerie sans transmettre ses identifiants à Nous Research&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Un utilisateur qui fait tout tourner en local, inférence comprise, veut connecter plusieurs services à Hermes. Il rapporte que l&amp;#x27;ajout de fournisseurs pourrait, selon la politique de confidentialité, transmettre ses identifiants à Nous Research, et trouve étrange de devoir les fournir pour une installation locale.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/hermesagent&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/hermesagent/comments/1yq4pv0/how_do_you_manage_hermes_memory_as_your_usage/"&gt;Gérer la mémoire d&amp;#x27;Hermes quand l&amp;#x27;usage grandit&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;À mesure qu&amp;#x27;il multiplie les projets, un utilisateur trouve la gestion du contexte plus délicate et demande comment les autres s&amp;#x27;y prennent : configuration par défaut, fichiers Markdown ou système de mémoire externe. Il s&amp;#x27;interroge aussi sur la capacité d&amp;#x27;Hermes à se souvenir d&amp;#x27;une session à l&amp;#x27;autre.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/hermesagent&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/hermesagent/comments/1yq71qq/your_existence_is_important_for_trust_while_your/"&gt;Déléguer à un agent par mandat plutôt que par clé API&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Un fil défend l&amp;#x27;idée que l&amp;#x27;existence de l&amp;#x27;utilisateur établit la confiance sans que son agent ait besoin de sa clé API : le participant dispose de son propre contexte unifié et reçoit par mandat les pouvoirs et le contexte nécessaires à l&amp;#x27;exécution, modifiables en temps réel.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/hermesagent&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/hermesagent/comments/1yq6nux/autonomous_agent_need_authority_at_machine/"&gt;Un agent autonome a besoin d&amp;#x27;une autorité au niveau de la machine&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Un fil soutient qu&amp;#x27;un agent autonome ne peut agir qu&amp;#x27;avec une autorité accordée à l&amp;#x27;échelle de la machine, et pas seulement au niveau de la conversation.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/hermesagent&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/hermesagent/comments/1yq2dlg/minecraft_with_hermes/"&gt;Minecraft avec Hermes&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Un membre partage son expérience de pilotage de Minecraft avec Hermes.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/hermesagent&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/hermesagent/comments/1yq3h74/hermes_mobile_browser/"&gt;Suivre et reprendre la main sur le navigateur d&amp;#x27;Hermes depuis le mobile&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Avec Hermes sur un PC Windows, un utilisateur lance une tâche dans le navigateur depuis l&amp;#x27;application mobile et veut en suivre l&amp;#x27;activité en direct sur son téléphone. Il demande surtout s&amp;#x27;il peut reprendre temporairement la main sur un CAPTCHA, une page de connexion ou une confirmation de paiement, puis la rendre à l&amp;#x27;agent, sans passer par une application de bureau à distance.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/hermesagent&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/hermesagent/comments/1yqanpd/hermes_gratuito/"&gt;Utiliser Hermes gratuitement avec un modèle dans le cloud&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Sur un ordinateur portable Dell d&amp;#x27;environ cinq ans, un utilisateur cherche à employer Hermes avec un modèle dans le cloud pour gagner en puissance de calcul, sans payer. Il avait essayé Ollama avec Gemma 4.5 de Google, ce qui a fonctionné un temps avant de cesser après une mise à jour.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/hermesagent&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/hermesagent/comments/1yq1aes/apparently_i_have_herpes_i_cant_remember_getting/"&gt;Un utilisateur se demande s&amp;#x27;il peut supprimer sans risque une application Hermes inconnue&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Des fenêtres de terminal se sont mises à apparaître brièvement au hasard après le démarrage de son ordinateur. L&amp;#x27;auteur, qui ne se souvient pas avoir téléchargé volontairement l&amp;#x27;application Hermes, veut savoir s&amp;#x27;il peut la supprimer sans risque ou si elle est devenue indispensable au fonctionnement de son portable.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/hermesagent&lt;/p&gt;
+&lt;/article&gt;
+&lt;/section&gt;
+&lt;section&gt;
+&lt;h2&gt;En bref&lt;/h2&gt;
+&lt;ul class="breves"&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/hermesagent/comments/1yq1j6t/hermes_question/"&gt;Une question sur Hermes&lt;/a&gt; — Source : r/hermesagent&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/hermesagent/comments/1ypzcqq/nemochonk_nano_thinks_a_lot/"&gt;Nemochonk Nano réfléchit beaucoup&lt;/a&gt; — Source : r/hermesagent&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/section&gt;</description>
+    </item>
+    <item>
       <title>Veille Forge — lundi 21 décembre 2026</title>
       <link>https://opware2000.github.io/veille/editions/forge/2026-12-21.html</link>
       <guid isPermaLink="false">forge-2026-12-21</guid>
