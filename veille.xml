@@ -7,6 +7,91 @@
     <language>fr</language>
     <lastBuildDate>Mon, 21 Dec 2026 05:00:00 +0100</lastBuildDate>
     <item>
+      <title>Veille LaTeX — lundi 21 décembre 2026</title>
+      <link>https://opware2000.github.io/veille/editions/latex/2026-12-21.html</link>
+      <guid isPermaLink="false">latex-2026-12-21</guid>
+      <pubDate>Mon, 21 Dec 2026 05:00:00 +0100</pubDate>
+      <category>Veille LaTeX</category>
+      <description>&lt;h1&gt;Veille LaTeX — 21 décembre 2026&lt;/h1&gt;
+&lt;p class="meta"&gt;Fenêtre du 19 décembre 2026 au 21 décembre 2026 · 22 éléments, dont 0 développés.&lt;/p&gt;
+&lt;section&gt;
+&lt;h2&gt;À la une&lt;/h2&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://forum.typst.app/t/lilaq-0-7-0-better-diagrams-in-typst/10392"&gt;lilaq 0.7.0 : de meilleurs diagrammes en Typst&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;La bibliothèque de tracés lilaq passe en 0.7.0 : meilleures courbes de niveau, apparition progressive des tracés pour les présentations, nouveau type legend-icon, barres d&amp;#x27;erreur pour la fonction scatter et nouvelle routine pour simplifier le tracé de fonctions. La gestion des couleurs, le contrôle de la légende et la compatibilité avec Typst 0.15 progressent aussi. Le projet reste développé sur le temps libre de son auteur.&lt;/p&gt;
+&lt;p class="source"&gt;Source : Forum Typst&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://tex.stackexchange.com/questions/771600/sublime-text-4-build-the-root-tex-file-with-ctrlb-from-any-included-subfile"&gt;Sublime Text 4 : compiler le fichier racine .tex avec Ctrl+B depuis n&amp;#x27;importe quel sous-fichier&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Un utilisateur qui écrit des documents LaTeX multi-fichiers dans Sublime Text 4 sous Windows veut que Ctrl+B compile le document racine quel que soit le fichier .tex actif, racine ou sous-fichier inclus par \input ou \include, et sans configuration par document. Il demande si sa solution actuelle est raisonnable ou s&amp;#x27;il existe une méthode plus standard.&lt;/p&gt;
+&lt;p class="source"&gt;Source : TeX StackExchange&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.ctan.org/ctan-ann/id/ayliL42yqtdWz77G@prptp"&gt;CTAN : mise à jour d&amp;#x27;ecnuthesis&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Fumio Koyanagi publie la version 1.3 du gabarit de thèse ecnuthesis pour l&amp;#x27;université normale de Chine orientale (ECNU). Elle ajoute une page de composition du jury pour les mémoires de master et de doctorat, prend en charge les polices CJK Yinshui et améliore les conventions de numérotation des pages.&lt;/p&gt;
+&lt;p class="source"&gt;Source : CTAN&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.ctan.org/ctan-ann/id/43d443e4-2cc8-eba6-1053-dd69aad201c3@ctan.org"&gt;CTAN : mise à jour de memoize-ext&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Clea F. Rees publie memoize-ext 0.4.4, qui corrige une boucle infinie lorsque du contenu mémorisé était créé en ltx-talk avec un contenu identique mais des valeurs initiales différentes du compteur de pauses. La version ajoute cette valeur au sel de mémorisation.&lt;/p&gt;
+&lt;p class="source"&gt;Source : CTAN&lt;/p&gt;
+&lt;/article&gt;
+&lt;/section&gt;
+&lt;section&gt;
+&lt;h2&gt;LaTeX&lt;/h2&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.ctan.org/ctan-ann/id/8c8f2a67-22c3-60bd-11ef-bd3fc21b1f0d@ctan.org"&gt;Nouveau sur CTAN : feynmangraphz&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Michael Ratz publie feynmangraphz 1.0, une bibliothèque TikZ pour créer des diagrammes de Feynman. Outre les fonctions standard, elle gère les flux de fermions et les flèches courbes.&lt;/p&gt;
+&lt;p class="source"&gt;Source : CTAN&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://tex.stackexchange.com/questions/771597/recommendations-on-multi-file-packages-written-in-expl3"&gt;Quels paquets multi-fichiers écrits en expl3 pour s&amp;#x27;en inspirer ?&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Un utilisateur cherche de petits paquets multi-fichiers écrits en expl3 dans un but précis et limité, pas trop compliqués, pour s&amp;#x27;en inspirer et écrire le sien.&lt;/p&gt;
+&lt;p class="source"&gt;Source : TeX StackExchange&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://tex.stackexchange.com/questions/45518/beamer-columns-wont-align-minted-code-and-tikz-diagram"&gt;Beamer : les colonnes n&amp;#x27;alignent pas un code minted et un diagramme TikZ&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Dans une diapositive Beamer à deux colonnes, un court listing minted à gauche et un diagramme TikZ à droite, le code est repoussé vers le bas malgré les spécificateurs [t] sur \begin{columns} et \column. L&amp;#x27;utilisateur voudrait que le code s&amp;#x27;aligne en haut du diagramme.&lt;/p&gt;
+&lt;p class="source"&gt;Source : TeX StackExchange&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://tex.stackexchange.com/questions/771594/two-separate-lists-abbreviations-and-list-of-symbols-with-nomencl-each-wi"&gt;Deux listes distinctes, abréviations et symboles, avec nomencl&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Un utilisateur veut, avec le paquet nomencl, deux listes séparées dans un rapport, « Abbreviations » et « List of Symbols », chacune avec son titre, son entrée dans la table des matières et sa propre largeur d&amp;#x27;étiquette. Son exemple actuel, fondé sur \nomgroup et etoolbox, ne produit qu&amp;#x27;un seul chapitre.&lt;/p&gt;
+&lt;p class="source"&gt;Source : TeX StackExchange&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://tex.stackexchange.com/questions/771598/making-sty-files-stored-somewhere-available-to-my-document"&gt;Rendre des fichiers .sty stockés ailleurs disponibles dans son document&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Sous une variante d&amp;#x27;Ubuntu, avec TeX Live installé par le gestionnaire de paquets Guix, un utilisateur demande comment rendre ses propres fichiers .sty, rangés ailleurs, accessibles à ses documents ; son lualatex pointe vers le profil Guix et rapporte LuaHBTeX 1.24.0.&lt;/p&gt;
+&lt;p class="source"&gt;Source : TeX StackExchange&lt;/p&gt;
+&lt;/article&gt;
+&lt;/section&gt;
+&lt;section&gt;
+&lt;h2&gt;Typst&lt;/h2&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://forum.typst.app/t/bleed-for-documents-that-have-print-and-digital-versions/10391"&gt;Fond perdu pour les versions imprimée et numérique d&amp;#x27;un document&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Un projet Typst doit sortir en deux versions, l&amp;#x27;une avec fond perdu pour l&amp;#x27;impression, l&amp;#x27;autre sans pour le numérique. Les pages composées d&amp;#x27;images importées en arrière-plan changent de taille quand le fond perdu disparaît ; l&amp;#x27;auteur propose un contournement à base de variable isPrintVersion et d&amp;#x27;une correction de fond perdu.&lt;/p&gt;
+&lt;p class="source"&gt;Source : Forum Typst&lt;/p&gt;
+&lt;/article&gt;
+&lt;/section&gt;
+&lt;section&gt;
+&lt;h2&gt;En bref&lt;/h2&gt;
+&lt;ul class="breves"&gt;
+&lt;li&gt;&lt;a href="https://tex.stackexchange.com/questions/231312/table-markers-for-apa-6-class"&gt;Marqueurs de tableaux pour la classe apa 6&lt;/a&gt; — Source : TeX StackExchange&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://tex.stackexchange.com/questions/588886/how-to-correctly-display-and-in-a-listings-listing"&gt;Afficher correctement 〈 et 〉 dans un listing&lt;/a&gt; — Source : TeX StackExchange&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://tex.stackexchange.com/questions/651306/table-of-contents-change-font-of-numbers"&gt;Changer la police des numéros dans la table des matières&lt;/a&gt; — Source : TeX StackExchange&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://tex.stackexchange.com/questions/548489/any-way-to-remove-duplicate-term-ieee-from-bibliography"&gt;Supprimer le terme IEEE en double dans une bibliographie&lt;/a&gt; — Source : TeX StackExchange&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://tex.stackexchange.com/questions/228621/adding-a-horizontal-rule-between-caption-and-lstlisting-inside-a-tcolorbox"&gt;Trait horizontal entre légende et lstlisting dans une tcolorbox&lt;/a&gt; — Source : TeX StackExchange&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://tex.stackexchange.com/questions/511823/incomplete-row-table-colors"&gt;Couleurs de lignes incomplètes dans un tableau&lt;/a&gt; — Source : TeX StackExchange&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://tex.stackexchange.com/questions/67463/fix-the-height-of-a-column"&gt;Fixer la hauteur d&amp;#x27;une colonne&lt;/a&gt; — Source : TeX StackExchange&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://tex.stackexchange.com/questions/150580/does-someone-know-how-to-create-a-specific-kind-of-block-in-beamer"&gt;Créer un type de bloc particulier dans Beamer&lt;/a&gt; — Source : TeX StackExchange&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://tex.stackexchange.com/questions/279552/background-color-for-a-range-of-lines-in-minted"&gt;Couleur de fond sur une plage de lignes avec Minted&lt;/a&gt; — Source : TeX StackExchange&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://tex.stackexchange.com/questions/680608/latexdiff-vc-does-not-show-differences-in-the-bibliography"&gt;latexdiff-vc ne montre pas les différences de bibliographie&lt;/a&gt; — Source : TeX StackExchange&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://tex.stackexchange.com/questions/509247/change-only-the-symbol-pi-of-mtpro2-v-lite-with-slanted-pi-of-mathematical"&gt;Remplacer seulement le symbole \pi de mtpro2 lite par un pi incliné&lt;/a&gt; — Source : TeX StackExchange&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://tex.stackexchange.com/questions/8851/how-can-i-highlight-some-lines-from-source-code"&gt;Surligner certaines lignes d&amp;#x27;un code source&lt;/a&gt; — Source : TeX StackExchange&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/section&gt;</description>
+    </item>
+    <item>
       <title>Veille Hermes — lundi 21 décembre 2026</title>
       <link>https://opware2000.github.io/veille/editions/hermesagent/2026-12-21.html</link>
       <guid isPermaLink="false">hermesagent-2026-12-21</guid>
