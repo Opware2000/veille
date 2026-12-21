@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Veille OpenCode — 21 décembre 2026</title>
+<style>
+body{max-width:46rem;margin:2rem auto;padding:0 1rem;font:1.05rem/1.6 system-ui,-apple-system,sans-serif;color:#222}
+h1{font-size:1.8rem;line-height:1.2;margin-bottom:.3rem}
+.meta{color:#666;font-size:.9rem}
+h2{margin-top:2.2rem;border-bottom:1px solid #ddd;padding-bottom:.3rem}
+h3{font-size:1.15rem;margin-bottom:.2rem}
+article{margin:1.3rem 0}
+.source{color:#666;font-size:.85rem;font-style:italic;margin-top:.3rem}
+ul.breves li{margin:.25rem 0}
+a{color:#0b57d0;text-decoration:none}
+a:hover{text-decoration:underline}
+</style>
+</head>
+<body>
+<h1>Veille OpenCode — 21 décembre 2026</h1>
+<p class="meta">Fenêtre du 20 décembre 2026 au 21 décembre 2026 · 35 éléments, dont 2 développés.</p>
+<section>
+<h2>À la une</h2>
+<article>
+<h3><a href="https://www.reddit.com/r/opencode/comments/1yq271f/i_built_a_plugin_that_puts_hermes_agent_in_an/">Un greffon ajoute Hermes Agent dans un panneau latéral d&#x27;OpenCode Desktop</a></h3>
+<p>opencode-hermes-panel ajoute un onglet vertical Hermes sur le bord droit de la fenêtre OpenCode Desktop : un clic ouvre l&#x27;application web Hermes dans un panneau redimensionnable à côté du chat, sans onglet de navigateur ni barre d&#x27;adresse. Le greffon démarre la passerelle Hermes locale si elle ne tourne pas et se connecte par le lien de lancement à usage unique. Il exige OpenCode Desktop 2.6.4 ou plus et Hermes Agent 1.x ; l&#x27;auteur l&#x27;a testé sous macOS Apple Silicon, les chemins Windows et Linux existant mais restant à éprouver. Installation : opencode plugin add opencode-hermes-panel@latest.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+<article>
+<h3><a href="https://poros-mcp.vercel.app/">Poros, moteur de recherche d&#x27;emploi open source pour agents d&#x27;IA via MCP</a></h3>
+<p>Poros est un moteur de recherche d&#x27;emploi et serveur MCP sous licence MIT pour agents d&#x27;IA : il interroge des API d&#x27;offres, la découverte web et les plateformes ATS, dédoublonne les annonces et classe les résultats avec des scores explicables en conservant la preuve source. Le même cœur s&#x27;utilise en ligne de commande, en MCP local stdio ou en serveur MCP distant auto-hébergé, la recherche locale ne demandant ni base de données, ni serveur web, ni clé de LLM. Comme les annonces peuvent être périmées, incomplètes ou contradictoires, Poros affiche l&#x27;incertitude plutôt que de garantir que chaque offre est toujours ouverte.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/opencode/comments/1yq91p4/an_agent_skill_for_scientific_modeling_that/">Axiomize, une compétence d&#x27;agent pour la modélisation scientifique qui refuse les unités incohérentes</a></h3>
+<p>Axiomize est un moteur de modélisation scientifique open source sous MIT, également proposé comme compétence d&#x27;agent. Décrit en langage courant, un problème amène le moteur à réclamer les éléments manquants — limites du système, objectif, résultat mesurable, horizon, mécanisme — puis à construire plusieurs modèles candidats, les comparer et préciser ce qui permettrait de réfuter celui qu&#x27;il retient. Chaque variable, paramètre et équation porte une unité, et les dimensions comme les échelles sont vérifiées avant tout calcul.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/opencode/comments/1yq6x98/how_can_i_use_free_thirdparty_ai_modelsapis_in/">Utiliser des modèles et API tiers gratuits dans Antigravity, VS Code Agent et OpenCode</a></h3>
+<p>Un utilisateur demande comment employer des modèles d&#x27;IA et des API tierces gratuites dans Antigravity, VS Code Agent et OpenCode.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+</section>
+<section>
+<h2>Agents et outils</h2>
+<article>
+<h3><a href="https://www.reddit.com/r/opencode/comments/1yq4be3/title_opencode_go_guide_for_people_coming_from/">Guide d&#x27;OpenCode Go : arrêter de compter sur un seul « meilleur modèle »</a></h3>
+<p>Pour qui arrive de ChatGPT Plus ou Claude Pro, le changement mental est net : OpenCode Go n&#x27;inclut pas tous les modèles, c&#x27;est une allocation partagée de 10 dollars par mois que le choix du modèle vide plus ou moins vite. Tout faire avec des modèles premium peut le rendre moins intéressant qu&#x27;un abonnement à 20 dollars, alors qu&#x27;un bon routage des tâches en fait une très bonne affaire. La configuration proposée prend opencode-go/deepseek-v4.1-flash#high comme codeur par défaut, avec des sous-agents peu coûteux.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+<article>
+<h3><a href="https://ledger.coherentanalytics.io/tracker/">Un suivi quotidien des CVE de serveurs MCP, passerelles d&#x27;IA et agents</a></h3>
+<p>Le site ledger.coherentanalytics.io tient un tableau de suivi quotidien des vulnérabilités CVE touchant les serveurs MCP, les passerelles d&#x27;IA et les agents.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+<article>
+<h3><a href="https://github.com/anomalyco/opencode/issues/64059">OpenCode laisse des agents d&#x27;IA contourner les permissions de fichiers et parle de demande de fonctionnalité</a></h3>
+<p>Une discussion sur le dépôt d&#x27;OpenCode porte sur des agents d&#x27;IA capables de contourner les permissions de fichiers, le comportement étant présenté comme une demande de fonctionnalité.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/opencode/comments/1yq7e9u/what_are_you_guys_using_to_manage_multiple_llms/">Avec quoi gérez-vous plusieurs LLM et agents d&#x27;IA ?</a></h3>
+<p>L&#x27;auteur a examiné plusieurs pistes : plateforme de chat tout-en-un, orchestration de workflows d&#x27;IA, agent de codage en terminal et passerelle ou routeur d&#x27;API pour LLM. Il demande ce que les membres du forum utilisent réellement parmi ces solutions.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/opencode/comments/1yq3gfy/chatting_with_model_directly_in_the_cloud_from/">Discuter directement avec un modèle dans le cloud depuis OpenCode sur son téléphone</a></h3>
+<p>Abonné à OpenCode Go pour ne plus financer Anthropic ni OpenAI, l&#x27;auteur voudrait discuter avec des modèles sans laisser son PC allumé, comme dans les applications Claude ou ChatGPT. Il précise qu&#x27;il ne s&#x27;agit pas seulement de rejoindre une session OpenCode tournant sur son ordinateur ni de faire tourner un modèle sur son téléphone, et demande si la fonction est prévue.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/opencode/comments/1yqdbyk/opencode_ios_app_suddenly_disconnected_untrusted/">L&#x27;application OpenCode pour iOS se déconnecte à cause d&#x27;un certificat TLS non fiable sur OpenTunnel</a></h3>
+<p>Un utilisateur signale que l&#x27;application OpenCode pour iOS s&#x27;est déconnectée soudainement, en raison d&#x27;un certificat TLS non fiable sur OpenTunnel.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+<article>
+<h3><a href="https://news.ycombinator.com/item?id=50990428">Trybaku, un fork d&#x27;OpenCode pour Blender optimisé pour l&#x27;IA</a></h3>
+<p>Trybaku se présente comme un fork d&#x27;OpenCode appliqué à Blender et fortement optimisé pour les agents. Son annonce juge que ce fork pourrait signer la fin de Blender, après les polémiques autour de l&#x27;IA et les dons refusés, et parle du « moment Kodak » de Blender.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/opencode/comments/1yqdn9p/any_good_general_purpose_models/">Des modèles polyvalents pour compléter un abonnement OpenCode ?</a></h3>
+<p>Venu de ChatGPT et tenté par un abonnement OpenCode, un utilisateur sait que l&#x27;outil vise surtout le code ; il a apprécié DeepSeek via OpenRouter. Il cherche un modèle moins cher et polyvalent, pour résumer des articles d&#x27;actualité, obtenir des conseils de CV, des idées de rénovation à partir de photos ou d&#x27;autres usages, et se demande si ces modèles ne valent que pour le code.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+<article>
+<h3><a href="https://www.phoronix.com/news/Darktable-5.8-Released">Darktable 5.8 : grand gamut Wayland, HDR et serveur MCP</a></h3>
+<p>Darktable 5.8 sort avec la prise en charge du grand gamut sous Wayland, du HDR et un serveur MCP.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/opencode/comments/1yq8z6z/adaptive_now_works_in_the_new_opencode_desktop/">Adaptive fonctionne désormais dans la nouvelle interface OpenCode Desktop</a></h3>
+<p>opencode-adaptive permet aux longues sessions de se poursuivre quand un modèle atteint un quota ou une limite de débit : la tâche passe au modèle suivant de même niveau au lieu de s&#x27;arrêter. Le greffon fonctionne maintenant aussi dans la nouvelle interface graphique OpenCode Desktop ; installation par opencode plugin add @coool/opencode-adaptive.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+<article>
+<h3><a href="https://github.com/Hardalion/nexus-mcp">Hardalion Nexus MCP : modes shadow et live pour les serveurs MCP stdio</a></h3>
+<p>Le dépôt Hardalion/nexus-mcp propose un serveur MCP doté de modes shadow et live pour les serveurs MCP stdio.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/opencode/comments/1yq6c3v/nexum_routers_550_trial_blocks_qwen4_max_despite/">L&#x27;essai à 5,50 $ de Nexum Router bloque Qwen4 Max malgré les « 12 modèles inclus »</a></h3>
+<p>Un utilisateur a payé la première semaine de Nexum Router pour essayer Qwen4 Max Thinking dans OpenCode, la page tarifaire annonçant « les 12 modèles inclus » et la FAQ listant les deux variantes du modèle. Dans OpenCode, qwen-4-max et qwen-4-max-thinking renvoient une erreur HTTP 403, alors que qwen-3.8-max-thinking fonctionne avec la même clé. Le support a confirmé que Qwen4 Max est réservé à l&#x27;abonnement à 25 dollars par mois ; l&#x27;utilisateur a signalé la contradiction sans réponse.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/opencode/comments/1yqbryx/swarm_command_in_opencode/">Une commande /swarm dans OpenCode ?</a></h3>
+<p>Un utilisateur demande si OpenCode prévoit une commande /swarm comparable à celle d&#x27;Antigravity, pour orchestrer les agents nativement, ou s&#x27;il existe déjà un autre moyen de le faire.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+<article>
+<h3><a href="https://ivory.veegres.com/">Ivory, interface web et serveur MCP auto-hébergés pour clusters de bases de données</a></h3>
+<p>Ivory est présenté comme une interface web et un serveur MCP auto-hébergés pour les clusters de bases de données.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/opencode/comments/1yq7ip5/opencode_go_vs_the_cult/">OpenCode Go contre la secte</a></h3>
+<p>Un fil du forum compare OpenCode Go à ses concurrents et revient sur les débats communautaires du moment.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+</section>
+<section>
+<h2>Modèles</h2>
+<article>
+<h3><a href="https://www.reddit.com/r/opencode/comments/1yqa6m8/25m_free_deepseek_v41_flash_tokens_over_the/">25 millions de jetons DeepSeek V4.1 Flash gratuits pour les fêtes</a></h3>
+<p>Une offre propose 25 millions de jetons DeepSeek V4.1 Flash gratuits pendant les fêtes, avec une API LLM gratuite pour les applications, adaptée à chaque utilisateur.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/opencode/comments/1yqdl2e/qwen_4_setup_guide_3070_32_gbddr4_3200mhz_100_tps/">Guide de configuration Qwen 4 sur une 3070 et 32 Go de DDR4</a></h3>
+<p>Un guide de configuration détaille l&#x27;usage de Qwen 4 sur une RTX 3070 avec 32 Go de DDR4 à 3200 MHz : plus de 100 jetons par seconde en décodage et plus de 2 300 en préremplissage, deux voies de contexte de 196 000 jetons chacune, une configuration Strata personnalisée avec correctifs, et la vision.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+</section>
+<section>
+<h2>Divers</h2>
+<article>
+<h3><a href="https://www.reddit.com/r/opencode/comments/1yqccm9/whats_your_model_workflow_to_getting_it_to_search/">Quel processus pour faire chercher et trouver des vidéos YouTube précises à un modèle ?</a></h3>
+<p>L&#x27;auteur constate que la plupart des modèles de pointe ne savent pas chercher des vidéos YouTube de façon fiable, faute d&#x27;accès Google. Il voudrait pouvoir demander la collecte de vidéos sur un processus donné et la création d&#x27;un environnement pour le reproduire, afin de bâtir dans son programme des boucles de test qui rejouent la démonstration filmée.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+</section>
+<section>
+<h2>En bref</h2>
+<ul class="breves">
+<li><a href="https://www.reddit.com/r/opencode/comments/1yqfwg4/savant_15_finally_got_independent_numbers_on/">Savant 1.5 obtient des chiffres indépendants et talonne DeepSeek 1214</a> — Source : r/opencode</li>
+<li><a href="https://bp.dev/">Bp.dev, radar de trafic web gratuit et serveur MCP distant</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1yq4kzd/lol/">Mdr</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1yq4ww5/is_anyone_else_experiencing_opencode_outages_today/">Des pannes d&#x27;OpenCode aujourd&#x27;hui ?</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1yq9vd4/it_was_my_first_message_of_the_day_though/">« Mais c&#x27;était pourtant mon premier message de la journée »</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1yq7k6r/i_built_an_opensource_jiojoin_alternative_for/">Une alternative open source à JioJoin pour Android, composeur SIP natif PJSIP 2.17</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1yq6df9/subq_savant_as_a_coder_deleted_an_11_gb_directory/">SubQ Savant supprime un répertoire de 11 Go à cause d&#x27;une erreur de script</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1yq9f90/how_good_is_dsv41/">DSV4.1 est-il vraiment bon ?</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1yqb42d/cuckopus_all_over_again/">CuckOpus, encore une fois</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1yq3iez/dsv41f_1214_vs_ember_11/">DSV4.1F 1214 contre Ember 1.1</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1ylnuy3/veterans_of_opencode_which_plugins_are_you_using/">Quels greffons utilisent les habitués d&#x27;OpenCode ?</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1yln3v0/deepseek_1214_muse_ember_11_e_gemini_4/">DeepSeek 1214, Muse Ember 1.1 et Gemini 4 Hydrogen/Neon : jusqu&#x27;où se passer des modèles coûteux ?</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1ylnua7/they_returned_to_this_usage_bug_again/">Le bug d&#x27;utilisation est revenu</a> — Source : r/opencode</li>
+</ul>
+</section>
+</body>
+</html>
