@@ -7,6 +7,129 @@
     <language>fr</language>
     <lastBuildDate>Wed, 23 Dec 2026 05:00:00 +0100</lastBuildDate>
     <item>
+      <title>Veille Hermes — mercredi 23 décembre 2026</title>
+      <link>https://opware2000.github.io/veille/editions/hermesagent/2026-12-23.html</link>
+      <guid isPermaLink="false">hermesagent-2026-12-23</guid>
+      <pubDate>Wed, 23 Dec 2026 05:00:00 +0100</pubDate>
+      <category>Veille Hermes</category>
+      <description>&lt;h1&gt;Veille Hermes — 23 décembre 2026&lt;/h1&gt;
+&lt;p class="meta"&gt;Fenêtre du 21 décembre 2026 au 23 décembre 2026 · 24 éléments, dont 2 développés.&lt;/p&gt;
+&lt;section&gt;
+&lt;h2&gt;À la une&lt;/h2&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/hermesagent/comments/1yrztrt/610s_chat_sync_delay_after_unlocking_android_17/"&gt;Délai de 6 à 10 s pour synchroniser les discussions après le déverrouillage d&amp;#x27;Android 17 (Hermes Agent + OpenCode via Tailscale)&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Un utilisateur relie Hermes Agent, avec un serveur OpenCode sur un VPS Ubuntu 24.04, à un Samsung S24 FE sous Android 17 via Tailscale. Après déverrouillage du téléphone ou retour dans les applications, les conversations Hermes mettent 6 à 10 secondes à s&amp;#x27;actualiser. Il a comparé Tailscale à NetBird sans solution définitive et constate que le processus Hermes est tué quand la mémoire vient à manquer, sans avoir confirmé que c&amp;#x27;en est la cause. Il cherche à améliorer la reconnexion, la synchronisation des sessions et la reprise après suspension par Android.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/hermesagent&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/hermesagent/comments/1yrszyc/hermes_opens_two_connections_to_a_remote_browser/"&gt;Hermes ouvre deux connexions vers un navigateur distant : si chacune a son Chrome, le superviseur ne voit qu&amp;#x27;un onglet vide&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;L&amp;#x27;auteur, qui gère un service de navigateur hébergé, explique que diriger Hermes vers un navigateur distant avec BROWSER_CDP_URL ouvre deux connexions CDP : l&amp;#x27;une pilote la page, l&amp;#x27;autre sert de superviseur et surveille les boîtes de dialogue alert() et confirm(). Certains navigateurs distants lancent un nouveau Chrome pour chaque connexion, ce qui était le cas du sien. Le superviseur se rattache alors à la première page trouvée, ou ouvre about:blank, et se retrouve dans un second Chrome.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/hermesagent&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/hermesagent/comments/1yrw1kf/proactivity_that_finally_works_for_me/"&gt;Afterthought : un plugin pour rendre Hermes vraiment proactif&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Son auteur trouvait que le système proactif précédent envoyait surtout des messages d&amp;#x27;état sur lui-même. Le plugin Afterthought, quand une conversation se calme, relit les nouveautés, se souvient de ce qui reste en suspens et y revient plus tard. Une fois par jour, il cherche aussi une idée liée au travail en cours.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/hermesagent&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/hermesagent/comments/1yrsx6v/hermes_pour_des_clients_pros_vous_faites_comment/"&gt;Hermes pour des clients pros : comment gérer la recherche web et les données ?&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Un intégrateur monte des agents Hermes pour de petites entreprises en Suisse, un serveur par client hébergé dans le pays, mais bute sur la recherche web : la recherche de base de Hermes (Exa, Parallel, Firecrawl) est limitée en débit, sans contrat, et envoie les recherches aux États-Unis. Il envisage de garder le gratuit en l&amp;#x27;expliquant dans ses conditions, de refacturer une API payante comme Tavily, Brave ou Exa, ou d&amp;#x27;écrire un petit plugin pour un service européen.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/hermesagent&lt;/p&gt;
+&lt;/article&gt;
+&lt;/section&gt;
+&lt;section&gt;
+&lt;h2&gt;Agents&lt;/h2&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/hermesagent/comments/1yrfyln/installed_the_hermes_app_on_ios_with_the_same/"&gt;L&amp;#x27;application Hermes sur iOS avec la même adresse e-mail que sur Linux demande de créer un agent&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Un utilisateur a installé l&amp;#x27;application Hermes sur iOS avec la même adresse e-mail que sur son ordinateur Linux, mais l&amp;#x27;application l&amp;#x27;oblige à créer un agent et lui recommande le même nom. Il doute de ce fait qu&amp;#x27;elle se connecte à sa machine.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/hermesagent&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/hermesagent/comments/1yrgvow/is_hermes_for_me/"&gt;Hermes est-il adapté à un développeur front-end multi-clients ?&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Développeur front-end sur des projets clients aux stacks variées, l&amp;#x27;auteur utilise Obsidian comme base de connaissances et a essayé Claude, Codex, OpenCode, Pi et d&amp;#x27;autres. Il trouve Hermes, testé en CLI et en application de bureau, extrêmement lent par rapport aux autres agents à modèles et requêtes égaux, et se demande ce qui cloche.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/hermesagent&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/hermesagent/comments/1yrnp0n/the_desktop_app_is_a_buggy_mess/"&gt;Application de bureau : des fonctionnalités manquantes et des bogues francs&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Après un usage prolongé de l&amp;#x27;application de bureau sous Linux pour programmer, l&amp;#x27;auteur relève plusieurs manques : impossible de voir le nombre réel de jetons utilisés dans la session ; après une compaction, ni le message de résumé ni le message « résumé en cours » ne sont visibles, et rien n&amp;#x27;indique ensuite qu&amp;#x27;une compaction a eu lieu. Il évoque aussi le panneau latéral qui s&amp;#x27;ouvre au clic sur les modifications d&amp;#x27;un fichier.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/hermesagent&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/hermesagent/comments/1yrwlbj/can_i_get_rid_of_bracketed_cronjob_messages/"&gt;Peut-on supprimer les messages entre crochets [Cronjob...] ?&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Un utilisateur a demandé à Hermes de surveiller sa boîte Gmail pour repérer et résumer un rapport reçu par e-mail. La tâche s&amp;#x27;exécute, mais Hermes envoie un premier message entre crochets commençant par [Cronjob ... output -], puis le message proprement dit, puis un autre message contenant uniquement ce texte, ce qui encombre le chat.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/hermesagent&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/hermesagent/comments/1yrokqo/anyone_got_hermes_talking_to_their_chatgpt_dot/"&gt;Faire dialoguer Hermes avec son Dot ChatGPT&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Un utilisateur de Hermes sur un VPS, qui lui parle surtout sur WhatsApp et lui a donné accès à Home Assistant et à son gestionnaire de tâches, voudrait demander à son Dot combien de temps la climatisation a tourné la nuit, faire vérifier par Hermes et recevoir la réponse sur ChatGPT avec un abonnement Plus. Il s&amp;#x27;interroge sur les Sites ChatGPT ou une solution plus simple pour renvoyer le résultat une fois la tâche terminée.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/hermesagent&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/hermesagent/comments/1yrvjmh/getting_hermes_to_run_my_apps_shell_hooks_the/"&gt;Faire exécuter les hooks shell de son application par Hermes : la liste d&amp;#x27;autorisations et l&amp;#x27;apport du mode intelligent&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;L&amp;#x27;auteur revient sur l&amp;#x27;étape de la liste d&amp;#x27;autorisations pour faire exécuter par Hermes les hooks shell de son application, et sur les nombreuses commandes que le mode intelligent lui évite.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/hermesagent&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/hermesagent/comments/1yrt1px/what_are_you_actually_using_hermes_for_heres_how/"&gt;À quoi sert vraiment Hermes ? Un usage de type Muse, Dot ou GrokBot sur Raspberry Pi&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Un utilisateur décrit son usage de Hermes sur Raspberry Pi, à la manière de Muse, Dot ou GrokBot.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/hermesagent&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/hermesagent/comments/1yrmrts/ios_app_needs_an_inbox/"&gt;Application iOS : il faudrait une boîte de réception&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Un utilisateur demande comment gérer dans la nouvelle application iOS les réponses des tâches cron, qu&amp;#x27;il recevait sur Telegram dans un canal consultable depuis n&amp;#x27;importe quel appareil. Avec l&amp;#x27;application, la sortie de cron peut arriver en notification, mais sur un seul appareil et elle disparaît, ou dans la boîte de réception Hermes, disponible seulement sur l&amp;#x27;application web.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/hermesagent&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/hermesagent/comments/1yr7mdz/multiple_gateway_support_deprecated/"&gt;La prise en charge de plusieurs passerelles est-elle obsolète ?&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Sur une instance Hermes à 10 profils, dont 4 très sollicités avec souvent plusieurs sessions simultanées, l&amp;#x27;auteur constate que les gestionnaires de longue durée finissent par se heurter au GIL dans la passerelle. Les performances se dégradent alors jusqu&amp;#x27;à faire expirer la plupart des opérations, ce qu&amp;#x27;il a établi en ajoutant de la télémétrie Prometheus et py-spy. Si le multi-passerelle est obsolète, il se demande si la seule option est une instance Hermes distincte pour les profils les plus chargés.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/hermesagent&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/hermesagent/comments/1yrbpey/trying_to_learn_local_ai_with_hermes_and_glimmer/"&gt;IA locale avec Hermes et Glimmer 1.5 : peut-on les installer sans risque sur son PC personnel ?&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Ayant posé une question à Hermes, l&amp;#x27;auteur a vu l&amp;#x27;agent partir en vrille, créer des scripts et faire on ne sait quoi, et demande si l&amp;#x27;installation risque de rendre son ordinateur personnel inutilisable. Il précise avoir finalement exécuté le tout dans un bac à sable.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/hermesagent&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/hermesagent/comments/1yr6xe2/proactive_memory_for_hermes/"&gt;Mémoire proactive pour Hermes, par les créateurs de Hindsight&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;L&amp;#x27;auteur signale la sortie d&amp;#x27;une mémoire proactive de l&amp;#x27;équipe de Hindsight, qu&amp;#x27;il juge très prometteuse pour Hermes et compte tester pendant les vacances. Il avoue avoir toujours trouvé l&amp;#x27;injection automatique un peu étrange.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/hermesagent&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/hermesagent/comments/1yr8hxq/search_implementation/"&gt;Recherche web avec SearXNG auto-hébergé : quels retours et quels extracteurs ?&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Un utilisateur demande qui fait tourner Hermes avec une instance SearXNG auto-hébergée, si cela tient dans la durée au quotidien, et quel outil sert à extraire le contenu des pages.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/hermesagent&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/hermesagent/comments/1yreovw/skydive_features_parity/"&gt;Parité des fonctionnalités avec Skydive : intégré ou en plugin ?&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Un utilisateur se demande si Hermes Agent vise une expérience similaire à Skydive : la nouvelle interface est plus légère et plus élégante, mais il aimerait davantage de possibilités et de meilleurs résultats. Il pose la question de proposer ou non le même ensemble de fonctionnalités que Skydive, intégré aux fonctionnalités de base ou en plugin.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/hermesagent&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/hermesagent/comments/1yrg4y3/gap_persistent_memory_between_sessions/"&gt;Une mémoire persistante entre les sessions manque-t-elle ?&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Un utilisateur regrette qu&amp;#x27;Hermes, dont la mémoire intégrée lui paraît limitée, manque d&amp;#x27;une mémoire persistante des sessions précédentes : il doit presque à chaque session rappeler ou souffler des éléments découverts ou corrigés auparavant. Il dit ne pas avoir vraiment essayé tout le système de gestion de la mémoire et avoir tenté d&amp;#x27;héberger Honcho lui-même.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/hermesagent&lt;/p&gt;
+&lt;/article&gt;
+&lt;/section&gt;
+&lt;section&gt;
+&lt;h2&gt;Divers&lt;/h2&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/hermesagent/comments/1yr7ri4/what_is_your_use_cases_of_moa/"&gt;Dans quels cas utilisez-vous MoA ?&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;L&amp;#x27;auteur connaît le principe de MoA, qu&amp;#x27;il aime et trouve utile, sans savoir précisément comment cela fonctionne. Il demande s&amp;#x27;il faut des modèles différents ou si un même modèle peut tout servir.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/hermesagent&lt;/p&gt;
+&lt;/article&gt;
+&lt;/section&gt;
+&lt;section&gt;
+&lt;h2&gt;En bref&lt;/h2&gt;
+&lt;ul class="breves"&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/hermesagent/comments/1yrcz4x/i_rebuilt_grok_bot_for_30/"&gt;J&amp;#x27;ai recréé Grok Bot pour 30 $&lt;/a&gt; — Source : r/hermesagent&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/hermesagent/comments/1yrwgo3/bitty_now_supports_apple_watch_approve_claude/"&gt;Bitty prend en charge l&amp;#x27;Apple Watch : approuver les commandes de Claude Code et Codex depuis son poignet, en auto-hébergement complet&lt;/a&gt; — Source : r/hermesagent&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/hermesagent/comments/1yrgfec/does_the_android_app_actually_suck_or_is_it_just/"&gt;L&amp;#x27;application Android est-elle vraiment mauvaise, ou est-ce moi qui m&amp;#x27;y prends mal ?&lt;/a&gt; — Source : r/hermesagent&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/hermesagent/comments/1yrl54x/context_chat_window_fills_up_fast/"&gt;La fenêtre de contexte du chat se remplit vite&lt;/a&gt; — Source : r/hermesagent&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/hermesagent/comments/1yracme/hugging_face_introduces_the_local_llm_leaderboard/"&gt;Hugging Face lance un classement des LLM locaux&lt;/a&gt; — Source : r/hermesagent&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/section&gt;</description>
+    </item>
+    <item>
       <title>Veille Forge — mercredi 23 décembre 2026</title>
       <link>https://opware2000.github.io/veille/editions/forge/2026-12-23.html</link>
       <guid isPermaLink="false">forge-2026-12-23</guid>
