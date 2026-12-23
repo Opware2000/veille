@@ -6,9 +6,161 @@
 <description>Agents de code, IDE assistés et pratiques de vibecoding.</description>
 <language>fr-fr</language>
 <atom:link href="https://opware2000.github.io/veille/vibecoding.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Tue, 22 Dec 2026 05:00:00 +0100</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 05:00:00 +0100</lastBuildDate>
 <generator>Hermes Agent — publier_public.py</generator>
 <ttl>15</ttl>
+<item>
+<title>Veille vibecoding — mercredi 23 décembre 2026</title>
+<link>https://opware2000.github.io/veille/editions/vibecoding/2026-12-23.html</link>
+<guid isPermaLink="false">vibecoding-2026-12-23</guid>
+<pubDate>Wed, 23 Dec 2026 05:00:00 +0100</pubDate>
+<category>Veille vibecoding</category>
+<description><![CDATA[<h1>Veille vibecoding — 23 décembre 2026</h1>
+<p class="meta">Fenêtre du 22 décembre 2026 au 23 décembre 2026 · 38 éléments, dont 1 développés.</p>
+<section>
+<h2>À la une</h2>
+<article>
+<h3><a href="https://www.reddit.com/r/vibecoding/comments/1yrvhbd/i_built_kanbanshift_from_jira_ticket_to_finished/">KanbanShift : du ticket Jira au code terminé avec Codex, Claude Code et Gemini CLI</a></h3>
+<p>KanbanShift est une application Kanban conçue pour fonctionner d&#x27;abord en local, qui aide à transformer des tickets Jira en code terminé avec Codex, Claude Code ou Gemini CLI. Elle accompagne chaque ticket dans la planification, l&#x27;implémentation, les tests et la révision, tout en laissant le contrôle des opérations Git. Les tickets Jira sont importés en lecture seule, chacun peut avoir son propre worktree ou sa propre branche Git, et l&#x27;utilisateur vérifie plans et modifications avant de valider. Elle fonctionne en local sous Windows.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/vibecoding/comments/1yrvfd2/patent_problems/">Problèmes de brevets : tout ce qu&#x27;il crée s&#x27;y heurte</a></h3>
+<p>L&#x27;auteur, qui dit en avoir assez au point de vouloir tout laisser tomber, explique que tout ce qu&#x27;il crée se heurte à des problèmes de brevets. Il a développé un outil de génération d&#x27;illustrations par IA avec des modèles graphiques pour un type précis de véhicule, calques et export vers l&#x27;impression, et travaille sur un concepteur de sets Lego par IA, en trois tailles.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/vibecoding/comments/1yrxhn6/i_built_a_3d_bonsai_app_with_claude_code_the/">Bonsaimere : un bonsaï 3D qui grandit en temps réel, développé avec Claude Code</a></h3>
+<p>Bonsaimere est un tout petit arbre en 3D qui grandit en temps réel pendant des mois, développé en Swift avec RealityKit et Metal, en environ 150 commits, et publié sur l&#x27;App Store. L&#x27;auteur attribue sa réussite à un fichier de tâches classées par priorité dans le dépôt, d&#x27;abord les bogues et pertes de données, puis les tests et l&#x27;accessibilité, enfin les finitions : Claude prenait la tâche en haut de la liste, la terminait et écrivait une ligne d&#x27;explication, avec une revue après quelques tâches.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/vibecoding/comments/1yry30z/once_you_realize_the_model_doesnt_know_what_its/">Les modèles ne savent pas vraiment de quoi ils sont capables</a></h3>
+<p>L&#x27;auteur note que même les modèles récents ne savent pas vraiment ce dont ils sont capables : plusieurs fois, un modèle a jugé une tâche extrêmement difficile, voire probablement impossible, avant de trouver une solution à force qu&#x27;il le pousse à creuser. Beaucoup de potentiel resterait inexploré, faute de temps ou de moyens, et beaucoup de gens abandonneraient dès que le modèle commence à galérer.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+</section>
+<section>
+<h2>Agents et IDE</h2>
+<article>
+<h3><a href="https://www.rowsurf.com/">RowSurf : un environnement GTM local avec Claude Code intégré</a></h3>
+<p>L&#x27;auteur construit la plupart de ses listes de prospection dans Claude ou Codex, mais travailler dans le terminal limitait sa capacité à relire les données ou à bâtir des flux. RowSurf place Claude Code à côté de la feuille de travail pour orchestrer les actions GTM en voyant les données se mettre à jour en temps réel. Les tables sont locales dans SQLite, sans compte nécessaire ; il présente l&#x27;outil comme une version entièrement locale de Clay.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+<article>
+<h3><a href="https://tools.imuxuan.com/agent-leak-scan/">Un scanner hors ligne en 10 secondes pour les secrets divulgués dans les journaux de Cursor et Claude Code</a></h3>
+<p>Cet outil scanne hors ligne en 10 secondes les journaux de Cursor et Claude Code à la recherche de secrets qui y auraient fuité.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+<article>
+<h3><a href="https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore/">Écrire des politiques Dogwood dans son agent de programmation pour Amazon Bedrock AgentCore</a></h3>
+<p>Ce projet permet de rédiger des politiques Dogwood dans un agent de programmation pour Amazon Bedrock AgentCore.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+<article>
+<h3><a href="https://schulz81.gumroad.com/l/claude-workflow-kit">Claude Code Workflow Kit : 10 commandes slash pour tout le cycle de développement</a></h3>
+<p>Claude Code Workflow Kit réunit 10 commandes slash couvrant l&#x27;ensemble du cycle de développement.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+<article>
+<h3><a href="https://www.pikachu.sh/">Pikachu.sh : un agent de programmation minuscule, rapide et économe en jetons</a></h3>
+<p>Pikachu.sh est un agent de programmation minuscule, rapide et économe en jetons.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+<article>
+<h3><a href="https://github.com/guigulaoshi/catbox">CatBox : construire son espace de travail IA local (Claude, Codex, Gemini)</a></h3>
+<p>CatBox permet de bâtir son propre espace de travail IA local avec Claude, Codex et Gemini.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/vibecoding/comments/1yrwvyk/im_planning_to_build_enterpriselevel_ai_apps/">Applications d&#x27;IA de niveau entreprise : qu&#x27;est-ce qui a marché pour votre agence ?</a></h3>
+<p>À la tête d&#x27;une agence de développement logiciel qui utilise Cursor et Bolt pour certains outils internes, l&#x27;auteur constate que les premières interfaces se montent vite mais que le reste est plus difficile à estimer sur les projets clients : connexion aux systèmes du client, gestion des autorisations, modifications après les tests. Il envisage Zite pour un projet client avec tableau de bord interne et processus de validation, et demande combien de travail sur mesure restait après.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/vibecoding/comments/1yrvvhk/i_used_codex_to_build_a_free_windows_app_that/">Une application Windows gratuite qui transforme le bouton central de la souris en menu de raccourcis</a></h3>
+<p>Créée avec Codex, cette application Windows gratuite transforme le bouton central de la souris en menu de raccourcis personnalisable.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+<article>
+<h3><a href="https://github.com/goran-devetak/TaskTrail">Un plugin Claude Code pour ceux qui regrettent de coder</a></h3>
+<p>Ce plugin pour Claude Code s&#x27;adresse à ceux qui regrettent de coder eux-mêmes.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+<article>
+<h3><a href="https://github.com/brstic/men">Donner à Claude Code une mémoire à long terme</a></h3>
+<p>L&#x27;auteur raconte comment il a doté Claude Code d&#x27;une mémoire à long terme.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+</section>
+<section>
+<h2>Pratiques</h2>
+<article>
+<h3><a href="https://news.ycombinator.com/item?id=51028081">Comment rester sain d&#x27;esprit face au codage agentique ?</a></h3>
+<p>L&#x27;auteur, qui se sentait ingénieur solide avant, explique que ne plus dormir sur les problèmes et passer trop peu de temps dessus, en travaillant par résumés et en posant des questions à l&#x27;IA, le perturbe. Il dit oublier ce qu&#x27;il faisait la veille, et demande quels mécanismes les autres ont trouvés pour garder leurs forces d&#x27;origine et un équilibre, sans se limiter à l&#x27;optimisation de la productivité.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+</section>
+<section>
+<h2>Divers</h2>
+<article>
+<h3><a href="https://www.reddit.com/r/vibecoding/comments/1yrx2mm/can_gemini_neon_really_be_trusted/">Peut-on vraiment faire confiance à Gemini Neon ?</a></h3>
+<p>Travaillant sur un micrologiciel personnalisé pour sa télévision, l&#x27;auteur comptait sur Models quand il atteindrait sa limite d&#x27;utilisation et a vu beaucoup d&#x27;éloges sur Neon, ses performances et ses benchmarks. Peu expérimenté en programmation, il reste perplexe devant la vitesse et l&#x27;assurance du modèle, et s&#x27;interroge sur la confiance à lui accorder.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/vibecoding/comments/1yru33d/my_project_to_remove_the_fences_around_chatgpt/">PCP (Pirate Context Protocol) : plus de 350 étoiles sur GitHub en une journée</a></h3>
+<p>L&#x27;auteur ne s&#x27;y attendait pas : son projet visant à supprimer les barrières artificielles entre LLM, MCP et autres a dépassé les 350 étoiles sur GitHub en une journée. PCP (Pirate Context Protocol) permet à chaque LLM d&#x27;utiliser un simple lien HTTPS pour se connecter à pratiquement n&#x27;importe quoi : d&#x27;autres LLM pour collaborer en temps réel, des MCP ou toute API intégrée. Fini, dit-il, les connecteurs obligatoires et les fournisseurs qui décident de ce que l&#x27;IA peut utiliser.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/vibecoding/comments/1yrvhox/best_way_to_efficiently_reset_claude_projects/">Comment réinitialiser efficacement des projets Claude ?</a></h3>
+<p>L&#x27;auteur utilise une structure Claude pour créer un jeu depuis quelques jours : un projet principal servant de chef de projet et d&#x27;intermédiaire avec lui, les autres bots s&#x27;occupant du développement, des ressources, des graphismes, de la révision du code, de la monétisation, du marketing et du concept art. Le projet principal établit des plans structurés et s&#x27;assure que chaque bot connaît son rôle avant le lancement. Il demande quelle est la bonne méthode pour réinitialiser ces projets.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/vibecoding/comments/1yru9xu/its_great_when_it_all_makes_sense/">Un module CSOC dans Kaya pour regrouper ses outils de sécurité</a></h3>
+<p>Voyant un CVE sortir presque toutes les heures, l&#x27;auteur développe un module de type CSOC dans Kaya. Il veut regrouper dans un espace facile à comprendre tous les systèmes qu&#x27;il utilise, avec des données venant de CVE.org, de PatchMon, de Graylog et peut-être d&#x27;autres sources, pour mieux connaître ses machines à la maison.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/vibecoding/comments/1yrvtrj/botrave_100/">botrave 1.0.0</a></h3>
+<p>botrave sort en version 1.0.0.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+<article>
+<h3><a href="https://smallcultfollowing.com/babysteps/blog/2026/12/22/bloom/">Bloom : un langage de design en cours pour le développement agentique</a></h3>
+<p>Bloom est un langage de design, encore en cours, pensé pour le développement agentique.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/vibecoding/comments/1yrw55l/spectrum_a_lightweight_icue_replacement_for_the/">Spectrum : une alternative légère à iCUE pour le Corsair HS80 RGB Wireless</a></h3>
+<p>Spectrum se présente comme une alternative légère à iCUE pour le casque Corsair HS80 RGB Wireless.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+</section>
+<section>
+<h2>En bref</h2>
+<ul class="breves">
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1yrx40r/do_you_work_on_a_long_project_across_multiple_ai/">Projet au long cours : plusieurs modèles d&#x27;IA ou un seul, et comment gérer le contexte ?</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1yrvx3f/i_sped_my_game_up_8x_so_bots_could_test_it_it/">J&#x27;ai accéléré mon jeu 8 fois pour que les bots le testent, et obtenu de mauvais chiffres</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1yrwbla/i_vibecoded_a_local_multiai_agent_hive_that_plays/">Une ruche locale d&#x27;agents multi-IA joue à RimWorld en autonomie et atteint 278 jours</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1yrzcmc/im_working_on_wild_harvest_online_a_harvest_moon/">Wild Harvest Online : un jeu de simulation de vie agricole et d&#x27;exploration avec extraction, inspiré de Harvest Moon</a> — Source : r/vibecoding</li>
+<li><a href="https://twitter.com/hoticc/status/2135187140397130235/photo/1">Des comptes ChatGPT Codex redirigés vers « GPT-6.2-Astra-degrade2-luna » (GPT 5.6 Luna)</a> — Source : r/vibecoding</li>
+<li><a href="https://codeosx.dev">Un agent de programmation de moins de 128 Ko en C89 pour n&#x27;importe quel Mac OS X 10.0</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1yru7vj/whilst_yall_were_making_modern_games_i_went_old/">Pendant que tout le monde faisait des jeux modernes, il est retourné à la vieille école</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1yrwtjx/a_free_photorealistic_3d_visit_of_londons_lost/">Une visite 3D gratuite et photoréaliste du Crystal Palace disparu de Londres, dans le navigateur</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1ys02ff/a_bit_late_for_the_festive_season_but_might_be/">Un peu tard pour les fêtes, mais ça pourrait intéresser quelqu&#x27;un</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1yrwupr/i_got_tired_of_explaining_to_ai_what_was_already/">Lassé d&#x27;expliquer à une IA ce qui était déjà à l&#x27;écran, il crée un petit outil pour macOS et obtient 60 téléchargements</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1yru5vv/i_vibecoded_a_realtime_1v1_wikipedia_race_4/">Un duel Wikipédia en temps réel : 4 choses qui ont planté en production</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1yrv4xi/i_vibecoded_an_opensource_voip_app_which_uses_tor/">Une appli VoIP open source qui passe par Tor ou s&#x27;auto-héberge, sans fournisseur ni inscription</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1yry03n/what_i_learned_from_building_three_browser_games/">Ce qu&#x27;il a appris en créant trois jeux sur navigateur avec l&#x27;IA</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1yrv9tz/working_on_a_fortnite_182_recomp_to_webgpu_and/">Un portage de Fortnite 1.8.2 vers WebGPU et Next en cours</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1yrvpih/i_had_astra_63_and_opus_56_work_together_to_build/">Astra 6.3 et Opus 5.6 font équipe pour créer un jeu de snowboard de zéro, avec leur propre moteur en C++ et Metal</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1yrzbn9/ambience_game/">Jeu d&#x27;ambiance</a> — Source : r/vibecoding</li>
+</ul>
+</section>]]></description>
+</item>
 <item>
 <title>Veille vibecoding — mardi 22 décembre 2026</title>
 <link>https://opware2000.github.io/veille/editions/vibecoding/2026-12-22.html</link>
