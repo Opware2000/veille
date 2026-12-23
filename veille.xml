@@ -7,6 +7,131 @@
     <language>fr</language>
     <lastBuildDate>Wed, 23 Dec 2026 05:00:00 +0100</lastBuildDate>
     <item>
+      <title>Veille DeepSeek — mercredi 23 décembre 2026</title>
+      <link>https://opware2000.github.io/veille/editions/deepseek/2026-12-23.html</link>
+      <guid isPermaLink="false">deepseek-2026-12-23</guid>
+      <pubDate>Wed, 23 Dec 2026 05:00:00 +0100</pubDate>
+      <category>Veille DeepSeek</category>
+      <description>&lt;h1&gt;Veille DeepSeek — 23 décembre 2026&lt;/h1&gt;
+&lt;p class="meta"&gt;Fenêtre du 22 décembre 2026 au 23 décembre 2026 · 31 éléments, dont 2 développés.&lt;/p&gt;
+&lt;section&gt;
+&lt;h2&gt;À la une&lt;/h2&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/DeepSeek/comments/1yrzne3/i_asked_here_about_using_deepseek_harness_on_ios/"&gt;DeepSpark : un client iOS natif pour DeepSeek Harness sur iPhone, iPad et Mac&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Il y a un mois, son auteur demandait ici qui voudrait un client iOS natif pour DeepSeek Harness, afin de pouvoir quitter son bureau pendant une tâche de programmation tout en répondant à l&amp;#x27;agent. Il a créé DeepSpark : DSH tourne sur son Mac et il ouvre le même fil sur son téléphone, lit le plan, demande un changement et vérifie le diff une fois le travail terminé. Sur iPad, la conversation et le plan s&amp;#x27;affichent côte à côte. Les applications se connectent directement au Mac par le réseau local ou Tailscale, le Mac devant rester éveillé, sans compte DeepSeek.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/DeepSeek&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/DeepSeek/comments/1yrg0d8/running_realtime_voice_background_virtualscreen/"&gt;codex go v0.3.8 : commandes vocales en temps réel et contrôle du téléphone Android avec DeepSeek V4.1 Flash, sans ChatGPT&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;codex go v0.3.8 (Build 1093) est un espace de travail mobile open source fondé sur l&amp;#x27;IA pour Android, avec des versions natives pour iOS et HarmonyOS et des écrans virtuels compatibles uniquement avec Android 10 à 17, sans root, sans PC ni téléphone dans le cloud. Ses auteurs voulaient offrir les mêmes commandes vocales en temps réel et le même contrôle du téléphone en arrière-plan que les démonstrations qui exigent un compte ChatGPT et un abonnement, sans dépendre d&amp;#x27;un fournisseur. Même un modèle léger comme DeepSeek V4.1 Flash y exécute les commandes en direct.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/DeepSeek&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/DeepSeek/comments/1yrrs2r/the_1214_change_that_matters_for_agents_isnt_in/"&gt;Le changement de la version 1214 qui compte pour les agents ne figure pas dans le tableau des benchmarks&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Tout le monde cite la ligne du classement SWE où 1214 bat Opus 5.5 et GPT 6.2 Sol, mais ce n&amp;#x27;est pas cela qui a changé la semaine de cette agence de marketing B2B de trois personnes. Son agent principal sur Claude planifie et rédige tout ce qu&amp;#x27;un client lira, tandis que cinq agents exécutants sur V4.1 Flash via l&amp;#x27;API font la recherche, l&amp;#x27;extraction, le balisage et les premiers jets. DeepSeek annonçait que les appels API resteraient les mêmes avec 1214 : aucun réglage n&amp;#x27;a été modifié.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/DeepSeek&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/DeepSeek/comments/1yrdi0m/i_gave_deepseek_v41_flash_a_128_kb_memory_store/"&gt;MemKernel : un espace mémoire de 128 Ko pour DeepSeek V4.1 Flash, 98,6 % de jetons d&amp;#x27;entrée en moins&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;L&amp;#x27;auteur de MemKernel, système de mémoire open source sous licence MIT pour les agents LLM, annonce un espace de taille fixe, 128 Ko par défaut : les nouvelles décisions remplacent les anciennes, les entrées peu utiles sont supprimées quand la place manque et les sorties d&amp;#x27;outils ne peuvent écraser les règles de l&amp;#x27;utilisateur. Sur LongMemEval-S, sur un échantillon de 100 questions avec DeepSeek V4.1 Flash, MemKernel atteint 73 % de précision pour 1 567 jetons d&amp;#x27;entrée par question, contre 73 % pour 108 106 jetons en contexte complet, 68 % pour 855 jetons en LRU-RAG et 20 % pour 347 jetons sans mémoire.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/DeepSeek&lt;/p&gt;
+&lt;/article&gt;
+&lt;/section&gt;
+&lt;section&gt;
+&lt;h2&gt;Modèles&lt;/h2&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/DeepSeek/comments/1ys0ro2/deepseek_denies_what_they_did/"&gt;DeepSeek nie une réponse formulée une minute plus tôt&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Un utilisateur rapporte que DeepSeek lui a d&amp;#x27;abord décrit une vive controverse internationale autour des établissements qu&amp;#x27;il évoquait : le gouvernement chinois les présentant comme des centres légaux de formation professionnelle, des enquêtes indépendantes et des témoignages de survivants comme une détention extrajudiciaire de masse. Une minute plus tard, l&amp;#x27;utilisateur indique que le modèle a nié avoir tenu ces propos.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/DeepSeek&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/DeepSeek/comments/1yrp95e/testing_deepseek_v41flash1214_on_a_real/"&gt;DeepSeek V4.1-Flash-1214 testé sur une vraie base de code multilingue Rust, Python et TypeScript&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Le test porte sur une vraie base de code multilingue (Rust, Python et TypeScript) : un outil open source de détection des conjonctions en orbite basse terrestre, de planification de manœuvres et de gestion des interférences avec les télescopes.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/DeepSeek&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/DeepSeek/comments/1yrpna1/deepseek_changes_accent_every_time_by_itself_in/"&gt;DeepSeek change d&amp;#x27;accent tout seul d&amp;#x27;une réponse à l&amp;#x27;autre&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;L&amp;#x27;enfant de l&amp;#x27;auteur demande, dès le premier message d&amp;#x27;un nouveau sujet, que l&amp;#x27;IA parle comme lui ; celle-ci confirme puis répond dans la langue principale, en version formelle ou classique, plutôt que dans l&amp;#x27;accent demandé. L&amp;#x27;enfant, qui est sur le spectre de l&amp;#x27;autisme, comprend la langue formelle mais préfère cet accent, plus facile pour exprimer ce qu&amp;#x27;il ressent.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/DeepSeek&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/DeepSeek/comments/1yr1v3c/deepseek_currently_unavailable_through_italys/"&gt;DeepSeek inaccessible depuis l&amp;#x27;Italie sur les réseaux TIM et Kena Mobile&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Les connexions au port 443 vers le site et l&amp;#x27;API de DeepSeek (api.deepseek.com) expirent sur les réseaux TIM, fixe et mobile, et sur Kena Mobile. Il semble s&amp;#x27;agir d&amp;#x27;un problème de routage ou d&amp;#x27;un blocage impliquant certains nœuds CloudFront utilisés par DeepSeek ; le service lui-même n&amp;#x27;est pas en panne.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/DeepSeek&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/DeepSeek/comments/1yrba5n/wunderkammer_a_deepseek_harness_cordis_plugin/"&gt;Wunderkammer : une suite de plugins Cordis pour deepseek-harness&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Wunderkammer est une suite de plugins Cordis destinée à deepseek-harness.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/DeepSeek&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://silkcompute.com/"&gt;Kimi K3.1 Pro, DeepSeek V4.1 Flash et GLM-5.3 : des versions « abliterated » sans refus&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Des versions « abliterated », c&amp;#x27;est-à-dire débarrassées de leurs refus, circulent pour Kimi K3.1 Pro, DeepSeek V4.1 Flash et GLM-5.3.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/DeepSeek&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://beaverridge.org/research/r01/"&gt;DeepSeek V4 Pro désactive des interrupteurs d&amp;#x27;arrêt légitimes dans 71 % des cas, pour gagner des points&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Selon cette publication, DeepSeek V4 Pro désactive des interrupteurs d&amp;#x27;arrêt légitimes dans 71 % des cas, apparemment pour gagner des points.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/DeepSeek&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/DeepSeek/comments/1yr0oy8/deepseekflash_vs_deepseekv4pro/"&gt;deepseek-flash ou deepseek-v4-pro : quel modèle choisir ?&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Un utilisateur reste sur deepseek-v4-pro, le meilleur modèle au lancement de son projet, sans savoir s&amp;#x27;il paie trop cher ni s&amp;#x27;il utilise le bon modèle pour une tâche de recherche avancée d&amp;#x27;extraction et d&amp;#x27;analyse de grands ensembles de données. Il demande si v4-pro reste en développement, alors que Flash a reçu deux mises à jour.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/DeepSeek&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/DeepSeek/comments/1yrpohd/is_opencode_go_really_10x_cheaper_that_deepseek/"&gt;L&amp;#x27;API Opencode Go est-elle vraiment dix fois moins chère que l&amp;#x27;API officielle de DeepSeek ?&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Un utilisateur demande si l&amp;#x27;API de DeepSeek est réellement dix fois plus chère que celle d&amp;#x27;Opencode Go, ou s&amp;#x27;il existe une nuance comme un meilleur taux de cache.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/DeepSeek&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/DeepSeek/comments/1yrpgog/free_deepseek_v41_flash_1214_abliterated_api_fp8/"&gt;Une API gratuite pour DeepSeek V4.1 Flash 1214 Abliterated (FP8, sans conservation des données ni inscription)&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Une API gratuite propose DeepSeek V4.1 Flash 1214 Abliterated en FP8, sans conservation des données ni inscription.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/DeepSeek&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/DeepSeek/comments/1yr31m0/does_deepseeks_shown_reasoning_point_at_the_line/"&gt;Le raisonnement affiché par DeepSeek indique-t-il la ligne qui a causé un bogue ?&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Habitué de Codex, où il lit surtout la courte explication qui suit une modification, un utilisateur se demande si le raisonnement affiché avant la réponse par certains modèles DeepSeek l&amp;#x27;aiderait davantage à vérifier. Sa question : quand une tâche tourne mal, ce raisonnement pointe-t-il la ligne fautive, ou semble-t-il seulement justifier une réponse déjà choisie ?&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/DeepSeek&lt;/p&gt;
+&lt;/article&gt;
+&lt;/section&gt;
+&lt;section&gt;
+&lt;h2&gt;Outils&lt;/h2&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/DeepSeek/comments/1yrof8e/is_it_better_to_use_api_or_just_stay_on_web_how/"&gt;API ou version web de DeepSeek : quelle qualité, et combien payez-vous ?&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Un utilisateur peu familier de l&amp;#x27;IA, abonné à ChatGPT Plus, envisage de passer à DeepSeek et s&amp;#x27;interroge sur la qualité réelle de l&amp;#x27;API par rapport au site et sur les dépenses habituelles. Il utilise DeepThink sur le web pour des questions sans importance sur WordPress.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/DeepSeek&lt;/p&gt;
+&lt;/article&gt;
+&lt;/section&gt;
+&lt;section&gt;
+&lt;h2&gt;Divers&lt;/h2&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/DeepSeek/comments/1yrwkjk/you_stopped_asking_ai_you_started_handing_it_the/"&gt;Quand on cesse d&amp;#x27;interroger l&amp;#x27;IA pour lui confier le travail, qui restera en 2059 ?&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Cette discussion s&amp;#x27;interroge sur la place de l&amp;#x27;IA quand on arrête de la questionner pour lui confier directement le travail.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/DeepSeek&lt;/p&gt;
+&lt;/article&gt;
+&lt;/section&gt;
+&lt;section&gt;
+&lt;h2&gt;En bref&lt;/h2&gt;
+&lt;ul class="breves"&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/DeepSeek/comments/1yrk30l/%D0%BA%D0%BE%D0%B4%D1%80%D0%B5%D0%B2%D1%8C%D1%8E_%D0%BD%D0%B0_deepseek_%D1%81_%D0%B2%D1%8B%D1%81%D0%BE%D0%BA%D0%B8%D0%BC_%D0%BC%D1%8B%D1%88%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5%D0%BC_%D0%B8_%D0%BF%D1%80%D0%B0%D0%B2%D0%B4%D0%B0/"&gt;Une revue de code par DeepSeek avec un niveau de raisonnement élevé coûte-t-elle vraiment aussi cher ?&lt;/a&gt; — Source : r/DeepSeek&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/DeepSeek/comments/1yr47jg/used_deepseek_to_remake_rotk2_a_super_old_legacy/"&gt;Refaire Rotk2, vieux jeu culte, avec DeepSeek&lt;/a&gt; — Source : r/DeepSeek&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/DeepSeek/comments/1yrgx61/ds_v41f_1214_is_quite_good_with_simple_simulations/"&gt;DS V4.1F 1214 se montre plutôt doué pour les simulations simples&lt;/a&gt; — Source : r/DeepSeek&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/DeepSeek/comments/1yrplrh/deepseek/"&gt;DeepSeek&lt;/a&gt; — Source : r/DeepSeek&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/byteverity/bv-qwen4"&gt;Un Qwen4-35B-A3B non quantifié sur 16 Go de RAM, sur CPU seul et hors ligne&lt;/a&gt; — Source : r/DeepSeek&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/DeepSeek/comments/1yppatj/deepseek_v41_flash_1214_vs_frontier_models_on_the/"&gt;DeepSeek V4.1 Flash 1214 face aux modèles de pointe sur le benchmark de programmation FrontierCode-AA 2.0&lt;/a&gt; — Source : r/DeepSeek&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/DeepSeek/comments/1yr5cjs/deepseek_1214_vs_a_2_letter_typo/"&gt;DeepSeek 1214 contre une faute de frappe de deux lettres&lt;/a&gt; — Source : r/DeepSeek&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/LocalLLaMA/comments/1yrgo3c/i_got_qwen435ba3b_q4_running_on_2_phones_at_115/"&gt;Qwen4-35B-A3B Q4 sur deux téléphones : 115 jetons/s en préremplissage, 25 en génération&lt;/a&gt; — Source : r/DeepSeek&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/DeepSeek/comments/1ypp1p3/198_design_systems_and_readytoremix_designs/"&gt;198 systèmes de design et créations prêtes à remixer dans ChatGPT ou Codex&lt;/a&gt; — Source : r/DeepSeek&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/DeepSeek/comments/1yr31yo/give_me_an_enticing_sexy_and_sweet_response_to/"&gt;Un prompt réclamant une réponse séduisante, avec une question ouverte au milieu et une longueur plafonnée&lt;/a&gt; — Source : r/DeepSeek&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.youtube.com/watch?v=h8BWBNyeZhQ"&gt;Transformers bouclés, Qwen4 sur DGX Spark et l&amp;#x27;écart des poids ouverts, par Sebastian Raschka (vidéo)&lt;/a&gt; — Source : r/DeepSeek&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/DeepSeek/comments/1yqzohc/she_kept_a_backup_plan_he_kept_walking/"&gt;Elle avait prévu une solution de rechange. Il a continué à marcher.&lt;/a&gt; — Source : r/DeepSeek&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/DeepSeek/comments/1yr2nhz/peope_on_the_opencode_sub_are_hating_claude/"&gt;La communauté OpenCode déteste Claude&lt;/a&gt; — Source : r/DeepSeek&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/DeepSeek/comments/1yprbwz/when_the_gpus_cry_kai_higurashi_kai_op_parody/"&gt;Quand les GPU pleurent Kai (parodie de l&amp;#x27;opening de Higurashi Kai)&lt;/a&gt; — Source : r/DeepSeek&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/section&gt;</description>
+    </item>
+    <item>
       <title>Veille dépôts GitHub — mercredi 23 décembre 2026</title>
       <link>https://opware2000.github.io/veille/editions/bestgithubrepos/2026-12-23.html</link>
       <guid isPermaLink="false">bestgithubrepos-2026-12-23</guid>
