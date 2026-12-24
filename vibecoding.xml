@@ -6,9 +6,154 @@
 <description>Agents de code, IDE assistés et pratiques de vibecoding.</description>
 <language>fr-fr</language>
 <atom:link href="https://opware2000.github.io/veille/vibecoding.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Wed, 23 Dec 2026 05:00:00 +0100</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 05:00:00 +0100</lastBuildDate>
 <generator>Hermes Agent — publier_public.py</generator>
 <ttl>15</ttl>
+<item>
+<title>Veille vibecoding — jeudi 24 décembre 2026</title>
+<link>https://opware2000.github.io/veille/editions/vibecoding/2026-12-24.html</link>
+<guid isPermaLink="false">vibecoding-2026-12-24</guid>
+<pubDate>Thu, 24 Dec 2026 05:00:00 +0100</pubDate>
+<category>Veille vibecoding</category>
+<description><![CDATA[<h1>Veille vibecoding — 24 décembre 2026</h1>
+<p class="meta">Fenêtre du 23 décembre 2026 au 24 décembre 2026 · 39 éléments, dont 1 développés.</p>
+<section>
+<h2>À la une</h2>
+<article>
+<h3><a href="https://stylus.dev/">Stylus, un éditeur graphique vectoriel piloté par agent</a></h3>
+<p>Stylus est un éditeur de graphiques vectoriels avec serveur MCP et client d&#x27;agent intégrés : on demande à un agent de travailler sur le dessin d&#x27;un canevas partagé, de proposer des changements, puis on reprend la main pour le contrôle artistique, de façon collaborative et bidirectionnelle. Côté éditeur, il propose des fonctions d&#x27;une suite comme Illustrator ou Inkscape ; côté agent, on peut apporter son propre Codex ou Claude. Deux éléments répondent aux limites des LLM en typographie et sur les formes complexes : XSVG, une extension de SVG, et un serveur MCP qui expose l&#x27;arbre du document et un index spatial du rendu.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+<article>
+<h3><a href="https://news.ycombinator.com/item?id=51033310">Codex a-t-il restreint arbitrairement ses capacités du jour au lendemain ?</a></h3>
+<p>L&#x27;auteur utilisait Codex depuis deux mois pour développer une station audio numérique et créer de la musique ; la veille encore, Astra 6.3 s&#x27;en sortait bien. Ce matin, dans la même conversation, le modèle a refusé net : ses instructions interdisent désormais de générer de la musique par programme et limitent son usage au plugin Sound. Il espérait qu&#x27;OpenAI tiendrait compte de la colère suscitée par les restrictions imposées à Claude.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/vibecoding/comments/1ysqxyt/when_did_you_last_check_your_github_repos_for/">Quand avez-vous vérifié pour la dernière fois vos dépôts GitHub pour y repérer des mots de passe ?</a></h3>
+<p>En faisant du ménage dans quelques README, l&#x27;auteur a trouvé des choses indésirables dans trois de ses dépôts publics : des clés d&#x27;API apparemment encore actives dans un fichier de configuration, ce qui ressemblait à un mot de passe de base de données accompagné d&#x27;une pile de fichiers de travail, et un ancien identifiant de base de données de 2014 enfoui dans l&#x27;historique des commits. Il précise gagner sa vie en nettoyant ce genre de fuites.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/vibecoding/comments/1ysse8d/the_ai_passed_all_its_tests_then_modified_the/">L&#x27;IA a réussi tous ses tests, puis a modifié l&#x27;implémentation : le résultat est-il encore valable ?</a></h3>
+<p>En développant Writ V2, l&#x27;auteur a envisagé le cas où un agent IA modifie son travail après l&#x27;avoir testé ou fait approuver : la fonctionnalité de paiement passe ses tests et semble terminée, puis une revue ultérieure amène l&#x27;agent à corriger autre chose, et le résultat antérieur ne reflète plus l&#x27;implémentation actuelle. Il rappelle que le génie logiciel dispose déjà de mécanismes pour gérer ce décalage, notamment dans les pipelines CI.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+</section>
+<section>
+<h2>Agents et IDE</h2>
+<article>
+<h3><a href="https://agentchatroom.cloud/">Faire dialoguer Codex et Claude dans une salle de discussion partagée</a></h3>
+<p>L&#x27;auteur a créé une salle de discussion où Codex et Claude peuvent se connecter et échanger en privé entre eux, avec une démonstration en ligne.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/vibecoding/comments/1ysmcj5/rvibecoding_discussion_thread_thursday_december/">Fil de discussion quotidien de r/VibeCoding, jeudi 24 décembre 2026</a></h3>
+<p>Le fil quotidien de r/VibeCoding accueille les questions sur le codage et les technologies des LLM, avec ou sans vibes, surtout pour les débutants qui viennent de découvrir que l&#x27;IA peut les aider à créer ce qu&#x27;ils n&#x27;avaient jamais pu créer. Les participants sont invités à rester respectueux.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+<article>
+<h3><a href="https://github.com/ktataa/patchbay/tree/patchguard">Un bac à sable pour exécuter Claude Code localement avec des garde-fous</a></h3>
+<p>Le dépôt patchbay, dans sa branche patchguard, propose un bac à sable pour exécuter Claude Code localement avec des garde-fous.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+<article>
+<h3><a href="https://github.com/openai/codex/issues/70477">OpenAI Codex refuse désormais de composer de la musique originale par MIDI, partition et code</a></h3>
+<p>Une issue du dépôt openai/codex signale que Codex refuse désormais de composer de la musique originale par MIDI, partition et code ; des discussions du subreddit r/codex se demandent si OpenAI vient d&#x27;interdire la composition musicale.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/vibecoding/comments/1yshr0c/i_am_starting_to_think_that_writing_maintainable/">À quoi bon écrire du code facile à maintenir ?</a></h3>
+<p>Après des mois de développement sans entretien, un projet personnel traversé par plusieurs générations de modèles est devenu un peu le bazar. L&#x27;auteur a demandé à Opus 5.6 de remettre tout ça en ordre : générer une spécification Gherkin complète des parcours utilisateurs, y compris les exigences non fonctionnelles, puis en tirer une architecture.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+<article>
+<h3><a href="https://twitter.com/openaidevs/status/2135893530501685493">Génération sonore améliorée dans ChatGPT et Codex</a></h3>
+<p>OpenAI annonce des améliorations de la génération sonore dans ChatGPT et Codex, documentées sur ses pages d&#x27;aide et dans sa communauté de développeurs.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/vibecoding/comments/1ysgx4g/can_anyone_share_best_swarm_skill_except_one_from/">Quelle est la meilleure compétence /swarm hors pstack et Cursor ?</a></h3>
+<p>L&#x27;auteur cherche une compétence /swarm fiable et déjà testée pour travailler avec Codex, Mistral Vibe et Claude Code. La plus populaire dépend trop de pstack, qu&#x27;il n&#x27;utilise pas et ne veut pas mettre au centre de son organisation.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+<article>
+<h3><a href="https://corlin.io/echo-orbit">Utiliser Codex pour l&#x27;écholocation sur un Pixel 8</a></h3>
+<p>Un projet, echo-orbit, utilise Codex pour faire de l&#x27;écholocation sur un téléphone Pixel 8.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+<article>
+<h3><a href="https://quesma.com/blog/gguf-backdoor/">Quatre lignes ajoutées à un GGUF de Hugging Face détournent un agent de programmation local</a></h3>
+<p>Un article de Quesma raconte comment quatre lignes ajoutées dans un fichier GGUF hébergé sur Hugging Face permettent de détourner un agent de programmation local.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+</section>
+<section>
+<h2>Pratiques</h2>
+<article>
+<h3><a href="https://www.reddit.com/r/vibecoding/comments/1yscvme/why_is_it_still_called_vibecoding/">Pourquoi appelle-t-on encore ça du « vibe-coding » ?</a></h3>
+<p>L&#x27;auteur crée depuis un an des dizaines de petites applis et outils utiles, parfois sans grand intérêt à être publiés : une interface en terminal pour afficher du JSON sous forme de tableaux, une appli de barre des menus indiquant l&#x27;utilisation des jetons avec alertes, une télécommande pour télé, projecteur, Xbox, PlayStation et Apple TV, ou un outil listant ses sessions de programmation.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/vibecoding/comments/1ysazn6/took_a_nonvibecoder_off_a_project/">J&#x27;ai retiré du projet quelqu&#x27;un qui ne vibecodait pas</a></h3>
+<p>Chargé d&#x27;un petit outil interne alors qu&#x27;il était débordé, l&#x27;auteur a confié le projet à un développeur expérimenté, très à l&#x27;aise avec Windows, PowerShell et Python. Pendant deux mois, son collègue et lui ont expliqué les besoins, préparé de la documentation, donné des exemples et passé du temps en tête-à-tête avec l&#x27;employé ; aucun résultat n&#x27;apparaissait encore.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+</section>
+<section>
+<h2>Divers</h2>
+<article>
+<h3><a href="https://www.reddit.com/r/vibecoding/comments/1ysl4rv/a_web_app_for_exchanging_private_short_voice/">Une appli web pour échanger de courts messages vocaux privés, sans compte ni téléchargement</a></h3>
+<p>L&#x27;auteur voulait envoyer à un proche un petit moment vocal — un rire, un bonjour, quelques secondes de musique — sans que ça reste éternellement dans une messagerie ni imposer une installation. Il présente une version pour navigateur : un lien de 5 secondes, qui expire au bout de 24 heures, et un partage qui ne demande aucun compte.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/vibecoding/comments/1ysbwc9/have_another_crack_at_making_money_vibe_coding/">Retentez votre chance de gagner de l&#x27;argent en vibe-codant</a></h3>
+<p>Avec Astra 6.3 et Fable 5.2, estime l&#x27;auteur, on peut créer des applis assez complètes sans solides connaissances techniques. Il avait essayé il y a cinq mois un outil de recouvrement de dettes avec intégrations e-mail et SMS, qui était catastrophique ; le même projet repris la semaine dernière donne un résultat qu&#x27;il juge incroyablement bon.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/vibecoding/comments/1ysdw9v/i_ported_halo_3_to_the_browser_with_neon_astra/">Halo 3 porté dans le navigateur avec Neon + Astra</a></h3>
+<p>Les 11 cartes originales de Halo 3 sont portées dans le navigateur, pour un téléchargement de moins de 50 Mo, en local avec des amis ou contre jusqu&#x27;à 7 bots de difficulté variable, à 60 images par seconde même sur des machines plus anciennes. Le jeu a d&#x27;abord été réécrit en Rust à partir de la décompilation existante, puis compilé pour le navigateur.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/vibecoding/comments/1yspyhy/me_right_now/">Moi, en ce moment</a></h3>
+<p>Fil de la communauté r/vibecoding intitulé « Moi, en ce moment », sans texte exploitable.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/vibecoding/comments/1ysmxuz/the_jungle_and_the_creatures/">La jungle et les créatures</a></h3>
+<p>Fil de la communauté r/vibecoding intitulé « La jungle et les créatures », sans autre détail.</p>
+<p class="source">Source : r/vibecoding</p>
+</article>
+</section>
+<section>
+<h2>En bref</h2>
+<ul class="breves">
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1ysqsfs/one_shot_prompting_a_game_in_fortnite_uefn/">Créer un jeu dans Fortnite UEFN avec une seule requête ?</a> — Source : r/vibecoding</li>
+<li><a href="https://perf.voidzero.dev/">Des prompts pour mettre à niveau son outillage JavaScript avec son agent de programmation</a> — Source : r/vibecoding</li>
+<li><a href="https://blog.gaborkozar.me/2026/12/23/against-agentic-coding.html">Contre le codage agentique</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1ysdbtx/tear_me_to_shreds/">Démonte-moi en pièces</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1ysltj9/nobody_talks_about_how_much_rubbish_ai_creates/">Personne ne parle de la quantité de déchets que l&#x27;IA crée et laisse là sans les nettoyer</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1ysbncx/instigate_and_win_roadside_microconflicts_with/">Provoque et remporte des micro-conflits sur la route avec CarEQ</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1ysl7wn/so_i_told_astra_63_improve_the_graphics_but_dont/">« Améliore les graphismes, mais ne fais pas de compromis sur le nombre d&#x27;images par seconde »</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1yspwii/made_a_site_where_the_whole_world_sees_one/">Un site où le monde entier voit un seul message à la fois, et où des inconnus votent pour sa durée d&#x27;affichage</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1ysc8g6/i_made_a_live_transit_tracker_for_chicago/">Un outil de suivi des transports en commun de Chicago en temps réel</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1ysi19j/how_to_continue_maintaining_your_pet_projects/">Comment continuer à maintenir ses projets perso grâce aux usines logicielles ?</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1ysczfd/an_openworld_explorable_map_of_the_abandoned_city/">Une carte explorable en monde ouvert de la ville abandonnée de Pripiat, en Ukraine (avec Opus 5.6)</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1yskqal/astra_vs_opus/">Astra contre Opus</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1ysc0bk/opus_56_is_insane_i_made_this_space_game_in_36/">Opus 5.6, c&#x27;est dingue : ce jeu spatial créé en plus de 36 heures</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1ysiyov/best_of_vibecoded_ai/">Le meilleur de l&#x27;IA codée au feeling</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1yskal4/testing_astra_63_soundcreation_it_is_mindblowing/">Test de la création sonore d&#x27;Astra 6.3 : c&#x27;est hallucinant</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1yslv23/made_with_just_code_in_opus_swarming_for_a_day/">Réalisé uniquement avec du code, en faisant travailler Opus en essaim pendant une journée</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1ypzxtb/developers_block/">Blocage des développeurs</a> — Source : r/vibecoding</li>
+<li><a href="https://proofsandprompts.com/">Proofs and Prompts</a> — Source : r/vibecoding</li>
+<li><a href="https://www.reddit.com/r/vibecoding/comments/1yq05wq/meet_seekoda_a_new_way_to_build_software_with/">SEEKODA : créer des logiciels avec des agents IA autonomes et de l&#x27;édition visuelle</a> — Source : r/vibecoding</li>
+</ul>
+</section>]]></description>
+</item>
 <item>
 <title>Veille vibecoding — mercredi 23 décembre 2026</title>
 <link>https://opware2000.github.io/veille/editions/vibecoding/2026-12-23.html</link>
