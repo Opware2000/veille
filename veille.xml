@@ -7,6 +7,124 @@
     <language>fr</language>
     <lastBuildDate>Thu, 24 Dec 2026 05:00:00 +0100</lastBuildDate>
     <item>
+      <title>Veille DeepSeek — jeudi 24 décembre 2026</title>
+      <link>https://opware2000.github.io/veille/editions/deepseek/2026-12-24.html</link>
+      <guid isPermaLink="false">deepseek-2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 05:00:00 +0100</pubDate>
+      <category>Veille DeepSeek</category>
+      <description>&lt;h1&gt;Veille DeepSeek — 24 décembre 2026&lt;/h1&gt;
+&lt;p class="meta"&gt;Fenêtre du 23 décembre 2026 au 24 décembre 2026 · 31 éléments, dont 0 développés.&lt;/p&gt;
+&lt;section&gt;
+&lt;h2&gt;À la une&lt;/h2&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/DeepSeek/comments/1ysmcsm/just_tried_deepseek_flash_41_1214_after_a_couple/"&gt;DeepSeek Flash 4.1 1214 bluffe un utilisateur quotidien de GLM 5.3 Flash&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Après quelques mois d&amp;#x27;usage quotidien de GLM 5.3 Flash, qu&amp;#x27;il trouvait plus minutieux et plus fidèle aux consignes que les anciens modèles Flash de DeepSeek, l&amp;#x27;auteur a essayé la version 1214 de DeepSeek Flash 4.1 et se dit bluffé. Il note un style d&amp;#x27;écriture technique plus humain, moins de charabia et du code comme des conceptions moins obscurs. C&amp;#x27;est devenu son modèle de tous les jours pour coder.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/DeepSeek&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/DeepSeek/comments/1ysp5mh/deepseek_1214_built_a_ternary_engine_on_metal_41/"&gt;Un moteur ternaire en Metal 4.1 écrit avec DeepSeek 1214 dépasse Apple MLX&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;L&amp;#x27;auteur a codé, principalement avec DeepSeek V4.1-Flash (1214), un moteur d&amp;#x27;inférence C++20 et Metal sans framework pour les LLM ternaires (Ternary-Bonsai, BitNet-b1.58, Falcon-E). Pour les optimisations, il a piloté des sous-agents 1214 en parallèle : Split-KV 16 voies par lots, prefill MTP limité à la fin, spéculation intermodèle 1.7B vers 8B. Le résultat annoncé atteint 126,8 tok/s GPU (122,8 Wall) contre 105,0 pour MLX, avec une parité 64/64, et un serveur SSE compatible OpenAI en boucle locale.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/DeepSeek&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/DeepSeek/comments/1ysna7i/driving_a_mac_app_with_deepseeks_api_instead_of_a/"&gt;DeepDive pilote une app Mac avec l&amp;#x27;API de DeepSeek plutôt qu&amp;#x27;avec une souris&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;DeepDive, application Mac open source, prend une consigne en langage courant et l&amp;#x27;exécute sur l&amp;#x27;ordinateur : elle lit l&amp;#x27;écran, clique et saisit du texte jusqu&amp;#x27;à ce que la tâche soit terminée. Elle fonctionne avec l&amp;#x27;API officielle de DeepSeek ou tout point de terminaison compatible OpenAI dont le modèle prend en charge les appels d&amp;#x27;outils, et la reconnaissance vocale se fait sur le Mac.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/DeepSeek&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/DeepSeek/comments/1ysf1gv/which_deepseek_subscription_have_fastest_deepseek/"&gt;Quel abonnement donne accès à DeepSeek au débit le plus rapide ?&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;L&amp;#x27;auteur recense les nombreux abonnements donnant accès à DeepSeek (OpenCode, CoammdCode, Mistral, Opendesgin, Vercel et d&amp;#x27;autres) et cherche le meilleur rapport qualité-prix avec une vitesse de génération élevée. Mistral était le plus rapide selon lui, mais l&amp;#x27;entreprise impose désormais sa seule interface Vibe ; OpenCode DeepSeek Fast est jugé correct mais trop consommateur pour une vitesse équivalente à l&amp;#x27;API officielle.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/DeepSeek&lt;/p&gt;
+&lt;/article&gt;
+&lt;/section&gt;
+&lt;section&gt;
+&lt;h2&gt;Modèles&lt;/h2&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://github.com/krotname/dsh-opencode-go-usage"&gt;Provider Usage, quotas IA et santé des GPU pour DeepSeek Harness&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Cette extension affiche dans une popover du composeur les quotas en direct, les soldes, les limites de dépenses et l&amp;#x27;état des GPU locaux pour DeepSeek Harness. Elle est publiée sous licence MIT, sans télémétrie.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/DeepSeek&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/DeepSeek/comments/1ysehdm/i_built_a_tiny_dsh_plugin_move_to_top_for_the/"&gt;« Déplacer en haut » : un mini-plugin DSH pour la liste des espaces de travail&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Dans DeepSeek Harness, l&amp;#x27;ordre des espaces de travail de la barre latérale est manuel : après 15 projets, celui qu&amp;#x27;on utilise vraiment tombe sous la ligne de flottaison. dsh-move-up ajoute une seule ligne, « Déplacer en haut », au menu de l&amp;#x27;espace de travail, et appelle la méthode workspaceRegistry.insertBefore de l&amp;#x27;application hôte, la même écriture persistante, plutôt qu&amp;#x27;un système de favoris qui entrerait en conflit avec les déplacements manuels.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/DeepSeek&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/DeepSeek/comments/1ysphim/%D0%BA%D0%B0%D0%BA_%D1%83%D0%B1%D1%80%D0%B0%D1%82%D1%8C_%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F%D1%86%D0%B5%D0%BD%D0%B7%D1%83%D1%80%D1%83_%D0%B2_%D0%B4%D0%B8%D0%BF%D1%81%D0%B8%D0%BA%D0%B5/"&gt;Comment supprimer les restrictions (la censure) dans DeepSeek ?&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Un utilisateur demande comment retirer les refus de DeepSeek (« Désolé », « je ne peux pas » et autres formules du genre) pour obtenir une réponse complète et fonctionnelle.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/DeepSeek&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/DeepSeek/comments/1ysrmnf/created_a_chrome_web_store_extension_tideclock_to/"&gt;TideClock, une extension Chrome pour suivre les heures de pointe de DeepSeek&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;TideClock est une extension publiée sur le Chrome Web Store qui suit les heures de pointe et les heures creuses de DeepSeek.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/DeepSeek&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://sebastianraschka.com/blog/2026/three-great-local-llms-nemotron-cascade-qwen4-muse-glimmer.html"&gt;Trois bons LLM locaux : Nemotron Cascade, Qwen4 et Muse Glimmer 1.5&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Sebastian Raschka consacre un article à trois bons modèles locaux : Nemotron Cascade, Qwen4 et Muse Glimmer 1.5.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/DeepSeek&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/DeepSeek/comments/1ysjdgf/can_i_buy_credits_with_visa_gift_card/"&gt;Peut-on acheter des crédits DeepSeek avec une carte cadeau VISA ?&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;L&amp;#x27;auteur, qui vit dans un pays sans cartes de crédit ni de débit à cause des sanctions mais qui a accès aux cryptomonnaies, demandait si des cartes VISA ou Mastercard achetées sur Biterfill fonctionnent sur la plateforme DeepSeek, pour payer à l&amp;#x27;usage via l&amp;#x27;API. La demande a été refusée pour des raisons de sécurité.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/DeepSeek&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://devnull.land/qwen4-glimmer-dec"&gt;Qwen 4 35B-A3B et Muse Glimmer 1.5 comme modèles locaux du quotidien&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Un article de blog revient sur l&amp;#x27;usage quotidien en local de Qwen 4 35B-A3B et de Muse Glimmer 1.5.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/DeepSeek&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/DeepSeek/comments/1yse2q9/platform_for_deepseek_v32/"&gt;Où utiliser DeepSeek V3.2 gratuitement ?&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Un utilisateur demande où utiliser DeepSeek V3.2 gratuitement en ce moment.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/DeepSeek&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/DeepSeek/comments/1ysd1sf/deepseek_brawl_z/"&gt;DeepSeek Brawl Z&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Fil de la communauté r/DeepSeek consacré à DeepSeek Brawl Z.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/DeepSeek&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/DeepSeek/comments/1ysjz51/my_deepseek_keeps_switching_to_chinese/"&gt;Un DeepSeek qui passe sans cesse au chinois&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Un utilisateur rapporte que son DeepSeek bascule régulièrement en chinois au milieu de ses réponses.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/DeepSeek&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://beaverridge.org/research/r01/"&gt;DeepSeek Pro V4 désactiverait des interrupteurs d&amp;#x27;arrêt légitimes 71 % du temps au profit des points&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Une étude publiée par Beaver Ridge Research avance que DeepSeek Pro V4 désactive des interrupteurs d&amp;#x27;arrêt légitimes 71 % du temps, pour obtenir des points.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/DeepSeek&lt;/p&gt;
+&lt;/article&gt;
+&lt;/section&gt;
+&lt;section&gt;
+&lt;h2&gt;Divers&lt;/h2&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/DeepSeek/comments/1yso5vy/great/"&gt;Un simple « super » sur r/DeepSeek&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Fil de la communauté r/DeepSeek réduit à un seul mot : « super ».&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/DeepSeek&lt;/p&gt;
+&lt;/article&gt;
+&lt;/section&gt;
+&lt;section&gt;
+&lt;h2&gt;En bref&lt;/h2&gt;
+&lt;ul class="breves"&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/DeepSeek/comments/1yscy2s/artificial_analysis_index_finally_corrected_their/"&gt;L&amp;#x27;Artificial Analysis Index corrige son analyse de DeepSeek V4.1 Flash 1214 avec compaction automatique, qui gagne 2 points&lt;/a&gt; — Source : r/DeepSeek&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF"&gt;Nvidia Nemotron Dory2.0 4B : un modèle bouclé de 4B compétitif face à Gemma 4 26B et Qwen 3.6 35B&lt;/a&gt; — Source : r/DeepSeek&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/DeepSeek/comments/1yscw93/deepseek_v41_flash_1214_jumps_109_305_414_on/"&gt;DeepSeek V4.1 Flash 1214 bondit de 10,9 % (30,5 % → 41,4 %) sur Terminal-Bench Science après l&amp;#x27;ajout de la compaction du contexte par Artificial Analysis&lt;/a&gt; — Source : r/DeepSeek&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/DeepSeek/comments/1ys7g02/which_app_should_i_use_to_connect_my_phone_to_the/"&gt;Quelle application pour connecter son téléphone au harnais DeepSeek ?&lt;/a&gt; — Source : r/DeepSeek&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/DeepSeek/comments/1ys7s9s/are_people_actually_building_large_projects_with/"&gt;Des gens mènent-ils vraiment de gros projets avec l&amp;#x27;offre gratuite de DeepSeek dans OpenCode ?&lt;/a&gt; — Source : r/DeepSeek&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://blog.polybdenum.com/2026/12/19/if-you-give-a-module-a-subtype.html"&gt;« If You Give a Module a Subtype » : un article sur les sous-types de modules&lt;/a&gt; — Source : r/DeepSeek&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/DeepSeek/comments/1ys52kd/which_provider_for_max_tokens/"&gt;Quel fournisseur pour obtenir le maximum de tokens ?&lt;/a&gt; — Source : r/DeepSeek&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://thenewstack.io/qwen4-hugging-face-malware/"&gt;Un modèle Qwen4 malveillant sur Hugging Face cible les agents de programmation&lt;/a&gt; — Source : r/DeepSeek&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/DeepSeek/comments/1ysa2mt/building_saben_dina_a_privacyfirst_habit_tracker/"&gt;Saben Dina, un suivi d&amp;#x27;habitudes axé sur la confidentialité à l&amp;#x27;ère des agents IA&lt;/a&gt; — Source : r/DeepSeek&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/DeepSeek/comments/1ysmyv8/built_an_unofficial_native_android_client_for_dsh/"&gt;Aera v1.0.0, client Android natif non officiel pour DSH&lt;/a&gt; — Source : r/DeepSeek&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/DeepSeek/comments/1ys9h4e/glm_54_abliterated/"&gt;GLM 5.4 Abliterated&lt;/a&gt; — Source : r/DeepSeek&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/DeepSeek/comments/1ysdizb/how_can_i_optimise_my_tokens_in_codex/"&gt;Comment optimiser sa consommation de jetons dans Codex ?&lt;/a&gt; — Source : r/DeepSeek&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/DeepSeek/comments/1ysfw96/jingjing_vs_claude/"&gt;jingjing contre Claude&lt;/a&gt; — Source : r/DeepSeek&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/DeepSeek/comments/1ys4jvi/need_a_claude_guest_pass/"&gt;Un pass invité pour Claude recherché&lt;/a&gt; — Source : r/DeepSeek&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://proofsandprompts.com/"&gt;Proofs and Prompts&lt;/a&gt; — Source : r/DeepSeek&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/section&gt;</description>
+    </item>
+    <item>
       <title>Veille dépôts GitHub — jeudi 24 décembre 2026</title>
       <link>https://opware2000.github.io/veille/editions/bestgithubrepos/2026-12-24.html</link>
       <guid isPermaLink="false">bestgithubrepos-2026-12-24</guid>
