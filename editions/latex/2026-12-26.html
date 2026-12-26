@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Veille LaTeX — 26 décembre 2026</title>
+<style>
+body{max-width:46rem;margin:2rem auto;padding:0 1rem;font:1.05rem/1.6 system-ui,-apple-system,sans-serif;color:#222}
+h1{font-size:1.8rem;line-height:1.2;margin-bottom:.3rem}
+.meta{color:#666;font-size:.9rem}
+h2{margin-top:2.2rem;border-bottom:1px solid #ddd;padding-bottom:.3rem}
+h3{font-size:1.15rem;margin-bottom:.2rem}
+article{margin:1.3rem 0}
+.source{color:#666;font-size:.85rem;font-style:italic;margin-top:.3rem}
+ul.breves li{margin:.25rem 0}
+a{color:#0b57d0;text-decoration:none}
+a:hover{text-decoration:underline}
+</style>
+</head>
+<body>
+<h1>Veille LaTeX — 26 décembre 2026</h1>
+<p class="meta">Fenêtre du 24 décembre 2026 au 26 décembre 2026 · 28 éléments, dont 2 développés.</p>
+<section>
+<h2>À la une</h2>
+<article>
+<h3><a href="https://tex.stackexchange.com/questions/771677/how-should-a-latex-package-provide-latexmk-integration-that-requires-external-co">Comment un paquet LaTeX doit-il fournir une intégration latexmk exigeant des outils externes ?</a></h3>
+<p>L&#x27;auteur développe un paquet LaTeX aussi autonome que possible, dont la compilation demande à latexmk d&#x27;exécuter des étapes supplémentaires reposant sur des outils en ligne de commande que l&#x27;utilisateur doit installer. Il veut activer cette intégration dans les projets concernés sans toucher à la configuration globale de latexmk, et signaler clairement quand un outil requis manque. Sa piste : distribuer l&#x27;assistant avec le paquet dans la distribution TeX, puis un petit fichier .latexmkrc local au projet le localise avec kpsewhich et le charge avec require.</p>
+<p class="source">Source : TeX StackExchange</p>
+</article>
+<article>
+<h3><a href="https://tex.stackexchange.com/questions/771678/how-should-external-pdf-dependencies-be-fetched-before-the-first-latex-run">Comment récupérer des PDF externes avant la première compilation LaTeX ?</a></h3>
+<p>Le document inclut des PDF récupérés à des URL distantes, dont la liste est connue avant compilation, et l&#x27;auteur veut qu&#x27;un dépôt frais soit compilable avec ces PDF déjà présents, sans que TeX aille les chercher lui-même. Sa solution envisagée : un manifeste des URL et des noms de fichiers locaux, un script qui télécharge avant d&#x27;appeler latexmk, avec vérification des sommes de contrôle et cache local, le réseau restant hors de TeX sans recours à shell-escape. La question demande s&#x27;il existe des flux TeX ou latexmk établis pour préparer ces dépendances avant la première passe.</p>
+<p class="source">Source : TeX StackExchange</p>
+</article>
+<article>
+<h3><a href="https://forum.typst.app/t/consecutive-page-numbering-initialed-footer-blocks-and-locked-margins-across-multi-meeting-corporate-minute-books-in-typst/10408">Pagination continue, blocs de paraphe et marges fixes pour des registres de procès-verbaux en Typst</a></h3>
+<p>Une équipe prépare des registres de gouvernance d&#x27;entreprises indiennes où le format statutaire impose une pagination continue sur tout l&#x27;exercice, des en-têtes portant la société et le numéro de séance, et une case de paraphe du président en pied de chaque page. La question porte notamment sur la reprise du compteur de pages d&#x27;un fichier de séance .typ au suivant.</p>
+<p class="source">Source : Forum Typst</p>
+</article>
+<article>
+<h3><a href="https://www.ctan.org/ctan-ann/id/53e1870d2d13933b@hogwart">Nouveau sur CTAN : semcat</a></h3>
+<p>semcat, version 0.3.0 sous licence LPPL 1.3c, propose un balisage par catégories sémantiques : chaque passage reçoit une catégorie nommée et visuellement distincte, comme « required », « supplementary » ou « background ». Les catégories peuvent marquer un court passage en ligne, un développement sur plusieurs paragraphes et pages, ou une explication flottante hors du flux, avec en plus des annotations par QR code.</p>
+<p class="source">Source : CTAN</p>
+</article>
+</section>
+<section>
+<h2>LaTeX</h2>
+<article>
+<h3><a href="https://www.ctan.org/ctan-ann/id/53e186e66fcd3473@hogwart">Nouveau sur CTAN : osgmodes</a></h3>
+<p>osgmodes, version 0.6.0, apporte des modes de document portables pour LaTeX : une seule source produit présentations, polycopiés, scripts et autres variantes. Il transpose à des classes LaTeX ordinaires la sélection de mode de Beamer et ltx-talk, avec des modes définis par le projet et des modes parents partagés.</p>
+<p class="source">Source : CTAN</p>
+</article>
+<article>
+<h3><a href="https://www.ctan.org/ctan-ann/id/53e186f928943a9e@hogwart">Nouveau sur CTAN : lttalk-themeengine</a></h3>
+<p>lttalk-themeengine, version 0.6.0, est un moteur de thème pour la classe de présentation ltx-talk. Il sépare mises en page, couleurs et polices afin que des styles complets se choisissent et se combinent sans lier le contenu à un thème visuel.</p>
+<p class="source">Source : CTAN</p>
+</article>
+<article>
+<h3><a href="https://www.ctan.org/ctan-ann/id/53e1870f831ef8db@hogwart">Nouveau sur CTAN : osgdoc</a></h3>
+<p>osgdoc, version 0.6.0, est une classe et un paquet LuaLaTeX pour documenter du code TeX et Lua. C&#x27;est une fine enveloppe autour de la classe cnltx-doc, complétée de macros pour la documentation automatique du code source.</p>
+<p class="source">Source : CTAN</p>
+</article>
+<article>
+<h3><a href="https://www.ctan.org/ctan-ann/id/53e186ebc4df5c45@hogwart">Nouveau sur CTAN : tagpax</a></h3>
+<p>tagpax, version 0.9.0, importe des PDF balisés complets dans un nouveau PDF balisé en reconstruisant leur structure logique. Il sert à assembler des contributions produites séparément sans réduire leurs pages à des images inaccessibles.</p>
+<p class="source">Source : CTAN</p>
+</article>
+<article>
+<h3><a href="https://www.ctan.org/ctan-ann/id/53e186f26ad2ebbb@hogwart">Nouveau sur CTAN : langselect</a></h3>
+<p>langselect, version 1.2.0, permet de maintenir deux ou trois versions linguistiques d&#x27;un document dans une seule source LaTeX : les passages communs restent partagés, les textes dépendant de la langue sont choisis selon la sortie demandée. Les éléments indépendants de la langue, formules ou références, ne s&#x27;écrivent qu&#x27;une fois.</p>
+<p class="source">Source : CTAN</p>
+</article>
+<article>
+<h3><a href="https://www.ctan.org/ctan-ann/id/53e186f40b25835a@hogwart">Nouveau sur CTAN : osgstyler</a></h3>
+<p>osgstyler, version 0.3.0, fournit des styles LaTeX réutilisables fondés sur des gabarits, avec palettes, rôles et décorations. Il garde les choix sémantiques du code document indépendants des polices, couleurs, mesures et décorations retenues par le thème visuel.</p>
+<p class="source">Source : CTAN</p>
+</article>
+<article>
+<h3><a href="https://www.ctan.org/ctan-ann/id/53e1870803854760@hogwart">Nouveau sur CTAN : osglistings</a></h3>
+<p>osglistings, version 0.2.0, est une interface de listing de code fondée sur minted pour LuaLaTeX, avec styles et annotations paramétrables par thème. Elle unifie le code en ligne et les fichiers externes, avec des styles adaptés aux listes simples, aux feuilles de code imprimées et aux fenêtres d&#x27;éditeur.</p>
+<p class="source">Source : CTAN</p>
+</article>
+<article>
+<h3><a href="https://www.ctan.org/ctan-ann/id/53e186e05c82298e@hogwart">Mise à jour CTAN : OSG Lecture</a></h3>
+<p>OSG Lecture, daté du 2026-12-21, produit depuis une seule source diapositives, script et PDF balisé. Cette mise à jour restructure le paquetage et en sort des composants autonomes, dont ansiterm et langselect.</p>
+<p class="source">Source : CTAN</p>
+</article>
+<article>
+<h3><a href="https://www.ctan.org/ctan-ann/id/53e186f0f776e8d8@hogwart">Nouveau sur CTAN : tagdirtree</a></h3>
+<p>tagdirtree, version 0.2.0, compose des arborescences de répertoires accessibles sous forme de listes imbriquées que l&#x27;on peut étiqueter. Contrairement aux paquets qui dessinent toute l&#x27;arborescence en image, il représente la hiérarchie comme une liste de texte lisible, l&#x27;indentation et les icônes venant en complément.</p>
+<p class="source">Source : CTAN</p>
+</article>
+<article>
+<h3><a href="https://www.ctan.org/ctan-ann/id/53e186fedb5059b9@hogwart">Nouveau sur CTAN : lttalk-theme-tuc-2019</a></h3>
+<p>lttalk-theme-tuc-2019, version 0.6.0, offre un thème de présentation non officiel de la TU Chemnitz pour la classe ltx-talk, construit sur lttalk-themeengine.</p>
+<p class="source">Source : CTAN</p>
+</article>
+<article>
+<h3><a href="https://www.ctan.org/ctan-ann/id/53e18703bfb13112@hogwart">Nouveau sur CTAN : ansiterm</a></h3>
+<p>ansiterm, version 0.3.0, compose des fenêtres de terminal et des transcriptions de shell reproductibles dans les documents LuaLaTeX. Il comprend le style ANSI courant et les séquences de contrôle du terminal, pour que la sortie capturée garde son aspect d&#x27;origine dans les supports de cours et les manuels.</p>
+<p class="source">Source : CTAN</p>
+</article>
+<article>
+<h3><a href="https://tex.stackexchange.com/questions/771663/is-there-a-better-way-to-draw-the-kerr-blackhole-diagram">Existe-t-il une meilleure façon de dessiner le schéma du trou noir de Kerr ?</a></h3>
+<p>L&#x27;auteur d&#x27;un schéma de trou noir de Kerr demande une palette de couleurs plus convaincante et un code plus court, ainsi qu&#x27;une autre écriture possible du plan en 3D. Il cherche aussi à remplir la plus grande ellipse extérieure sans les autres.</p>
+<p class="source">Source : TeX StackExchange</p>
+</article>
+<article>
+<h3><a href="https://forum.typst.app/t/building-a-package-to-add-images-from-urls/10407">Écrire un paquet pour insérer des images depuis une URL</a></h3>
+<p>Un participant souhaite une bibliothèque permettant d&#x27;insérer une image dans un PDF en donnant simplement son adresse web.</p>
+<p class="source">Source : Forum Typst</p>
+</article>
+</section>
+<section>
+<h2>Divers</h2>
+<article>
+<h3><a href="https://tex.stackexchange.com/questions/771672/lttemplates-meta-key-fails-when-forwarding-a-token-list-containing-assignments">lttemplates : une clé meta échoue en transmettant une liste de jetons contenant des affectations</a></h3>
+<p>Avec lttemplates et \DeclareTemplateInterfaceEquivalents, une clé meta qui transmet son argument à une clé tokenlist échoue dès que la valeur contient une affectation. La clé d&#x27;origine fonctionne, mais la clé équivalente produit l&#x27;erreur « Missing \endcsname inserted ».</p>
+<p class="source">Source : TeX StackExchange</p>
+</article>
+<article>
+<h3><a href="https://tex.stackexchange.com/questions/771676/how-to-create-metadata-from-title">Comment créer des métadonnées à partir du titre</a></h3>
+<p>Avec \texorpdfstring et \DocumentMetadata sous LuaLaTeX, un lecteur PDF affiche bien le second argument pour le titre de section, mais pas pour le titre du document. L&#x27;auteur cherche comment faire apparaître les métadonnées voulues à partir du titre.</p>
+<p class="source">Source : TeX StackExchange</p>
+</article>
+</section>
+<section>
+<h2>En bref</h2>
+<ul class="breves">
+<li><a href="https://tex.stackexchange.com/questions/391886/multicol-listings-and-ntheorem-rendering-wrong">Rendu défectueux avec multicol, listings et ntheorem</a> — Source : TeX StackExchange</li>
+<li><a href="https://tex.stackexchange.com/questions/771662/running-lualatex-to-make-pdf-file">Lancer lualatex pour produire un PDF</a> — Source : TeX StackExchange</li>
+<li><a href="https://tex.stackexchange.com/questions/767428/using-arara-and-pdflatex-with-source-output-file-structure">Utiliser arara et pdflatex avec une arborescence sources/sorties</a> — Source : TeX StackExchange</li>
+<li><a href="https://tex.stackexchange.com/questions/582260/using-asymptote-how-do-i-rotate-the-label-indicating-the-length-of-the-side-of">Asymptote : faire pivoter l&#x27;étiquette de longueur du côté d&#x27;un triangle</a> — Source : TeX StackExchange</li>
+<li><a href="https://tex.stackexchange.com/questions/551256/width-of-column-for-lyrics-songbook">Largeur de colonne pour les paroles d&#x27;un recueil de chansons</a> — Source : TeX StackExchange</li>
+<li><a href="https://tex.stackexchange.com/questions/255169/page-breaking-in-a-glossing-example-environment">Sauts de page dans un environnement d&#x27;exemple glosé</a> — Source : TeX StackExchange</li>
+<li><a href="https://tex.stackexchange.com/questions/592141/nested-toc-from-included-file-using-includepdf-possible">Table des matières imbriquée depuis un fichier inclus via \includepdf, est-ce possible ?</a> — Source : TeX StackExchange</li>
+<li><a href="https://tex.stackexchange.com/questions/595330/cannot-reduce-frame-title-height">Impossible de réduire la hauteur du titre de cadre</a> — Source : TeX StackExchange</li>
+<li><a href="https://tex.stackexchange.com/questions/127767/beamer-highlight-only-a-part-in-an-itemize-frame">Beamer : ne mettre en évidence qu&#x27;une partie d&#x27;une liste en itemize</a> — Source : TeX StackExchange</li>
+</ul>
+</section>
+</body>
+</html>
