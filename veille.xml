@@ -7,6 +7,91 @@
     <language>fr</language>
     <lastBuildDate>Sun, 27 Dec 2026 05:00:00 +0100</lastBuildDate>
     <item>
+      <title>Veille LaTeX — dimanche 27 décembre 2026</title>
+      <link>https://opware2000.github.io/veille/editions/latex/2026-12-27.html</link>
+      <guid isPermaLink="false">latex-2026-12-27</guid>
+      <pubDate>Sun, 27 Dec 2026 05:00:00 +0100</pubDate>
+      <category>Veille LaTeX</category>
+      <description>&lt;h1&gt;Veille LaTeX — 27 décembre 2026&lt;/h1&gt;
+&lt;p class="meta"&gt;Fenêtre du 25 décembre 2026 au 27 décembre 2026 · 18 éléments, dont 0 développés.&lt;/p&gt;
+&lt;section&gt;
+&lt;h2&gt;À la une&lt;/h2&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://forum.typst.app/t/tage-age-encryption-implementation-in-pure-typst/10413"&gt;tage – une implémentation d&amp;#x27;age en Typst pur&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Amusé par le nom de l&amp;#x27;implémentation officielle en TypeScript (typage), l&amp;#x27;auteur a écrit tage, une implémentation d&amp;#x27;age en Typst pur, publiée sur Tangled. Il admet que le résultat n&amp;#x27;est pas bon : Typst n&amp;#x27;offre pas de moyen correct d&amp;#x27;obtenir de l&amp;#x27;entropie, il faut fournir des fichiers de graine à la main, c&amp;#x27;est lent et l&amp;#x27;interface en ligne de commande est pénible. La chose fonctionne néanmoins, et reste compatible avec age.&lt;/p&gt;
+&lt;p class="source"&gt;Source : Forum Typst&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://forum.typst.app/t/turning-json-into-pdfs-with-typst-and-rust/10412"&gt;Transformer du JSON en PDF avec Typst et Rust&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;pdfgenrs est un service Rust open source qui génère des documents, courriers compris, à partir de données applicatives chez Nav. La mise en page reste en Typst et sort de l&amp;#x27;application appelante : les équipes emballent leurs gabarits .typ, polices et ressources dans une image Docker. Une application envoie du JSON à /api/v1/genpdf/{app}/{template}, le gabarit le lit avec json() de Typst et le service renvoie un PDF, sans que l&amp;#x27;appelant ait à installer Typst. Un même export active PDF/A-2a et PDF/UA-1.&lt;/p&gt;
+&lt;p class="source"&gt;Source : Forum Typst&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://tex.stackexchange.com/questions/771686/i-want-to-learn-how-to-write-a-literate-lualatex-package"&gt;Apprendre à écrire un paquet lualatex lettré&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;La question demande un exemple minimal et réutilisable pour écrire un paquet lualatex lettré : documenter du code Lua et y mêler la composition typographique. Le message montre la structure d&amp;#x27;un paquet récent, avec \ProvidesExplPackage, \lua_load_module:n et une commande définie par \NewDocumentCommand.&lt;/p&gt;
+&lt;p class="source"&gt;Source : TeX StackExchange&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://forum.typst.app/t/typst-gboard-dictionary-type-mathematical-symbols-on-android/10415"&gt;Dictionnaire Typst pour Gboard – taper des symboles mathématiques sur Android&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Étudiant en mathématiques et utilisateur de Typst, l&amp;#x27;auteur avait monté il y a deux ans un dictionnaire Gboard permettant de taper des symboles mathématiques sur Android avec les raccourcis Typst habituels. Il l&amp;#x27;a mis à jour et enrichi avec l&amp;#x27;aide d&amp;#x27;une IA, et publié en projet open source en quatre variantes : Core (309 raccourcis courants) et Full (2 545 raccourcis), chacune déclinée avec ou sans préfixe barre oblique inverse. Les dictionnaires sont générés à partir de la bibliothèque de symboles de Typst.&lt;/p&gt;
+&lt;p class="source"&gt;Source : Forum Typst&lt;/p&gt;
+&lt;/article&gt;
+&lt;/section&gt;
+&lt;section&gt;
+&lt;h2&gt;LaTeX&lt;/h2&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://tex.stackexchange.com/questions/772693/call-specific-commands-exposed-to-a-namespace-by-a-user-directory-lua-file-whi"&gt;Appeler des commandes précises exposées dans un espace de noms par un fichier Lua du répertoire utilisateur&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;La question cherche à mettre en place une API à deux commandes TeX : l&amp;#x27;une, enveloppe de \lua_load_module:n, charge un fichier Lua écrit par l&amp;#x27;utilisateur dans son répertoire ; l&amp;#x27;autre appelle une fonction précise exposée par ce fichier dans un espace de noms. Le message donne le code déjà obtenu sous la forme de \mynamespaceload et \mynamespacecall.&lt;/p&gt;
+&lt;p class="source"&gt;Source : TeX StackExchange&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://tex.stackexchange.com/questions/771682/a-more-efficient-way-to-write-nodes-in-the-middle-of-grid-squares"&gt;Écrire plus efficacement des nœuds au milieu des carrés d&amp;#x27;une grille&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;L&amp;#x27;auteur compose une grille dont chaque carré porte un symbole omega indicé au centre, et trouve son code trop long alors qu&amp;#x27;il compte agrandir la grille pour d&amp;#x27;autres figures. Il cherche une manière plus rapide d&amp;#x27;écrire ces commandes de nœuds, l&amp;#x27;ordre des indices lui étant indifférent.&lt;/p&gt;
+&lt;p class="source"&gt;Source : TeX StackExchange&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://tex.stackexchange.com/questions/771680/l3draw-changing-the-corner-arc-before-closing-a-path-causes-an-error"&gt;l3draw : changer l&amp;#x27;arc d&amp;#x27;angle avant de fermer un chemin provoque une erreur&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Un chemin fermé est tracé avec des angles arrondis différents selon les coins : les trois premiers ont un arc nul, et l&amp;#x27;arc passe à 2pt avant la fermeture. Le même tracé fonctionne avec PGF, mais l3draw s&amp;#x27;arrête sur une erreur de \__draw_softpath_round_close:w signalant une accolade fermante en trop.&lt;/p&gt;
+&lt;p class="source"&gt;Source : TeX StackExchange&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://forum.typst.app/t/a-way-to-create-overlapping-over-and-under-braces-in-equations-using-a-grid/10409"&gt;Des accolades supérieures et inférieures qui se chevauchent dans une équation, à l&amp;#x27;aide d&amp;#x27;une grille&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Passant de notes manuscrites à Typst pour les mathématiques et la physique, l&amp;#x27;auteur regrette que les accolades supérieures et inférieures à intervalles chevauchants ne soient pas prises en charge. Après quelques heures d&amp;#x27;essais et de compromis, il publie une fonction, accompagnée d&amp;#x27;une capture d&amp;#x27;exemple et d&amp;#x27;un bac à sable, qui permet de combiner et d&amp;#x27;empiler les accolades en découpant l&amp;#x27;équation.&lt;/p&gt;
+&lt;p class="source"&gt;Source : Forum Typst&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://tex.stackexchange.com/questions/702856/texstudio-does-not-recognize-local-tex-live-2023-installation"&gt;TeXstudio ne reconnaît pas une installation locale de TeX Live 2023&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;TeX Live 2023 a été installé dans le répertoire personnel sur Ubuntu 22.04 : pdflatex compile sans problème en terminal, mais TeXstudio se rabat sur la version de la distribution (2021), et le réinstaller ne change rien. Le chemin de la nouvelle installation a pourtant été ajouté au .bashrc, et whereis latex pointe bien vers /home/user/texlive/2023.&lt;/p&gt;
+&lt;p class="source"&gt;Source : TeX StackExchange&lt;/p&gt;
+&lt;/article&gt;
+&lt;/section&gt;
+&lt;section&gt;
+&lt;h2&gt;Divers&lt;/h2&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://tex.stackexchange.com/questions/772689/how-to-place-the-long-form-of-a-glossaries-acronym-in-tooltips-of-links-to-the-s"&gt;Afficher la forme longue d&amp;#x27;un acronyme glossaries en infobulle du lien vers la forme courte&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Un document truffé d&amp;#x27;acronymes utilise glossaries et hyperref, la forme courte étant liée à la liste des acronymes. La question demande comment faire apparaître la forme longue en infobulle au survol de la forme courte, avec un exemple minimal basé sur \newacronym et \acrshort.&lt;/p&gt;
+&lt;p class="source"&gt;Source : TeX StackExchange&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://tex.stackexchange.com/questions/772690/misaligned-attached-texts-to-the-underbraces-with-unicode-math"&gt;Textes attachés mal alignés sous les \underbrace avec unicode-math&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Un exemple minimal enchaîne des \underbrace de largeurs différentes suivis d&amp;#x27;un indice, et les indices s&amp;#x27;alignent verticalement comme attendu. Dès que le paquet unicode-math est chargé, cet alignement disparaît, et bracealign n&amp;#x27;y remédie pas.&lt;/p&gt;
+&lt;p class="source"&gt;Source : TeX StackExchange&lt;/p&gt;
+&lt;/article&gt;
+&lt;/section&gt;
+&lt;section&gt;
+&lt;h2&gt;En bref&lt;/h2&gt;
+&lt;ul class="breves"&gt;
+&lt;li&gt;&lt;a href="https://tex.stackexchange.com/questions/151306/beamer-titlepage-picture"&gt;Image sur la page de titre Beamer&lt;/a&gt; — Source : TeX StackExchange&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://tex.stackexchange.com/questions/748646/lyx-layout-for-custom-boxes"&gt;Disposition LyX pour des encadrés personnalisés&lt;/a&gt; — Source : TeX StackExchange&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://tex.stackexchange.com/questions/475839/how-reduce-space-in-beamer-sidebar"&gt;Comment réduire l&amp;#x27;espace dans la barre latérale de Beamer ?&lt;/a&gt; — Source : TeX StackExchange&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://tex.stackexchange.com/questions/509435/figure-fade-beamer"&gt;Fondu d&amp;#x27;image en Beamer&lt;/a&gt; — Source : TeX StackExchange&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://tex.stackexchange.com/questions/154096/is-the-filename-of-an-image-preserved-in-the-final-pdf"&gt;Le nom de fichier d&amp;#x27;une image est-il conservé dans le PDF final ?&lt;/a&gt; — Source : TeX StackExchange&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://tex.stackexchange.com/questions/641446/manually-installing-culmus"&gt;Installer culmus manuellement&lt;/a&gt; — Source : TeX StackExchange&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://tex.stackexchange.com/questions/110356/drawing-diagram-from-the-circle"&gt;Dessiner un diagramme à partir du cercle&lt;/a&gt; — Source : TeX StackExchange&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/section&gt;</description>
+    </item>
+    <item>
       <title>Veille Hermes — dimanche 27 décembre 2026</title>
       <link>https://opware2000.github.io/veille/editions/hermesagent/2026-12-27.html</link>
       <guid isPermaLink="false">hermesagent-2026-12-27</guid>
