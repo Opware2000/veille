@@ -6,9 +6,75 @@
 <description>LaTeX, Typst, CTAN et outils de composition.</description>
 <language>fr-fr</language>
 <atom:link href="https://opware2000.github.io/veille/latex.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Sun, 27 Dec 2026 05:00:00 +0100</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 05:00:00 +0100</lastBuildDate>
 <generator>Hermes Agent — publier_public.py</generator>
 <ttl>15</ttl>
+<item>
+<title>Veille LaTeX — lundi 28 décembre 2026</title>
+<link>https://opware2000.github.io/veille/editions/latex/2026-12-28.html</link>
+<guid isPermaLink="false">latex-2026-12-28</guid>
+<pubDate>Mon, 28 Dec 2026 05:00:00 +0100</pubDate>
+<category>Veille LaTeX</category>
+<description><![CDATA[<h1>Veille LaTeX — 28 décembre 2026</h1>
+<p class="meta">Fenêtre du 26 décembre 2026 au 28 décembre 2026 · 14 éléments, dont 0 développés.</p>
+<section>
+<h2>À la une</h2>
+<article>
+<h3><a href="https://tex.stackexchange.com/questions/772702/supereject-in-plain-tex-doesnt-work-correctly">\supereject ne fonctionne pas correctement en plain TeX</a></h3>
+<p>Le TeXbook indique que \vfill\supereject doit vider les insertions restantes en fin de document. La question vient de ce que la pénalité de \supereject est ignorée lorsque la liste verticale principale est vide, car elle est alors un élément jetable.</p>
+<p class="source">Source : TeX StackExchange</p>
+</article>
+<article>
+<h3><a href="https://forum.typst.app/t/twyla-an-ssg-where-everything-is-typst/10419">Twyla : un générateur de site statique où tout est en Typst</a></h3>
+<p>Twyla est un générateur de site statique entièrement construit sur Typst, développé depuis un an par son auteur, qui l&#x27;utilise pour son site personnel depuis juin. Tout le site est compilé en une seule fois, ce qui permet des introspections entre pages, et les ressources JS, images et Sass sont construites en parallèle.</p>
+<p class="source">Source : Forum Typst</p>
+</article>
+<article>
+<h3><a href="https://tex.stackexchange.com/questions/772712/lualatex-takes-long-time-to-generate-font-names-database">Lualatex prend beaucoup de temps à générer la base des noms de polices</a></h3>
+<p>Avec LuaHBTeX 1.24.0 sous TeX Live 2026, lualatex affiche « Font names database not found, generating new one » et la génération de la base luaotfload de noms de polices prend un temps considérable sur un fichier simple.</p>
+<p class="source">Source : TeX StackExchange</p>
+</article>
+<article>
+<h3><a href="https://tex.stackexchange.com/questions/772704/acquiring-tex-live-as-an-iso-image">Obtenir TeX Live sous forme d&#x27;image ISO</a></h3>
+<p>Un utilisateur cherche comment acquérir TeX Live au format ISO ; le miroir dante propose notamment texlive2026-20260301.iso (environ 6,8 Go) avec ses sommes md5 et sha512.</p>
+<p class="source">Source : TeX StackExchange</p>
+</article>
+</section>
+<section>
+<h2>LaTeX</h2>
+<article>
+<h3><a href="https://tex.stackexchange.com/questions/772703/accessing-the-unknown-value-of-a-choice-key-in-lttemplates">Accéder à la valeur inconnue d&#x27;une clé de choix dans lttemplates</a></h3>
+<p>La question porte sur lttemplates : comment faire accepter à une clé de choix à la fois une valeur prédéfinie, traitée à part, et des valeurs arbitraires fournies par l&#x27;utilisateur, à stocker dans une liste de jetons. L&#x27;auteur a essayé d&#x27;utiliser #1 dans la branche unknown.</p>
+<p class="source">Source : TeX StackExchange</p>
+</article>
+<article>
+<h3><a href="https://tex.stackexchange.com/questions/772711/add-numbers-inside-2d-correlation-plot">Ajouter des nombres à l&#x27;intérieur d&#x27;un graphique de corrélation en 2D</a></h3>
+<p>À partir d&#x27;un graphique de corrélation 2D existant, il s&#x27;agit d&#x27;afficher les nombres au centre des cercles. Les variantes de nodes near coords suggérées par des chatbots font disparaître les cercles ou placent les nombres au-dessus du centre, sans compter le passage en notation scientifique non souhaité.</p>
+<p class="source">Source : TeX StackExchange</p>
+</article>
+<article>
+<h3><a href="https://tex.stackexchange.com/questions/772705/why-underbrace-cannot-be-redefined">Pourquoi \underbrace ne peut-il pas être redéfini ?</a></h3>
+<p>Un exemple complet montre que \underbrace ne peut pas être redéfini avec unicode-math, y compris en redéfinissant l&#x27;accent Umathaccent correspondant. La question en suit une autre sur la même construction.</p>
+<p class="source">Source : TeX StackExchange</p>
+</article>
+<article>
+<h3><a href="https://tex.stackexchange.com/questions/772695/how-can-i-turn-this-two-dimensional-diagram-into-three-dimensional">Comment passer ce diagramme en deux dimensions à trois dimensions ?</a></h3>
+<p>L&#x27;auteur dispose d&#x27;un code de diagramme 2D, où des zones colorées représentent la courbure, et souhaite une version 3D montrant ces différences de profondeur.</p>
+<p class="source">Source : TeX StackExchange</p>
+</article>
+</section>
+<section>
+<h2>En bref</h2>
+<ul class="breves">
+<li><a href="https://tex.stackexchange.com/questions/761984/xelatex-internal-error-cannot-read-font-names">xelatex : erreur interne, impossible de lire les noms de polices</a> — Source : TeX StackExchange</li>
+<li><a href="https://forum.typst.app/t/how-to-remove-the-link-from-a-reference/10416">Comment retirer le lien d&#x27;une référence ?</a> — Source : Forum Typst</li>
+<li><a href="https://tex.stackexchange.com/questions/402653/problems-with-tikz-feynman">Problèmes avec tikz-feynman</a> — Source : TeX StackExchange</li>
+<li><a href="https://tex.stackexchange.com/questions/622540/issues-with-correctly-setting-up-apa-citation-for-website-using-bibtex-and-pdfla">Configurer correctement une citation APA de site web avec BibTeX et pdfLaTeX</a> — Source : TeX StackExchange</li>
+<li><a href="https://tex.stackexchange.com/questions/574422/external-program-pdflatex-finished-with-an-error-on-lyx">Programme externe pdflatex en erreur sous LyX</a> — Source : TeX StackExchange</li>
+<li><a href="https://tex.stackexchange.com/questions/8503/how-to-convert-pdf-to-latex">Comment convertir un PDF en (La)TeX ?</a> — Source : TeX StackExchange</li>
+</ul>
+</section>]]></description>
+</item>
 <item>
 <title>Veille LaTeX — dimanche 27 décembre 2026</title>
 <link>https://opware2000.github.io/veille/editions/latex/2026-12-27.html</link>

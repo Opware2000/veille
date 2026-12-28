@@ -7,6 +7,72 @@
     <language>fr</language>
     <lastBuildDate>Mon, 28 Dec 2026 05:00:00 +0100</lastBuildDate>
     <item>
+      <title>Veille LaTeX — lundi 28 décembre 2026</title>
+      <link>https://opware2000.github.io/veille/editions/latex/2026-12-28.html</link>
+      <guid isPermaLink="false">latex-2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 05:00:00 +0100</pubDate>
+      <category>Veille LaTeX</category>
+      <description>&lt;h1&gt;Veille LaTeX — 28 décembre 2026&lt;/h1&gt;
+&lt;p class="meta"&gt;Fenêtre du 26 décembre 2026 au 28 décembre 2026 · 14 éléments, dont 0 développés.&lt;/p&gt;
+&lt;section&gt;
+&lt;h2&gt;À la une&lt;/h2&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://tex.stackexchange.com/questions/772702/supereject-in-plain-tex-doesnt-work-correctly"&gt;\supereject ne fonctionne pas correctement en plain TeX&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Le TeXbook indique que \vfill\supereject doit vider les insertions restantes en fin de document. La question vient de ce que la pénalité de \supereject est ignorée lorsque la liste verticale principale est vide, car elle est alors un élément jetable.&lt;/p&gt;
+&lt;p class="source"&gt;Source : TeX StackExchange&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://forum.typst.app/t/twyla-an-ssg-where-everything-is-typst/10419"&gt;Twyla : un générateur de site statique où tout est en Typst&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Twyla est un générateur de site statique entièrement construit sur Typst, développé depuis un an par son auteur, qui l&amp;#x27;utilise pour son site personnel depuis juin. Tout le site est compilé en une seule fois, ce qui permet des introspections entre pages, et les ressources JS, images et Sass sont construites en parallèle.&lt;/p&gt;
+&lt;p class="source"&gt;Source : Forum Typst&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://tex.stackexchange.com/questions/772712/lualatex-takes-long-time-to-generate-font-names-database"&gt;Lualatex prend beaucoup de temps à générer la base des noms de polices&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Avec LuaHBTeX 1.24.0 sous TeX Live 2026, lualatex affiche « Font names database not found, generating new one » et la génération de la base luaotfload de noms de polices prend un temps considérable sur un fichier simple.&lt;/p&gt;
+&lt;p class="source"&gt;Source : TeX StackExchange&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://tex.stackexchange.com/questions/772704/acquiring-tex-live-as-an-iso-image"&gt;Obtenir TeX Live sous forme d&amp;#x27;image ISO&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Un utilisateur cherche comment acquérir TeX Live au format ISO ; le miroir dante propose notamment texlive2026-20260301.iso (environ 6,8 Go) avec ses sommes md5 et sha512.&lt;/p&gt;
+&lt;p class="source"&gt;Source : TeX StackExchange&lt;/p&gt;
+&lt;/article&gt;
+&lt;/section&gt;
+&lt;section&gt;
+&lt;h2&gt;LaTeX&lt;/h2&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://tex.stackexchange.com/questions/772703/accessing-the-unknown-value-of-a-choice-key-in-lttemplates"&gt;Accéder à la valeur inconnue d&amp;#x27;une clé de choix dans lttemplates&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;La question porte sur lttemplates : comment faire accepter à une clé de choix à la fois une valeur prédéfinie, traitée à part, et des valeurs arbitraires fournies par l&amp;#x27;utilisateur, à stocker dans une liste de jetons. L&amp;#x27;auteur a essayé d&amp;#x27;utiliser #1 dans la branche unknown.&lt;/p&gt;
+&lt;p class="source"&gt;Source : TeX StackExchange&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://tex.stackexchange.com/questions/772711/add-numbers-inside-2d-correlation-plot"&gt;Ajouter des nombres à l&amp;#x27;intérieur d&amp;#x27;un graphique de corrélation en 2D&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;À partir d&amp;#x27;un graphique de corrélation 2D existant, il s&amp;#x27;agit d&amp;#x27;afficher les nombres au centre des cercles. Les variantes de nodes near coords suggérées par des chatbots font disparaître les cercles ou placent les nombres au-dessus du centre, sans compter le passage en notation scientifique non souhaité.&lt;/p&gt;
+&lt;p class="source"&gt;Source : TeX StackExchange&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://tex.stackexchange.com/questions/772705/why-underbrace-cannot-be-redefined"&gt;Pourquoi \underbrace ne peut-il pas être redéfini ?&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Un exemple complet montre que \underbrace ne peut pas être redéfini avec unicode-math, y compris en redéfinissant l&amp;#x27;accent Umathaccent correspondant. La question en suit une autre sur la même construction.&lt;/p&gt;
+&lt;p class="source"&gt;Source : TeX StackExchange&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://tex.stackexchange.com/questions/772695/how-can-i-turn-this-two-dimensional-diagram-into-three-dimensional"&gt;Comment passer ce diagramme en deux dimensions à trois dimensions ?&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;L&amp;#x27;auteur dispose d&amp;#x27;un code de diagramme 2D, où des zones colorées représentent la courbure, et souhaite une version 3D montrant ces différences de profondeur.&lt;/p&gt;
+&lt;p class="source"&gt;Source : TeX StackExchange&lt;/p&gt;
+&lt;/article&gt;
+&lt;/section&gt;
+&lt;section&gt;
+&lt;h2&gt;En bref&lt;/h2&gt;
+&lt;ul class="breves"&gt;
+&lt;li&gt;&lt;a href="https://tex.stackexchange.com/questions/761984/xelatex-internal-error-cannot-read-font-names"&gt;xelatex : erreur interne, impossible de lire les noms de polices&lt;/a&gt; — Source : TeX StackExchange&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://forum.typst.app/t/how-to-remove-the-link-from-a-reference/10416"&gt;Comment retirer le lien d&amp;#x27;une référence ?&lt;/a&gt; — Source : Forum Typst&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://tex.stackexchange.com/questions/402653/problems-with-tikz-feynman"&gt;Problèmes avec tikz-feynman&lt;/a&gt; — Source : TeX StackExchange&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://tex.stackexchange.com/questions/622540/issues-with-correctly-setting-up-apa-citation-for-website-using-bibtex-and-pdfla"&gt;Configurer correctement une citation APA de site web avec BibTeX et pdfLaTeX&lt;/a&gt; — Source : TeX StackExchange&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://tex.stackexchange.com/questions/574422/external-program-pdflatex-finished-with-an-error-on-lyx"&gt;Programme externe pdflatex en erreur sous LyX&lt;/a&gt; — Source : TeX StackExchange&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://tex.stackexchange.com/questions/8503/how-to-convert-pdf-to-latex"&gt;Comment convertir un PDF en (La)TeX ?&lt;/a&gt; — Source : TeX StackExchange&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/section&gt;</description>
+    </item>
+    <item>
       <title>Veille Hermes — lundi 28 décembre 2026</title>
       <link>https://opware2000.github.io/veille/editions/hermesagent/2026-12-28.html</link>
       <guid isPermaLink="false">hermesagent-2026-12-28</guid>
