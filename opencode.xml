@@ -6,9 +6,108 @@
 <description>OpenCode, agents de code, MCP et outils en terminal.</description>
 <language>fr-fr</language>
 <atom:link href="https://opware2000.github.io/veille/opencode.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Mon, 28 Dec 2026 05:00:00 +0100</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 05:00:00 +0100</lastBuildDate>
 <generator>Hermes Agent — publier_public.py</generator>
 <ttl>15</ttl>
+<item>
+<title>Veille OpenCode — mardi 29 décembre 2026</title>
+<link>https://opware2000.github.io/veille/editions/opencode/2026-12-29.html</link>
+<guid isPermaLink="false">opencode-2026-12-29</guid>
+<pubDate>Tue, 29 Dec 2026 05:00:00 +0100</pubDate>
+<category>Veille OpenCode</category>
+<description><![CDATA[<h1>Veille OpenCode — 29 décembre 2026</h1>
+<p class="meta">Fenêtre du 28 décembre 2026 au 29 décembre 2026 · 31 éléments, dont 0 développés.</p>
+<section>
+<h2>À la une</h2>
+<article>
+<h3><a href="https://www.reddit.com/r/opencode/comments/1yw3jwz/deepseek_v41_flash_on_opencode_go_feels_like_a/">DeepSeek V4.1 Flash sur OpenCode Go donne l&#x27;impression d&#x27;un modèle complètement différent, et pas dans le bon sens</a></h3>
+<p>L&#x27;auteur utilise DeepSeek V4.1 Flash comme modèle principal chez des fournisseurs comme Arena AI API et Tencent, avec de bons résultats et sans avoir l&#x27;impression de lutter contre le modèle à chaque étape. Les différences selon le fournisseur l&#x27;ont laissé perplexe : le problème a commencé quand il a essayé l&#x27;abonnement OpenCode Go.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/opencode/comments/1yw44io/i_am_a_claude_max_subscriber_interested_in_open/">Abonné à Claude Max, il s&#x27;intéresse à OpenCode Go Plus : est-ce que ça vaut le coup ?</a></h3>
+<p>Lançant de gros workflows, l&#x27;auteur cherche de bonnes performances sans payer trop cher chaque mois et demande si d&#x27;autres sont passés de Claude à OpenCode. Il entend beaucoup de bien de DeepSeek mais se demande si on peut l&#x27;utiliser sans risque, tout en relativisant vu les déboires récents des logiciels de Claude Desktop.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/opencode/comments/1yw9f9j/at_what_point_do_expensive_coding_models_stop/">À partir de quand les modèles de codage coûteux cessent-ils d&#x27;en valoir la peine ?</a></h3>
+<p>L&#x27;auteur teste DeepSeek V4.1 Flash Max et pense pouvoir obtenir des résultats similaires avec des modèles moins chers. Il lui a donné un prompt très basique pour créer un modèle low-poly avec un squelette et l&#x27;animer, sans autre guidage : le modèle s&#x27;est chargé de la modélisation, des animations et a trouvé seul ce qu&#x27;il fallait.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/opencode/comments/1yw3a6l/opencode_go_12_month_subscription_refund_policy/">Politique de remboursement pour l&#x27;abonnement de 12 mois à OpenCode Go ?</a></h3>
+<p>L&#x27;auteur, qui code uniquement sur son projet personnel et utilise Go depuis CheapSeek sans souci, se demande ce qu&#x27;il adviendrait si ses comptes étaient déclarés en infraction aux CGU au bout de deux mois d&#x27;un abonnement annuel : cela reviendrait à offrir neuf mois à OpenCode. Il y réfléchit notamment parce que ses comptes Claude et Gemini ont été bannis, alors que ChatGPT ne l&#x27;a jamais banni.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+</section>
+<section>
+<h2>Agents et outils</h2>
+<article>
+<h3><a href="https://www.reddit.com/r/opencode/comments/1yw8nyt/how_to_make_autonomous_loops/">Comment créer des boucles autonomes ?</a></h3>
+<p>L&#x27;auteur utilise OpenCode Go avec GLM ou DS V4 Pro comme orchestrateur et DS 4.1 comme agent, et cherche à lancer une nouvelle session tous les 20 tours de l&#x27;orchestrateur. L&#x27;idée serait qu&#x27;à ce moment un agent de documentation consigne le travail de la session en cours et l&#x27;objectif de la suivante, car /goal poursuit dans la même session, faisant gonfler le contexte et la consommation de tokens.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+<article>
+<h3><a href="https://github.com/kuroi17/vacumify">Vacumify : un nettoyeur de disque local d&#x27;abord, et un serveur MCP sans dépendance</a></h3>
+<p>Vacumify est un nettoyeur de disque conçu pour fonctionner en local, doublé d&#x27;un serveur MCP sans dépendance.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/opencode/comments/1yw8tbg/need_recommendation_for_subscription_opencode_go/">Besoin d&#x27;une recommandation d&#x27;abonnement : OpenCode Go ou Vercel Token Pass</a></h3>
+<p>La demande porte sur le choix entre l&#x27;abonnement OpenCode Go et le Vercel Token Pass.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+<article>
+<h3><a href="https://pluto.security/blog/cvss-10-in-bytedance/">Un CVSS 10 dans les serveurs MCP UI-TARS de ByteDance est sous attaque ; npm le distribue toujours</a></h3>
+<p>Le blog de Pluto Security signale une vulnérabilité critique (CVSS 10) dans les serveurs MCP UI-TARS de ByteDance, activement exploitée, alors que le paquet est toujours distribué par npm.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/opencode/comments/1yvyj7w/built_bloodlegacy_so_you_can_run_anomalys_blood/">blood-legacy, pour utiliser le langage Blood d&#x27;Anomaly sur d&#x27;anciens processeurs Linux (sans AVX2 ni BMI2)</a></h3>
+<p>Les versions officielles x86-64 du nouveau langage Blood d&#x27;Anomaly (anomalyco/blood) ciblent x86-64-v3, soit AVX2 et BMI2 (Intel Haswell ou AMD Zen et plus récent), si bien que les anciens processeurs échouent avec un message d&#x27;ISA insuffisant. Même compilée génériquement, la commande « blood update » remplace le binaire par la version amont incompatible. blood-legacy règle ces deux problèmes.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/opencode/comments/1yw5suu/i_animated_blood_in_2_minutes_no_lifetimes_no_gc/">Blood animé en 2 minutes : pas de durées de vie, pas de GC, et un fichier de compétences pour que les agents l&#x27;écrivent</a></h3>
+<p>L&#x27;auteur indique avoir animé Blood en deux minutes, en s&#x27;appuyant sur l&#x27;absence de durées de vie et de ramasse-miettes, et sur un fichier de compétences permettant aux agents d&#x27;écrire le langage.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/opencode/comments/1yvzm7f/seeing_the_changes_in_an_ide/">Voir les changements dans un IDE</a></h3>
+<p>Utilisateur d&#x27;OpenCode avec l&#x27;IDE Zed, l&#x27;auteur voit sa base de code modifiée depuis la CLI ou l&#x27;application de bureau sans que son dépôt se mette à jour automatiquement : il doit actualiser pour voir les changements, et ne peut pas comparer avant et après comme il le faisait avec Copilot dans VS Code.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/opencode/comments/1yvwpl4/i_built_an_infinite_canvas_on_rune_the_ui/">Une toile infinie avec Rune, le framework d&#x27;interface derrière l&#x27;application de bureau opencode</a></h3>
+<p>L&#x27;auteur a construit une toile infinie sur Rune, le framework d&#x27;interface qui porte l&#x27;application de bureau opencode, et opencode peut y dessiner.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+</section>
+<section>
+<h2>En bref</h2>
+<ul class="breves">
+<li><a href="https://www.reddit.com/r/opencode/comments/1yw59sf/can_i_define_routines/">Peut-on définir des routines ?</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1yvuylq/the_free_apis_with_its_providers_mentioned/">Comparaison des API gratuites et de leurs fournisseurs mentionnés pour OpenCode</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1yvzwr9/initial_reaction_to_blood/">Premières impressions sur Blood</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1yw55qd/cache_is_king/">Le cache, c&#x27;est le roi</a> — Source : r/opencode</li>
+<li><a href="https://opencode.ai/changelog/v2.7.0">OpenCode 2.7</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1ywau3e/bloodlings_learn_the_blood_language_by_fixing/">Bloodlings : apprendre le langage Blood en réparant de petits programmes défectueux</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1yvtzhy/bad_gateway/">Erreur de passerelle ?</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1yvvylc/moonlight_client_for_apple_tv_3/">Client Moonlight pour Apple TV 3</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1ywbwqv/opinions_on_savant/">Que pensez-vous de Savant ?</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1yw68ci/any_chance_to_reconsider_the_name_blood/">Y aurait-il moyen de revoir le nom « Blood » ?</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1yvz791/introducing_bloodcore_a_utility_library_for_blood/">BloodCore, une bibliothèque utilitaire pour Blood</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1yw2twt/i_got_blood_lang_running_a_jailbroken_ps5_video/">Blood Lang fait tourner sur une PS5 jailbreakée [vidéo]</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1yw4uny/i_built_blodo_a_native_linux_file_manager_written/">Blodo, un gestionnaire de fichiers natif pour Linux écrit en Blood (100 000 fichiers en 93 ms, 37 Mo de RAM)</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1yvxa8i/what_am_i_doing_wrong/">Qu&#x27;est-ce que je fais de travers ?</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1yvwd37/how_do_you_navigate_between_messages/">Comment naviguer entre les messages ?</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1ypr5kb/is_deepseek_v41_flash_free_a_disguised_muse_ember/">DeepSeek V4.1 Flash gratuit est-il en fait Muse Ember 1.1 déguisé ?</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1ypr9cj/is_there_a_business_case_for_cloudprovided_qwen_4/">Y a-t-il un modèle économique pour Qwen 4 A35B fourni dans le cloud ?</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1yw67u4/made_a_site_for_the_deepseek_tokensper5_chart/">Un site avec un classement des tokens DeepSeek par tranche de 5 $</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1yprd6s/continue_after_free_usage_limit_reached_next_day/">Reprendre le lendemain après « Limite d&#x27;utilisation gratuite atteinte » : comment faire ?</a> — Source : r/opencode</li>
+</ul>
+</section>]]></description>
+</item>
 <item>
 <title>Veille OpenCode — lundi 28 décembre 2026</title>
 <link>https://opware2000.github.io/veille/editions/opencode/2026-12-28.html</link>
