@@ -6,9 +6,171 @@
 <description>Dépôts, outils et projets open source mis en avant.</description>
 <language>fr-fr</language>
 <atom:link href="https://opware2000.github.io/veille/bestgithubrepos.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Mon, 28 Dec 2026 05:00:00 +0100</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 05:00:00 +0100</lastBuildDate>
 <generator>Hermes Agent — publier_public.py</generator>
 <ttl>15</ttl>
+<item>
+<title>Veille dépôts GitHub — mardi 29 décembre 2026</title>
+<link>https://opware2000.github.io/veille/editions/bestgithubrepos/2026-12-29.html</link>
+<guid isPermaLink="false">bestgithubrepos-2026-12-29</guid>
+<pubDate>Tue, 29 Dec 2026 05:00:00 +0100</pubDate>
+<category>Veille dépôts GitHub</category>
+<description><![CDATA[<h1>Veille dépôts GitHub — 29 décembre 2026</h1>
+<p class="meta">Fenêtre du 27 décembre 2026 au 29 décembre 2026 · 37 éléments, dont 0 développés.</p>
+<section>
+<h2>À la une</h2>
+<article>
+<h3><a href="https://news.ycombinator.com/item?id=51105481">Un afflux récent de pull requests rédigées par Codex sur de petits projets open source ?</a></h3>
+<p>Un mainteneur décrit un afflux soudain de pull requests, depuis un mois, sur plusieurs projets qu&#x27;il aide à maintenir. Elles ont en commun de venir de comptes sans historique de contribution qui ouvrent soudain des dizaines de PR, de se terminer par une mention « OpenAI Codex authored, tested and submitted this change for $user », et de traiter souvent de vieilles demandes de fonctionnalités ou de petits bugs.</p>
+<p class="source">Source : r/BestGitHubRepos</p>
+</article>
+<article>
+<h3><a href="https://suvakov.github.io/three-body-catalogue/">Une galerie interactive de 1,5 million d&#x27;orbites périodiques du problème à trois corps</a></h3>
+<p>Treize ans après la publication de 13 nouvelles orbites périodiques du problème plan à trois corps dans Physical Review Letters, l&#x27;auteur en publie 1 346 472 de nouvelles. Avec les 231 667 déjà connues, le catalogue réunit 1 578 139 orbites de masses égales et sans collision, accompagnées d&#x27;une galerie consultable dans le navigateur.</p>
+<p class="source">Source : r/BestGitHubRepos</p>
+</article>
+<article>
+<h3><a href="https://github.com/gen740/algorithm/tree/main/fft/reflect-fft">Réduire le coefficient dominant de la FFT de 8/3 à 7/3 grâce au FMA</a></h3>
+<p>Dans un projet personnel visant un meilleur algorithme de recherche, l&#x27;auteur présente une implémentation de la FFT dans le modèle FMA = 1. La complexité O(N log₂ N) ne change pas, mais le coefficient dominant passe de 8/3, résultat de Linzer et Feig en 1993, à 7/3 pour les FFT complexes de taille puissance de deux.</p>
+<p class="source">Source : r/BestGitHubRepos</p>
+</article>
+<article>
+<h3><a href="https://github.com/ameesme/fiche">Une archive auto-hébergée de tous ses échanges avec les IA, cherchable immédiatement</a></h3>
+<p>Pour garder ses conversations et éviter qu&#x27;elles ne s&#x27;accumulent chez les fournisseurs de modèles, l&#x27;auteur a construit un outil qui archive tous ses échanges avec les IA et les rend facilement cherchables. Il prend en charge les formats d&#x27;export d&#x27;Anthropic (Claude Code et bureau), d&#x27;OpenAI (+Codex) et d&#x27;autres, et se déploie en conteneur Docker ou via une application Home Assistant.</p>
+<p class="source">Source : r/BestGitHubRepos</p>
+</article>
+</section>
+<section>
+<h2>Dépôts et outils</h2>
+<article>
+<h3><a href="https://tiltedpint.com/">Tilted Pint, un hommage dans le navigateur au jeu d&#x27;arcade Ice Cold Beer de 1983</a></h3>
+<p>Après avoir découvert le jeu mécanique de Taito, Ice Cold Beer, dans une salle d&#x27;arcade, l&#x27;auteur a passé plusieurs semaines à en faire un hommage gratuit jouable au navigateur. On monte et descend chaque extrémité d&#x27;une barre métallique pour faire rouler une bille et atteindre les cibles allumées en évitant les trous ; le jeu se joue d&#x27;abord sur ordinateur, avec deux modes de contrôle sur mobile.</p>
+<p class="source">Source : r/BestGitHubRepos</p>
+</article>
+<article>
+<h3><a href="https://kantiai.com/">Kanti TTS : un modèle neuronal de synthèse vocale open source de 254 Ko, sur CPU uniquement</a></h3>
+<p>Kanti TTS est une série open source de modèles neuronaux de synthèse vocale très petits, optimisés pour une parole claire sur les mots courants. Deux aperçus sont lancés : Kanti Tiny (254 Ko, 259 878 octets) et Kanti Small (5,4 Mo, 5 678 184 octets, encore en entraînement) ; la taille inclut moteur, dictionnaire et règles, en C99, sans allocation mémoire, à 24 kHz.</p>
+<p class="source">Source : r/BestGitHubRepos</p>
+</article>
+<article>
+<h3><a href="https://github.com/Ixway-Labs/ixway">Ixway, une passerelle IA open source en Elixir pour agents de programmation, applications et équipes</a></h3>
+<p>Les auteurs ont publié sous licence AGPL-3.0 une passerelle IA qu&#x27;ils ont développée pour mieux gérer la visibilité, la gouvernance et le contrôle des coûts. Faute d&#x27;avoir trouvé leur bonheur dans LiteLLM, Bifrost ou OpenRouter, ils ont aussi prévu d&#x27;exploiter le calcul inutilisé de leurs homelabs (Mac Minis, ordinateurs portables, GPU).</p>
+<p class="source">Source : r/BestGitHubRepos</p>
+</article>
+<article>
+<h3><a href="https://play.gamingcouch.com">Gamingcouch.com, un an après : des jeux d&#x27;ambiance avec les téléphones comme manettes</a></h3>
+<p>Un an après une première présentation sur Hacker News, le projet Gamingcouch, qui avait alors très peu de joueurs, revient. Le principe : on ouvre le site sur un grand écran, chacun scanne un QR code et jusqu&#x27;à 8 téléphones deviennent des manettes pour s&#x27;affronter dans une série de mini-jeux choisis par vote.</p>
+<p class="source">Source : r/BestGitHubRepos</p>
+</article>
+<article>
+<h3><a href="https://github.com/jokkebk/afterlight">Un terminal pour Mac qui recrée des bornes à écran cathodique comme le VT100 et le Mac 128K</a></h3>
+<p>Afterlight est une application de terminal pour Mac, sous licence MIT, qui reproduit des bornes rétro entièrement modélisées, avec émulation CRT et claviersoné. Fasciné depuis longtemps par CoolRetroTerm, l&#x27;auteur l&#x27;a construit avec Claude et Codex et propose une version jouable dans le navigateur, sur VT100, Macintosh 128K ou C64.</p>
+<p class="source">Source : r/BestGitHubRepos</p>
+</article>
+<article>
+<h3><a href="https://noricli.dev">Une TUI pour éviter de dépendre de Claude Code, ou de Codex, Grok, etc.</a></h3>
+<p>nori CLI est un projet open source en Rust, découpé en crates, capable d&#x27;orchestrer n&#x27;importe quel agent : Claude, Codex, Antigravity, Grok, Pi, ou tout agent compatible ACP. Il ajoute des fonctions absentes des protocoles multi-fournisseurs comme les boucles d&#x27;objectifs, les transcriptions de session, le forking, le contrôle à distance ou le passage d&#x27;un agent à un autre.</p>
+<p class="source">Source : r/BestGitHubRepos</p>
+</article>
+<article>
+<h3><a href="https://p.migdal.pl/balfolk-molecules/">Balfolk Molecules, une visualisation interactive des danses folkloriques européennes</a></h3>
+<p>L&#x27;auteur, qui pratique le balfolk depuis un atelier à Varsovie, voulait une façon abstraite de montrer ces danses et publie cette visualisation interactive. Le code source est disponible sur GitHub.</p>
+<p class="source">Source : r/BestGitHubRepos</p>
+</article>
+</section>
+<section>
+<h2>Langages</h2>
+<article>
+<h3><a href="https://www.reddit.com/r/BestGitHubRepos/comments/1yvliaw/fresher_opensource_macos_disk_cleaner_in_rust/">Fresher : un nettoyeur de disque open source pour macOS, écrit en Rust, qui explique chaque dossier avant de le supprimer</a></h3>
+<p>Fresher est un nettoyeur de disque open source pour macOS, écrit en Rust, qui explique ce qu&#x27;est chaque dossier avant de le supprimer.</p>
+<p class="source">Source : r/BestGitHubRepos</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/BestGitHubRepos/comments/1yvpe9x/bua_dive_an_opensource_alternative_to_openai/">BUA Dive : une alternative open source à OpenAI Skydive pour Windows, conçue en Rust et passée à plus de 500 étoiles</a></h3>
+<p>BUA Dive se présente comme une alternative open source à OpenAI Skydive pour Windows, conçue en Rust et créditée de plus de 500 étoiles.</p>
+<p class="source">Source : r/BestGitHubRepos</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/BestGitHubRepos/comments/1yvqx8q/powercontext_opensource_context_service_rust/">PowerContext : un service de contexte open source et une passerelle Rust pour agents de programmation IA (3 k étoiles)</a></h3>
+<p>PowerContext est présenté comme un service de contexte open source doublé d&#x27;une passerelle Rust pour les agents de programmation IA, avec environ 3 000 étoiles.</p>
+<p class="source">Source : r/BestGitHubRepos</p>
+</article>
+</section>
+<section>
+<h2>Auto-hébergé</h2>
+<article>
+<h3><a href="https://github.com/Cevanos/CeDesk">CeDesk : une alternative auto-hébergée à Freshdesk et Intercom, sous licence MIT</a></h3>
+<p>CeDesk est présenté comme une alternative auto-hébergée à Freshdesk et Intercom, publiée sous licence MIT.</p>
+<p class="source">Source : r/BestGitHubRepos</p>
+</article>
+</section>
+<section>
+<h2>Divers</h2>
+<article>
+<h3><a href="https://github.com/MorganDavid/describe-browser">Un navigateur malléable : GPUI-shell pour une nouvelle génération d&#x27;applications de bureau</a></h3>
+<p>Le projet part de la notion de logiciel malléable, que l&#x27;on peut mouler selon ses préférences plutôt que conçu pour plaire au plus grand nombre, à l&#x27;opposé d&#x27;un Bloc-notes Windows et plus proche d&#x27;une application que l&#x27;on façonne soi-même. L&#x27;auteur y voit le signe d&#x27;un changement : de plus en plus de gens programment leurs propres outils pour des usages de niche.</p>
+<p class="source">Source : r/BestGitHubRepos</p>
+</article>
+<article>
+<h3><a href="https://buildwithchorus.com/review">Chorus Review : une revue multimodale pour débloquer le goulot de la revue de code</a></h3>
+<p>Ariel, fondateur de Chorus, a construit Chorus Review après avoir buté sur la revue de code dans une équipe équipée d&#x27;IA : les grosses pull requests devenaient impossibles à relire. Les PR empilées, les spécifications jointes aux PR, les outils de cartographie comme CodeRabbit ou les résumés par IA n&#x27;ont pas suffi ; il propose une revue multimodale à différents niveaux d&#x27;abstraction.</p>
+<p class="source">Source : r/BestGitHubRepos</p>
+</article>
+<article>
+<h3><a href="https://feedprint.app/login">Feedprint : imprimer ses flux RSS, ses subreddits et Hacker News comme un journal du matin</a></h3>
+<p>L&#x27;auteur lisait trop sur écran et s&#x27;est mis à imprimer ce qu&#x27;il suit pour le lire le matin comme un vrai journal. Feedprint prend vos flux, Hacker News et vos subreddits et les met en page comme un journal à imprimer ; l&#x27;application est gratuite et en bêta.</p>
+<p class="source">Source : r/BestGitHubRepos</p>
+</article>
+<article>
+<h3><a href="https://relearncs.com">RelearnCS : un Duolingo du C++ pour prévenir le déclin cognitif</a></h3>
+<p>RelearnCS se présente comme un Duolingo du C++, conçu pour prévenir le déclin cognitif.</p>
+<p class="source">Source : r/BestGitHubRepos</p>
+</article>
+<article>
+<h3><a href="https://beandex.net/">The BeanDex : un carnet de préparation en pour-over avec des recommandations de mouture anonymisées</a></h3>
+<p>The BeanDex est un carnet de préparation de café en pour-over, assorti de recommandations de taille de mouture anonymisées.</p>
+<p class="source">Source : r/BestGitHubRepos</p>
+</article>
+<article>
+<h3><a href="https://foxmot.com/">Un puzzle de mots à plier, avec un dessin de renard quotidien</a></h3>
+<p>Le site propose un puzzle de lettres à plier, accompagné chaque jour d&#x27;un dessin de renard.</p>
+<p class="source">Source : r/BestGitHubRepos</p>
+</article>
+<article>
+<h3><a href="https://omalled.com/projects/apps/uncraq/">Uncraq : remettre Humpty Dumpty en un morceau grâce à l&#x27;IA dans le navigateur</a></h3>
+<p>L&#x27;auteur a entraîné un modèle de 29 millions de paramètres pour effacer les craquelures des vieux tableaux, comme La Joconde. Malgré sa petite taille, il dépasse les modèles d&#x27;image 2.6 d&#x27;OpenAI sur La Joconde et La Jeune Fille à la perle en retirant uniquement le réseau de fissures, et tourne dans le navigateur via WebGPU.</p>
+<p class="source">Source : r/BestGitHubRepos</p>
+</article>
+<article>
+<h3><a href="https://github.com/AmaLS367/AmaFloat">Faire tourner Qwen4-35B-A3B sans quantification sur un GPU de portable de 4 Go</a></h3>
+<p>Le dépôt AmaFloat documente l&#x27;exécution de Qwen4-35B-A3B sans quantification sur un GPU de portable disposant de 4 Go de mémoire.</p>
+<p class="source">Source : r/BestGitHubRepos</p>
+</article>
+<article>
+<h3><a href="https://atlasoceani.com/">3D Ocean Atlas</a></h3>
+<p>3D Ocean Atlas propose d&#x27;explorer les océans et la vie qu&#x27;ils abritent.</p>
+<p class="source">Source : r/BestGitHubRepos</p>
+</article>
+</section>
+<section>
+<h2>En bref</h2>
+<ul class="breves">
+<li><a href="https://mastodon.online/@YaLTeR/117870110467920545">niri v26.12 est sorti</a> — Source : r/BestGitHubRepos</li>
+<li><a href="https://try-yamori.dev/">Yamori : voir son dépôt comme une carte en langage clair pour en finir avec le code bâclé par IA</a> — Source : r/BestGitHubRepos</li>
+<li><a href="https://viahorizon.com/?lang=en&amp;mtm_source=hackernews&amp;mtm_medium=showhn&amp;mtm_campaign=launch2026">Un terrain au bord d&#x27;un lac en Pologne, rendu dans le navigateur à partir de données Lidar ouvertes</a> — Source : r/BestGitHubRepos</li>
+<li><a href="https://starposure.com/">Night Photography Planner</a> — Source : r/BestGitHubRepos</li>
+<li><a href="https://redactlatch.llmcosthub.com/">RedactLatch : un masqueur de secrets local et sans réseau pour les échanges avec les IA</a> — Source : r/BestGitHubRepos</li>
+<li><a href="https://proofsheet.cc/">Proofsheet : du montage vidéo agentique en open source</a> — Source : r/BestGitHubRepos</li>
+<li><a href="https://github.com/useoma/openmarketing.agency">Open Marketing Agency : SEO, réseaux sociaux, UGC et lancements autonomes sur Hermes</a> — Source : r/BestGitHubRepos</li>
+<li><a href="https://einhq.eu/">EiN : Everything Is a Node</a> — Source : r/BestGitHubRepos</li>
+<li><a href="https://github.com/Sanoy24/job-outreach-skill">Job-outreach : une compétence d&#x27;agent qui vérifie si une offre en télétravail vous est ouverte</a> — Source : r/BestGitHubRepos</li>
+<li><a href="https://github.com/ktataa/patchbay/tree/cpu-ram">Surveiller son agent en direct et voir sa consommation de CPU et de RAM</a> — Source : r/BestGitHubRepos</li>
+<li><a href="https://www.youtube.com/watch?v=FRCkJYe_NcQ">League of Legends (version 16.19) : un agent entraîné en parties 5 contre 5 complètes [vidéo]</a> — Source : r/BestGitHubRepos</li>
+<li><a href="https://www.callgeist.com/">Callgeist : sortir ses Artifacts de Claude</a> — Source : r/BestGitHubRepos</li>
+<li><a href="https://onekeystroke.com/sounds/jade">Jade Keyboard Sounds</a> — Source : r/BestGitHubRepos</li>
+</ul>
+</section>]]></description>
+</item>
 <item>
 <title>Veille dépôts GitHub — lundi 28 décembre 2026</title>
 <link>https://opware2000.github.io/veille/editions/bestgithubrepos/2026-12-28.html</link>
