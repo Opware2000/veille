@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Veille LaTeX — 29 décembre 2026</title>
+<style>
+body{max-width:46rem;margin:2rem auto;padding:0 1rem;font:1.05rem/1.6 system-ui,-apple-system,sans-serif;color:#222}
+h1{font-size:1.8rem;line-height:1.2;margin-bottom:.3rem}
+.meta{color:#666;font-size:.9rem}
+h2{margin-top:2.2rem;border-bottom:1px solid #ddd;padding-bottom:.3rem}
+h3{font-size:1.15rem;margin-bottom:.2rem}
+article{margin:1.3rem 0}
+.source{color:#666;font-size:.85rem;font-style:italic;margin-top:.3rem}
+ul.breves li{margin:.25rem 0}
+a{color:#0b57d0;text-decoration:none}
+a:hover{text-decoration:underline}
+</style>
+</head>
+<body>
+<h1>Veille LaTeX — 29 décembre 2026</h1>
+<p class="meta">Fenêtre du 27 décembre 2026 au 29 décembre 2026 · 45 éléments, dont 0 développés.</p>
+<section>
+<h2>À la une</h2>
+<article>
+<h3><a href="https://www.reddit.com/r/LaTeX/comments/1yw9exg/i_built_a_presubmission_checker_for_tex_bib_zip/">Un outil de vérification avant soumission pour les manuscrits .tex + .bib + .zip, qui ne casse ni les équations ni les citations</a></h3>
+<p>En préparant un manuscrit au format elsarticle-harv pour Elsevier, l&#x27;auteur a buté sur des métadonnées BibTeX erronées et sur des outils de vérification qui abîmaient formules, \cite*{}, \cref{} et tableaux. Il a donc créé RigorProof, qui effectue ces vérifications avant soumission sur des sources LaTeX, mais aussi sur des PDF compilés et des fichiers DOCX. L&#x27;outil accepte des ensembles .tex + .bib et des .zip à plusieurs fichiers.</p>
+<p class="source">Source : r/LaTeX</p>
+</article>
+<article>
+<h3><a href="https://tex.stackexchange.com/questions/772729/circuitikz-i-need-simbol-for-monoflop">circuitikz : besoin d&#x27;un symbole pour le monoflop</a></h3>
+<p>La question cherche un symbole de monoflop pour des schémas électroniques ; le manuel de circuitikz n&#x27;en fournit pas, le plus proche étant cgenerator, mais l&#x27;auteur veut un seul pulse à l&#x27;intérieur. Toute solution ou combinaison de symboles circuitikz est bienvenue.</p>
+<p class="source">Source : TeX StackExchange</p>
+</article>
+<article>
+<h3><a href="https://tex.stackexchange.com/questions/772724/how-to-detect-whether-the-hierarchy-of-headings-is-respected">Comment détecter si la hiérarchie des titres est respectée ?</a></h3>
+<p>Un validateur d&#x27;accessibilité impose une descente séquentielle des titres, un H4 ne pouvant suivre un H2 sans H3 entre les deux. La question porte sur la meilleure méthode pour le vérifier : identifier quand un titre est utilisé et à quel niveau, en envisageant des accroches sur chaque commande de sectionnement, sur ParseLaTeXeHeading ou sur le système de balisage.</p>
+<p class="source">Source : TeX StackExchange</p>
+</article>
+<article>
+<h3><a href="https://www.ctan.org/ctan-ann/id/02A3EB99-BB73-48C1-AB0C-18B2023D104E@ctan.org">Nouveau sur CTAN : semanticmath</a></h3>
+<p>Seymour J. Metz soumet le paquet semanticmath en version 1.1.0 (25 novembre 2026), sous licence MIT. Il fournit des commandes de balisage sémantique des mathématiques — catégorie, objet, morphisme, diagramme, atlas, quantificateur, expression en compréhension — où la commande nomme ce qu&#x27;est le morceau de mathématiques et un style décide de la composition. Les styles étant déclarés dans la préparation du document, le même texte peut suivre les conventions de différents journaux ou manuels sans modifier son corps.</p>
+<p class="source">Source : CTAN</p>
+</article>
+</section>
+<section>
+<h2>LaTeX</h2>
+<article>
+<h3><a href="https://www.ctan.org/ctan-ann/id/B32659C9-0F92-4003-B867-CC41B183B823@ctan.org">Nouveau sur CTAN : tornpaper</a></h3>
+<p>Anton Alkin soumet tornpaper 0.2.0, sous licence LPPL 1.3c, qui transforme n&#x27;importe quel tracé TikZ en morceau de papier déchiré en ajoutant un grain de bruit, une bordure déchirée, des fibres libres et une ombre. Le paquet passe par Lua pour les paramètres, puis Python et Ghostscript pour produire une image intégrable, nommée d&#x27;après un hachage des réglages et non régénérée si ceux-ci ne changent pas.</p>
+<p class="source">Source : CTAN</p>
+</article>
+<article>
+<h3><a href="https://theblazehen.github.io/texfont/">TexFont : une police qui compose du LaTeX</a></h3>
+<p>TexFont est une police de caractères qui compose typographiquement du LaTeX.</p>
+<p class="source">Source : r/LaTeX</p>
+</article>
+<article>
+<h3><a href="https://www.ctan.org/ctan-ann/id/2851c5c5d52f3d60@hogwart">Mise à jour CTAN : enumext</a></h3>
+<p>Pablo González Luengo publie enumext 2.9 (27 décembre 2026), sous licence LPPL 1.3c, pour les fiches d&#x27;exercices à énumérer. La version ajoute les commandes \newenumext et \provideenumext, qui créent des environnements de liste avec leurs propres niveaux et compteurs, à partir de enumerate, itemize ou description, en disposition verticale comme enumext ou horizontale.</p>
+<p class="source">Source : CTAN</p>
+</article>
+<article>
+<h3><a href="https://www.ctan.org/ctan-ann/id/27B7B8A7-84FC-4281-A0D3-CF5402F3B2A5@ctan.org">Mise à jour CTAN : chemfig</a></h3>
+<p>Christian Tellechea publie chemfig 1.9 (28 décembre 2026), sous licence LPPL 1.3c, pour dessiner des molécules avec une syntaxe simple. Le manuel est désormais écrit en deux langues côte à côte, français et anglais, et le recours à \tikzexternalize permet d&#x27;externaliser les schémas de réaction.</p>
+<p class="source">Source : CTAN</p>
+</article>
+<article>
+<h3><a href="https://www.ctan.org/ctan-ann/id/azPexgsD7WvGyU7C@prptp">Mise à jour CTAN : BeamerReveal</a></h3>
+<p>Walter Daems publie BeamerReveal 1.11 (28 décembre 2026), sous licence LPPL 1.3, qui convertit des diapositives beamer en présentations HTML reveal.js. La version apporte une seule nouveauté : \appendix fait désormais recevoir aux diapositives suivantes la propriété « data-visibility=uncounted ».</p>
+<p class="source">Source : CTAN</p>
+</article>
+<article>
+<h3><a href="https://www.ctan.org/ctan-ann/id/azPeaBSyc7p1ycrc@prptp">Mise à jour CTAN : easy</a></h3>
+<p>Enrico Bertolazzi publie la version 6.0 du paquet easy (26 décembre 2026), sous licence LPPL 1.3c. Cette version modernise tous les paquets de l&#x27;ensemble, exige LaTeX 2020-10 ou plus récent, et corrige plusieurs problèmes anciens.</p>
+<p class="source">Source : CTAN</p>
+</article>
+<article>
+<h3><a href="https://www.ctan.org/ctan-ann/id/e0c7e35a-d544-43e5-ee7a-280e36c6cf7a@ctan.org">Mise à jour CTAN : newfile</a></h3>
+<p>L&#x27;équipe du projet LaTeX publie newfile 1.0e (23 décembre 2026), sous licence LPPL 1.3c, pour la gestion par l&#x27;utilisateur des entrées et sorties de fichiers LaTeX.</p>
+<p class="source">Source : CTAN</p>
+</article>
+<article>
+<h3><a href="https://www.ctan.org/ctan-ann/id/2851c5af2d12448c@hogwart">Mise à jour CTAN : graphicxpdf</a></h3>
+<p>Munehiro Yamamoto publie graphicxpdf 0.3 (25 décembre 2026), sous licence LPPL 1.3c. Le paquet inclut des fichiers PDF avec \includegraphics de façon que chaque page incluse démarre depuis l&#x27;état graphique initial.</p>
+<p class="source">Source : CTAN</p>
+</article>
+<article>
+<h3><a href="https://tex.stackexchange.com/questions/772727/titlesec-with-pagestyles-option-imakeidx-a-custom-pagestyle-a-custom-red">titlesec (option pagestyles) + imakeidx + style de page personnalisé + redéfinition de \chapter : une erreur</a></h3>
+<p>Un exemple minimal en classe book, avec titlesec en option pagestyles, imakeidx et une redéfinition de \chapter, échoue à l&#x27;impression de l&#x27;index sur « Undefined control sequence \@mkboth ». Remplacer titlesec par titleps ou retirer imakeidx suffit à faire disparaître l&#x27;erreur.</p>
+<p class="source">Source : TeX StackExchange</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/LaTeX/comments/1yu6env/what_is_the_best_longterm_notetaking_workflow_for/">Quelle méthode de prise de notes sur le long terme pour un étudiant en physique : Obsidian, LaTeX, Typst ou autre ?</a></h3>
+<p>En licence de physique, l&#x27;auteur cherche une méthode durable pour prendre des notes et réviser, mêlant Obsidian et son graphe de connaissances avec un iPad pour les démonstrations. Il apprécie les fichiers locaux, les liens et les plugins d&#x27;Obsidian, mais trouve Markdown moins pratique que LaTeX ou Typst pour les notes riches en mathématiques et les PDF soignés.</p>
+<p class="source">Source : r/LaTeX</p>
+</article>
+<article>
+<h3><a href="https://www.ctan.org/ctan-ann/id/azONufWIDBH2Byey@prptp">Mise à jour CTAN : l3sys-query</a></h3>
+<p>L&#x27;équipe LaTeX met à jour l3sys-query au 24 décembre 2026, sous licence MIT, pour les requêtes système en Lua. La mise à jour donne accès au nom du système d&#x27;exploitation ainsi qu&#x27;aux valeurs des variables d&#x27;environnement et de texmf.cnf.</p>
+<p class="source">Source : CTAN</p>
+</article>
+<article>
+<h3><a href="https://www.ctan.org/ctan-ann/id/d86fe15e-83a9-54f0-109b-67ac0db8f64a@ctan.org">Nouveau sur CTAN : exhibits</a></h3>
+<p>Ryan Kelley soumet exhibits 1.1 (28 décembre 2026), sous licence LPPL 1.3c. Le paquet numérote et référence annexes et autres pièces jointes dans l&#x27;ordre où le texte les nomme pour la première fois, chaque pièce recevant une clé et une description.</p>
+<p class="source">Source : CTAN</p>
+</article>
+<article>
+<h3><a href="https://www.ctan.org/ctan-ann/id/3d646417-1714-69f5-237f-dd953c7da3f6@ctan.org">Mise à jour CTAN : BibUpdate</a></h3>
+<p>Andrew Mathas publie BibUpdate 2.2.0, sous licence GPL 3+, qui met à jour automatiquement les entrées d&#x27;un fichier BibTeX. La version ajoute -hh comme alias de l&#x27;aide longue existante -H / --Help, et -k / --keys pour ne mettre à jour que certaines clés de citation.</p>
+<p class="source">Source : CTAN</p>
+</article>
+<article>
+<h3><a href="https://www.ctan.org/ctan-ann/id/azNsH5ssCfM3rnvr@prptp">Mise à jour CTAN : LTXimg</a></h3>
+<p>Pablo González Luengo publie LTXimg 2.3 (27 décembre 2026), sous licence GPL 3+, qui extrait des environnements LaTeX vers un format d&#x27;image et des fichiers autonomes. Cette version corrige la détection des commandes verbatim en ligne.</p>
+<p class="source">Source : CTAN</p>
+</article>
+<article>
+<h3><a href="https://www.ctan.org/ctan-ann/id/2851c5aa056b7624@hogwart">Mise à jour CTAN : mcf2graph</a></h3>
+<p>Akira Yamaji publie mcf2graph 5.34 (28 décembre 2026), sous licence MIT, pour dessiner des structures chimiques avec MetaPost. La version modifie la syntaxe des caractères ~ et `.</p>
+<p class="source">Source : CTAN</p>
+</article>
+<article>
+<h3><a href="https://tex.stackexchange.com/questions/772725/expressing-citation-intent-in-bibliography">Exprimer l&#x27;intention d&#x27;une citation dans la bibliographie</a></h3>
+<p>L&#x27;auteur a découvert l&#x27;ontologie CiTO (Citation Typing Ontology), qui permet d&#x27;exprimer pourquoi une référence est citée : elle apporte une preuve, c&#x27;est un exemple, une auto-citation… Il demande s&#x27;il existe un paquet ou un moyen d&#x27;encoder cette information dans la liste de références autrement que par des notes en texte brut.</p>
+<p class="source">Source : TeX StackExchange</p>
+</article>
+<article>
+<h3><a href="https://www.ctan.org/ctan-ann/id/2851c5ca09989971@hogwart">Mise à jour CTAN : lttalk-theme-tuc-2019</a></h3>
+<p>Matthias Werner publie lttalk-theme-tuc-2019 0.6.1, sous licence LPPL 1.3c, thème de présentation non officiel de l&#x27;université de technologie de Chemnitz pour la classe ltx-talk. La version corrige un bogue de configuration qui faisait apparaître la documentation anglaise en allemand.</p>
+<p class="source">Source : CTAN</p>
+</article>
+<article>
+<h3><a href="https://www.ctan.org/ctan-ann/id/azPe87WlK41Gs_3q@prptp">Mise à jour CTAN : lttalk-themeengine</a></h3>
+<p>Matthias Werner publie lttalk-themeengine 0.6.1 (28 décembre 2026), sous licence LPPL 1.3c, le moteur de thèmes (mises en page, couleurs, polices) pour la classe ltx-talk. La version corrige le même bogue de configuration faisant apparaître la documentation anglaise en allemand.</p>
+<p class="source">Source : CTAN</p>
+</article>
+<article>
+<h3><a href="https://tex.stackexchange.com/questions/772717/adding-7-and-8-sized-paper-in-geometry-package">Ajouter les formats de papier 7 et 8 au paquet geometry</a></h3>
+<p>La question demande si le paquet geometry peut ajouter les tailles 7 et 8 (a7paper, a8paper, b7paper…).</p>
+<p class="source">Source : TeX StackExchange</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/LaTeX/comments/1ythe3s/suggestion_for_the_mods_limit_vibecoded_latex/">Suggestion aux modérateurs : limiter les projets LaTeX créés par vibe coding</a></h3>
+<p>L&#x27;auteur trouve que le subreddit r/LaTeX ressemble de plus en plus à un lieu de « vibe coding » plutôt qu&#x27;à une communauté LaTeX, et craint que ces projets ne fassent fuir des utilisateurs qui pourraient apporter une aide précieuse. Il concède que les modèles de CV sont un cas un peu différent.</p>
+<p class="source">Source : r/LaTeX</p>
+</article>
+</section>
+<section>
+<h2>Divers</h2>
+<article>
+<h3><a href="https://www.reddit.com/r/LaTeX/comments/1ywd8zp/could_someone_with_yuja_panorama_check_one_sample/">Quelqu&#x27;un qui a YuJa Panorama pourrait-il vérifier un fichier Word d&#x27;exemple ?</a></h3>
+<p>L&#x27;auteur teste la façon dont YuJa Panorama évalue les thèses Word et cherche quelqu&#x27;un qui dispose de cet outil dans Canvas ou sur le LMS de son établissement pour téléverser un fichier fictif et envoyer une capture du score et de la liste des problèmes. Le fichier ne contient ni vraie recherche ni données personnelles.</p>
+<p class="source">Source : r/LaTeX</p>
+</article>
+</section>
+<section>
+<h2>En bref</h2>
+<ul class="breves">
+<li><a href="https://www.reddit.com/r/LaTeX/comments/1yw0dap/i_made_a_free_open_source_latex_editor_for/">Un éditeur LaTeX gratuit et open source pour Windows et Linux</a> — Source : r/LaTeX</li>
+<li><a href="https://www.ctan.org/ctan-ann/id/37905133-2e2b-dd42-5e65-5f4a32a1406a@ctan.org">Mise à jour CTAN : tabularray</a> — Source : CTAN</li>
+<li><a href="https://tex.stackexchange.com/questions/699620/issue-with-vertical-spacing-in-latex-box">Problème d&#x27;espacement vertical dans un encadré LaTeX</a> — Source : TeX StackExchange</li>
+<li><a href="https://tex.stackexchange.com/questions/772716/installing-texlive-iso-without-storing-in-a-dvd-disc">Installer l&#x27;ISO de TeX Live sans la graver sur un DVD</a> — Source : TeX StackExchange</li>
+<li><a href="https://tex.stackexchange.com/questions/648132/arxiv-uploading-problem-undefined-control-sequence-argument-currentauthors">Problème d&#x27;envoi sur arXiv : Undefined control sequence \@currentauthors</a> — Source : TeX StackExchange</li>
+<li><a href="https://www.reddit.com/r/LaTeX/comments/1ysvivs/merry_christmas/">Joyeux Noël !</a> — Source : r/LaTeX</li>
+<li><a href="https://www.reddit.com/r/LaTeX/comments/1yty75s/turning_a_csv_of_benchmark_results_into_a/">Transformer un CSV de résultats de benchmark en tableau booktabs sans retaper les nombres</a> — Source : r/LaTeX</li>
+<li><a href="https://tex.stackexchange.com/questions/653913/context-from-texlive-2021-says-unknown-script-context-lua-or-mtx-context-lua">ConTeXt de TeX Live 2021 signale un script inconnu &#x27;context.lua&#x27; ou &#x27;mtx-context.lua&#x27;</a> — Source : TeX StackExchange</li>
+<li><a href="https://tex.stackexchange.com/questions/68064/beamer-alltt-environment-and-only">Beamer, environnement alltt et \only</a> — Source : TeX StackExchange</li>
+<li><a href="https://www.reddit.com/r/LaTeX/comments/1yuxxd8/typst_ya_admite_modos_de_fusi%C3%B3n_de_im%C3%A1genes/">Typst prend-il déjà en charge les modes de fusion d&#x27;images (Multiplier, Ajouter, Soustraire, etc.) ?</a> — Source : r/LaTeX</li>
+<li><a href="https://www.reddit.com/r/LaTeX/comments/1yvk5rp/_/">Titre illisible</a> — Source : r/LaTeX</li>
+<li><a href="https://tex.stackexchange.com/questions/755898/drawing-a-sphere-and-ellipsoid-together">Dessiner une sphère et un ellipsoïde ensemble</a> — Source : TeX StackExchange</li>
+<li><a href="https://tex.stackexchange.com/questions/454356/add-a-plane-to-a-tikzpicture-and-make-it-appear-more-three-dimensional">Ajouter un plan à un tikzpicture et renforcer l&#x27;effet de relief</a> — Source : TeX StackExchange</li>
+<li><a href="https://www.reddit.com/r/LaTeX/comments/1yu4tvh/can_latex_run_doom_yes_it_can_in_a_way/">LaTeX peut-il faire tourner Doom ? Oui, d&#x27;une certaine manière…</a> — Source : r/LaTeX</li>
+<li><a href="https://www.reddit.com/r/LaTeX/comments/1ytphe6/i_need_help_to_put_hindi_fonts_its_not_working/">Besoin d&#x27;aide pour installer les polices hindi : ça ne marche pas</a> — Source : r/LaTeX</li>
+<li><a href="https://tex.stackexchange.com/questions/301229/how-to-make-this-3d-shape-ellipsoid-more-realistic">Comment rendre cette forme 3D (ellipsoïde) plus réaliste ?</a> — Source : TeX StackExchange</li>
+<li><a href="https://www.reddit.com/r/LaTeX/comments/1ystffu/_/">Titre illisible</a> — Source : r/LaTeX</li>
+<li><a href="https://www.reddit.com/r/LaTeX/comments/1ysw1tu/_/">Titre illisible</a> — Source : r/LaTeX</li>
+<li><a href="https://www.reddit.com/r/LaTeX/comments/1ytkjoo/quemstion/">Question</a> — Source : r/LaTeX</li>
+<li><a href="https://www.reddit.com/r/LaTeX/comments/1ytgbzt/a_bilingual_englishfrench_template_for_math_books/">Un modèle bilingue (anglais/français) pour les livres de maths : une source Markdown, un PDF LuaLaTeX et un site web assorti</a> — Source : r/LaTeX</li>
+</ul>
+</section>
+</body>
+</html>
