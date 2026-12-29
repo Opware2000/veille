@@ -6,9 +6,83 @@
 <description>Logiciel libre, licences, gouvernance et communauté.</description>
 <language>fr-fr</language>
 <atom:link href="https://opware2000.github.io/veille/opensource.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Mon, 28 Dec 2026 05:00:00 +0100</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 05:00:00 +0100</lastBuildDate>
 <generator>Hermes Agent — publier_public.py</generator>
 <ttl>15</ttl>
+<item>
+<title>Veille open source — mardi 29 décembre 2026</title>
+<link>https://opware2000.github.io/veille/editions/opensource/2026-12-29.html</link>
+<guid isPermaLink="false">opensource-2026-12-29</guid>
+<pubDate>Tue, 29 Dec 2026 05:00:00 +0100</pubDate>
+<category>Veille open source</category>
+<description><![CDATA[<h1>Veille open source — 29 décembre 2026</h1>
+<p class="meta">Fenêtre du 28 décembre 2026 au 29 décembre 2026 · 23 éléments, dont 1 développés.</p>
+<section>
+<h2>À la une</h2>
+<article>
+<h3><a href="https://kantiai.com/">Kanti TTS : un modèle neuronal de synthèse vocale open source de 254 Ko, sur CPU uniquement</a></h3>
+<p>Kanti TTS est une série open source de modèles neuronaux de synthèse vocale extrêmement petits, optimisés pour une parole claire sur les mots courants. Deux aperçus sont lancés : Kanti Tiny (254 Ko, soit 259 878 octets) et Kanti Small (5,4 Mo, soit 5 678 184 octets, encore en entraînement). La taille comprend le moteur, le dictionnaire et les règles ; les modèles sont en C99 pur, sans allocation mémoire, avec une sortie à 24 kHz et sans GPU. Cette version gère la synthèse vocale anglaise avec une seule voix et peut s&#x27;intégrer sur ESP32-C3, Raspberry Pi, smartphones d&#x27;entrée de gamme, objets connectés ou navigateurs ; l&#x27;essai sur le site traite l&#x27;audio sur votre appareil, sans télémétrie.</p>
+<p class="source">Source : r/opensource</p>
+</article>
+<article>
+<h3><a href="https://news.ycombinator.com/item?id=51095001">Domegle : une alternative décentralisée et open source à Omegle</a></h3>
+<p>Domegle permet le chat vidéo aléatoire avec des inconnus sur un réseau pair-à-pair, sans inscription ni connexion. Son auteur l&#x27;a conçu pour qu&#x27;il survive à l&#x27;arrêt de son propre site, là où les alternatives à Omegle ont souvent ajouté comptes, abonnements ou publicités. Il permet aussi l&#x27;échange de messages texte.</p>
+<p class="source">Source : r/opensource</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/opensource/comments/1ywbfv0/looking_for_people_to_help_rebuild_the_creation/">Appel à contributeurs pour réécrire le Creation Kit de Fallout 4 en Rust</a></h3>
+<p>L&#x27;auteur a entrepris de réécrire le Creation Kit de Fallout 4 en Rust, avec une interface plus rapide et réactive, du multithread, une consommation mémoire réduite et, à terme, la prise en charge de MCP. Il a rétro-ingénieré l&#x27;éditeur d&#x27;origine pour en cartographier les fonctionnalités et bâtir une feuille de route, mais cherche des moddeurs, développeurs Rust ou utilisateurs de modèles de programmation pour l&#x27;aider.</p>
+<p class="source">Source : r/opensource</p>
+</article>
+<article>
+<h3><a href="https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html">Méfiance : on ne peut pas faire confiance à un projet codé par IA, même s&#x27;il est open source</a></h3>
+<p>Un article d&#x27;unixdigest met en garde contre les projets « vibe codés » : même publiés sous licence open source, ils ne seraient pas fiables pour autant. La mise en garde fait écho à des discussions sur la confiance dans l&#x27;open source à l&#x27;ère de l&#x27;IA.</p>
+<p class="source">Source : r/opensource</p>
+</article>
+</section>
+<section>
+<h2>Logiciels</h2>
+<article>
+<h3><a href="https://www.reddit.com/r/opensource/comments/1yu4xwc/how_do_other_oss_maintainers_deal_with_ai_agent/">Comment les responsables de projets open source gèrent-ils les pull requests soumises par des agents IA ?</a></h3>
+<p>Depuis environ six mois, un projet open source populaire reçoit beaucoup de « PR de passage générées par l&#x27;IA » : des agents parcourent les projets, repèrent des choses à corriger et soumettent des modifications, sans supervision humaine apparente. L&#x27;auteur note que ces PR améliorent souvent le projet mais s&#x27;intègrent rarement bien.</p>
+<p class="source">Source : r/opensource</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/opensource/comments/1yvstcp/openvue_20_rc_is_out_the_primevue_fork_now_runs/">OpenVue 2.0 RC est disponible : le fork de PrimeVue fonctionne désormais avec l&#x27;API Composition</a></h3>
+<p>OpenVue 2.0 RC est annoncé : ce fork de PrimeVue fonctionne désormais avec l&#x27;API Composition de Vue.</p>
+<p class="source">Source : r/opensource</p>
+</article>
+</section>
+<section>
+<h2>Licences et gouvernance</h2>
+<article>
+<h3><a href="https://www.reddit.com/r/opensource/comments/1yuzyy7/why_use_mit_over_just_publicdomain_and_why_does/">Pourquoi choisir la licence MIT plutôt que le domaine public, et d&#x27;où vient sa seule restriction ?</a></h3>
+<p>L&#x27;auteur comprend que la seule restriction de la licence MIT est l&#x27;obligation d&#x27;inclure le texte de la licence d&#x27;une manière ou d&#x27;une autre, et demande d&#x27;où vient cette clause. Il se demande aussi pourquoi choisir MIT plutôt que de placer directement le code dans le domaine public.</p>
+<p class="source">Source : r/opensource</p>
+</article>
+</section>
+<section>
+<h2>En bref</h2>
+<ul class="breves">
+<li><a href="https://mastodon.online/@YaLTeR/117870110467920545">niri v26.12 est sorti</a> — Source : r/opensource</li>
+<li><a href="https://www.reddit.com/r/opensource/comments/1yvg1mn/new_project_showcase_weekly_thread/">Présentation de nouveaux projets (fil hebdomadaire)</a> — Source : r/opensource</li>
+<li><a href="https://wakefield.co/research/glibc-local-privilege-escalation">Vulnérabilité d&#x27;élévation de privilèges locale dans glibc</a> — Source : r/opensource</li>
+<li><a href="https://www.reddit.com/r/opensource/comments/1yuuvaa/pgsketch_020_is_here/">PGSketch 0.2.0 est disponible</a> — Source : r/opensource</li>
+<li><a href="https://www.reddit.com/r/opensource/comments/1yvnag4/echophrase_offline_dictation_app_now_open_source/">Echophrase : une appli de dictée hors ligne, désormais open source (MPL)</a> — Source : r/opensource</li>
+<li><a href="https://www.reddit.com/r/opensource/comments/1ysu8ic/remember_to_thank_the_maintainers/">N&#x27;oubliez pas de remercier les responsables de maintenance</a> — Source : r/opensource</li>
+<li><a href="https://lwn.net/ml/all/ay2sbs7hA4yy04_x%40devuan/">Les man-pages de Linux ne sont plus maintenues faute de financement</a> — Source : r/opensource</li>
+<li><a href="https://www.reddit.com/r/opensource/comments/1ytcpmg/how_protected_is_open_source_projects_from_tech/">À quel point les projets open source sont-ils protégés contre les magnats de la tech ?</a> — Source : r/opensource</li>
+<li><a href="https://www.reddit.com/r/opensource/comments/1yufcmr/just_discovered_libreoffice_for_the_first_time/">Il vient de découvrir LibreOffice et il est bluffé</a> — Source : r/opensource</li>
+<li><a href="https://www.reddit.com/r/opensource/comments/1yswj4n/released_lanemu_p2p_vpn_0143_opensource_lgpl3/">Publication de Lanemu P2P VPN 0.14.3 (open source, LGPL 3)</a> — Source : r/opensource</li>
+<li><a href="https://www.reddit.com/r/opensource/comments/1ytl2bm/created_an_open_source_project_to_create/">Un projet open source pour des présentations, rapports et diagrammes professionnels, toujours aux couleurs de sa marque</a> — Source : r/opensource</li>
+<li><a href="https://www.reddit.com/r/opensource/comments/1yuh82m/an_open_source_3d_and_2d_game_editor_that_runs_in/">Un éditeur de jeux 3D et 2D open source qui fonctionne dans le navigateur</a> — Source : r/opensource</li>
+<li><a href="https://www.reddit.com/r/opensource/comments/1yu2vgp/iptv_tuner_proxy_for_plexjellyfin/">Proxy de tuner IPTV pour Plex et Jellyfin</a> — Source : r/opensource</li>
+<li><a href="https://www.reddit.com/r/opensource/comments/1yutlc5/a_playable_mahjong_game_in_an_opentype_font/">Un jeu de mahjong jouable dans une police OpenType</a> — Source : r/opensource</li>
+<li><a href="https://www.reddit.com/r/opensource/comments/1yuz2ay/devroom_ainative_python_ide_with_fully_local/">DevRoom : un IDE Python natif pour l&#x27;IA, avec une IA entièrement locale et hors ligne (llama.cpp/GGUF)</a> — Source : r/opensource</li>
+<li><a href="https://www.reddit.com/r/opensource/comments/1yuvg77/i_made_a_game_server_for_turnbased_games_in_java/">Un serveur de jeu pour des jeux au tour par tour, écrit en Java</a> — Source : r/opensource</li>
+</ul>
+</section>]]></description>
+</item>
 <item>
 <title>Veille open source — lundi 28 décembre 2026</title>
 <link>https://opware2000.github.io/veille/editions/opensource/2026-12-28.html</link>
