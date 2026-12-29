@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Veille Hermes — 29 décembre 2026</title>
+<style>
+body{max-width:46rem;margin:2rem auto;padding:0 1rem;font:1.05rem/1.6 system-ui,-apple-system,sans-serif;color:#222}
+h1{font-size:1.8rem;line-height:1.2;margin-bottom:.3rem}
+.meta{color:#666;font-size:.9rem}
+h2{margin-top:2.2rem;border-bottom:1px solid #ddd;padding-bottom:.3rem}
+h3{font-size:1.15rem;margin-bottom:.2rem}
+article{margin:1.3rem 0}
+.source{color:#666;font-size:.85rem;font-style:italic;margin-top:.3rem}
+ul.breves li{margin:.25rem 0}
+a{color:#0b57d0;text-decoration:none}
+a:hover{text-decoration:underline}
+</style>
+</head>
+<body>
+<h1>Veille Hermes — 29 décembre 2026</h1>
+<p class="meta">Fenêtre du 27 décembre 2026 au 29 décembre 2026 · 28 éléments, dont 1 développés.</p>
+<section>
+<h2>À la une</h2>
+<article>
+<h3><a href="https://www.reddit.com/r/hermesagent/comments/1yvt1ck/this_week_in_hermes_agent_dec_21dec_28_1201_prs/">Cette semaine dans Hermes Agent (du 21 au 28 décembre) : 1 201 pull requests fusionnées</a></h3>
+<p>1 201 demandes de fusion ont été intégrées à Hermes Agent cette semaine, avec un récapitulatif des changements de sécurité, des corrections importantes et des nouvelles fonctionnalités. La partie sécurité compte 67 entrées : nettoyage des fichiers du bac à sable sous les points de montage réservés à l&#x27;exécution, retrait des privilèges du bac à sable avant suppression du conteneur, envoi des pièces jointes Docker depuis des copies figées, exclusion des fichiers d&#x27;identifiants du répertoire personnel lors de l&#x27;envoi de médias, vérification du propriétaire de l&#x27;hôte et activation du backend sans suivre les redirections. Arrêt aussi de l&#x27;indexation et de la publication sur skills.sh et ClawHub, et rattachement des secrets, médias et paramètres d&#x27;extension au profil propriétaire. Les petites corrections et tâches de maintenance sont récapitulées en fin de message.</p>
+<p class="source">Source : r/hermesagent</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/hermesagent/comments/1ywahx1/psa_about_hermes_and_nextcloud_on_the_same/">Avertissement sur Hermes et Nextcloud sur le même ordinateur et le même compte utilisateur</a></h3>
+<p>Un utilisateur signale que Hermes a un accès complet à tout le contenu de Nextcloud : e-mails, calendrier, contacts et fichiers, sans connaître le nom d&#x27;utilisateur ni le mot de passe Nextcloud et sans sudo sous Linux. Les conteneurs Docker ne suffisent pas à séparer les deux ; pour isoler vraiment, il faut placer Hermes et le reste sur des comptes utilisateur distincts.</p>
+<p class="source">Source : r/hermesagent</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/hermesagent/comments/1yvvl7o/anyone_else_spending_more_time_fixing_hermes_than/">D&#x27;autres passent-ils plus de temps à réparer Hermes qu&#x27;à s&#x27;en servir ?</a></h3>
+<p>Un patron d&#x27;une entreprise de commerce en ligne, attaché à l&#x27;idée d&#x27;un assistant indépendant de tout fournisseur, a installé Hermes dans un conteneur LXC Proxmox dédié avec plusieurs agents : DevOps pour son WordPress/WooCommerce, un agent Proxmox, un agent Home Assistant, un spécialiste ComfyUI sur une machine à GPU et une assistante personnelle censée déléguer. Il dit passer beaucoup de temps à résoudre des problèmes.</p>
+<p class="source">Source : r/hermesagent</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/hermesagent/comments/1ywcx4l/hermes_cut_offs/">Réponses tronquées dans Hermes</a></h3>
+<p>Un utilisateur reçoit systématiquement le message « réponse tronquée » dans ses chats, d&#x27;autant plus souvent que la session dure longtemps. Il fait tourner qwen4-35b en local sur Strata avec Hermes, en contexte 96k sur une RTX 3070 de 8 Go, 64 Go de RAM et un i7 13700K, à environ 50 tokens par seconde. Depuis qu&#x27;il a mis en place des compétences enchaînant de nombreuses tâches, il n&#x27;arrive plus à les mener au bout.</p>
+<p class="source">Source : r/hermesagent</p>
+</article>
+</section>
+<section>
+<h2>Agents</h2>
+<article>
+<h3><a href="https://www.reddit.com/r/hermesagent/comments/1yw7fev/first_time_in_business_questions/">Première expérience en entreprise : quelques questions</a></h3>
+<p>L&#x27;auteur doit déployer Hermes chez deux clients : en assistant simple chez le premier, en assistant et service client via l&#x27;API WhatsApp Business chez le second, avec pour l&#x27;instant deux serveurs par client (web et base de données). Il comprend que Hermes reposera sur des connexions à des serveurs MCP définissant les tâches possibles, et demande quelle méthode d&#x27;hébergement est recommandée.</p>
+<p class="source">Source : r/hermesagent</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/hermesagent/comments/1yvpyaz/kayl_turkish_autoupdate_v121_turkish_localization/">Kayl Turkish AutoUpdate v1.2.1 : traduction turque et mises à jour en un clic pour Hermes Desktop</a></h3>
+<p>Dix jours après un pack de langue turque pour Hermes Agent v1.0.6, son auteur publie Kayl Turkish AutoUpdate v1.2.1, qui n&#x27;est plus lié à une seule version de Hermes. Il propose traduction en un clic, préparation de packs pour les prochaines versions stables, mises à jour soumises à l&#x27;approbation de l&#x27;utilisateur, sauvegardes automatiques et retour à une version précédente ; gratuit, open source, sous licence MIT, sans publicité ni télémétrie, testé sur Windows 10 x64.</p>
+<p class="source">Source : r/hermesagent</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/hermesagent/comments/1yw57fx/download_book_refused_by_the_harness_updated/">Téléchargement d&#x27;un livre refusé par le harness, nouveaux problèmes</a></h3>
+<p>L&#x27;auteur décrit des lenteurs de connexion liées à OpenAI oAuth, puis un refus du harness, et non du modèle, l&#x27;empêchant de télécharger un livre au motif juridique — le harness proposant ensuite de passer par la bibliothèque. Il indique être passé à deux modèles payants ainsi qu&#x27;à son modèle local non censuré, qwen.</p>
+<p class="source">Source : r/hermesagent</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/hermesagent/comments/1yw5tjr/psa_nous_portals_privacy_mode_does_not_enable_no/">Le « mode confidentialité » de Nous Portal n&#x27;active ni le mode « sans entraînement » ni le ZDR chez les fournisseurs en aval</a></h3>
+<p>Un message d&#x27;alerte prévient que le « mode confidentialité » de Nous Portal, utilisé comme fournisseur pour Hermes Agent, ne couvre pas tout : il faut vérifier l&#x27;onglet Policies et enregistrer les modifications. Une fois les fournisseurs en aval réellement verrouillés, on perd les modèles Flash les plus performants pour leur prix, ou GPT-6.3 Astra et la moitié des modèles phares en mode conservation zéro des données.</p>
+<p class="source">Source : r/hermesagent</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/hermesagent/comments/1yvsb8g/gmail_connector_issues/">Problèmes avec le connecteur Gmail</a></h3>
+<p>Pour faire d&#x27;Hermes un assistant personnel, l&#x27;auteur l&#x27;a relié via le connecteur Gmail à un compte recevant 10 à 20 messages par jour, avec une vérification toutes les deux heures et une notification en cas de message important. Après plus d&#x27;une semaine, il rencontre des erreurs et des problèmes d&#x27;enchaînement, à commencer par des messages jugés trop volumineux.</p>
+<p class="source">Source : r/hermesagent</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/hermesagent/comments/1yvv1mi/how_are_you_using_hermes_as_vps_admin/">Comment utilisez-vous Hermes pour administrer votre VPS ?</a></h3>
+<p>L&#x27;auteur administre son VPS (sites web, e-mails, sauvegardes, outils cloud) avec Claude et aimerait retrouver la même expérience en local. Le serveur étant lent, peu puissant et peu doté en stockage, il envisage de faire tourner Hermes sur le VPS tout en le connectant au modèle local qui tourne sur son MacBook Pro, où Qwen4 en 6 bits fonctionne très bien.</p>
+<p class="source">Source : r/hermesagent</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/hermesagent/comments/1yvubnx/i_wanted_one_place_on_my_mac_for_all_my_hermes/">Un seul endroit sur son Mac pour tous ses agents Hermes, ses discussions informelles et son code</a></h3>
+<p>L&#x27;auteur voulait un seul endroit sur son Mac regroupant tous ses agents Hermes, ses discussions informelles et son code, et l&#x27;a donc créé ; il demande ce qui manque.</p>
+<p class="source">Source : r/hermesagent</p>
+</article>
+<article>
+<h3><a href="https://github.com/useoma/openmarketing.agency">Open Marketing Agency : SEO, réseaux sociaux, UGC et lancements autonomes sur Hermes</a></h3>
+<p>Le dépôt openmarketing.agency propose une agence de marketing autonome sur Hermes, couvrant référencement, réseaux sociaux, contenus générés par les utilisateurs et lancements.</p>
+<p class="source">Source : r/hermesagent</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/hermesagent/comments/1yw0ymx/single_profile_or_multiple_profile/">Un seul profil ou plusieurs profils ?</a></h3>
+<p>Utilisateur de plusieurs profils depuis quelque temps, l&#x27;auteur constate que son agent principal fait 99,9 % du travail. Il envisage de supprimer ses outils et compétences pour ne lui laisser que Kan Ban et tout faire déléguer, à la fois pour réduire l&#x27;usage du contexte et limiter les risques en ne donnant à chaque agent que les outils et clés nécessaires.</p>
+<p class="source">Source : r/hermesagent</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/hermesagent/comments/1yvwhp2/we_made_one_inbox_for_hermes_and_your_other_bots/">Une seule boîte de réception pour Hermes et vos autres bots (open source)</a></h3>
+<p>Semper rassemble dans une seule boîte de réception les questions et demandes d&#x27;approbation de Hermes et de vos autres bots, avec possibilité de transférer ce qu&#x27;un bot a écrit vers un autre. Le logiciel tourne sur votre ordinateur et se connecte via l&#x27;API officielle de Hermes avec votre clé ; il n&#x27;approuve jamais rien seul.</p>
+<p class="source">Source : r/hermesagent</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/hermesagent/comments/1yvxazz/is_it_just_me_or_hermes_with_nous_suscription_got/">Hermes avec l&#x27;abonnement Nous est-il devenu beaucoup plus cher d&#x27;un coup ?</a></h3>
+<p>L&#x27;auteur utilisait DeepSeek V4.1 Flash le mois dernier et avait encore de l&#x27;argent sur ses 20 $ ; ce mois-ci, avec l&#x27;impression d&#x27;en avoir moins consommé, il en est à 57 $. Il demande s&#x27;il y a eu un changement ou une erreur de configuration.</p>
+<p class="source">Source : r/hermesagent</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/hermesagent/comments/1yw4ak4/attachments_on_android_mobile_app/">Pièces jointes dans l&#x27;application mobile Android</a></h3>
+<p>Dans l&#x27;application mobile officielle Hermes pour Android, une image jointe s&#x27;affiche dans le chat mais le modèle répond systématiquement qu&#x27;il n&#x27;a pas pu voir la pièce jointe dans son bac à sable. L&#x27;auteur utilise le bac à sable de terminal Docker NousResearch par défaut, et note que l&#x27;envoi de pièces jointes fonctionne très bien depuis Telegram.</p>
+<p class="source">Source : r/hermesagent</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/hermesagent/comments/1yvmclz/go_vote_for_hermes_on_hf/">Un appel à voter pour Hermes sur Hugging Face</a></h3>
+<p>Le message invite les membres à voter pour Hermes sur Hugging Face.</p>
+<p class="source">Source : r/hermesagent</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/hermesagent/comments/1yvqgsr/primeiro_setup_no_hermes/">Première configuration sur Hermes</a></h3>
+<p>Un nouvel utilisateur demande de l&#x27;aide pour sa première configuration de Hermes.</p>
+<p class="source">Source : r/hermesagent</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/hermesagent/comments/1yvuh5i/any_good_tools_that_took_your_entire_hermes/">Quels outils ont vraiment fait passer votre productivité avec Hermes au niveau supérieur ?</a></h3>
+<p>La question demande quels outils ont réellement changé la productivité avec Hermes.</p>
+<p class="source">Source : r/hermesagent</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/hermesagent/comments/1ywbk3s/how_can_i_see_the_full_prompt/">Comment voir le prompt complet ?</a></h3>
+<p>L&#x27;auteur veut voir le prompt système de son Hermes et ses compétences, mais quand il le lui demande, Hermes refuse de répondre.</p>
+<p class="source">Source : r/hermesagent</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/hermesagent/comments/1yvrt6d/whatsapp_or_text_slip_submitted/">Feuille de travail envoyée par WhatsApp ou SMS</a></h3>
+<p>Nouvel utilisateur d&#x27;Hermes, l&#x27;auteur cherche à faire envoyer par ses chauffeurs routiers leurs feuilles de travail quotidiennes par WhatsApp ou SMS pour que Hermes les classe et établisse les factures. Il hésite à utiliser l&#x27;intégration WhatsApp d&#x27;Hermes par peur d&#x27;un bannissement de son numéro.</p>
+<p class="source">Source : r/hermesagent</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/hermesagent/comments/1yvuzo5/where_do_you_run_the_agent/">Où hébergez-vous l&#x27;agent ?</a></h3>
+<p>La question porte sur des alternatives moins chères à Hostinger pour héberger l&#x27;agent.</p>
+<p class="source">Source : r/hermesagent</p>
+</article>
+</section>
+<section>
+<h2>Divers</h2>
+<article>
+<h3><a href="https://www.reddit.com/r/hermesagent/comments/1yw65bj/how_do_i_get_a_refund_support_isnt_responding/">Comment obtenir un remboursement ? Le support ne répond pas</a></h3>
+<p>L&#x27;auteur explique que son allocation quotidienne est consommée en 15 secondes, depuis trois jours, et que le support ne répond pas à ses e-mails ; il demande à qui s&#x27;adresser pour obtenir un remboursement.</p>
+<p class="source">Source : r/hermesagent</p>
+</article>
+</section>
+<section>
+<h2>En bref</h2>
+<ul class="breves">
+<li><a href="https://www.reddit.com/r/hermesagent/comments/1yvmlha/motion_videos/">Vidéos animées</a> — Source : r/hermesagent</li>
+<li><a href="https://www.reddit.com/r/hermesagent/comments/1yvr9yz/conduit_love_it_but_need_advice/">Conduit : j&#x27;adore, mais j&#x27;aurais besoin de conseils</a> — Source : r/hermesagent</li>
+<li><a href="https://www.reddit.com/r/hermesagent/comments/1yvtek8/yale_management_professor_american_companies_must/">Un professeur de management à Yale appelle les entreprises américaines à protéger l&#x27;IA à poids ouverts contre la capture réglementaire</a> — Source : r/hermesagent</li>
+<li><a href="https://www.reddit.com/r/hermesagent/comments/1yw3w0j/any_free_model_that_i_can_use_until_4th_jan/">Un modèle gratuit utilisable jusqu&#x27;au 4 janvier ?</a> — Source : r/hermesagent</li>
+<li><a href="https://www.reddit.com/r/hermesagent/comments/1yvok86/huggingface_vote_for_your_harness_leaderboard/">Hugging Face : votez pour le classement des meilleurs harnais</a> — Source : r/hermesagent</li>
+</ul>
+</section>
+</body>
+</html>
