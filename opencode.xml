@@ -6,9 +6,148 @@
 <description>OpenCode, agents de code, MCP et outils en terminal.</description>
 <language>fr-fr</language>
 <atom:link href="https://opware2000.github.io/veille/opencode.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Wed, 30 Dec 2026 05:00:00 +0100</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 05:00:00 +0100</lastBuildDate>
 <generator>Hermes Agent — publier_public.py</generator>
 <ttl>15</ttl>
+<item>
+<title>Veille OpenCode — jeudi 31 décembre 2026</title>
+<link>https://opware2000.github.io/veille/editions/opencode/2026-12-31.html</link>
+<guid isPermaLink="false">opencode-2026-12-31</guid>
+<pubDate>Thu, 31 Dec 2026 05:00:00 +0100</pubDate>
+<category>Veille OpenCode</category>
+<description><![CDATA[<h1>Veille OpenCode — 31 décembre 2026</h1>
+<p class="meta">Fenêtre du 30 décembre 2026 au 31 décembre 2026 · 32 éléments, dont 3 développés.</p>
+<section>
+<h2>À la une</h2>
+<article>
+<h3><a href="https://www.reddit.com/r/opencode/comments/1yy08hz/running_opencode_in_the_background_instead_of/">Exécuter OpenCode en arrière-plan plutôt que de monopoliser son ordinateur portable</a></h3>
+<p>L&#x27;auteur n&#x27;aime pas faire tourner des agents de programmation locaux sur sa machine pour des tâches longues : si les petites modifications sont sans conséquence, il préfère séparer l&#x27;exécution des tâches impliquant compilations, installations de dépendances et tests. Il organise son flux de travail en distinguant les tâches interactives (discuter de l&#x27;architecture, planifier des fonctionnalités, comprendre une implémentation existante) des tâches d&#x27;arrière-plan, comme corriger des tests qui échouent, mettre à jour des dépendances ou implémenter une fonctionnalité clairement définie.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/opencode/comments/1yy0k8d/same_deepseek_on_opencode_go_two_harnesses_claude/">Même DeepSeek sur OpenCode Go, deux environnements d&#x27;exécution : Claude Code plus rapide dans 23 cas sur 30</a></h3>
+<p>L&#x27;auteur a comparé, via OpenCode Go et le modèle deepseek-v4.1-flash avec un niveau d&#x27;effort élevé, l&#x27;environnement natif de DeepSeek à Claude Code, sur cinq comparaisons pour chacune de six tâches Node.js avec le même code de départ et les mêmes prompts. Temps médian : 61,5 s avec Claude Code contre 94,7 s avec l&#x27;environnement natif ; tokens d&#x27;entrée déclarés 775k contre 668k, tokens de sortie 308k contre 519k, et vérifications qualité complètes réussies 29/30 contre 27/30.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+<article>
+<h3><a href="https://realdetector.ai/agents">Realdetector MCP – vérification et pare-feu anti-injection pour les agents d&#x27;IA</a></h3>
+<p>Realdetector MCP est un serveur MCP hébergé (Streamable HTTP) et une API REST déterministe qui sert de porte de vérification indépendante avant que des agents autonomes émettent des remboursements, approuvent des dépenses, avancent des candidats ou paient des créateurs. Il expose neuf outils MCP pilotés par l&#x27;intention, dont quatre connecteurs verticaux (remboursements Shopify/Gorgias, audits de dépenses Ramp/Brex, présélection Greenhouse/Lever, contrôle qualité UGC Upwork/Aspire), qui renvoient des verdicts déterministes (ALLOW, HOLD_FOR_PROOF, REJECT) associés à six préréglages ou à des seuils d&#x27;entreprise personnalisés, avec un pare-feu multimodal à deux couches contre l&#x27;injection de prompt.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+<article>
+<h3><a href="https://github.com/fritzpaz/agent-web-ranker">Un outil sans dépendances pour auditer les sites face aux crawlers d&#x27;IA, à MCP, au SEO et au GEO</a></h3>
+<p>Un outil en ligne de commande, construit avec des agents de codage, aide à optimiser les sites pour le classement par des agents d&#x27;IA. À partir de classements publics gratuits, son auteur a fait figurer un site de façon constante dans le top 1 % (top 10 du classement agentfirst.ai de HubSpot). Le projet, encore en cours, est sous licence Apache 2.0 et sans dépendances.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+</section>
+<section>
+<h2>Agents et outils</h2>
+<article>
+<h3><a href="https://www.reddit.com/r/opencode/comments/1yy0d1h/how_real_is_the_ban_risk_for_using_google_ai_pro/">Le risque de bannissement est-il réel avec les plugins Google AI Pro sur OpenCode ?</a></h3>
+<p>Un utilisateur envisage de connecter son abonnement Google AI Pro à OpenCode via un plugin, mais lit des avis partagés sur la sécurité réelle de la méthode. Il demande si le risque de bannissement est réel, s&#x27;il s&#x27;agit surtout d&#x27;intimidation autour des conditions d&#x27;utilisation, ou si Google suspend vraiment des comptes à tour de bras comme Anthropic l&#x27;a fait.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+<article>
+<h3><a href="https://github.com/artisanstreet/editor">Artisan Editor – une application pour Claude, Codex, Gemini et OpenCode</a></h3>
+<p>Artisan Editor est une application de bureau pour Linux, Mac et Windows, écrite dans le framework d&#x27;interface Aqua que son auteur a aussi développé. Décrite comme proche de T3 Code avec une interface plus calme, elle consomme environ 30 à 50 Mo de mémoire engagée pour la fenêtre, est sous licence BSD-3 et ne requiert pas d&#x27;inscription, un compte étant utile pour le contrôle à distance.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/opencode/comments/1yy069n/how_could_opencode_work_with_cp3_a_new/">Comment OpenCode pourrait-il fonctionner avec CP3, un nouveau langage natif à syntaxe TypeScript, interopérable avec C/C++ et sans ramasse-miettes à traçage ?</a></h3>
+<p>L&#x27;auteur développe CP3, un jeune langage open source sous licence Apache-2.0, et demande aux utilisateurs d&#x27;OpenCode quelle documentation et quel contexte aideraient un agent de programmation à travailler avec un langage nouveau. CP3 promet des performances natives par compilation anticipée et typage statique, une syntaxe de style TypeScript, une gestion automatique de la mémoire sans ramasse-miettes à traçage, l&#x27;interopérabilité avec C/C++, async/await et des workers natifs, ainsi qu&#x27;une bibliothèque standard et une chaîne d&#x27;outils complètes.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/opencode/comments/1yybb1q/share_your_experience_on_crux_alpha_free_on/">Partagez votre expérience de Crux Alpha Free sur OpenCode</a></h3>
+<p>Un fil invite à partager simplement les limites, l&#x27;intelligence et les observations de chacun sur Crux Alpha Free sur OpenCode.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+<article>
+<h3><a href="https://taiko.weichart.de">Taiko – un gestionnaire d&#x27;échantillons natif pour Mac, avec étiquetage automatique et MCP</a></h3>
+<p>Taiko est un gestionnaire d&#x27;échantillons sonores natif pour Mac, avec plusieurs façons de parcourir la bibliothèque (grille, liste, carte ou mur sans fin) et un serveur MCP intégré pour connecter des agents à la banque de sons. Il requiert macOS 27 et est gratuit jusqu&#x27;à 100 sons par bibliothèque, puis 29 € en une fois, sans abonnement ni compte.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/opencode/comments/1yxv7o2/of_having_opencode_see_my_screen_while_i_talk_to/">…pour qu&#x27;OpenCode voie mon écran pendant que je lui parle ?</a></h3>
+<p>Un utilisateur de la version gratuite d&#x27;OpenCode cherche à ce que l&#x27;outil voie son écran pendant qu&#x27;il lui parle ou tape, un peu comme la fonctionnalité « Skydive » de ChatGPT, mais n&#x27;a rien trouvé en cherchant un peu partout.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/opencode/comments/1yy7l4j/built_automatic_model_failover_for_opencode_never/">Basculement automatique de modèle pour OpenCode : ne plus perdre le contexte à cause des limites de requêtes</a></h3>
+<p>Une extension propose un basculement automatique de modèle pour OpenCode, afin de ne plus perdre le contexte à cause des limites de requêtes.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/opencode/comments/1yy4bm0/which_models_are_you_guys_using_with_opencode_go/">Quels modèles utilisez-vous avec Opencode Go ?</a></h3>
+<p>Un utilisateur qui monte une configuration de codage basée sur Opencode demande quels modèles offrent actuellement le meilleur équilibre entre qualité, coût et rapidité sur Opencode Go, en préférant éviter ceux des trois grands (Anthropic, OpenAI, Google).</p>
+<p class="source">Source : r/opencode</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/opencode/comments/1yxwtx2/you_can_save_12k_tokens_by_disabling_things_you/">Économiser 1 à 2 k tokens en désactivant dans le prompt système ce que l&#x27;on n&#x27;utilise pas</a></h3>
+<p>Un utilisateur explique qu&#x27;on peut demander à son agent d&#x27;examiner le prompt système et d&#x27;en retirer ce qui n&#x27;est pas utilisé. Chez lui, les entrées « deny » visant des actions qu&#x27;il n&#x27;emploie pas — dont la génération d&#x27;images et de vidéos — suffisent à économiser plus de 1 k tokens.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/opencode/comments/1yy0edk/what_are_you_doing_to_isolate_agents_from_both/">Que faire pour isoler les agents des données en lecture comme en écriture, notamment chez les fournisseurs cloud « abliterated » ?</a></h3>
+<p>Un fil demande ce que chacun met en place pour isoler les agents des données, en lecture comme en écriture, surtout chez les fournisseurs cloud « abliterated » qui gagnent en popularité.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/opencode/comments/1yy6w2b/i_built_umbra_v040_zerojs_zeroc_headless_web/">Umbra v0.4.0 : un navigateur web sans interface, sans JS ni C++, pour les agents IA, écrit en Blood (v0.0.28)</a></h3>
+<p>Umbra v0.4.0 est un navigateur web sans interface graphique, sans JavaScript ni C++, destiné aux agents IA et écrit entièrement en Blood (v0.0.28).</p>
+<p class="source">Source : r/opencode</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/opencode/comments/1yy7kwd/top_10_fastestgrowing_opencode_skill_repos/">Top 10 des dépôts de compétences Opencode à la croissance la plus rapide • décembre 2026</a></h3>
+<p>Un classement recense les dix dépôts de compétences Opencode ayant connu la croissance la plus rapide en décembre 2026.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+<article>
+<h3><a href="https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/">Senpex a construit un serveur MCP logistique sur Amazon Bedrock AgentCore</a></h3>
+<p>Senpex a construit un serveur MCP logistique sur Amazon Bedrock AgentCore, comme le décrit un article du blog AWS.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/opencode/comments/1yxxcgz/did_anyone_tried_to_work_with_cheap_models/">Quelqu&#x27;un a-t-il déjà essayé de travailler avec des modèles peu chers ?</a></h3>
+<p>Un utilisateur vient d&#x27;essayer DeepSeek via OpenRouter avec 5 $ et le trouve plutôt rapide et bon marché ; il se demande si confier l&#x27;écriture du code à plusieurs modèles peu chers comme sous-agents (hy4.1 flash, hy4 flash, muse ember 1.1) tout en laissant DeepSeek vérifier et coordonner ne reviendrait pas moins cher à long terme, tout en étant plus rapide et peut-être meilleur.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/opencode/comments/1yr2a1o/experimenting_with_a_multiagent_minecraft_mod/">Expérimenter un système de développement de mods Minecraft multi-agents avec OpenCode</a></h3>
+<p>Un fil rend compte d&#x27;expérimentations autour d&#x27;un système de développement de mods Minecraft multi-agents avec OpenCode.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/opencode/comments/1yxvfgq/opencode_does_this/">« OpenCode fait ça ? » : quelle fenêtre de contexte dans l&#x27;offre OpenCode Go à 10 $</a></h3>
+<p>Un utilisateur d&#x27;OpenCode depuis un an, qui passe presque exclusivement par OpenRouter ou son abonnement openai/codex pour l&#x27;inférence, raconte que sur l&#x27;offre gratuite d&#x27;OpenCode, DeepSeek n&#x27;avait qu&#x27;une fenêtre de contexte de 200k tokens, inutilisable vu son côté verbeux. Il demande si l&#x27;offre OpenCode GO à 10 $ donne accès à une fenêtre plus large.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+</section>
+<section>
+<h2>Modèles</h2>
+<article>
+<h3><a href="https://www.reddit.com/r/opencode/comments/1yy0b0h/this_github_repo_lists_every_llm_about_to_be_shut/">Un dépôt GitHub recense tous les LLM qui vont bientôt être arrêtés, mis à jour chaque jour</a></h3>
+<p>Un dépôt GitHub répertorie tous les modèles de langue dont l&#x27;arrêt est imminent, avec une mise à jour quotidienne.</p>
+<p class="source">Source : r/opencode</p>
+</article>
+</section>
+<section>
+<h2>En bref</h2>
+<ul class="breves">
+<li><a href="https://www.reddit.com/r/opencode/comments/1yybff3/tokens_per_dollar_is_the_wrong_metric_for_ai/">Le nombre de tokens par dollar est un mauvais indicateur pour le codage par IA ; une alternative : CPMUT</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1yy5lar/cruxalphafree_nuevo_modelo_alpha/">crux-alpha-free, nouveau modèle alpha</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1yy5va0/bloodshot_is_it_actually_good/">Bloodshot, est-ce vraiment bien ?</a> — Source : r/opencode</li>
+<li><a href="https://mcp.ratezip.com/">Un serveur MCP gratuit et sans authentification pour les taux bancaires, hypothécaires et automobiles en direct aux États-Unis</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1yy985x/how_good_deepseek_v41_flash_1214_in_research_it/">Que vaut DeepSeek V4.1 Flash 1214 pour la recherche ? Performant en programmation et en ingénierie, mais pas en sciences ?</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1yy0fzd/tried_unlimited_token_pass_not_again/">« J&#x27;ai essayé le pass de tokens illimités. Plus jamais. »</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1yxygmd/i_built_my_first_bloody_project_using_blood/">Mon premier projet Bloody, avec Blood, un langage très rapide</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1yr35em/has_anyone_figured_out_how_to_use_agy_with/">Quelqu&#x27;un a-t-il trouvé comment utiliser agy avec OpenCode sans risquer son compte Google ?</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1yr33dx/kimi_k32_flash_is_now_available_in_opencode_go/">Kimi K3.2 Flash désormais disponible dans OpenCode Go</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1yr2d2n/philosopher_skill_learn_about_almost_any_domain/">Philosopher Skill : découvrir presque n&#x27;importe quel domaine via une interface simple</a> — Source : r/opencode</li>
+<li><a href="https://www.reddit.com/r/opencode/comments/1yr3ifo/took_me_20_days_100usd_of_deepseek_usage/">Environ 20 jours, 100 USD d&#x27;utilisation de DeepSeek</a> — Source : r/opencode</li>
+</ul>
+</section>]]></description>
+</item>
 <item>
 <title>Veille OpenCode — mercredi 30 décembre 2026</title>
 <link>https://opware2000.github.io/veille/editions/opencode/2026-12-30.html</link>
