@@ -6,9 +6,145 @@
 <description>Hermes, Nous Research et les agents autonomes.</description>
 <language>fr-fr</language>
 <atom:link href="https://opware2000.github.io/veille/hermesagent.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Wed, 30 Dec 2026 05:00:00 +0100</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 05:00:00 +0100</lastBuildDate>
 <generator>Hermes Agent — publier_public.py</generator>
 <ttl>15</ttl>
+<item>
+<title>Veille Hermes — jeudi 31 décembre 2026</title>
+<link>https://opware2000.github.io/veille/editions/hermesagent/2026-12-31.html</link>
+<guid isPermaLink="false">hermesagent-2026-12-31</guid>
+<pubDate>Thu, 31 Dec 2026 05:00:00 +0100</pubDate>
+<category>Veille Hermes</category>
+<description><![CDATA[<h1>Veille Hermes — 31 décembre 2026</h1>
+<p class="meta">Fenêtre du 29 décembre 2026 au 31 décembre 2026 · 25 éléments, dont 2 développés.</p>
+<section>
+<h2>À la une</h2>
+<article>
+<h3><a href="https://www.reddit.com/r/hermesagent/comments/1yy3sji/i_integrated_blood_with_hermes_agent_and_built_a/">Intégrer Blood à Hermes Agent et créer une application CLI native de 929 Ko</a></h3>
+<p>En expérimentant Blood, le nouveau langage de l&#x27;équipe derrière OpenCode, l&#x27;auteur a copié la compétence officielle de développement dans ~/.hermes/skills/blood et utilisé les outils de terminal et de fichiers déjà présents dans Hermes, plutôt qu&#x27;un plugin séparé. Avec Hermes Agent v0.21.4, Blood v0.0.28, le modèle NVIDIA Nemotron 3 Ultra 550B A55B Free via OpenRouter et un Mac Apple Silicon, il a fait produire Blood Doctor, un outil CLI de diagnostic de l&#x27;environnement de développement : après deux itérations, un exécutable natif de 929 Ko, 16 tests réussis (11 en cache), aucun problème détecté par le linter, la détection de huit outils de développement et des sorties lisibles ou au format JSON.</p>
+<p class="source">Source : r/hermesagent</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/hermesagent/comments/1yy4pub/how_to_connect_the_hermes_agent_mobile_app_to/">Connecter l&#x27;application mobile Hermes Agent à son agent IA auto-hébergé : guide pratique</a></h3>
+<p>L&#x27;auteur a testé l&#x27;application mobile Hermes avec une instance auto-hébergée (Ubuntu 24.04 LTS sur Azure, 8 vCPU et 32 Go de RAM, Hermes Agent v1.0.6, Ollama pour l&#x27;inférence locale et l&#x27;application iOS). Il a mis à jour Hermes, activé la passerelle sur 127.0.0.1:9120, configuré son authentification, choisi dans l&#x27;application la connexion SSH et Mosh pour relier l&#x27;iPhone via un tunnel chiffré, puis testé les conversations vocales et le terminal distant. Il a aussi rencontré un dépassement du délai Git pendant la mise à jour, résolu en récupérant manuellement les modifications du dépôt et les balises de version.</p>
+<p class="source">Source : r/hermesagent</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/hermesagent/comments/1yy3901/usecase_for_hermes_vs_built_in_inference_engine/">Cas d&#x27;usage de Hermes face au chat intégré au moteur d&#x27;inférence ?</a></h3>
+<p>Un débutant avec les LLM locaux, qui utilise Basalt avec Qwen4 35B, demande pourquoi ne pas employer Hermes directement pour des projets plutôt que le chat fourni par le moteur d&#x27;inférence. Il compte s&#x27;en servir pour générer chaque jour des rapports sur des sujets importants, vérifier des prix et des promotions sur des articles qui l&#x27;intéressent, puis envoyer des notifications via une application de messagerie.</p>
+<p class="source">Source : r/hermesagent</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/hermesagent/comments/1yy45sp/writing_effective_soulmd_files_and_agent/">Rédiger des fichiers SOUL.md et des configurations d&#x27;agents efficaces (formation des agents)</a></h3>
+<p>Un fil daté du 31 décembre 2026 rassemble des méthodes pour rédiger des fichiers d&#x27;instructions et configurer des agents efficaces. Son auteur, qui obtient de bons résultats avec des méthodes similaires pour rassembler des publications de subreddits, raconte demander à Hermes de créer un autre agent quand une tâche gagnerait à être confiée ailleurs.</p>
+<p class="source">Source : r/hermesagent</p>
+</article>
+</section>
+<section>
+<h2>Agents</h2>
+<article>
+<h3><a href="https://www.reddit.com/r/hermesagent/comments/1yy7lcp/i_finally_managed_to_feel_at_peace_with_my_hermes/">« J&#x27;ai enfin réussi à être en paix avec mon agent Hermes »</a></h3>
+<p>Après plusieurs dizaines d&#x27;heures et des millions de tokens sur DeepSeek 4.1 Flash, l&#x27;auteur dit avoir trouvé une configuration actuelle de Hermes qui lui convient, et espère que beaucoup d&#x27;autres y arriveront en 2027.</p>
+<p class="source">Source : r/hermesagent</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/hermesagent/comments/1yy82yj/help_a_nooby/">Aider un débutant : que faire de cette configuration ?</a></h3>
+<p>Un débutant demande quoi ajouter ou faire avec sa configuration, montée sur un ancien PC de jeu : carte mère Asus Z390A, processeur Intel i9 9000kf, 64 Go de DDR4, deux RTX 2080 Ti de 11 Go, deux Tesla V100 de 32 Go et une RTX 2080 Ti dédiée à l&#x27;affichage, toutes les cartes d&#x27;inférence passant par une carte PLX88096 PCIe x16. Hermes tourne sur Ollama sous Windows 10 Famille.</p>
+<p class="source">Source : r/hermesagent</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/hermesagent/comments/1yxya85/basalt_or_cpp/">Basalt ou llama.cpp ?</a></h3>
+<p>L&#x27;auteur aime utiliser son application Hermes au travail avec un modèle propriétaire et du matériel haut de gamme, mais à la maison son enthousiasme retombe avec les options locales via l&#x27;interface vers llama.cpp. Son débit en tokens par seconde lui convient plutôt bien, mais le traitement du prompt et le temps de raisonnement avant que l&#x27;application démarre le plombent.</p>
+<p class="source">Source : r/hermesagent</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/hermesagent/comments/1yxlps5/best_way_to_combine_chatgpt_with_local_models_in/">Mieux combiner ChatGPT et des modèles locaux dans Hermes en réduisant la surcharge du prompt</a></h3>
+<p>Un utilisateur qui fait tourner Qwen 4 en local veut intégrer ChatGPT à ses workflows Hermes, comme orchestrateur qui délègue aux modèles locaux ou comme spécialiste des tâches difficiles. Sa principale inquiétude est la consommation de tokens : Hermes ajoute environ 20 000 tokens d&#x27;instructions système et de définitions d&#x27;outils à son contexte, et il voudrait éviter d&#x27;envoyer du contexte inutile aux modèles cloud.</p>
+<p class="source">Source : r/hermesagent</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/hermesagent/comments/1yy4x08/how_does_hermes_agent_allow_users_to_login_with/">Hermes Agent permet-il de se connecter avec son abonnement Anthropic sans risquer un bannissement ?</a></h3>
+<p>Un fil se demande si se connecter à Hermes Agent avec son abonnement Anthropic ne contrevient pas aux conditions d&#x27;utilisation d&#x27;Anthropic.</p>
+<p class="source">Source : r/hermesagent</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/hermesagent/comments/1yxy9r6/tavilyd_selfhosted_tavily_exa_alternative_with/">Tavilyd, une alternative auto-hébergée à Tavily et Exa, avec recherche en streaming, recherche web via navigateur et MCP</a></h3>
+<p>Tavilyd est une infrastructure de recherche sous licence MIT, écrite en Go, pour les agents d&#x27;IA, le RAG et des applications comme Open WebUI. Son API couvre découverte, extraction, classement, exploration et recherche approfondie : compatible avec le SDK Tavily et la recherche sémantique d&#x27;Exa, avec quatre modes de recherche.</p>
+<p class="source">Source : r/hermesagent</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/hermesagent/comments/1yy2ej7/when_is_a_separate_agentbot_worth_it/">Dans quels cas vaut-il la peine d&#x27;avoir un agent ou bot distinct ?</a></h3>
+<p>Un utilisateur se demande quand il vaut la peine de créer un agent distinct dans Hermes, alors que les publications sur des équipes complètes (PDG, assistant, chercheur) lui semblent beaucoup d&#x27;efforts pour peu de chose. Il s&#x27;intéresse surtout à l&#x27;auto-amélioration de Hermes et au meilleur rapport effort-résultat pour un agent qui s&#x27;améliore tout seul.</p>
+<p class="source">Source : r/hermesagent</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/hermesagent/comments/1yy0cts/compression_problems_in_hermes_version_111_and_112/">Problèmes de compression dans Hermes, versions 1.1.1 et 1.1.2</a></h3>
+<p>Un utilisateur signale que la compression du contexte se bloque depuis la version 1.1.x de Hermes : elle ne compresse pas et n&#x27;avance plus, avec le message indiquant qu&#x27;une compression est déjà en cours pour la session. La compression manuelle, elle, fonctionne en une seconde.</p>
+<p class="source">Source : r/hermesagent</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/hermesagent/comments/1yy6ftv/bdesk_real_linux_computer_use/">bdesk : utilisation d&#x27;un véritable ordinateur Linux</a></h3>
+<p>L&#x27;équipe de bdesk note que reproduire sous Linux l&#x27;expérience des agents IA vue sous Windows et Mac est plus aléatoire, notamment parce qu&#x27;un environnement de bureau Linux mêle des applications hétérogènes (éditeur de texte KDE, calendrier GNOME, application de chat web) où repérer et cliquer un bouton diffère d&#x27;un programme à l&#x27;autre.</p>
+<p class="source">Source : r/hermesagent</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/hermesagent/comments/1yy6n0o/top_10_fastestgrowing_hermes_skill_repos_december/">Top 10 des dépôts de compétences Hermes à la croissance la plus rapide • décembre 2026</a></h3>
+<p>Un classement recense les dix dépôts de compétences Hermes ayant connu la croissance la plus rapide en décembre 2026.</p>
+<p class="source">Source : r/hermesagent</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/hermesagent/comments/1yy4eav/claude_users_get_double_usage_credits_til_january/">Les utilisateurs de Claude ont droit au double de crédits jusqu&#x27;au 3 janvier : quoi faire avec Hermès d&#x27;ici là ?</a></h3>
+<p>Un utilisateur qui emploie Claude avec Harness pour communiquer avec son agent Hermès via un serveur MCP — ce qui règle généralement les problèmes — demande quelles tâches gourmandes en tokens entreprendre d&#x27;ici au 3 janvier, quand l&#x27;utilisation redeviendra normale. Il dispose de l&#x27;abonnement Claude Ultra et cherche aussi les outils ou intégrations récents qu&#x27;il aurait manqués.</p>
+<p class="source">Source : r/hermesagent</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/hermesagent/comments/1yyah33/hard_drive_failing_false_alarms/">De fausses alertes de panne de disque dur ?</a></h3>
+<p>Un utilisateur demande si d&#x27;autres constatent, comme lui, que Hermes (avec Claude et Codex) annonce que le disque dur lâche alors que ce n&#x27;est pas le cas. Avant de remplacer son serveur, il veut s&#x27;assurer que l&#x27;outil ne met pas en cause le mauvais élément ; il note que le disque lui-même n&#x27;a signalé aucune erreur, même si l&#x27;agent s&#x27;est bloqué plusieurs fois la semaine dernière.</p>
+<p class="source">Source : r/hermesagent</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/hermesagent/comments/1yyaq79/i_built_the_efficient_watcher_an_ai_agent_skill/">The Efficient Watcher : une compétence d&#x27;agent IA qui ne se réveille que lorsque des fichiers changent</a></h3>
+<p>Une compétence d&#x27;agent IA, The Efficient Watcher, ne se réveille que lorsque des fichiers changent.</p>
+<p class="source">Source : r/hermesagent</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/hermesagent/comments/1yy8yhy/rate_my_decluttered_hermes_ui/">Avis sur une interface Hermes épurée</a></h3>
+<p>Un utilisateur soumet à l&#x27;avis de la communauté une interface Hermes qu&#x27;il a épurée.</p>
+<p class="source">Source : r/hermesagent</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/hermesagent/comments/1yxuo2v/multiagent_localai_setup_questions/">Questions sur la configuration d&#x27;un MultiAgent LocalAI</a></h3>
+<p>Un utilisateur qui dispose de vieux GPU Pascal veut faire tourner plusieurs agents en local (une équipe de développement, un assistant de direction, un chef de produit, un directeur général) sans passer par OpenRouter. Il demande si d&#x27;autres utilisent avec succès du matériel ancien et llama.cpp avec plusieurs emplacements pour traiter en parallèle.</p>
+<p class="source">Source : r/hermesagent</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/hermesagent/comments/1yy74b3/how_to_see_2026_throwback_on_hermes_mobile_apps/">Comment voir la rétrospective 2026 dans les applications mobiles Hermes</a></h3>
+<p>Une publication explique comment retrouver la rétrospective 2026 dans les applications mobiles Hermes.</p>
+<p class="source">Source : r/hermesagent</p>
+</article>
+<article>
+<h3><a href="https://www.reddit.com/r/hermesagent/comments/1yyat2i/good_ways_to_prvent_ai_overbuild/">Des astuces pour éviter que l&#x27;IA en fasse trop ?</a></h3>
+<p>Un utilisateur cherche des conseils pour éviter que les LLM construisent « un cuirassé pour tuer une mouche » plutôt que d&#x27;attraper la mouche, et doute que les instructions de son Soul.md suffisent.</p>
+<p class="source">Source : r/hermesagent</p>
+</article>
+</section>
+<section>
+<h2>Modèles</h2>
+<article>
+<h3><a href="https://www.reddit.com/r/hermesagent/comments/1yy01gh/this_github_repo_lists_every_llm_about_to_be_shut/">Un dépôt GitHub recense tous les LLM qui vont bientôt être arrêtés, mis à jour chaque jour</a></h3>
+<p>Un dépôt GitHub répertorie tous les modèles de langue dont l&#x27;arrêt est imminent, avec une mise à jour quotidienne.</p>
+<p class="source">Source : r/hermesagent</p>
+</article>
+</section>
+<section>
+<h2>En bref</h2>
+<ul class="breves">
+<li><a href="https://www.reddit.com/r/hermesagent/comments/1yxl20y/now_that_opus_is_so_problematic_what_is_a_next/">Maintenant qu&#x27;Opus pose autant de problèmes, quel serait le meilleur modèle natif de remplacement ?</a> — Source : r/hermesagent</li>
+<li><a href="https://www.reddit.com/r/hermesagent/comments/1yxl1if/whats_your_goto_llm_right_now_and_what_do_you_use/">Quel est votre LLM préféré en ce moment, et à quoi l&#x27;utilisez-vous ?</a> — Source : r/hermesagent</li>
+<li><a href="https://www.reddit.com/r/hermesagent/comments/1yxncky/ruby_beta_155_is_out_heres_whats_new_and_how_it/">Ruby Beta 15.5 est disponible : nouveautés et comparaison avec Muse, Dots et Grok Bot</a> — Source : r/hermesagent</li>
+</ul>
+</section>]]></description>
+</item>
 <item>
 <title>Veille Hermes — mercredi 30 décembre 2026</title>
 <link>https://opware2000.github.io/veille/editions/hermesagent/2026-12-30.html</link>
