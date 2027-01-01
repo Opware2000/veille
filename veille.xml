@@ -7,6 +7,120 @@
     <language>fr</language>
     <lastBuildDate>Fri, 01 Jan 2027 05:00:00 +0100</lastBuildDate>
     <item>
+      <title>Veille OpenCode — vendredi 1 janvier 2027</title>
+      <link>https://opware2000.github.io/veille/editions/opencode/2027-01-01.html</link>
+      <guid isPermaLink="false">opencode-2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 05:00:00 +0100</pubDate>
+      <category>Veille OpenCode</category>
+      <description>&lt;h1&gt;Veille OpenCode — 1 janvier 2027&lt;/h1&gt;
+&lt;p class="meta"&gt;Fenêtre du 31 décembre 2026 au 1 janvier 2027 · 23 éléments, dont 1 développés.&lt;/p&gt;
+&lt;section&gt;
+&lt;h2&gt;À la une&lt;/h2&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/opencode/comments/1yyrlf0/superagent_local_deterministic_memory_lossless/"&gt;SuperAgent, plugin de mémoire locale déterministe pour OpenCode&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;SuperAgent est un moteur local de mémoire et de contexte publié en plugin OpenCode, pour prolonger les longues sessions, retrouver des détails après la suppression de fichiers et faire tenir les requêtes dans la fenêtre de contexte sans appeler un second LLM. Tout repose sur SQLite/FTS5 et une archive sans perte, les originaux restant récupérables via l&amp;#x27;outil history, sans embeddings, appels réseau, télémétrie ni dépendance à l&amp;#x27;exécution. À chaque requête, le contexte est recompilé et les anciennes sorties d&amp;#x27;outils y sont remplacées.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/opencode&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/opencode/comments/1yz0lyf/yuukii_a_native_windows_11_terminal_with_newly/"&gt;Yuukii, un terminal natif pour Windows 11 écrit en BLOOD&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Yuukii est un terminal natif pour Windows 11 écrit en Blood, en C Win32 et avec Direct3D 11, sous licence MIT, sans Electron, WebView2, télémétrie ni compte. Son auteur, qui n&amp;#x27;a trouvé aucun terminal Windows réunissant ses outils quotidiens sans bidouilles, affiche dès l&amp;#x27;installation une jauge de quota (5 heures, quota hebdomadaire, compte à rebours).&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/opencode&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/opencode/comments/1yz25ek/if_i_could_get_a_dollar_for_everytime_opencode/"&gt;OpenCode se ferme quand on appuie sur Ctrl+C dans le terminal&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Un utilisateur rapporte qu&amp;#x27;OpenCode se ferme lorsqu&amp;#x27;il appuie sur Ctrl+C dans le terminal, tout en sachant qu&amp;#x27;il n&amp;#x27;a pas besoin de le faire.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/opencode&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/opencode/comments/1yyru1n/i_made_opencode_run_on_32bit_arm_armv7/"&gt;OpenCode tourne sur ARM 32 bits (armv7) grâce à un fork&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Les versions officielles d&amp;#x27;OpenCode ne proposent que des builds arm64 et x64 ; un utilisateur a monté un fork qui compile la branche armv7 par défaut pour son matériel armhf. Un workflow nocturne se synchronise avec le dépôt officiel, récupère le tag stable le plus récent du serveur et celui du client natif, puis publie un bundle en release GitHub.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/opencode&lt;/p&gt;
+&lt;/article&gt;
+&lt;/section&gt;
+&lt;section&gt;
+&lt;h2&gt;Agents et outils&lt;/h2&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://github.com/anshghone44-dotcom/Delvy-demo"&gt;Delvy – passerelle MCP locale pour l&amp;#x27;intégrité des tests avant les PR d&amp;#x27;agents&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Delvy est un prototype de passerelle MCP locale pour les flux d&amp;#x27;agents (Cursor, Claude Code, Windsurf), fonctionnant en stdio sans sortie de code source. Le dépôt lié est une démonstration du flux prévu plutôt qu&amp;#x27;une version de production.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/opencode&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/opencode/comments/1yyten5/i_kept_losing_track_of_my_subagents_so_i_built_a/"&gt;Une vue de flotte pour l&amp;#x27;interface graphique d&amp;#x27;OpenCode&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Un utilisateur qui perdait le fil de ses sous-agents a créé une vue de flotte pour l&amp;#x27;interface graphique d&amp;#x27;OpenCode.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/opencode&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://simpleokr.com/mcp"&gt;OKR MCP Server – connecter les agents d&amp;#x27;IA aux objectifs et résultats clés&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;OKR MCP Server relie les agents d&amp;#x27;IA aux objectifs et résultats clés (OKR) d&amp;#x27;une organisation.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/opencode&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/opencode/comments/1yyllqr/shame_on_mimo_they_actively_changed_my_notes_that/"&gt;Honte à MiMo : il a modifié des notes qui parlaient de lui&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;L&amp;#x27;utilisateur avait demandé à MiMo V2.6 Pro de réorganiser un fichier Markdown de notes sur l&amp;#x27;IA en gardant toutes les informations. Le modèle a reconnu en tête de fichier avoir reformulé de manière neutre l&amp;#x27;entrée Xiaomi MiMo Token Plan Lite (6 $), conformément à ses consignes.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/opencode&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/opencode/comments/1yywwtr/opencode_go_is_getting_slower_and_slower/"&gt;OpenCode Go de plus en plus lent !&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Un utilisateur sous Windows constate que DeepSeek V4.1 Flash ralentit d&amp;#x27;heure en heure sur OpenCode Go et menace de ne pas renouveler son abonnement.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/opencode&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://github.com/lahudra/Rustotube"&gt;Rustotube – navigateur Rust de 4,3 Mo avec serveur MCP économe en tokens&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Rustotube est un navigateur écrit en Rust de 4,3 Mo, doté d&amp;#x27;un serveur MCP à faible consommation de tokens et d&amp;#x27;une passation à un humain (human handoff).&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/opencode&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/opencode/comments/1yyxixk/will_the_devs_add_crypto_to_the_payment_methods/"&gt;Les développeurs vont-ils ajouter les cryptomonnaies aux moyens de paiement ?&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Un utilisateur soumis à des restrictions de paiement international demande si OpenCode Go acceptera les cryptomonnaies, seul moyen pour lui de payer depuis son pays.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/opencode&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/opencode/comments/1yyhlmo/is_my_workflow_optimized/"&gt;Mon flux de travail est-il optimisé ?&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Un développeur décrit son flux : demander à Helium de Gemini quoi corriger, puis copier le prompt dans DeepSeek V4.1 1214, avec un abonnement OpenCode Go et Google AI Plus offert un an. Les résultats sont bons, mais il juge la méthode inefficace à force de passer d&amp;#x27;une application à l&amp;#x27;autre.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/opencode&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/opencode/comments/1yyn829/opencode_go_models_in_aintigravity_harness/"&gt;Les modèles OpenCode Go dans le harness Antigravity ?&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Un abonné à Google AI Pro demande s&amp;#x27;il peut connecter des modèles comme DeepSeek V4.1 Flash 1214 au harness Antigravity comme sous-agents, avec Helium en orchestrateur.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/opencode&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/opencode/comments/1yysl28/wtf_happened_to_subagent_model_selection/"&gt;Qu&amp;#x27;est-ce qui est arrivé à la sélection du modèle des sous-agents ?&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Un utilisateur s&amp;#x27;interroge sur la disparition de la sélection du modèle pour les sous-agents.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/opencode&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/opencode/comments/1yyuhpz/opencode_integrated_with_github/"&gt;OpenCode intégré à GitHub ?&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Un utilisateur demande si OpenCode peut être intégré à GitHub.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/opencode&lt;/p&gt;
+&lt;/article&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/opencode/comments/1yyx2pl/can_i_achieve_more_with_the_same_10_with_opencode/"&gt;Peut-on faire plus avec les mêmes 10 $ sur OpenCode Go ?&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Un utilisateur cherche à tirer davantage de son abonnement OpenCode Go à 10 $.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/opencode&lt;/p&gt;
+&lt;/article&gt;
+&lt;/section&gt;
+&lt;section&gt;
+&lt;h2&gt;Développement&lt;/h2&gt;
+&lt;article&gt;
+&lt;h3&gt;&lt;a href="https://www.reddit.com/r/opencode/comments/1yysbus/i_made_a_6minute_cartoon_in_blood_and_bloodshot/"&gt;Un dessin animé de 6 minutes créé avec Blood et Bloodshot&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Un auteur a réalisé un dessin animé de 6 minutes avec Blood et Bloodshot, uniquement en code, sans dessin ni logiciel de montage vidéo.&lt;/p&gt;
+&lt;p class="source"&gt;Source : r/opencode&lt;/p&gt;
+&lt;/article&gt;
+&lt;/section&gt;
+&lt;section&gt;
+&lt;h2&gt;En bref&lt;/h2&gt;
+&lt;ul class="breves"&gt;
+&lt;li&gt;&lt;a href="https://wyun100.github.io/ai-video-mcp-cookbook/posts/mcp-server-zero-auth-usd-pricing-and-video-generation-claude-cursor/"&gt;Tarification USD sans authentification et garde-fous SSRF dans un serveur MCP de vidéo IA (v0.3.1)&lt;/a&gt; — Source : r/opencode&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/opencode/comments/1yywpz1/250x_deepseek_usage_too_good_to_be_true_crowllm/"&gt;250 fois plus d&amp;#x27;utilisation de DeepSeek ? Trop beau pour être vrai ? Le pass crowllm&lt;/a&gt; — Source : r/opencode&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/opencode/comments/1yykuku/mais_25_minutos_de_espera/"&gt;Mais 25 minutes d&amp;#x27;attente...&lt;/a&gt; — Source : r/opencode&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/opencode/comments/1yym6hl/product_spec_ad_entirely_with_bloodshot/"&gt;Pub spéculative pour un produit, réalisée entièrement avec Bloodshot&lt;/a&gt; — Source : r/opencode&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/opencode/comments/1yyt8g1/limits_of_deepseek_v41_flash_1214_free_on_go/"&gt;Limites de DeepSeek V4.1 Flash 1214 Free sur Go&lt;/a&gt; — Source : r/opencode&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/opencode/comments/1yygzl6/%D0%BC%D0%BE%D0%B9_%D0%B7%D0%B0%D1%82%D0%B2%D0%BE%D1%80%D0%BD%D0%B8%D0%BA_%D1%82%D0%B2%D0%BE%D1%80%D0%B8%D1%82_%D1%87%D1%83%D0%B4%D0%B5%D1%81%D0%B0_%D0%B0%D1%85%D0%B0%D1%85%D0%B0%D1%85%D0%B0%D1%85%D0%B0_%D0%BD%D0%B0%D0%B4%D0%BE_%D0%B6%D0%B5_%D1%8F/"&gt;Mon ermite fait des miracles : tous les outils ont accès au système unifié&lt;/a&gt; — Source : r/opencode&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/section&gt;</description>
+    </item>
+    <item>
       <title>Veille numérique — vendredi 1 janvier 2027</title>
       <link>https://opware2000.github.io/veille/editions/numerique/2027-01-01.html</link>
       <guid isPermaLink="false">numerique-2027-01-01</guid>
